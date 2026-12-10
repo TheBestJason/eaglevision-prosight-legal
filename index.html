@@ -12,9 +12,9 @@
          max-width: 36rem; margin: 0 auto; padding: 3rem 1.25rem; color: #1a1a1a; background: #fff; }
   @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #151515; }
     section { border-color: #333; } .card { background: #1e1e1e; border-color: #333; } }
-  header { display: flex; align-items: center; gap: 1rem; }
-  header img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
-  h1 { font-size: 1.4rem; margin: 0; }
+  header { text-align: center; margin-bottom: .5rem; }
+  header img.logo { width: 190px; height: 190px; display: block; margin: 0 auto -.5rem; }
+  h1 { font-size: .95rem; font-weight: 500; color: #666; margin: 0; }
   section { border-top: 1px solid #e5e5e5; padding-top: 1rem; margin-top: 2rem; }
   h2 { font-size: 1.05rem; margin: 0 0 .5rem; }
   a { color: #c2410c; }
@@ -28,11 +28,8 @@
 <body>
 
 <header>
-  <img src="icon-512.png" alt="EagleVision ProSight app icon">
-  <div>
-    <h1>EagleVision ProSight</h1>
-    <p class="note" style="margin:.2rem 0 0">Security camera viewer &middot; by Dimitec Technologies Inc.</p>
-  </div>
+  <img class="logo" src="logo.png" alt="EagleVision ProSight logo">
+  <h1>EagleVision ProSight &middot; security camera viewer by Dimitec Technologies Inc.</h1>
 </header>
 
 <p class="lede">EagleVision ProSight puts the cameras you already own on one
