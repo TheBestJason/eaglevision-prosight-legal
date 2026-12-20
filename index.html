@@ -3,110 +3,165 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EagleVision ProSight — Your RTSP and ONVIF cameras on one screen</title>
-<meta name="description" content="EagleVision ProSight puts the RTSP and ONVIF cameras you already own on one screen. Live video and sound, four at once, motion and person alerts, over your own network. Made by Dimitec Technologies Inc.">
-<link rel="icon" href="icon-512.png">
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-         max-width: 36rem; margin: 0 auto; padding: 3rem 1.25rem; color: #1a1a1a; background: #fff; }
-  @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #151515; }
-    section { border-color: #333; } .card { background: #1e1e1e; border-color: #333; } }
-  header { text-align: center; margin-bottom: .5rem; }
-  header img.logo { width: 190px; height: 190px; display: block; margin: 0 auto -.5rem; }
-  h1 { font-size: .95rem; font-weight: 500; color: #666; margin: 0; }
-  section { border-top: 1px solid #e5e5e5; padding-top: 1rem; margin-top: 2rem; }
-  h2 { font-size: 1.05rem; margin: 0 0 .5rem; }
-  a { color: #c2410c; }
-  p.note { color: #666; font-size: .875rem; }
-  p.lede { font-size: 1.05rem; }
-  ul { padding-left: 1.1rem; }
-  li { margin: .3rem 0; }
-  .card { border: 1px solid #e5e5e5; border-radius: 10px; padding: .85rem 1rem; background: #fafafa; }
-</style>
+<title>ProSight: IP camera viewer for Android — RTSP and ONVIF</title>
+<meta name="description" content="ProSight is an Android viewer for the RTSP and ONVIF cameras you already own: Reolink, Amcrest, Hikvision, Dahua and 41 brands in all. Up to eight cameras, live sound, two-way talk and motion alerts, free and with no ads.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="site.css">
+<meta property="og:title" content="ProSight: IP camera viewer for Android">
+<meta property="og:description" content="Your RTSP and ONVIF cameras, up to eight on one phone. Free, no ads, video stays on your own network.">
+<meta property="og:image" content="https://prosight.dimitec.ca/img/feature.jpg">
+<meta property="og:url" content="https://prosight.dimitec.ca/">
+<link rel="canonical" href="https://prosight.dimitec.ca/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/">
+<link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/">
+<link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/">
+<link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/">
+<link rel="alternate" hreflang="it" href="https://prosight.dimitec.ca/it/">
+<link rel="alternate" hreflang="nl" href="https://prosight.dimitec.ca/nl/">
+<link rel="alternate" hreflang="pl" href="https://prosight.dimitec.ca/pl/">
+<link rel="alternate" hreflang="tr" href="https://prosight.dimitec.ca/tr/">
+<link rel="alternate" hreflang="ja" href="https://prosight.dimitec.ca/ja/">
+<link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/">
+<link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/">
+<link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/">
+<script>(function(){try{var d=document,h=d.documentElement,K="dimitec-lang",ua=navigator.userAgent;
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-lang"))}catch(x){}});
+if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
+var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
+var s=null;try{s=localStorage.getItem(K)}catch(x){}
+function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+if(s){if(s!=="en")go(s);return}
+var L=navigator.languages||[navigator.language||""];
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+}catch(e){}})();</script>
 </head>
 <body>
 
-<header>
-  <img class="logo" src="logo.png" alt="EagleVision ProSight logo">
-  <h1>EagleVision ProSight &middot; security camera viewer by Dimitec Technologies Inc.</h1>
-</header>
+<div class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site">
+    <a href="#features">Features</a>
+    <a href="#cameras">Cameras</a>
+    <a href="#plus">Plus</a>
+    <a href="#privacy">Your video</a>
+    <a href="https://www.dimitec.ca/press">Press</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+  </nav>
+</div></div>
 
-<p class="lede">EagleVision ProSight puts the cameras you already own on one
-screen. If your cameras speak RTSP or ONVIF &mdash; and almost all of them do
-&mdash; ProSight is the viewer. No new recorder, no subscription to watch your
-own property, no second app per camera brand.</p>
-
-<section>
-  <h2>What it does</h2>
-  <ul>
-    <li>Live video and sound from any RTSP or ONVIF camera on your network</li>
-    <li>Four cameras on one screen, or two side by side, with sound following whichever you tap</li>
-    <li>Two-way talk through the camera's speaker</li>
-    <li>Pan, tilt and zoom if the camera has a motor; pinch to zoom if it does not</li>
-    <li>HD or SD with one tap</li>
-    <li>Motion alerts with a history you can scroll back through</li>
-    <li>Night view and image controls</li>
-  </ul>
-</section>
-
-<section>
-  <h2>Pairing</h2>
-  <p>ProSight searches your network with ONVIF discovery and walks you through
-  the camera's own login. It already knows the stream paths, RTSP ports and
-  ONVIF ports for 41 camera brands, so each one gets the right address without
-  you hunting through a manual. For anything unusual there is a full manual
-  setup screen.</p>
-</section>
-
-<section>
-  <h2>ProSight Plus</h2>
-  <p>A subscription unlocks split screen and quad screen, saving photos and
-  recordings, sound detection set in decibels against a live meter, and person
-  detection. Everything else &mdash; live view, two-way talk, motion alerts and
-  pairing &mdash; stays free. You cancel in Google Play at any time.</p>
-</section>
-
-<section>
-  <h2>Where your video goes</h2>
-  <div class="card">
-    <p style="margin:0">Nowhere. Video and sound travel from your camera to your
-    phone across your own network, and not through our servers. Photos and
-    recordings save to your phone's gallery. Sound detection and person
-    detection run on the phone itself &mdash; no audio and no video frames are
-    uploaded.</p>
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">EagleVision ProSight · for Android</p>
+    <h1>The IP cameras you already own, on one screen.</h1>
+    <p class="lede">ProSight is a viewer for RTSP and ONVIF cameras. Watch up to
+    eight of them on your phone, with live sound, two-way talk and motion alerts.
+    No new recorder and no monthly plan to look at your own property.</p>
+    <div class="actions">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.dimitec.prosight&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dsite%26utm_campaign%3Dprosight_home">Get it on Google Play</a>
+      <span class="small">Free · no ads · Android 8.0 or later</span>
+    </div>
   </div>
-  <p>Your account stores your settings and your camera list, so a new phone
-  picks up where the old one left off. Camera passwords are encrypted before
-  they are stored, and you can delete your account and everything in it from
-  inside the app.</p>
-</section>
+  <figure>
+    <img src="img/8grid.jpg" width="1200" height="600" alt="ProSight showing eight camera views, labelled CH1 to CH8, on an Android phone">
+    <figcaption>App screen. The pictures inside the camera views are illustrative stock photos.</figcaption>
+  </figure>
+</div></div>
 
-<section>
-  <h2>Signing in</h2>
-  <p>You can create an account with an email address and password, or sign in
-  with Google. Signing in with Google tells us your email address and name so
-  we can identify your account; we never receive your Google password. What we
-  do with that information is set out in the
-  <a href="privacy.html">privacy policy</a>.</p>
-</section>
+<section id="features"><div class="wrap">
+  <h2>Free, and no ads</h2>
+  <div class="grid">
+    <div class="card"><h3>Up to eight cameras</h3><p>Live video and sound from each, labelled CH1 to CH8. HD or SD with one tap.</p></div>
+    <div class="card"><h3>Motion alerts</h3><p>Raised on your phone, with a history you can scroll back through.</p></div>
+    <div class="card"><h3>Two-way talk</h3><p>Speak through the camera's speaker, if it has a speaker and a microphone.</p></div>
+    <div class="card"><h3>Pan, tilt and zoom</h3><p>Move cameras that have a motor; pinch to zoom on those that do not.</p></div>
+    <div class="card"><h3>Pairing that finds them</h3><p>ONVIF discovery searches your network and walks you through the camera's own login.</p></div>
+    <div class="card"><h3>Made for night</h3><p>Night view, brightness control, and a screen that dims rather than lighting up the room.</p></div>
+  </div>
+</div></section>
 
-<section>
+<section><div class="wrap">
+  <div class="shots">
+    <figure class="shot"><img src="img/quad.jpg" width="1200" height="600" loading="lazy" alt="Quad view: four cameras at once"><figcaption>Quad view (Plus). Illustrative camera pictures.</figcaption></figure>
+    <figure class="shot"><img src="img/person-alert.jpg" width="1200" height="600" loading="lazy" alt="A person-detection alert on the lock screen"><figcaption>Person detection (Plus). Illustrative camera picture.</figcaption></figure>
+    <figure class="shot"><img src="img/alerts.jpg" width="1200" height="600" loading="lazy" alt="Alert history listing recent motion events"><figcaption>Alert history. Illustrative camera pictures.</figcaption></figure>
+    <figure class="shot"><img src="img/split.jpg" width="1200" height="600" loading="lazy" alt="Split view: two cameras side by side"><figcaption>Split view (Plus). Illustrative camera pictures.</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="cameras"><div class="wrap narrow">
+  <h2>Works with the cameras you have</h2>
+  <p>If your camera speaks RTSP or ONVIF, ProSight can show it. It already knows
+  the stream paths, RTSP ports and ONVIF ports for 41 brands, so each camera gets
+  the right address without you looking one up:</p>
+  <p class="brands">Reolink, Amcrest, Hikvision, Dahua, Foscam, Annke, Lorex,
+  Swann, Uniview, Vivotek, Axis, Bosch, Hanwha, EZVIZ, Imou, HiLook, Anpviz, ZOSI,
+  Wansview, VStarcam, Revotech, Speco, GeoVision, ACTi, Milesight, Pelco, Sunell,
+  Grandstream, TRENDnet, D-Link, Digital Watchdog, Defender, Xiongmai, Ubiquiti
+  UniFi Protect and TP-Link VIGI.</p>
+  <p>There are also settings for Tapo, Wyze, Eufy and Aqara. Take care with these:
+  they are consumer cloud cameras, and most only offer RTSP or ONVIF on some models,
+  or after you switch it on in the maker's own app. Tapo's ONVIF has no two-way
+  audio. Any other camera with RTSP or ONVIF works through the manual setup screen.</p>
+</div></section>
+
+<section id="plus"><div class="wrap narrow">
+  <h2>ProSight Plus</h2>
+  <p>A subscription adds:</p>
+  <ul class="ticks">
+    <li>Split screen, two cameras side by side</li>
+    <li>Quad screen, four at once, with sound following whichever you tap</li>
+    <li>Snapshots saved to your phone's gallery</li>
+    <li>Recording a video clip to your phone</li>
+    <li>Sound detection, set in decibels against a live meter</li>
+    <li>Person detection, which tells a person apart from a branch, a shadow or a passing car</li>
+  </ul>
+  <p class="small">The price is shown in your own currency in Google Play before you
+  buy. Plus renews until you cancel, and you can cancel at any time in Google Play.</p>
+</div></section>
+
+<section><div class="wrap narrow">
+  <h2>What you need, and what it will not do</h2>
+  <p>Read this before you install. It is the honest shape of the app.</p>
+  <ul class="ticks limits">
+    <li>An RTSP or ONVIF camera, and an Android phone on 8.0 or later.</li>
+    <li><strong>Your phone and your cameras must be on the same network.</strong> ProSight is for watching around your own home or site, not from the other side of the world.</li>
+    <li>Some cameras ship with RTSP or ONVIF switched off. You may need to turn it on in the camera's own settings first.</li>
+    <li>Recordings save video only. The clips have no sound.</li>
+    <li>Alerts are raised on your phone. If Android closes the app completely, alerts stop until you open it again.</li>
+    <li>ProSight does not record continuously and is not a replacement for a video recorder (NVR).</li>
+  </ul>
+</div></section>
+
+<section id="privacy"><div class="wrap narrow">
+  <h2>Where your video goes</h2>
+  <p class="notice">Video and sound travel from your camera to your phone across your
+  own network, not through our servers. Snapshots and recordings are saved on your
+  phone. Sound and person detection run on the phone itself: no audio and no video
+  frames are uploaded.</p>
+  <p>ProSight uses an account. It stores your settings and your camera list, so a new
+  phone picks up where the old one left off. You can sign in with an email address and
+  password, or with Google, and you can delete your account and everything in it from
+  inside the app. The details are in the <a href="privacy.html">privacy policy</a>.</p>
+  <p>Point your cameras at your own property. Many places have rules about filming
+  neighbours, the street or people at work.</p>
+</div></section>
+
+<section><div class="wrap narrow">
   <h2>Please read</h2>
-  <p>ProSight is a monitoring aid, not an alarm system. It records and alerts;
-  it does not respond. It is not monitored by anyone, it will not call anyone,
-  and it should not be relied on as the only protection for anything that
-  matters.</p>
-</section>
+  <p>ProSight is a monitoring aid, not an alarm system. It shows you your cameras and
+  tells you when something moves; it does not respond. It will not call anyone, sound
+  a siren or summon help, and it is not a substitute for a monitored alarm or for your
+  own judgement.</p>
+</div></section>
+</main>
 
-<section>
-  <h2>Policies and contact</h2>
-  <p><a href="privacy.html">Privacy policy</a> &middot;
-     <a href="terms.html">Terms of service</a></p>
-  <p class="note">EagleVision ProSight is made by Dimitec Technologies Inc.<br>
-  Questions, including privacy requests and account deletion:
-  <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></p>
-</section>
+<footer><div class="wrap">
+  <div>EagleVision ProSight is made by <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a>, Canada.<br>
+  Help, privacy requests and account deletion: <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a> · <a href="https://www.dimitec.ca/press">Press</a> · <a href="https://whatababy.dimitec.ca/">WhataBaby</a></div>
+</div></footer>
 
 </body>
 </html>

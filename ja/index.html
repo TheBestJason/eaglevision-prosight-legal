@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProSight：Android向けIPカメラビューアー — RTSP・ONVIF対応</title>
+<meta name="description" content="ProSightは、お手持ちのRTSP・ONVIFカメラを見るためのAndroidビューアーです。Reolink、Amcrest、Hikvision、Dahuaなど全41ブランドに対応。最大8台のカメラ、ライブ音声、双方向通話、モーション通知を、無料・広告なしで。">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../site.css">
+<meta property="og:title" content="ProSight：Android向けIPカメラビューアー">
+<meta property="og:description" content="お手持ちのRTSP・ONVIFカメラを、1台のスマートフォンで最大8台まで。無料・広告なしで、映像はご自宅のネットワーク内にとどまります。">
+<meta property="og:image" content="https://prosight.dimitec.ca/img/feature.jpg">
+<meta property="og:url" content="https://prosight.dimitec.ca/ja/">
+<link rel="canonical" href="https://prosight.dimitec.ca/ja/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/">
+<link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/">
+<link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/">
+<link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/">
+<link rel="alternate" hreflang="it" href="https://prosight.dimitec.ca/it/">
+<link rel="alternate" hreflang="nl" href="https://prosight.dimitec.ca/nl/">
+<link rel="alternate" hreflang="pl" href="https://prosight.dimitec.ca/pl/">
+<link rel="alternate" hreflang="tr" href="https://prosight.dimitec.ca/tr/">
+<link rel="alternate" hreflang="ja" href="https://prosight.dimitec.ca/ja/">
+<link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/">
+<link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/">
+<link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/">
+<script>(function(){try{var d=document,h=d.documentElement,K="dimitec-lang",ua=navigator.userAgent;
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-lang"))}catch(x){}});
+if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
+var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
+var s=null;try{s=localStorage.getItem(K)}catch(x){}
+function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+if(s){if(s!=="en")go(s);return}
+var L=navigator.languages||[navigator.language||""];
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+}catch(e){}})();</script>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="../img/icon.png" alt="">ProSight</a>
+  <nav aria-label="サイト">
+    <a href="#features">機能</a>
+    <a href="#cameras">対応カメラ</a>
+    <a href="#plus">Plus</a>
+    <a href="#privacy">映像の扱い</a>
+    <a href="https://www.dimitec.ca/press">プレス</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 日本語</summary><ul><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="./" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+  </nav>
+</div></div>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">EagleVision ProSight · Android向け</p>
+    <h1>お手持ちのIPカメラを、ひとつの画面に。</h1>
+    <p class="lede">ProSightは、RTSP・ONVIFカメラのためのビューアーです。最大8台のカメラを、ライブ音声、双方向通話、モーション通知とともにスマートフォンで見られます。ご自分の敷地を見るために、新しいレコーダーも月額プランも必要ありません。</p>
+    <div class="actions">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.dimitec.prosight&amp;hl=ja&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dsite%26utm_campaign%3Dprosight_home_ja">Google Playで手に入れよう</a>
+      <span class="small">無料 · 広告なし · Android 8.0以降</span>
+    </div>
+  </div>
+  <figure>
+    <img src="../img/8grid.jpg" width="1200" height="600" alt="AndroidスマートフォンでCH1からCH8のラベル付きで8つのカメラ映像を表示しているProSight">
+    <figcaption>アプリ画面。カメラ映像内の画像は、イメージ用のストック写真です。</figcaption>
+  </figure>
+</div></div>
+
+<section id="features"><div class="wrap">
+  <h2>無料で、広告なし</h2>
+  <div class="grid">
+    <div class="card"><h3>最大8台のカメラ</h3><p>各カメラのライブ映像と音声を、CH1〜CH8のラベル付きで表示。HDとSDはワンタップで切り替えられます。</p></div>
+    <div class="card"><h3>モーション通知</h3><p>スマートフォンに通知され、さかのぼって確認できる履歴も残ります。</p></div>
+    <div class="card"><h3>双方向通話</h3><p>カメラにスピーカーとマイクがあれば、カメラのスピーカーを通して話しかけられます。</p></div>
+    <div class="card"><h3>パン・チルト・ズーム</h3><p>モーター付きのカメラは向きを動かせます。モーターのないカメラはピンチ操作でズームできます。</p></div>
+    <div class="card"><h3>カメラを見つけるペアリング</h3><p>ONVIF検出でネットワーク内を検索し、カメラ自体のログイン手順をご案内します。</p></div>
+    <div class="card"><h3>夜間にも配慮</h3><p>ナイトビュー、明るさ調整、そして部屋を照らさないよう暗くなる画面。</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="shots">
+    <figure class="shot"><img src="../img/quad.jpg" width="1200" height="600" loading="lazy" alt="4分割表示：4台のカメラを同時に表示"><figcaption>4分割表示（Plus）。カメラ映像はイメージです。</figcaption></figure>
+    <figure class="shot"><img src="../img/person-alert.jpg" width="1200" height="600" loading="lazy" alt="ロック画面に表示された人物検出の通知"><figcaption>人物検出（Plus）。カメラ映像はイメージです。</figcaption></figure>
+    <figure class="shot"><img src="../img/alerts.jpg" width="1200" height="600" loading="lazy" alt="最近のモーションイベントを一覧表示した通知履歴"><figcaption>通知履歴。カメラ映像はイメージです。</figcaption></figure>
+    <figure class="shot"><img src="../img/split.jpg" width="1200" height="600" loading="lazy" alt="2分割表示：2台のカメラを並べて表示"><figcaption>2分割表示（Plus）。カメラ映像はイメージです。</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="cameras"><div class="wrap narrow">
+  <h2>お手持ちのカメラで使えます</h2>
+  <p>RTSPまたはONVIFに対応したカメラなら、ProSightで表示できます。41ブランドのストリームパス、RTSPポート、ONVIFポートをあらかじめ把握しているため、ご自分で調べなくても各カメラに正しいアドレスが設定されます：</p>
+  <p class="brands">Reolink、Amcrest、Hikvision、Dahua、Foscam、Annke、Lorex、Swann、Uniview、Vivotek、Axis、Bosch、Hanwha、EZVIZ、Imou、HiLook、Anpviz、ZOSI、Wansview、VStarcam、Revotech、Speco、GeoVision、ACTi、Milesight、Pelco、Sunell、Grandstream、TRENDnet、D-Link、Digital Watchdog、Defender、Xiongmai、Ubiquiti UniFi Protect、TP-Link VIGI。</p>
+  <p>Tapo、Wyze、Eufy、Aqara向けの設定もありますが、ご注意ください。これらは一般消費者向けのクラウドカメラで、多くはRTSPやONVIFに一部の機種でしか対応していないか、メーカー自身のアプリで有効にした後でしか使えません。TapoのONVIFは双方向音声に対応していません。その他のRTSP・ONVIF対応カメラは、手動設定画面から使えます。</p>
+</div></section>
+
+<section id="plus"><div class="wrap narrow">
+  <h2>ProSight Plus</h2>
+  <p>サブスクリプションで以下が追加されます：</p>
+  <ul class="ticks">
+    <li>2分割画面：2台のカメラを並べて表示</li>
+    <li>4分割画面：4台を同時に表示し、音声はタップしたカメラに切り替わります</li>
+    <li>スナップショットをスマートフォンのギャラリーに保存</li>
+    <li>ビデオクリップをスマートフォンに録画</li>
+    <li>音検出：ライブメーターを見ながらデシベル単位で設定</li>
+    <li>人物検出：人と、木の枝・影・通り過ぎる車を見分けます</li>
+  </ul>
+  <p class="small">料金は購入前にGoogle Playでお住まいの国の通貨で表示されます。Plusは解約するまで自動更新され、Google Playでいつでも解約できます。</p>
+</div></section>
+
+<section><div class="wrap narrow">
+  <h2>必要なもの、できないこと</h2>
+  <p>インストール前にお読みください。これがこのアプリのありのままの姿です。</p>
+  <ul class="ticks limits">
+    <li>RTSPまたはONVIF対応カメラと、Android 8.0以降のスマートフォン。</li>
+    <li><strong>スマートフォンとカメラは同じネットワークに接続されている必要があります。</strong>ProSightはご自宅や敷地の周辺で見守るためのもので、地球の反対側から見るためのものではありません。</li>
+    <li>RTSPやONVIFが無効の状態で出荷されるカメラもあります。先にカメラ自体の設定で有効にする必要がある場合があります。</li>
+    <li>録画で保存されるのは映像のみです。クリップに音声は入りません。</li>
+    <li>通知はスマートフォン上で発生します。Androidがアプリを完全に終了させると、再度アプリを開くまで通知は止まります。</li>
+    <li>ProSightは常時録画を行わず、ビデオレコーダー（NVR）の代わりにはなりません。</li>
+  </ul>
+</div></section>
+
+<section id="privacy"><div class="wrap narrow">
+  <h2>映像の行き先</h2>
+  <p class="notice">映像と音声は、当社のサーバーを経由せず、ご自宅のネットワークを通ってカメラからスマートフォンに届きます。スナップショットと録画はスマートフォンに保存されます。音検出と人物検出はスマートフォン本体で処理され、音声も映像フレームも一切アップロードされません。</p>
+  <p>ProSightはアカウントを使用します。アカウントには設定とカメラの一覧が保存されるため、新しいスマートフォンでも以前の状態から続けられます。メールアドレスとパスワード、またはGoogleでログインでき、アカウントとその中のすべてのデータはアプリ内から削除できます。詳しくは<a href="../privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+  <p>カメラはご自分の敷地に向けてください。近隣、道路、職場の人々の撮影については、多くの地域で規則が定められています。</p>
+</div></section>
+
+<section><div class="wrap narrow">
+  <h2>必ずお読みください</h2>
+  <p>ProSightは見守りの補助ツールであり、警報システムではありません。カメラの映像を表示し、動きがあったときにお知らせしますが、対処はしません。誰かに電話をかけたり、サイレンを鳴らしたり、助けを呼んだりすることはなく、監視付きの警報システムやご自身の判断の代わりにはなりません。</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div>EagleVision ProSightは、カナダの<a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a>が開発しています。<br>
+  サポート、プライバシーに関するご依頼、アカウント削除：<a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="../privacy.html">プライバシーポリシー</a> · <a href="../terms.html">利用規約</a> · <a href="https://www.dimitec.ca/press">プレス</a> · <a href="https://whatababy.dimitec.ca/">WhataBaby</a></div>
+</div></footer>
+
+</body>
+</html>
