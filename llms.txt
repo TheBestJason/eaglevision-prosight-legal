@@ -14,7 +14,7 @@ Key facts:
 ## Pages
 
 - [Home](https://prosight.dimitec.ca/): features, supported brands, privacy and limits
-- [FAQ](https://prosight.dimitec.ca/faq/): short answers to common questions
+- [FAQ](https://prosight.dimitec.ca/faq/): short answers to common questions (also in German, French, Spanish, Italian, Dutch, Polish, Turkish, Japanese, Korean, Indonesian and Brazilian Portuguese at /<lang>/faq/)
 - [ProSight vs tinyCam, IP Cam Viewer and Onvier](https://prosight.dimitec.ca/alternatives/)
 - [Camera setup guides by brand](https://guides.dimitec.ca/): how to turn on RTSP/ONVIF and add each brand
 - [Privacy policy](https://prosight.dimitec.ca/privacy.html)
