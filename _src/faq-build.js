@@ -17,7 +17,7 @@ for (const l of LANGS) {
   const guides = `https://guides.dimitec.ca/${l === 'en' ? '' : l + '/'}`;
   const mail = '<a href="mailto:support@dimitec.ca">support@dimitec.ca</a>';
   const fill = s => s.replace(/\{G\}/g, `<a href="${guides}">`).replace(/\{\/G\}/g, '</a>')
-    .replace(/\{A\}/g, `<a href="${up}alternatives/" hreflang="en">`).replace(/\{\/A\}/g, '</a>').replace(/\{M\}/g, mail);
+    .replace(/\{A\}/g, `<a href="${up}${l === 'en' ? '' : l + '/'}alternatives/">`).replace(/\{\/A\}/g, '</a>').replace(/\{M\}/g, mail);
   const plain = s => fill(s).replace(/<[^>]+>/g, '');
   const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: hreflang(l), url: url(l),
     mainEntity: t.qa.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) };
