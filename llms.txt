@@ -6,6 +6,7 @@ Key facts:
 
 - Price: free, no ads. Optional ProSight Plus subscription (from CAD 2.79) adds split and quad view, snapshots, video clips to the phone, sound detection and on-phone person detection.
 - Cameras: any camera with RTSP or ONVIF. Built-in stream paths and ports for 41 brands, including Reolink, Amcrest, Hikvision, Dahua, Foscam, Annke, Lorex, Swann, Uniview, Axis, EZVIZ, Imou, TP-Link VIGI and Ubiquiti UniFi Protect. ONVIF discovery finds cameras on the network.
+- Old devices: an old Android phone or tablet (Android 8.0 or later) can be a camera monitoring screen. Plugged in with the app open, the screen stays on. The phone or tablet is the screen, not the camera.
 - Privacy: video and sound go from the camera to the phone over the user's own network, not through Dimitec's servers. Person and sound detection run on the phone.
 - Limits: the phone and cameras must be on the same network (no remote viewing); it is a viewer, not a 24/7 recorder or NVR; the app interface is in English.
 - Get it: https://play.google.com/store/apps/details?id=com.dimitec.prosight

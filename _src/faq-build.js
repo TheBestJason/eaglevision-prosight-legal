@@ -4,6 +4,7 @@ const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), SITE = 'https://prosight.dimitec.ca';
 const T = require('./faq-i18n.js');
 const SEO = require('./seo.js'); // page titles and descriptions
+const OLD = require('./old-device.js'); // adds the old phone or tablet question
 const LANGS = Object.keys(T);
 const hreflang = l => (l === 'pt-br' ? 'pt-BR' : l);
 const dir = l => (l === 'en' ? 'faq/' : `${l}/faq/`);
@@ -14,6 +15,8 @@ const redirect = home.match(/<script>\(function\(\)\{try\{var d=document[\s\S]*?
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
 for (const l of LANGS) {
+  const o = OLD[l], gap = l === 'ja' ? '' : ' ';
+  T[l].qa.splice(2, 0, [o.q, [o.a, o.b, o.c].join(gap)]);
   const t = T[l], up = l === 'en' ? '../' : '../../';
   const guides = `https://guides.dimitec.ca/${l === 'en' ? '' : l + '/'}`;
   const mail = '<a href="mailto:support@dimitec.ca">support@dimitec.ca</a>';
@@ -65,7 +68,7 @@ ${t.qa.map(([q, a]) => `<h2>${q}</h2>\n<p>${fill(a)}</p>`).join('\n')}
 `;
   fs.mkdirSync(path.join(ROOT, dir(l)), { recursive: true });
   fs.writeFileSync(path.join(ROOT, dir(l), 'index.html'), html);
-  if (t.qa.length !== 13) throw new Error(`${l}: ${t.qa.length} questions`);
+  if (t.qa.length !== 14) throw new Error(`${l}: ${t.qa.length} questions`);
   JSON.parse(JSON.stringify(ld));
 }
 console.log('built', LANGS.length, 'FAQ pages');
