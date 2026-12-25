@@ -3,6 +3,7 @@
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), SITE = 'https://prosight.dimitec.ca';
 const A = require('./alt-i18n.js'), F = require('./faq-i18n.js');
+const SEO = require('./seo.js'); // page titles and descriptions
 const LANGS = Object.keys(A);
 const hreflang = l => (l === 'pt-br' ? 'pt-BR' : l);
 const dir = l => (l === 'en' ? 'alternatives/' : `${l}/alternatives/`);
@@ -21,11 +22,18 @@ for (const l of LANGS) {
   const menu = `<details class="lang-menu"><summary aria-label="Language">🌐 ${f.name}</summary><ul>` + LANGS.map(x =>
     `<li><a href="${up}${dir(x)}" hreflang="${hreflang(x)}" lang="${hreflang(x)}" data-lang="${x}"${x === l ? ' aria-current="true"' : ''}>${F[x].name}</a></li>`).join('') + '</ul></details>';
   const li = ([b, t]) => `<li><strong>${b}</strong> ${t}</li>`;
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'WebPage', '@id': url(l), url: url(l), name: a.h1.replace(/<[^>]+>/g, ''), description: SEO[l].alt[1], inLanguage: hreflang(l),
+      about: { '@type': 'MobileApplication', name: 'ProSight', operatingSystem: 'Android 8.0+', url: `${SITE}/${lh}`, installUrl: 'https://play.google.com/store/apps/details?id=com.dimitec.prosight' },
+      publisher: { '@type': 'Organization', name: 'Dimitec Technologies Inc.', url: 'https://www.dimitec.ca/' } },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'ProSight', item: `${SITE}/${lh}` },
+      { '@type': 'ListItem', position: 2, name: f.cmp || SEO[l].alt[0], item: url(l) }] }] };
   const html = `<!DOCTYPE html>
 <html lang="${hreflang(l)}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${a.title}</title>
-<meta name="description" content="${esc(a.desc)}">
+<title>${esc(SEO[l].alt[0])}</title>
+<meta name="description" content="${esc(SEO[l].alt[1])}">
 <link rel="icon" href="${up}img/icon.png">
 <link rel="stylesheet" href="${up}site.css">
 <link rel="canonical" href="${url(l)}">
@@ -34,7 +42,9 @@ ${alts}
 <meta property="og:description" content="${esc(a.desc)}">
 <meta property="og:url" content="${url(l)}">
 <meta property="og:image" content="${SITE}/img/feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
 ${redirect}
+<script type="application/ld+json">${JSON.stringify(ld)}</script>
 <style>table.cmp{border-collapse:collapse;width:100%;margin:1rem 0 1.5rem;font-size:.95rem}
 table.cmp th,table.cmp td{border:1px solid #ddd;padding:.5rem .6rem;text-align:left;vertical-align:top}
 table.cmp th{background:#f4f6f8}.wrapx{overflow-x:auto}</style>

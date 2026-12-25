@@ -3,6 +3,7 @@
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), SITE = 'https://prosight.dimitec.ca';
 const T = require('./faq-i18n.js');
+const SEO = require('./seo.js'); // page titles and descriptions
 const LANGS = Object.keys(T);
 const hreflang = l => (l === 'pt-br' ? 'pt-BR' : l);
 const dir = l => (l === 'en' ? 'faq/' : `${l}/faq/`);
@@ -30,8 +31,8 @@ for (const l of LANGS) {
   const html = `<!DOCTYPE html>
 <html lang="${hreflang(l)}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${t.title}</title>
-<meta name="description" content="${esc(t.desc)}">
+<title>${esc(SEO[l].faq[0])}</title>
+<meta name="description" content="${esc(SEO[l].faq[1])}">
 <link rel="icon" href="${up}img/icon.png">
 <link rel="stylesheet" href="${up}site.css">
 <link rel="canonical" href="${url(l)}">
@@ -40,6 +41,7 @@ ${alts}
 <meta property="og:description" content="${esc(t.desc)}">
 <meta property="og:url" content="${url(l)}">
 <meta property="og:image" content="${SITE}/img/feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
 ${redirect}
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head><body>
