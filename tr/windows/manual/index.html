@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows için ProSight: kullanım kılavuzu</title>
+<meta name="description" content="ProSight’ı bilgisayara kurma, RTSP ve ONVIF kamera ekleme, kayıt, olayları bulma, güvenlik kuralları ve kişi sayımı, evde telefondan izleme.">
+<link rel="icon" href="../../../img/icon.png">
+<link rel="stylesheet" href="../../../site.css">
+<link rel="canonical" href="https://prosight.dimitec.ca/tr/windows/manual/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/">
+<link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/windows/manual/">
+<link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/windows/manual/">
+<link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/windows/manual/">
+<link rel="alternate" hreflang="it" href="https://prosight.dimitec.ca/it/windows/manual/">
+<link rel="alternate" hreflang="nl" href="https://prosight.dimitec.ca/nl/windows/manual/">
+<link rel="alternate" hreflang="pl" href="https://prosight.dimitec.ca/pl/windows/manual/">
+<link rel="alternate" hreflang="tr" href="https://prosight.dimitec.ca/tr/windows/manual/">
+<link rel="alternate" hreflang="ja" href="https://prosight.dimitec.ca/ja/windows/manual/">
+<link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/windows/manual/">
+<link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/windows/manual/">
+<link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/windows/manual/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/">
+<meta property="og:title" content="Windows için ProSight: kullanım kılavuzu">
+<meta property="og:description" content="ProSight’ı bilgisayara kurma, RTSP ve ONVIF kamera ekleme, kayıt, olayları bulma, güvenlik kuralları ve kişi sayımı, evde telefondan izleme.">
+<meta property="og:url" content="https://prosight.dimitec.ca/tr/windows/manual/">
+<meta property="og:image" content="https://prosight.dimitec.ca/img/pc/live.png">
+<script>(function(){try{var d=document,h=d.documentElement,K="dimitec-lang",ua=navigator.userAgent;
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-lang"))}catch(x){}});
+if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
+var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
+var s=null;try{s=localStorage.getItem(K)}catch(x){}
+function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+if(s){if(s!=="en")go(s);return}
+var L=navigator.languages||[navigator.language||""];
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Windows için ProSight: kullanım kılavuzu","description":"ProSight’ı bilgisayara kurma, RTSP ve ONVIF kamera ekleme, kayıt, olayları bulma, güvenlik kuralları ve kişi sayımı, evde telefondan izleme.","url":"https://prosight.dimitec.ca/tr/windows/manual/","inLanguage":"tr","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
+<style>.manual h2{margin-top:2.75rem;scroll-margin-top:1rem}.manual h3{margin:1.5rem 0 .25rem}.manual li{margin:.4rem 0}.manual ol,.manual ul{padding-left:1.4rem}.manual .shot{margin:1.25rem 0}.manual .shot img{max-width:100%;height:auto}.plus{font-size:.72rem;font-weight:600;border:1px solid var(--line);border-radius:1rem;padding:.05rem .5rem;color:var(--muted);white-space:nowrap;vertical-align:middle}.toc{columns:2 16rem;list-style:none;padding:0!important}@media print{.top,footer{display:none}}</style>
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../../../tr/"><img src="../../../img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="../../../tr/">Android</a><a href="../">Windows</a><a href="../../../tr/faq/">SSS</a><a href="https://guides.dimitec.ca/tr/">Kamera kılavuzları</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 Türkçe</summary><ul><li><a href="../../../windows/manual/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../../de/windows/manual/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../../fr/windows/manual/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../../es/windows/manual/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../../it/windows/manual/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../../nl/windows/manual/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../../pl/windows/manual/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../../tr/windows/manual/" hreflang="tr" lang="tr" data-lang="tr" aria-current="true">Türkçe</a></li><li><a href="../../../ja/windows/manual/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../../ko/windows/manual/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../../id/windows/manual/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../../pt-br/windows/manual/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+  </nav>
+</div></div>
+<main><section><div class="wrap narrow manual">
+<h1>Windows için ProSight: kullanım kılavuzu</h1>
+<p class="lede">Kurulumdan kişi sayımına, adım adım. Sürüm 0.3.0 (beta) için.</p>
+<p class="notice">Program İngilizcedir; bu yüzden düğmeler ve ayarlar burada ekranda göründükleri gibi kalın yazılmıştır. <span class="plus">Plus</span> ile işaretli bölümler ProSight Plus aboneliği gerektirir.</p>
+<p><strong>İçindekiler</strong></p>
+<ul class="toc"><li><a href="#install">Kurma ve başlatma</a></li><li><a href="#add">Kamera ekleme</a></li><li><a href="#live">Canlı izleme</a></li><li><a href="#record">Neyin kaydedileceğini seçme</a></li><li><a href="#space">Diskteki yer</a></li><li><a href="#playback">Kayıt bulma ve saklama</a></li><li><a href="#events">Olaylar ve sorunlar</a></li><li><a href="#detect">Kişiler, araçlar ve hayvanlar</a></li><li><a href="#rules">Güvenlik kuralları</a></li><li><a href="#count">Kişi sayma</a></li><li><a href="#network">Evde telefondan izleme</a></li><li><a href="#copy">İkinci kopya</a></li><li><a href="#account">Hesap ve abonelik</a></li><li><a href="#update">Güncelleme ve kaldırma</a></li><li><a href="#help">Bir şey çalışmadığında</a></li></ul>
+<h2 id="install">Kurma ve başlatma</h2>
+<ol>
+<li>Kurulum dosyasını <a href="../">Windows için ProSight</a> sayfasından indirip açın. Beta henüz imzalı olmadığı için Windows bilinmeyen yayımcı uyarısı gösterir. Ne yapacağınız ve ne zaman beklemenin daha iyi olacağı o sayfada yazar.</li>
+<li>Kurulum adımlarını izleyin. Yönetici olmanız gerekmez; yalnızca sizin Windows kullanıcınız için kurulur.</li>
+<li>ProSight kendi penceresinde açılır ve saatin yanında bir simgesi olur.</li>
+</ol>
+<ul>
+<li>Pencereyi kapatmak kaydı durdurmaz. Durdurmak için simgeye sağ tıklayıp <strong lang="en">Quit and stop recording</strong> seçin.</li>
+<li>Her yeniden başlatmadan sonra kayıt yapılması için <strong lang="en">Settings</strong> sayfasında <strong lang="en">Start with Windows and record in the background</strong> kutusunu işaretleyin. Windows’ta oturum açtığınızda başlar.</li>
+<li>Uyku modundaki bilgisayar hiçbir şey kaydetmez. Windows güç ayarlarında, fişe takılıyken uyku süresini “Hiçbir zaman” yapın. Ekran kapanabilir.</li>
+</ul>
+<h2 id="add">Kamera ekleme</h2>
+<p>Önce kameranın kullanıcı adını ve parolasını hazırlayın. Birçok kamerada RTSP veya ONVIF’in üreticinin uygulamasından ya da kameranın kendi sayfasından açılması gerekir. <a href="https://guides.dimitec.ca/tr/">Kamera kılavuzları</a> bunu marka marka gösterir.</p>
+<ol>
+<li><strong lang="en">Live</strong> sayfasında önce <strong lang="en">Add camera</strong>, sonra <strong lang="en">Scan network</strong> seçin.</li>
+<li>Listeden kameranızı seçin, kullanıcı adını ve parolasını yazın ve <strong lang="en">Fetch streams</strong> seçin.</li>
+<li>En büyük görüntüyü <strong lang="en">use as main</strong>, küçük bir görüntüyü <strong lang="en">use as sub</strong> ile seçin. Küçük olan hareketi algılamak için kullanılır ve bilgisayarın işini çok azaltır.</li>
+<li>Kameraya bir ad verin, nasıl kaydedileceğini seçin ve <strong lang="en">Add camera</strong> ile bitirin.</li>
+</ol>
+<figure class="shot add"><img src="../../../img/pc/add.png" width="551" height="724" loading="lazy" alt="Adresiyle kamera ekleme."><figcaption>Adresiyle kamera ekleme.</figcaption></figure>
+<p>Listede yok mu? Adresini <strong lang="en">Camera not listed?</strong> yanına yazıp <strong lang="en">Connect by IP</strong> seçin. ONVIF yoksa <strong lang="en">Enter RTSP URL</strong> bölümünü açın: kameranın adresiyle <strong lang="en">Find stream URL</strong> alışılmış adresleri sizin için dener. <strong lang="en">Test connection</strong> çalışıp çalışmadığını gösterir.</p>
+<h2 id="live">Canlı izleme</h2>
+<ul>
+<li>Düğmeleri görmek için fareyi görüntünün üzerine getirin: ses, <strong lang="en">High quality</strong> veya <strong lang="en">Low quality</strong>, <strong lang="en">Save picture</strong>, <strong lang="en">Last 5 min</strong> ve <strong lang="en">Full screen</strong>.</li>
+<li>Görüntüyü + ve − ile yakınlaştırın.</li>
+<li><strong lang="en">Layout</strong> sabit ızgaraları veya bir büyük kamerayla yanında diğerlerini seçer. <strong lang="en">Move on</strong> sıradaki kameralara kendiliğinden geçer. <span class="plus">Plus</span></li>
+<li>Dönebilen kameralarda <strong lang="en">Move</strong> düğmesi vardır: çevirmek için bir oku, yakınlaştırmak için + ve − düğmesini basılı tutun. Bıraktığınızda kamera durur. Kaydettiğiniz konumlar kameranın kendisinde tutulur.</li>
+</ul>
+<h2 id="record">Neyin kaydedileceğini seçme</h2>
+<p>Kamera adının yanındaki <strong lang="en">Settings</strong> bağlantısını açın.</p>
+<ul>
+<li><strong lang="en">Record events</strong> hareket eden şeyi, öncesindeki ve sonrasındaki saniyelerle saklar. Yeni kameralar böyle başlar.</li>
+<li><strong lang="en">Record all the time</strong> her dakikayı saklar ve çok daha fazla yer kaplar.</li>
+<li><strong lang="en">Record on a schedule</strong> yalnızca belirlediğiniz saatlerde kaydeder. <span class="plus">Plus</span></li>
+<li><strong lang="en">Do not record</strong> yalnızca canlı görüntüyü gösterir.</li>
+</ul>
+<p>Olay kaydında güvenli seçim <strong lang="en">Any movement</strong> seçeneğidir. <strong lang="en">Only when people or vehicles are seen</strong> yerden kazandırır, ancak tanıma bazı şeyleri kaçırır ve kaydedilmeyen bir şey sonradan bulunamaz.</p>
+<p>Hareket çok mu fazla, çok mu az? <strong lang="en">Sensitivity to movement</strong> değerini değiştirin. Öncesinde ve sonrasında kaç saniye saklanacağı <strong lang="en">Settings</strong>, <strong lang="en">Movement</strong> bölümündedir.</p>
+<h2 id="space">Diskteki yer</h2>
+<p><strong lang="en">Settings</strong>, <strong lang="en">Where recordings go</strong> bölümünde klasörü, kayıtların ne kadar yer kullanabileceğini ve ne kadarının hep boş kalacağını seçersiniz. Yaklaşık on dakikalık kayıttan sonra ProSight kaç gün sığacağını gösterir.</p>
+<ul>
+<li>Yer dolunca en eski kayıtlar silinir. Bunun yerine <strong lang="en">Stop recording</strong> seçebilirsiniz.</li>
+<li>Aboneliksiz kayıtlar 3 gün saklanır. Abonelikle süreyi siz seçer, birden çok disk ve kamera başına sınır kullanabilirsiniz. <span class="plus">Plus</span></li>
+<li>Bir değişiklik kayıtları silecekse ProSight önce ne kadarının silineceğini söyler ve yanıtınızı bekler.</li>
+<li>Kayıtlar sıradan MP4 dosyalarıdır ve başlangıçta Videos\ProSight klasöründedir. Şifreli değildir: bilgisayar çalınabilirse BitLocker kullanın.</li>
+</ul>
+<h2 id="playback">Kayıt bulma ve saklama</h2>
+<ol>
+<li><strong lang="en">Playback</strong> sayfasını açıp günü ve kamerayı seçin. Abonelikle 4 kameraya kadar birlikte oynatılır. <span class="plus">Plus</span></li>
+<li>Bir ana gitmek için zaman çizelgesine tıklayın. Yakınlaştırmak için tekerleği kullanın. Renkler hareketi, kişileri, araçları ve hayvanları gösterir.</li>
+<li>Bir bölüm seçmek için zaman çizelgesinde sürükleyin veya <strong lang="en">Set start</strong> ve <strong lang="en">Set end</strong> düğmelerini kullanın.</li>
+</ol>
+<ul>
+<li><strong lang="en">Protect</strong> seçili kayıtların yer açmak için silinmesini önler.</li>
+<li><strong lang="en">Export clip</strong> tam olarak seçtiğiniz bölümü tek bir MP4 dosyası olarak kaydeder. <span class="plus">Plus</span></li>
+<li><strong lang="en">Download this file</strong> kayıt dosyasının tamamını, <strong lang="en">Save picture</strong> ise tek bir kareyi kaydeder.</li>
+<li><strong lang="en">Delete</strong> dosyaları bütün olarak siler, yani seçtiğinizden biraz fazlasını. ProSight önce sorar.</li>
+</ul>
+<figure class="shot playback"><img src="../../../img/pc/playback.png" width="1200" height="725" loading="lazy" alt="Zaman çizelgesiyle oynatma."><figcaption>Zaman çizelgesiyle oynatma.</figcaption></figure>
+<h2 id="events">Olaylar ve sorunlar</h2>
+<p><strong lang="en">Events</strong> hareket eden şeyleri resimleriyle listeler. Kameraya, türe, kurala, güne ve saate göre arayın; oynatmak için olaya tıklayın.</p>
+<p><strong lang="en">Problems</strong> bölümünde bir kameranın ne zaman yanıt vermediğini, örtüldüğünü, çevrildiğini veya bulanıklaştığını, bir diskin ne zaman dolduğunu ve ProSight’ın ne zaman çalışmadığını 90 gün boyunca görürsünüz. Bir sorun başladığında bildirim de alırsınız.</p>
+<p>Hareket bildirimleri <strong lang="en">Settings</strong>, <strong lang="en">Movement</strong> bölümünden açılır. <span class="plus">Plus</span></p>
+<h2 id="detect">Kişiler, araçlar ve hayvanlar</h2>
+<p>Bilgisayarınız bir şey hareket ettiğinde onları arar. Kamera ayarlarında neyin aranacağını ve <strong lang="en">How sure it has to be</strong> değerini seçersiniz: yüksek değer daha az hata, ama daha çok kaçırma demektir.</p>
+<ul>
+<li><strong lang="en">Settings</strong>, <strong lang="en">People, vehicles and animals</strong> bölümünde işlemcinin ne kadarını kullanabileceğini belirlersiniz. Kayıt her zaman önce gelir.</li>
+<li><strong lang="en">More accurate</strong> küçük veya uzaktaki şeyleri daha az kaçırır ve yaklaşık dört kat iş gerektirir. ProSight önce bilgisayarınızın ne yapabildiğini ölçer. <span class="plus">Plus</span></li>
+<li><strong lang="en">Use the graphics chip</strong> işlemcinin yükünü alır. Daha çok kamera kullanmanızı sağlamaz. <span class="plus">Plus</span></li>
+<li><strong lang="en">Also note what the camera notices itself</strong> kamera ONVIF üzerinden sunuyorsa kameranın kendi uyarılarını ekler.</li>
+</ul>
+<p>Tanıma özellikle gece, yağmurda ve kalabalıkta hata yapar.</p>
+<h2 id="rules">Güvenlik kuralları <span class="plus">Plus</span></h2>
+<p>Kurallar görüntünün üzerine, kamera ayarlarındaki <strong lang="en">Security rules</strong> bölümünde çizilir.</p>
+<ol>
+<li><strong lang="en">Draw:</strong> yanından bir tür seçin.</li>
+<li>Yerdeki alanın köşelerine veya çizginin iki ucuna tıklayın, ardından <strong lang="en">Done</strong> seçin.</li>
+<li>Bir ad verin, kimin için ve ne zaman geçerli olduğunu seçin. <strong lang="en">Save</strong> ile bitirin.</li>
+</ol>
+<ul>
+<li><strong lang="en">Zone</strong>: biri girer, çıkar veya içeridedir.</li>
+<li><strong lang="en">Line</strong>: biri tek yönde veya iki yönde geçer.</li>
+<li><strong lang="en">Staying too long</strong>: biri alanda belirlediğiniz saniyeden uzun kalır.</li>
+<li><strong lang="en">No parking zone</strong>: bir araç orada belirlediğiniz dakikadan uzun durur.</li>
+<li><strong lang="en">Too many people</strong>: aynı anda izin verdiğinizden çok kişi vardır.</li>
+</ul>
+<figure class="shot rules"><img src="../../../img/pc/rules.png" width="618" height="700" loading="lazy" alt="Bir sokakta iki bölge; birinin günleri ve saatleri var."><figcaption>Bir sokakta iki bölge; birinin günleri ve saatleri var.</figcaption></figure>
+<p>Önemli olan ayakların veya tekerleklerin bulunduğu yerdir; bu yüzden alanları yere çizin. Kurallar bir kameranın ne gördüğünü bildirir. Alarm sistemi değildir ve neye izin verildiğini bilmez.</p>
+<h2 id="count">Kişi sayma <span class="plus">Plus</span></h2>
+<ol>
+<li>Kamera ayarlarında, <strong lang="en">Security rules</strong> bölümünde <strong lang="en">Counting line</strong> seçin ve girişi boydan boya kesecek şekilde çizin.</li>
+<li>Hangi tarafın “içeri” olduğunu denetleyin. <strong lang="en">Swap in and out</strong> yönü çevirir.</li>
+<li>Birkaç kapıdaki çizgilere aynı yer adını verin; sayıları toplanır.</li>
+<li>Sayılar <strong lang="en">Counting</strong> sayfasında gün, hafta ve ay bazındadır. <strong lang="en">Save as CSV</strong> bunları dışa aktarır.</li>
+</ol>
+<figure class="shot counting"><img src="../../../img/pc/counting.png" width="1200" height="582" loading="lazy" alt="Sayım sayfası. Sayılar uydurmadır."><figcaption>Sayım sayfası. Sayılar uydurmadır.</figcaption></figure>
+<ul>
+<li>Kamerayı kapının yanına veya üstüne yüksekçe, aşağı doğru eğik, çizginin iki tarafındaki kişileri görecek şekilde takın.</li>
+<li>İçerideki kişi sayısı bir tahmindir ve gün içinde sapar. <strong lang="en">Correct</strong> ile düzeltilir ve seçtiğiniz saatte yeniden 0’dan başlar.</li>
+<li>Tamamı izlenmeyen saatler işaretlenir. Yalnızca sayılar saklanır, görüntü saklanmaz.</li>
+</ul>
+<h2 id="network">Evde telefondan izleme <span class="plus">Plus</span></h2>
+<ol>
+<li><strong lang="en">Settings</strong>, <strong lang="en">Viewing on the home network</strong> bölümünde <strong lang="en">Add an admin, to begin with</strong> seçin. Sonra izleyebilecek herkesi ad ve parolayla ekleyin. <strong lang="en">Look only</strong> olanlar hiçbir şeyi değiştiremez.</li>
+<li><strong lang="en">Let other devices at home look</strong> kutusunu işaretleyin. Windows güvenlik duvarını sorarsa Node.js ve mediamtx’e yalnızca özel ağlarda izin verin.</li>
+<li>Orada gösterilen adresi telefonun tarayıcısına yazın. https:// ile başlar ve :47827 ile biter.</li>
+<li>Sertifika bilgisayarınızda oluşturulduğu için tarayıcı ilk seferde uyarır. Parmak izini ProSight’takiyle karşılaştırın ve yalnızca aynıysa devam edin.</li>
+</ol>
+<figure class="shot phone"><img src="../../../img/pc/phone.png" width="390" height="560" loading="lazy" alt="Telefon tarayıcısında canlı görüntü."><figcaption>Telefon tarayıcısında canlı görüntü.</figcaption></figure>
+<p>Bu yalnızca ev ağınızda çalışır. Bunun için yönlendiricinizde bağlantı noktası açmayın.</p>
+<h2 id="copy">İkinci kopya <span class="plus">Plus</span></h2>
+<p><strong lang="en">Settings</strong>, <strong lang="en">Second copy</strong> bölümünde, bilgisayar çalınır veya diski bozulursa diye, olay içeren ve korunan kayıtlar başka bir diske veya ağ klasörüne kopyalanır. Klasörü, ne kadar yer kullanabileceğini ve neyin kopyalanacağını seçin.</p>
+<p>Ağ klasörü parola istiyorsa onu Windows Gezgini’nde bir kez açın ve Windows’un hatırlamasına izin verin. Kopyalar şifreli değildir ve aslını sildiğinizde yerinde kalır.</p>
+<h2 id="account">Hesap ve abonelik</h2>
+<p>İzlemek ve kaydetmek için hesap gerekmez. Abonelik için <strong lang="en">Account</strong> sayfasını açın ve Android için ProSight’ta kullandığınız hesapla oturum açın. Bilgisayarda henüz satın alınamaz.</p>
+<ul>
+<li>Aboneliğin doğrulanması için bilgisayarın en az 14 günde bir internete bağlanması gerekir.</li>
+<li>Abonelik bitince kaydedilen her şey kalır; oynatılabilir ve indirilebilir.</li>
+</ul>
+<h2 id="update">Güncelleme ve kaldırma</h2>
+<ul>
+<li>Otomatik güncelleme yoktur. Yeni sürümü eskisinin üzerine kurun: ProSight önce kayıtlarını tamamlar; kameralar, ayarlar ve kayıtlar kalır.</li>
+<li>Windows’ta Ayarlar, Uygulamalar bölümünden kaldırın. Kayıtlar ve ayarlar diskte kalır; artık istemiyorsanız kendiniz silin. Ayarlar %LOCALAPPDATA%\EagleVision ProSight klasöründedir.</li>
+</ul>
+<h2 id="help">Bir şey çalışmadığında</h2>
+<h3>Tarama kameramı bulmuyor</h3>
+<p>Kamerada ONVIF’i açın, bilgisayar ile kameranın aynı ağda olduğunu denetleyin. Misafir ağları cihazları birbirinden ayırır. Olmazsa <strong lang="en">Connect by IP</strong> veya <strong lang="en">Enter RTSP URL</strong> kullanın.</p>
+<h3>Kamera parolayı kabul etmiyor</h3>
+<p>Gereken, kameranın kendi kullanıcı adı ve parolasıdır; çoğu zaman üreticinin uygulamasındakilerle aynı değildir. Bazı kameralar birkaç yanlış denemeden sonra bir süre kilitlenir: birkaç dakika bekleyin.</p>
+<h3>Canlı görüntü takılıyor veya siyah kalıyor</h3>
+<p>O kamera için <strong lang="en">Low quality</strong> seçin. H.265 gönderiyorsa küçük akışını H.264 yapın.</p>
+<h3>Çok fazla olay var</h3>
+<p><strong lang="en">Sensitivity to movement</strong> değerini düşürün, yalnızca kişi ve araç arayın veya bir bölge çizin.</p>
+<h3>Kişiler tanınmıyor</h3>
+<p><strong lang="en">Look for them when something moves</strong> kutusunun işaretli olduğunu denetleyin. <strong lang="en">Settings</strong> Visual C++ çalışma zamanının eksik olduğunu söylüyorsa onu orada verilen Microsoft adresinden kurun ve ProSight’ı yeniden başlatın.</p>
+<h3>Kayıtlar eksik</h3>
+<p><strong lang="en">Events</strong>, <strong lang="en">Problems</strong> bölümüne bakın. Çoğu zaman bilgisayar uyku modundadır veya kameraya ulaşılamamıştır.</p>
+<h3>Telefon sayfayı açamıyor</h3>
+<p>Telefon ve bilgisayar aynı ağda olmalı, güvenlik duvarı özel ağlarda Node.js’e izin vermelidir.</p>
+<h3>Abonelik tanınmıyor</h3>
+<p>Bilgisayarda telefondakiyle aynı hesapla oturum açın, sonra <strong lang="en">Account</strong> sayfasında <strong lang="en">Check again</strong> seçin.</p>
+<h3>Hâlâ çalışmıyor</h3>
+<p>Kameranın modelini ve ne gördüğünüzü <a href="mailto:support@dimitec.ca">support@dimitec.ca</a> adresine yazın. Günlük dosyası %LOCALAPPDATA%\EagleVision ProSight\prosight.log konumundadır. Kameralarınızın adlarını ve adreslerini içerebilir; göndermeden önce gözden geçirin.</p>
+
+<p><a href="../">Windows için ProSight hakkında</a></p>
+</div></section></main>
+<footer><div class="wrap">
+  <div>EagleVision ProSight, <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> (Kanada) tarafından geliştirilmektedir.
+  Sorular: <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="../../../privacy.html">Gizlilik politikası</a> · <a href="../../../terms.html">Kullanım koşulları</a></div>
+</div></footer>
+</body></html>

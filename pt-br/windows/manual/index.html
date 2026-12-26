@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProSight para Windows: manual do usuário</title>
+<meta name="description" content="Como instalar o ProSight no PC, adicionar câmeras RTSP e ONVIF, gravar, encontrar eventos, criar regras de segurança e contagem de pessoas, e ver pelo celular em casa.">
+<link rel="icon" href="../../../img/icon.png">
+<link rel="stylesheet" href="../../../site.css">
+<link rel="canonical" href="https://prosight.dimitec.ca/pt-br/windows/manual/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/">
+<link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/windows/manual/">
+<link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/windows/manual/">
+<link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/windows/manual/">
+<link rel="alternate" hreflang="it" href="https://prosight.dimitec.ca/it/windows/manual/">
+<link rel="alternate" hreflang="nl" href="https://prosight.dimitec.ca/nl/windows/manual/">
+<link rel="alternate" hreflang="pl" href="https://prosight.dimitec.ca/pl/windows/manual/">
+<link rel="alternate" hreflang="tr" href="https://prosight.dimitec.ca/tr/windows/manual/">
+<link rel="alternate" hreflang="ja" href="https://prosight.dimitec.ca/ja/windows/manual/">
+<link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/windows/manual/">
+<link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/windows/manual/">
+<link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/windows/manual/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/">
+<meta property="og:title" content="ProSight para Windows: manual do usuário">
+<meta property="og:description" content="Como instalar o ProSight no PC, adicionar câmeras RTSP e ONVIF, gravar, encontrar eventos, criar regras de segurança e contagem de pessoas, e ver pelo celular em casa.">
+<meta property="og:url" content="https://prosight.dimitec.ca/pt-br/windows/manual/">
+<meta property="og:image" content="https://prosight.dimitec.ca/img/pc/live.png">
+<script>(function(){try{var d=document,h=d.documentElement,K="dimitec-lang",ua=navigator.userAgent;
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-lang"))}catch(x){}});
+if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
+var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
+var s=null;try{s=localStorage.getItem(K)}catch(x){}
+function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+if(s){if(s!=="en")go(s);return}
+var L=navigator.languages||[navigator.language||""];
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"ProSight para Windows: manual do usuário","description":"Como instalar o ProSight no PC, adicionar câmeras RTSP e ONVIF, gravar, encontrar eventos, criar regras de segurança e contagem de pessoas, e ver pelo celular em casa.","url":"https://prosight.dimitec.ca/pt-br/windows/manual/","inLanguage":"pt-BR","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
+<style>.manual h2{margin-top:2.75rem;scroll-margin-top:1rem}.manual h3{margin:1.5rem 0 .25rem}.manual li{margin:.4rem 0}.manual ol,.manual ul{padding-left:1.4rem}.manual .shot{margin:1.25rem 0}.manual .shot img{max-width:100%;height:auto}.plus{font-size:.72rem;font-weight:600;border:1px solid var(--line);border-radius:1rem;padding:.05rem .5rem;color:var(--muted);white-space:nowrap;vertical-align:middle}.toc{columns:2 16rem;list-style:none;padding:0!important}@media print{.top,footer{display:none}}</style>
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../../../pt-br/"><img src="../../../img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="../../../pt-br/">Android</a><a href="../">Windows</a><a href="../../../pt-br/faq/">Perguntas frequentes</a><a href="https://guides.dimitec.ca/pt-br/">Guias de câmeras</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 Português (Brasil)</summary><ul><li><a href="../../../windows/manual/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../../de/windows/manual/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../../fr/windows/manual/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../../es/windows/manual/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../../it/windows/manual/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../../nl/windows/manual/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../../pl/windows/manual/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../../tr/windows/manual/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../../ja/windows/manual/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../../ko/windows/manual/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../../id/windows/manual/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../../pt-br/windows/manual/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br" aria-current="true">Português (Brasil)</a></li></ul></details>
+  </nav>
+</div></div>
+<main><section><div class="wrap narrow manual">
+<h1>ProSight para Windows: manual do usuário</h1>
+<p class="lede">Da instalação à contagem de pessoas, passo a passo. Para a versão 0.3.0 (beta).</p>
+<p class="notice">O programa está em inglês, por isso botões e ajustes aparecem aqui em negrito, como você os vê na tela. O que está marcado com <span class="plus">Plus</span> precisa da assinatura ProSight Plus.</p>
+<p><strong>Conteúdo</strong></p>
+<ul class="toc"><li><a href="#install">Instalar e começar</a></li><li><a href="#add">Adicionar uma câmera</a></li><li><a href="#live">Ver ao vivo</a></li><li><a href="#record">Escolher o que é gravado</a></li><li><a href="#space">Espaço no disco</a></li><li><a href="#playback">Encontrar e salvar uma gravação</a></li><li><a href="#events">Eventos e problemas</a></li><li><a href="#detect">Pessoas, veículos e animais</a></li><li><a href="#rules">Regras de segurança</a></li><li><a href="#count">Contar pessoas</a></li><li><a href="#network">Ver pelo celular em casa</a></li><li><a href="#copy">Uma segunda cópia</a></li><li><a href="#account">Conta e assinatura</a></li><li><a href="#update">Atualizar e desinstalar</a></li><li><a href="#help">Quando algo não funciona</a></li></ul>
+<h2 id="install">Instalar e começar</h2>
+<ol>
+<li>Baixe o instalador na página <a href="../">ProSight para Windows</a> e abra-o. O Windows alerta sobre um fornecedor desconhecido, porque a versão beta ainda não é assinada. A página explica o que fazer e quando é melhor esperar.</li>
+<li>Siga o instalador. Não é preciso ser administrador; ele instala só para o seu usuário do Windows.</li>
+<li>O ProSight abre em uma janela própria, com um ícone ao lado do relógio.</li>
+</ol>
+<ul>
+<li>Fechar a janela não interrompe a gravação. Para encerrá-la, clique com o botão direito no ícone e escolha <strong lang="en">Quit and stop recording</strong>.</li>
+<li>Para gravar depois de cada reinicialização, abra <strong lang="en">Settings</strong> e marque <strong lang="en">Start with Windows and record in the background</strong>. Começa assim que você entra no Windows.</li>
+<li>Um PC suspenso não grava nada. Nas opções de energia do Windows, defina a suspensão como “Nunca” quando ligado na tomada. A tela pode apagar.</li>
+</ul>
+<h2 id="add">Adicionar uma câmera</h2>
+<p>Tenha em mãos o usuário e a senha da câmera. Em muitas, é preciso antes ativar RTSP ou ONVIF no app do fabricante ou na página da própria câmera. Os <a href="https://guides.dimitec.ca/pt-br/">guias de câmeras</a> mostram como, marca por marca.</p>
+<ol>
+<li>Na página <strong lang="en">Live</strong>, escolha <strong lang="en">Add camera</strong> e depois <strong lang="en">Scan network</strong>.</li>
+<li>Escolha sua câmera na lista, digite o usuário e a senha e escolha <strong lang="en">Fetch streams</strong>.</li>
+<li>Pegue a maior imagem com <strong lang="en">use as main</strong> e uma pequena com <strong lang="en">use as sub</strong>. A pequena serve para detectar movimento e poupa muito trabalho ao PC.</li>
+<li>Dê um nome à câmera, escolha como gravar e termine com <strong lang="en">Add camera</strong>.</li>
+</ol>
+<figure class="shot add"><img src="../../../img/pc/add.png" width="551" height="724" loading="lazy" alt="Adicionar uma câmera pelo endereço."><figcaption>Adicionar uma câmera pelo endereço.</figcaption></figure>
+<p>Não está na lista? Digite o endereço ao lado de <strong lang="en">Camera not listed?</strong> e escolha <strong lang="en">Connect by IP</strong>. Sem ONVIF, abra <strong lang="en">Enter RTSP URL</strong>: com o endereço da câmera, <strong lang="en">Find stream URL</strong> testa os endereços mais comuns para você. <strong lang="en">Test connection</strong> mostra se funciona.</p>
+<h2 id="live">Ver ao vivo</h2>
+<ul>
+<li>Passe o mouse sobre uma imagem para ver os botões: som, <strong lang="en">High quality</strong> ou <strong lang="en">Low quality</strong>, <strong lang="en">Save picture</strong>, <strong lang="en">Last 5 min</strong> e <strong lang="en">Full screen</strong>.</li>
+<li>Amplie a imagem com + e −.</li>
+<li><strong lang="en">Layout</strong> escolhe grades fixas ou uma câmera grande com as outras ao lado. <strong lang="en">Move on</strong> passa sozinho para as próximas câmeras. <span class="plus">Plus</span></li>
+<li>Câmeras que se movem têm o botão <strong lang="en">Move</strong>: segure uma seta para girar, e + e − para o zoom. A câmera para quando você solta. As posições salvas ficam na própria câmera.</li>
+</ul>
+<h2 id="record">Escolher o que é gravado</h2>
+<p>Abra <strong lang="en">Settings</strong> ao lado do nome da câmera.</p>
+<ul>
+<li><strong lang="en">Record events</strong> guarda o que se move, com os segundos antes e depois. Câmeras novas começam assim.</li>
+<li><strong lang="en">Record all the time</strong> guarda cada minuto e ocupa muito mais espaço.</li>
+<li><strong lang="en">Record on a schedule</strong> grava só nos horários que você definir. <span class="plus">Plus</span></li>
+<li><strong lang="en">Do not record</strong> mostra apenas o vídeo ao vivo.</li>
+</ul>
+<p>Ao gravar eventos, <strong lang="en">Any movement</strong> é a escolha segura. <strong lang="en">Only when people or vehicles are seen</strong> economiza espaço, mas a detecção deixa passar algumas coisas, e o que não foi gravado não pode mais ser encontrado.</p>
+<p>Movimento demais ou de menos? Mude <strong lang="en">Sensitivity to movement</strong>. Os segundos guardados antes e depois ficam em <strong lang="en">Settings</strong>, <strong lang="en">Movement</strong>.</p>
+<h2 id="space">Espaço no disco</h2>
+<p>Em <strong lang="en">Settings</strong>, <strong lang="en">Where recordings go</strong>, você escolhe a pasta, quanto espaço as gravações podem usar e quanto fica sempre livre. Depois de uns dez minutos de gravação, o ProSight mostra quantos dias cabem.</p>
+<ul>
+<li>Quando o espaço acaba, as gravações mais antigas são apagadas. Em vez disso, você pode escolher <strong lang="en">Stop recording</strong>.</li>
+<li>Sem assinatura, as gravações ficam guardadas por 3 dias. Com ela, você escolhe por quanto tempo e pode usar vários discos e limites por câmera. <span class="plus">Plus</span></li>
+<li>Se uma mudança fosse apagar gravações, o ProSight diz antes quantas e espera a sua resposta.</li>
+<li>As gravações são arquivos MP4 comuns, de início na pasta Videos\ProSight. Elas não são criptografadas: use o BitLocker se o PC puder ser roubado.</li>
+</ul>
+<h2 id="playback">Encontrar e salvar uma gravação</h2>
+<ol>
+<li>Abra <strong lang="en">Playback</strong> e escolha o dia e a câmera. Com a assinatura, até 4 câmeras são reproduzidas juntas. <span class="plus">Plus</span></li>
+<li>Clique na linha do tempo para ir a um momento. Use a roda do mouse para ampliá-la. As cores mostram movimento, pessoas, veículos e animais.</li>
+<li>Arraste sobre a linha do tempo para selecionar um trecho, ou use <strong lang="en">Set start</strong> e <strong lang="en">Set end</strong>.</li>
+</ol>
+<ul>
+<li><strong lang="en">Protect</strong> evita que as gravações selecionadas sejam apagadas para abrir espaço.</li>
+<li><strong lang="en">Export clip</strong> salva exatamente o trecho escolhido em um arquivo MP4. <span class="plus">Plus</span></li>
+<li><strong lang="en">Download this file</strong> salva o arquivo inteiro, e <strong lang="en">Save picture</strong> uma imagem.</li>
+<li><strong lang="en">Delete</strong> apaga arquivos inteiros, ou seja, um pouco mais do que a seleção. O ProSight pergunta antes.</li>
+</ul>
+<figure class="shot playback"><img src="../../../img/pc/playback.png" width="1200" height="725" loading="lazy" alt="Reprodução com a linha do tempo."><figcaption>Reprodução com a linha do tempo.</figcaption></figure>
+<h2 id="events">Eventos e problemas</h2>
+<p><strong lang="en">Events</strong> lista o que se moveu, com uma imagem. Procure por câmera, tipo, regra, dia e horário, e clique em um evento para reproduzi-lo.</p>
+<p>Em <strong lang="en">Problems</strong>, você vê por 90 dias quando uma câmera ficou fora do ar, coberta, virada ou desfocada, quando um disco encheu e quando o ProSight não estava em funcionamento. Você também recebe um aviso quando um problema começa.</p>
+<p>Os avisos de movimento são ativados em <strong lang="en">Settings</strong>, <strong lang="en">Movement</strong>. <span class="plus">Plus</span></p>
+<h2 id="detect">Pessoas, veículos e animais</h2>
+<p>Seu PC procura por eles quando algo se move. Nos ajustes da câmera você escolhe o que procurar e <strong lang="en">How sure it has to be</strong>: um número maior significa menos erros, mas também mais coisas que passam despercebidas.</p>
+<ul>
+<li>Em <strong lang="en">Settings</strong>, <strong lang="en">People, vehicles and animals</strong>, você define quanto do processador pode ser usado. A gravação sempre vem primeiro.</li>
+<li><strong lang="en">More accurate</strong> deixa passar menos coisas pequenas ou distantes e dá cerca de quatro vezes mais trabalho. O ProSight mede antes o que o seu PC consegue fazer. <span class="plus">Plus</span></li>
+<li><strong lang="en">Use the graphics chip</strong> alivia o processador. Isso não permite mais câmeras. <span class="plus">Plus</span></li>
+<li><strong lang="en">Also note what the camera notices itself</strong> acrescenta os alertas da própria câmera, se ela os oferece por ONVIF.</li>
+</ul>
+<p>A detecção erra, principalmente à noite, na chuva e em multidões.</p>
+<h2 id="rules">Regras de segurança <span class="plus">Plus</span></h2>
+<p>As regras são desenhadas sobre a imagem, nos ajustes da câmera, em <strong lang="en">Security rules</strong>.</p>
+<ol>
+<li>Escolha um tipo ao lado de <strong lang="en">Draw:</strong>.</li>
+<li>Clique nos cantos da área no chão, ou nas duas pontas de uma linha, e depois em <strong lang="en">Done</strong>.</li>
+<li>Dê um nome e escolha para quem e quando ela vale. Termine com <strong lang="en">Save</strong>.</li>
+</ol>
+<ul>
+<li><strong lang="en">Zone</strong>: alguém entra, sai ou está dentro.</li>
+<li><strong lang="en">Line</strong>: alguém a cruza, em um sentido ou nos dois.</li>
+<li><strong lang="en">Staying too long</strong>: alguém fica na área por mais segundos do que você definiu.</li>
+<li><strong lang="en">No parking zone</strong>: um veículo fica ali por mais minutos do que você definiu.</li>
+<li><strong lang="en">Too many people</strong>: mais pessoas ao mesmo tempo do que você permite.</li>
+</ul>
+<figure class="shot rules"><img src="../../../img/pc/rules.png" width="618" height="700" loading="lazy" alt="Duas zonas em uma rua, uma delas com dias e horários."><figcaption>Duas zonas em uma rua, uma delas com dias e horários.</figcaption></figure>
+<p>O que conta é onde estão os pés ou as rodas, então desenhe as áreas no chão. As regras informam o que uma câmera viu. Elas não são um sistema de alarme e não sabem o que é permitido.</p>
+<h2 id="count">Contar pessoas <span class="plus">Plus</span></h2>
+<ol>
+<li>Nos ajustes da câmera, em <strong lang="en">Security rules</strong>, escolha <strong lang="en">Counting line</strong> e desenhe-a atravessando toda a entrada.</li>
+<li>Confira qual lado é “dentro”. <strong lang="en">Swap in and out</strong> inverte.</li>
+<li>Dê o mesmo nome de lugar às linhas de várias portas, e elas serão somadas.</li>
+<li>Os números estão na página <strong lang="en">Counting</strong>, por dia, semana e mês. <strong lang="en">Save as CSV</strong> os exporta.</li>
+</ol>
+<figure class="shot counting"><img src="../../../img/pc/counting.png" width="1200" height="582" loading="lazy" alt="A página de contagem. Os números são inventados."><figcaption>A página de contagem. Os números são inventados.</figcaption></figure>
+<ul>
+<li>Instale a câmera no alto, ao lado ou acima da porta, inclinada para baixo, com espaço para ver as pessoas dos dois lados da linha.</li>
+<li>O número de pessoas dentro é uma estimativa e vai se desviando ao longo do dia. <strong lang="en">Correct</strong> faz o ajuste, e a contagem volta a 0 no horário que você escolher.</li>
+<li>As horas que não foram observadas por inteiro ficam marcadas. Só números são guardados, sem imagens.</li>
+</ul>
+<h2 id="network">Ver pelo celular em casa <span class="plus">Plus</span></h2>
+<ol>
+<li>Em <strong lang="en">Settings</strong>, <strong lang="en">Viewing on the home network</strong>, escolha <strong lang="en">Add an admin, to begin with</strong>. Depois adicione quem pode ver, cada um com nome e senha. Com <strong lang="en">Look only</strong> não é possível mudar nada.</li>
+<li>Marque <strong lang="en">Let other devices at home look</strong>. Se o Windows perguntar sobre o firewall, permita o Node.js e o mediamtx só em redes privadas.</li>
+<li>Digite o endereço mostrado ali no navegador do celular. Ele começa com https:// e termina em :47827.</li>
+<li>Na primeira vez o navegador avisa, porque o certificado foi criado no seu PC. Compare a impressão digital com a do ProSight e continue só se forem iguais.</li>
+</ol>
+<figure class="shot phone"><img src="../../../img/pc/phone.png" width="390" height="560" loading="lazy" alt="O vídeo ao vivo no navegador de um celular."><figcaption>O vídeo ao vivo no navegador de um celular.</figcaption></figure>
+<p>Isso só funciona na sua rede doméstica. Não abra uma porta no roteador para isso.</p>
+<h2 id="copy">Uma segunda cópia <span class="plus">Plus</span></h2>
+<p>Em <strong lang="en">Settings</strong>, <strong lang="en">Second copy</strong>, as gravações com eventos e as protegidas são copiadas para outro disco ou para uma pasta de rede, caso o PC seja roubado ou o disco dele falhe. Escolha a pasta, quanto espaço ela pode usar e o que é copiado.</p>
+<p>Se a pasta de rede pedir senha, abra-a uma vez no Explorador do Windows e deixe o Windows lembrar. As cópias não são criptografadas e continuam lá quando você apaga o original.</p>
+<h2 id="account">Conta e assinatura</h2>
+<p>Você não precisa de conta para ver e gravar. Para a assinatura, abra <strong lang="en">Account</strong> e entre com a conta que usa no ProSight para Android. Ainda não dá para comprar no PC.</p>
+<ul>
+<li>O PC precisa se conectar à internet pelo menos a cada 14 dias para confirmar a assinatura.</li>
+<li>Quando ela termina, tudo o que foi gravado continua lá e pode ser reproduzido e baixado.</li>
+</ul>
+<h2 id="update">Atualizar e desinstalar</h2>
+<ul>
+<li>Não há atualização automática. Instale a nova versão por cima da antiga: o ProSight conclui antes as gravações, e câmeras, ajustes e gravações continuam.</li>
+<li>Remova-o no Windows em Configurações, Aplicativos. Gravações e ajustes ficam no disco; apague-os você mesmo se não quiser mais. Os ajustes ficam em %LOCALAPPDATA%\EagleVision ProSight.</li>
+</ul>
+<h2 id="help">Quando algo não funciona</h2>
+<h3>A busca não encontra a minha câmera</h3>
+<p>Ative ONVIF na câmera e confira se o PC e a câmera estão na mesma rede. Redes de convidados isolam os aparelhos. Caso contrário, use <strong lang="en">Connect by IP</strong> ou <strong lang="en">Enter RTSP URL</strong>.</p>
+<h3>A câmera recusa a senha</h3>
+<p>São o usuário e a senha da própria câmera, muitas vezes diferentes dos do app do fabricante. Algumas câmeras se bloqueiam por um tempo depois de várias tentativas erradas: espere alguns minutos.</p>
+<h3>O vídeo ao vivo trava ou fica preto</h3>
+<p>Escolha <strong lang="en">Low quality</strong> para essa câmera. Se ela envia H.265, mude o fluxo pequeno dela para H.264.</p>
+<h3>Há eventos demais</h3>
+<p>Diminua <strong lang="en">Sensitivity to movement</strong>, procure só pessoas e veículos, ou desenhe uma zona.</p>
+<h3>As pessoas não são reconhecidas</h3>
+<p>Confira se <strong lang="en">Look for them when something moves</strong> está marcado. Se <strong lang="en">Settings</strong> disser que falta o componente Visual C++, instale-o pelo endereço da Microsoft indicado ali e abra o ProSight de novo.</p>
+<h3>Faltam gravações</h3>
+<p>Veja em <strong lang="en">Events</strong>, <strong lang="en">Problems</strong>. Muitas vezes o PC estava suspenso ou a câmera estava fora de alcance.</p>
+<h3>O celular não abre a página</h3>
+<p>O celular e o PC precisam estar na mesma rede, e o firewall precisa permitir o Node.js em redes privadas.</p>
+<h3>A assinatura não é reconhecida</h3>
+<p>Entre no PC com a mesma conta do celular e escolha <strong lang="en">Check again</strong> em <strong lang="en">Account</strong>.</p>
+<h3>Ainda não funciona</h3>
+<p>Escreva para <a href="mailto:support@dimitec.ca">support@dimitec.ca</a> com o modelo da câmera e o que você vê. O registro é %LOCALAPPDATA%\EagleVision ProSight\prosight.log. Ele pode conter nomes e endereços das suas câmeras, então revise antes de enviar.</p>
+
+<p><a href="../">Sobre o ProSight para Windows</a></p>
+</div></section></main>
+<footer><div class="wrap">
+  <div>O EagleVision ProSight é feito pela <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a>, Canadá.
+  Dúvidas: <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="../../../privacy.html">Política de privacidade</a> · <a href="../../../terms.html">Termos de uso</a></div>
+</div></footer>
+</body></html>

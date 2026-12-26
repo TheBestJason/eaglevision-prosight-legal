@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProSight per Windows: manuale d’uso</title>
+<meta name="description" content="Come installare ProSight sul PC, aggiungere telecamere RTSP e ONVIF, registrare, trovare gli eventi, impostare regole di sicurezza e conteggio, e guardare dal telefono in casa.">
+<link rel="icon" href="../../../img/icon.png">
+<link rel="stylesheet" href="../../../site.css">
+<link rel="canonical" href="https://prosight.dimitec.ca/it/windows/manual/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/">
+<link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/windows/manual/">
+<link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/windows/manual/">
+<link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/windows/manual/">
+<link rel="alternate" hreflang="it" href="https://prosight.dimitec.ca/it/windows/manual/">
+<link rel="alternate" hreflang="nl" href="https://prosight.dimitec.ca/nl/windows/manual/">
+<link rel="alternate" hreflang="pl" href="https://prosight.dimitec.ca/pl/windows/manual/">
+<link rel="alternate" hreflang="tr" href="https://prosight.dimitec.ca/tr/windows/manual/">
+<link rel="alternate" hreflang="ja" href="https://prosight.dimitec.ca/ja/windows/manual/">
+<link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/windows/manual/">
+<link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/windows/manual/">
+<link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/windows/manual/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/">
+<meta property="og:title" content="ProSight per Windows: manuale d’uso">
+<meta property="og:description" content="Come installare ProSight sul PC, aggiungere telecamere RTSP e ONVIF, registrare, trovare gli eventi, impostare regole di sicurezza e conteggio, e guardare dal telefono in casa.">
+<meta property="og:url" content="https://prosight.dimitec.ca/it/windows/manual/">
+<meta property="og:image" content="https://prosight.dimitec.ca/img/pc/live.png">
+<script>(function(){try{var d=document,h=d.documentElement,K="dimitec-lang",ua=navigator.userAgent;
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-lang"))}catch(x){}});
+if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
+var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
+var s=null;try{s=localStorage.getItem(K)}catch(x){}
+function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+if(s){if(s!=="en")go(s);return}
+var L=navigator.languages||[navigator.language||""];
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"ProSight per Windows: manuale d’uso","description":"Come installare ProSight sul PC, aggiungere telecamere RTSP e ONVIF, registrare, trovare gli eventi, impostare regole di sicurezza e conteggio, e guardare dal telefono in casa.","url":"https://prosight.dimitec.ca/it/windows/manual/","inLanguage":"it","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
+<style>.manual h2{margin-top:2.75rem;scroll-margin-top:1rem}.manual h3{margin:1.5rem 0 .25rem}.manual li{margin:.4rem 0}.manual ol,.manual ul{padding-left:1.4rem}.manual .shot{margin:1.25rem 0}.manual .shot img{max-width:100%;height:auto}.plus{font-size:.72rem;font-weight:600;border:1px solid var(--line);border-radius:1rem;padding:.05rem .5rem;color:var(--muted);white-space:nowrap;vertical-align:middle}.toc{columns:2 16rem;list-style:none;padding:0!important}@media print{.top,footer{display:none}}</style>
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../../../it/"><img src="../../../img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="../../../it/">Android</a><a href="../">Windows</a><a href="../../../it/faq/">FAQ</a><a href="https://guides.dimitec.ca/it/">Guide telecamere</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 Italiano</summary><ul><li><a href="../../../windows/manual/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../../de/windows/manual/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../../fr/windows/manual/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../../es/windows/manual/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../../it/windows/manual/" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li><li><a href="../../../nl/windows/manual/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../../pl/windows/manual/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../../tr/windows/manual/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../../ja/windows/manual/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../../ko/windows/manual/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../../id/windows/manual/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../../pt-br/windows/manual/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+  </nav>
+</div></div>
+<main><section><div class="wrap narrow manual">
+<h1>ProSight per Windows: manuale d’uso</h1>
+<p class="lede">Dall’installazione al conteggio delle persone, passo dopo passo. Per la versione 0.3.0 (beta).</p>
+<p class="notice">Il programma è in inglese, quindi pulsanti e impostazioni sono riportati qui in grassetto, come appaiono sullo schermo. Ciò che è segnato con <span class="plus">Plus</span> richiede l’abbonamento ProSight Plus.</p>
+<p><strong>Indice</strong></p>
+<ul class="toc"><li><a href="#install">Installare e avviare</a></li><li><a href="#add">Aggiungere una telecamera</a></li><li><a href="#live">Guardare in diretta</a></li><li><a href="#record">Scegliere che cosa registrare</a></li><li><a href="#space">Spazio sul disco</a></li><li><a href="#playback">Trovare e salvare una registrazione</a></li><li><a href="#events">Eventi e problemi</a></li><li><a href="#detect">Persone, veicoli e animali</a></li><li><a href="#rules">Regole di sicurezza</a></li><li><a href="#count">Contare le persone</a></li><li><a href="#network">Guardare dal telefono in casa</a></li><li><a href="#copy">Una seconda copia</a></li><li><a href="#account">Account e abbonamento</a></li><li><a href="#update">Aggiornare e disinstallare</a></li><li><a href="#help">Quando qualcosa non funziona</a></li></ul>
+<h2 id="install">Installare e avviare</h2>
+<ol>
+<li>Scarica il programma di installazione dalla pagina <a href="../">ProSight per Windows</a> e aprilo. Windows segnala un editore sconosciuto, perché la beta non è ancora firmata. Quella pagina spiega che cosa fare e quando conviene aspettare.</li>
+<li>Segui l’installazione. Non serve essere amministratore: si installa solo per il tuo utente di Windows.</li>
+<li>ProSight si apre in una finestra propria, con un’icona accanto all’orologio.</li>
+</ol>
+<ul>
+<li>Chiudere la finestra non ferma la registrazione. Per fermarla, fai clic destro sull’icona e scegli <strong lang="en">Quit and stop recording</strong>.</li>
+<li>Per registrare dopo ogni riavvio, apri <strong lang="en">Settings</strong> e spunta <strong lang="en">Start with Windows and record in the background</strong>. Comincia dopo il tuo accesso a Windows.</li>
+<li>Un PC in sospensione non registra nulla. Nelle opzioni di alimentazione di Windows imposta la sospensione su “Mai” con la corrente collegata. Lo schermo può spegnersi.</li>
+</ul>
+<h2 id="add">Aggiungere una telecamera</h2>
+<p>Tieni pronti nome utente e password della telecamera. In molti modelli bisogna prima attivare RTSP o ONVIF nell’app del produttore o nella pagina della telecamera. Le <a href="https://guides.dimitec.ca/it/">guide alle telecamere</a> spiegano come fare, marca per marca.</p>
+<ol>
+<li>Nella pagina <strong lang="en">Live</strong> scegli <strong lang="en">Add camera</strong>, poi <strong lang="en">Scan network</strong>.</li>
+<li>Scegli la telecamera nell’elenco, inserisci nome utente e password e scegli <strong lang="en">Fetch streams</strong>.</li>
+<li>Prendi l’immagine più grande con <strong lang="en">use as main</strong> e una piccola con <strong lang="en">use as sub</strong>. Quella piccola serve a rilevare i movimenti e risparmia molto lavoro al PC.</li>
+<li>Dai un nome alla telecamera, scegli come registrare e concludi con <strong lang="en">Add camera</strong>.</li>
+</ol>
+<figure class="shot add"><img src="../../../img/pc/add.png" width="551" height="724" loading="lazy" alt="Aggiungere una telecamera dal suo indirizzo."><figcaption>Aggiungere una telecamera dal suo indirizzo.</figcaption></figure>
+<p>Non è nell’elenco? Scrivi il suo indirizzo accanto a <strong lang="en">Camera not listed?</strong> e scegli <strong lang="en">Connect by IP</strong>. Senza ONVIF apri <strong lang="en">Enter RTSP URL</strong>: con l’indirizzo della telecamera, <strong lang="en">Find stream URL</strong> prova per te gli indirizzi abituali. <strong lang="en">Test connection</strong> mostra se funziona.</p>
+<h2 id="live">Guardare in diretta</h2>
+<ul>
+<li>Passa il mouse su un’immagine per vedere i pulsanti: audio, <strong lang="en">High quality</strong> o <strong lang="en">Low quality</strong>, <strong lang="en">Save picture</strong>, <strong lang="en">Last 5 min</strong> e <strong lang="en">Full screen</strong>.</li>
+<li>Ingrandisci l’immagine con + e −.</li>
+<li><strong lang="en">Layout</strong> sceglie griglie fisse o una telecamera grande con le altre accanto. <strong lang="en">Move on</strong> passa da solo alle telecamere successive. <span class="plus">Plus</span></li>
+<li>Le telecamere motorizzate hanno il pulsante <strong lang="en">Move</strong>: tieni premuta una freccia per girare, + e − per lo zoom. Al rilascio la telecamera si ferma. Le posizioni salvate restano nella telecamera stessa.</li>
+</ul>
+<h2 id="record">Scegliere che cosa registrare</h2>
+<p>Apri <strong lang="en">Settings</strong> accanto al nome della telecamera.</p>
+<ul>
+<li><strong lang="en">Record events</strong> conserva ciò che si muove, con i secondi prima e dopo. Le nuove telecamere partono così.</li>
+<li><strong lang="en">Record all the time</strong> conserva ogni minuto e occupa molto più spazio.</li>
+<li><strong lang="en">Record on a schedule</strong> registra solo negli orari che imposti. <span class="plus">Plus</span></li>
+<li><strong lang="en">Do not record</strong> mostra solo la diretta.</li>
+</ul>
+<p>Quando si registrano gli eventi, <strong lang="en">Any movement</strong> è la scelta sicura. <strong lang="en">Only when people or vehicles are seen</strong> risparmia spazio, ma al riconoscimento sfugge qualcosa, e ciò che non è stato registrato non si può ritrovare.</p>
+<p>Troppi movimenti o troppo pochi? Cambia <strong lang="en">Sensitivity to movement</strong>. I secondi conservati prima e dopo si trovano in <strong lang="en">Settings</strong>, <strong lang="en">Movement</strong>.</p>
+<h2 id="space">Spazio sul disco</h2>
+<p>In <strong lang="en">Settings</strong>, <strong lang="en">Where recordings go</strong> scegli la cartella, quanto spazio possono usare le registrazioni e quanto resta sempre libero. Dopo una decina di minuti di registrazione ProSight mostra quanti giorni ci stanno.</p>
+<ul>
+<li>Quando lo spazio è pieno, vengono eliminate le registrazioni più vecchie. In alternativa puoi scegliere <strong lang="en">Stop recording</strong>.</li>
+<li>Senza abbonamento le registrazioni restano 3 giorni. Con l’abbonamento scegli tu quanto, e puoi usare più dischi e limiti per singola telecamera. <span class="plus">Plus</span></li>
+<li>Se una modifica eliminasse delle registrazioni, ProSight dice prima quante e aspetta la tua risposta.</li>
+<li>Le registrazioni sono normali file MP4, all’inizio nella cartella Videos\ProSight. Non sono cifrate: usa BitLocker se il PC può essere rubato.</li>
+</ul>
+<h2 id="playback">Trovare e salvare una registrazione</h2>
+<ol>
+<li>Apri <strong lang="en">Playback</strong> e scegli il giorno e la telecamera. Con l’abbonamento si riproducono insieme fino a 4 telecamere. <span class="plus">Plus</span></li>
+<li>Fai clic sulla linea del tempo per andare a un momento. Usa la rotellina per ingrandirla. I colori indicano movimento, persone, veicoli e animali.</li>
+<li>Trascina sulla linea del tempo per selezionare un tratto, oppure usa <strong lang="en">Set start</strong> e <strong lang="en">Set end</strong>.</li>
+</ol>
+<ul>
+<li><strong lang="en">Protect</strong> evita che le registrazioni selezionate vengano eliminate per fare spazio.</li>
+<li><strong lang="en">Export clip</strong> salva esattamente il tratto scelto in un file MP4. <span class="plus">Plus</span></li>
+<li><strong lang="en">Download this file</strong> salva l’intero file, e <strong lang="en">Save picture</strong> un fermo immagine.</li>
+<li><strong lang="en">Delete</strong> elimina file interi, quindi un po’ più della selezione. ProSight chiede prima conferma.</li>
+</ul>
+<figure class="shot playback"><img src="../../../img/pc/playback.png" width="1200" height="725" loading="lazy" alt="La riproduzione con la linea del tempo."><figcaption>La riproduzione con la linea del tempo.</figcaption></figure>
+<h2 id="events">Eventi e problemi</h2>
+<p><strong lang="en">Events</strong> elenca ciò che si è mosso, con un’immagine. Cerca per telecamera, tipo, regola, giorno e ora, e fai clic su un evento per riprodurlo.</p>
+<p>In <strong lang="en">Problems</strong> vedi per 90 giorni quando una telecamera era assente, coperta, girata o sfocata, quando un disco era pieno e quando ProSight non era in funzione. Ricevi anche un avviso quando inizia un problema.</p>
+<p>Gli avvisi di movimento si attivano in <strong lang="en">Settings</strong>, <strong lang="en">Movement</strong>. <span class="plus">Plus</span></p>
+<h2 id="detect">Persone, veicoli e animali</h2>
+<p>Il PC li cerca quando qualcosa si muove. Nelle impostazioni della telecamera scegli che cosa cercare e <strong lang="en">How sure it has to be</strong>: un numero più alto vuol dire meno errori, ma anche più cose che sfuggono.</p>
+<ul>
+<li>In <strong lang="en">Settings</strong>, <strong lang="en">People, vehicles and animals</strong> stabilisci quanto processore può usare. La registrazione viene sempre prima.</li>
+<li><strong lang="en">More accurate</strong> si lascia sfuggire meno cose piccole o lontane e richiede circa quattro volte il lavoro. ProSight misura prima che cosa può fare il tuo PC. <span class="plus">Plus</span></li>
+<li><strong lang="en">Use the graphics chip</strong> alleggerisce il processore. Non permette di avere più telecamere. <span class="plus">Plus</span></li>
+<li><strong lang="en">Also note what the camera notices itself</strong> aggiunge gli avvisi della telecamera, se li offre via ONVIF.</li>
+</ul>
+<p>Il riconoscimento sbaglia, soprattutto di notte, con la pioggia e nella folla.</p>
+<h2 id="rules">Regole di sicurezza <span class="plus">Plus</span></h2>
+<p>Le regole si disegnano sull’immagine, nelle impostazioni della telecamera, in <strong lang="en">Security rules</strong>.</p>
+<ol>
+<li>Scegli un tipo accanto a <strong lang="en">Draw:</strong>.</li>
+<li>Fai clic sugli angoli dell’area a terra, o sui due estremi di una linea, poi su <strong lang="en">Done</strong>.</li>
+<li>Dalle un nome e scegli per chi e quando vale. Concludi con <strong lang="en">Save</strong>.</li>
+</ol>
+<ul>
+<li><strong lang="en">Zone</strong>: qualcuno entra, esce o è dentro.</li>
+<li><strong lang="en">Line</strong>: qualcuno la attraversa, in una direzione o in entrambe.</li>
+<li><strong lang="en">Staying too long</strong>: qualcuno resta nell’area più a lungo dei secondi impostati.</li>
+<li><strong lang="en">No parking zone</strong>: un veicolo vi resta più a lungo dei minuti impostati.</li>
+<li><strong lang="en">Too many people</strong>: più persone insieme di quante ne ammetti.</li>
+</ul>
+<figure class="shot rules"><img src="../../../img/pc/rules.png" width="618" height="700" loading="lazy" alt="Due zone su una strada, una delle quali con giorni e orari."><figcaption>Due zone su una strada, una delle quali con giorni e orari.</figcaption></figure>
+<p>Conta dove si trovano i piedi o le ruote, quindi disegna le aree a terra. Le regole riferiscono ciò che una telecamera ha visto. Non sono un sistema d’allarme e non sanno che cosa è permesso.</p>
+<h2 id="count">Contare le persone <span class="plus">Plus</span></h2>
+<ol>
+<li>Nelle impostazioni della telecamera, in <strong lang="en">Security rules</strong>, scegli <strong lang="en">Counting line</strong> e tracciala attraverso tutta l’entrata.</li>
+<li>Controlla quale lato è “dentro”. <strong lang="en">Swap in and out</strong> lo inverte.</li>
+<li>Dai lo stesso nome di luogo alle linee di più porte e verranno sommate.</li>
+<li>I numeri sono nella pagina <strong lang="en">Counting</strong>, per giorno, settimana e mese. <strong lang="en">Save as CSV</strong> li esporta.</li>
+</ol>
+<figure class="shot counting"><img src="../../../img/pc/counting.png" width="1200" height="582" loading="lazy" alt="La pagina del conteggio. I numeri sono inventati."><figcaption>La pagina del conteggio. I numeri sono inventati.</figcaption></figure>
+<ul>
+<li>Monta la telecamera in alto, accanto o sopra la porta, inclinata verso il basso, con spazio per vedere le persone da entrambi i lati della linea.</li>
+<li>Il numero di persone all’interno è una stima e diventa meno preciso nel corso della giornata. <strong lang="en">Correct</strong> lo corregge, e riparte da 0 all’ora che scegli.</li>
+<li>Le ore non osservate per intero sono segnalate. Si conservano solo numeri, nessuna immagine.</li>
+</ul>
+<h2 id="network">Guardare dal telefono in casa <span class="plus">Plus</span></h2>
+<ol>
+<li>In <strong lang="en">Settings</strong>, <strong lang="en">Viewing on the home network</strong> scegli <strong lang="en">Add an admin, to begin with</strong>. Poi aggiungi chi può guardare, ognuno con nome e password. Con <strong lang="en">Look only</strong> non si può cambiare nulla.</li>
+<li>Spunta <strong lang="en">Let other devices at home look</strong>. Se Windows chiede del firewall, consenti Node.js e mediamtx solo sulle reti private.</li>
+<li>Scrivi l’indirizzo mostrato lì nel browser del telefono. Inizia con https:// e finisce con :47827.</li>
+<li>La prima volta il browser avvisa, perché il certificato è stato creato sul tuo PC. Confronta l’impronta con quella in ProSight e prosegui solo se sono uguali.</li>
+</ol>
+<figure class="shot phone"><img src="../../../img/pc/phone.png" width="390" height="560" loading="lazy" alt="La vista in diretta nel browser di un telefono."><figcaption>La vista in diretta nel browser di un telefono.</figcaption></figure>
+<p>Funziona solo nella rete di casa. Non aprire una porta nel router per questo.</p>
+<h2 id="copy">Una seconda copia <span class="plus">Plus</span></h2>
+<p>In <strong lang="en">Settings</strong>, <strong lang="en">Second copy</strong>, le registrazioni con eventi e quelle protette vengono copiate su un altro disco o in una cartella di rete, nel caso in cui il PC venga rubato o il suo disco si guasti. Scegli la cartella, quanto spazio può usare e che cosa copiare.</p>
+<p>Se la cartella di rete chiede una password, aprila una volta in Esplora file e lascia che Windows la ricordi. Le copie non sono cifrate e restano quando elimini l’originale.</p>
+<h2 id="account">Account e abbonamento</h2>
+<p>Per guardare e registrare non serve un account. Per l’abbonamento apri <strong lang="en">Account</strong> e accedi con l’account che usi in ProSight per Android. Non si può ancora acquistare sul PC.</p>
+<ul>
+<li>Il PC deve collegarsi a internet almeno ogni 14 giorni per confermare l’abbonamento.</li>
+<li>Quando finisce, tutto ciò che è stato registrato resta e si può riprodurre e scaricare.</li>
+</ul>
+<h2 id="update">Aggiornare e disinstallare</h2>
+<ul>
+<li>Non ci sono aggiornamenti automatici. Installa la nuova versione sopra la vecchia: ProSight conclude prima le registrazioni, e telecamere, impostazioni e registrazioni restano.</li>
+<li>Rimuovilo in Windows da Impostazioni, App. Registrazioni e impostazioni restano sul disco; eliminale tu se non le vuoi più. Le impostazioni sono in %LOCALAPPDATA%\EagleVision ProSight.</li>
+</ul>
+<h2 id="help">Quando qualcosa non funziona</h2>
+<h3>La ricerca non trova la mia telecamera</h3>
+<p>Attiva ONVIF nella telecamera e controlla che PC e telecamera siano sulla stessa rete. Le reti ospiti isolano i dispositivi. Altrimenti usa <strong lang="en">Connect by IP</strong> o <strong lang="en">Enter RTSP URL</strong>.</p>
+<h3>La telecamera rifiuta la password</h3>
+<p>Servono nome utente e password della telecamera stessa, spesso diversi da quelli dell’app del produttore. Alcune telecamere si bloccano per un po’ dopo vari tentativi sbagliati: aspetta qualche minuto.</p>
+<h3>L’immagine in diretta va a scatti o resta nera</h3>
+<p>Scegli <strong lang="en">Low quality</strong> per quella telecamera. Se trasmette in H.265, imposta il suo flusso piccolo su H.264.</p>
+<h3>Ci sono troppi eventi</h3>
+<p>Abbassa <strong lang="en">Sensitivity to movement</strong>, cerca solo persone e veicoli, oppure disegna una zona.</p>
+<h3>Le persone non vengono riconosciute</h3>
+<p>Controlla che <strong lang="en">Look for them when something moves</strong> sia spuntato. Se <strong lang="en">Settings</strong> dice che manca il componente Visual C++, installalo dall’indirizzo Microsoft indicato e riavvia ProSight.</p>
+<h3>Mancano registrazioni</h3>
+<p>Guarda in <strong lang="en">Events</strong>, <strong lang="en">Problems</strong>. Spesso il PC era in sospensione o la telecamera non era raggiungibile.</p>
+<h3>Il telefono non apre la pagina</h3>
+<p>Telefono e PC devono essere sulla stessa rete, e il firewall deve consentire Node.js sulle reti private.</p>
+<h3>L’abbonamento non viene riconosciuto</h3>
+<p>Accedi sul PC con lo stesso account del telefono, poi scegli <strong lang="en">Check again</strong> in <strong lang="en">Account</strong>.</p>
+<h3>Non funziona ancora</h3>
+<p>Scrivi a <a href="mailto:support@dimitec.ca">support@dimitec.ca</a> indicando il modello della telecamera e che cosa vedi. Il registro è %LOCALAPPDATA%\EagleVision ProSight\prosight.log. Può contenere nomi e indirizzi delle tue telecamere, quindi controllalo prima di inviarlo.</p>
+
+<p><a href="../">Informazioni su ProSight per Windows</a></p>
+</div></section></main>
+<footer><div class="wrap">
+  <div>EagleVision ProSight è sviluppato da <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a>, Canada.
+  Domande: <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="../../../privacy.html">Informativa sulla privacy</a> · <a href="../../../terms.html">Termini di servizio</a></div>
+</div></footer>
+</body></html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProSight untuk Windows: panduan pengguna</title>
+<meta name="description" content="Cara memasang ProSight di PC, menambahkan kamera RTSP dan ONVIF, merekam, mencari kejadian, mengatur aturan keamanan dan penghitungan orang, serta melihat dari ponsel di rumah.">
+<link rel="icon" href="../../../img/icon.png">
+<link rel="stylesheet" href="../../../site.css">
+<link rel="canonical" href="https://prosight.dimitec.ca/id/windows/manual/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/">
+<link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/windows/manual/">
+<link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/windows/manual/">
+<link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/windows/manual/">
+<link rel="alternate" hreflang="it" href="https://prosight.dimitec.ca/it/windows/manual/">
+<link rel="alternate" hreflang="nl" href="https://prosight.dimitec.ca/nl/windows/manual/">
+<link rel="alternate" hreflang="pl" href="https://prosight.dimitec.ca/pl/windows/manual/">
+<link rel="alternate" hreflang="tr" href="https://prosight.dimitec.ca/tr/windows/manual/">
+<link rel="alternate" hreflang="ja" href="https://prosight.dimitec.ca/ja/windows/manual/">
+<link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/windows/manual/">
+<link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/windows/manual/">
+<link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/windows/manual/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/">
+<meta property="og:title" content="ProSight untuk Windows: panduan pengguna">
+<meta property="og:description" content="Cara memasang ProSight di PC, menambahkan kamera RTSP dan ONVIF, merekam, mencari kejadian, mengatur aturan keamanan dan penghitungan orang, serta melihat dari ponsel di rumah.">
+<meta property="og:url" content="https://prosight.dimitec.ca/id/windows/manual/">
+<meta property="og:image" content="https://prosight.dimitec.ca/img/pc/live.png">
+<script>(function(){try{var d=document,h=d.documentElement,K="dimitec-lang",ua=navigator.userAgent;
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-lang"))}catch(x){}});
+if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
+var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
+var s=null;try{s=localStorage.getItem(K)}catch(x){}
+function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+if(s){if(s!=="en")go(s);return}
+var L=navigator.languages||[navigator.language||""];
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"ProSight untuk Windows: panduan pengguna","description":"Cara memasang ProSight di PC, menambahkan kamera RTSP dan ONVIF, merekam, mencari kejadian, mengatur aturan keamanan dan penghitungan orang, serta melihat dari ponsel di rumah.","url":"https://prosight.dimitec.ca/id/windows/manual/","inLanguage":"id","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
+<style>.manual h2{margin-top:2.75rem;scroll-margin-top:1rem}.manual h3{margin:1.5rem 0 .25rem}.manual li{margin:.4rem 0}.manual ol,.manual ul{padding-left:1.4rem}.manual .shot{margin:1.25rem 0}.manual .shot img{max-width:100%;height:auto}.plus{font-size:.72rem;font-weight:600;border:1px solid var(--line);border-radius:1rem;padding:.05rem .5rem;color:var(--muted);white-space:nowrap;vertical-align:middle}.toc{columns:2 16rem;list-style:none;padding:0!important}@media print{.top,footer{display:none}}</style>
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../../../id/"><img src="../../../img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="../../../id/">Android</a><a href="../">Windows</a><a href="../../../id/faq/">FAQ</a><a href="https://guides.dimitec.ca/id/">Panduan kamera</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 Bahasa Indonesia</summary><ul><li><a href="../../../windows/manual/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../../de/windows/manual/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../../fr/windows/manual/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../../es/windows/manual/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../../it/windows/manual/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../../nl/windows/manual/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../../pl/windows/manual/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../../tr/windows/manual/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../../ja/windows/manual/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../../ko/windows/manual/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../../id/windows/manual/" hreflang="id" lang="id" data-lang="id" aria-current="true">Bahasa Indonesia</a></li><li><a href="../../../pt-br/windows/manual/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+  </nav>
+</div></div>
+<main><section><div class="wrap narrow manual">
+<h1>ProSight untuk Windows: panduan pengguna</h1>
+<p class="lede">Dari pemasangan sampai menghitung orang, langkah demi langkah. Untuk versi 0.3.0 (beta).</p>
+<p class="notice">Program ini berbahasa Inggris, jadi tombol dan pengaturan ditulis tebal di sini, persis seperti di layar. Bagian bertanda <span class="plus">Plus</span> memerlukan langganan ProSight Plus.</p>
+<p><strong>Daftar isi</strong></p>
+<ul class="toc"><li><a href="#install">Memasang dan memulai</a></li><li><a href="#add">Menambahkan kamera</a></li><li><a href="#live">Melihat langsung</a></li><li><a href="#record">Memilih apa yang direkam</a></li><li><a href="#space">Ruang di disk</a></li><li><a href="#playback">Mencari dan menyimpan rekaman</a></li><li><a href="#events">Kejadian dan masalah</a></li><li><a href="#detect">Orang, kendaraan, dan hewan</a></li><li><a href="#rules">Aturan keamanan</a></li><li><a href="#count">Menghitung orang</a></li><li><a href="#network">Melihat dari ponsel di rumah</a></li><li><a href="#copy">Salinan kedua</a></li><li><a href="#account">Akun dan langganan</a></li><li><a href="#update">Memperbarui dan menghapus</a></li><li><a href="#help">Jika ada yang tidak berfungsi</a></li></ul>
+<h2 id="install">Memasang dan memulai</h2>
+<ol>
+<li>Unduh penginstal dari halaman <a href="../">ProSight untuk Windows</a> lalu buka. Windows memperingatkan tentang penerbit yang tidak dikenal karena versi beta belum ditandatangani. Halaman itu menjelaskan apa yang perlu dilakukan dan kapan sebaiknya menunggu.</li>
+<li>Ikuti langkah pemasangan. Tidak perlu hak administrator; program dipasang hanya untuk pengguna Windows Anda.</li>
+<li>ProSight terbuka di jendelanya sendiri, dengan ikon di dekat jam.</li>
+</ol>
+<ul>
+<li>Menutup jendela tidak menghentikan perekaman. Untuk mengakhirinya, klik kanan ikon dan pilih <strong lang="en">Quit and stop recording</strong>.</li>
+<li>Agar merekam setiap kali PC dinyalakan ulang, buka <strong lang="en">Settings</strong> dan centang <strong lang="en">Start with Windows and record in the background</strong>. Perekaman mulai setelah Anda masuk ke Windows.</li>
+<li>PC yang tidur tidak merekam apa pun. Di pengaturan daya Windows, atur mode tidur ke “Tidak pernah” saat tersambung listrik. Layar boleh mati.</li>
+</ul>
+<h2 id="add">Menambahkan kamera</h2>
+<p>Siapkan nama pengguna dan kata sandi kamera. Pada banyak kamera, RTSP atau ONVIF harus diaktifkan dulu di aplikasi pembuatnya atau di halaman kamera itu sendiri. <a href="https://guides.dimitec.ca/id/">Panduan kamera</a> menunjukkan caranya, merek demi merek.</p>
+<ol>
+<li>Di halaman <strong lang="en">Live</strong> pilih <strong lang="en">Add camera</strong>, lalu <strong lang="en">Scan network</strong>.</li>
+<li>Pilih kamera Anda di daftar, masukkan nama pengguna dan kata sandinya, lalu pilih <strong lang="en">Fetch streams</strong>.</li>
+<li>Ambil gambar terbesar dengan <strong lang="en">use as main</strong> dan gambar kecil dengan <strong lang="en">use as sub</strong>. Yang kecil dipakai untuk mendeteksi gerakan dan sangat meringankan kerja PC.</li>
+<li>Beri nama kamera, pilih cara merekam, dan selesaikan dengan <strong lang="en">Add camera</strong>.</li>
+</ol>
+<figure class="shot add"><img src="../../../img/pc/add.png" width="551" height="724" loading="lazy" alt="Menambahkan kamera lewat alamatnya."><figcaption>Menambahkan kamera lewat alamatnya.</figcaption></figure>
+<p>Tidak ada di daftar? Ketik alamatnya di samping <strong lang="en">Camera not listed?</strong> dan pilih <strong lang="en">Connect by IP</strong>. Tanpa ONVIF, buka <strong lang="en">Enter RTSP URL</strong>: dengan alamat kamera, <strong lang="en">Find stream URL</strong> mencoba alamat yang lazim untuk Anda. <strong lang="en">Test connection</strong> menunjukkan apakah berhasil.</p>
+<h2 id="live">Melihat langsung</h2>
+<ul>
+<li>Arahkan tetikus ke gambar untuk melihat tombolnya: suara, <strong lang="en">High quality</strong> atau <strong lang="en">Low quality</strong>, <strong lang="en">Save picture</strong>, <strong lang="en">Last 5 min</strong>, dan <strong lang="en">Full screen</strong>.</li>
+<li>Perbesar gambar dengan + dan −.</li>
+<li><strong lang="en">Layout</strong> memilih kisi tetap atau satu kamera besar dengan yang lain di sampingnya. <strong lang="en">Move on</strong> berpindah sendiri ke kamera berikutnya. <span class="plus">Plus</span></li>
+<li>Kamera yang bisa bergerak punya tombol <strong lang="en">Move</strong>: tahan panah untuk memutar, + dan − untuk zoom. Kamera berhenti saat Anda melepasnya. Posisi yang Anda simpan disimpan di kamera itu sendiri.</li>
+</ul>
+<h2 id="record">Memilih apa yang direkam</h2>
+<p>Buka <strong lang="en">Settings</strong> di samping nama kamera.</p>
+<ul>
+<li><strong lang="en">Record events</strong> menyimpan yang bergerak, beserta beberapa detik sebelum dan sesudahnya. Kamera baru dimulai seperti ini.</li>
+<li><strong lang="en">Record all the time</strong> menyimpan setiap menit dan memakan ruang jauh lebih banyak.</li>
+<li><strong lang="en">Record on a schedule</strong> hanya merekam pada jam yang Anda tentukan. <span class="plus">Plus</span></li>
+<li><strong lang="en">Do not record</strong> hanya menampilkan tampilan langsung.</li>
+</ul>
+<p>Untuk perekaman kejadian, <strong lang="en">Any movement</strong> adalah pilihan yang aman. <strong lang="en">Only when people or vehicles are seen</strong> menghemat ruang, tetapi pengenalan kadang terlewat, dan yang tidak direkam tidak bisa dicari lagi.</p>
+<p>Gerakan terlalu banyak atau terlalu sedikit? Ubah <strong lang="en">Sensitivity to movement</strong>. Jumlah detik yang disimpan sebelum dan sesudahnya ada di <strong lang="en">Settings</strong>, <strong lang="en">Movement</strong>.</p>
+<h2 id="space">Ruang di disk</h2>
+<p>Di <strong lang="en">Settings</strong>, <strong lang="en">Where recordings go</strong>, Anda memilih folder, berapa banyak ruang yang boleh dipakai rekaman, dan berapa yang selalu dikosongkan. Setelah sekitar sepuluh menit merekam, ProSight menunjukkan berapa hari yang muat.</p>
+<ul>
+<li>Saat ruang penuh, rekaman tertua dihapus. Sebagai gantinya Anda bisa memilih <strong lang="en">Stop recording</strong>.</li>
+<li>Tanpa langganan, rekaman disimpan 3 hari. Dengan langganan, Anda menentukan lamanya sendiri dan bisa memakai beberapa disk serta batas untuk tiap kamera. <span class="plus">Plus</span></li>
+<li>Jika suatu perubahan akan menghapus rekaman, ProSight lebih dulu memberi tahu berapa banyak dan menunggu jawaban Anda.</li>
+<li>Rekaman adalah berkas MP4 biasa, awalnya di folder Videos\ProSight. Berkasnya tidak dienkripsi: gunakan BitLocker jika PC bisa dicuri.</li>
+</ul>
+<h2 id="playback">Mencari dan menyimpan rekaman</h2>
+<ol>
+<li>Buka <strong lang="en">Playback</strong> lalu pilih hari dan kamera. Dengan langganan, hingga 4 kamera diputar bersamaan. <span class="plus">Plus</span></li>
+<li>Klik garis waktu untuk menuju suatu saat. Gulir untuk memperbesar. Warna menunjukkan gerakan, orang, kendaraan, dan hewan.</li>
+<li>Seret pada garis waktu untuk memilih suatu bagian, atau gunakan <strong lang="en">Set start</strong> dan <strong lang="en">Set end</strong>.</li>
+</ol>
+<ul>
+<li><strong lang="en">Protect</strong> mencegah rekaman terpilih dihapus untuk memberi ruang.</li>
+<li><strong lang="en">Export clip</strong> menyimpan persis bagian terpilih sebagai satu berkas MP4. <span class="plus">Plus</span></li>
+<li><strong lang="en">Download this file</strong> menyimpan seluruh berkas rekaman, dan <strong lang="en">Save picture</strong> satu gambar diam.</li>
+<li><strong lang="en">Delete</strong> menghapus berkas utuh, jadi sedikit lebih banyak dari pilihan Anda. ProSight bertanya dulu.</li>
+</ul>
+<figure class="shot playback"><img src="../../../img/pc/playback.png" width="1200" height="725" loading="lazy" alt="Pemutaran dengan garis waktu."><figcaption>Pemutaran dengan garis waktu.</figcaption></figure>
+<h2 id="events">Kejadian dan masalah</h2>
+<p><strong lang="en">Events</strong> menampilkan yang bergerak, beserta gambarnya. Cari menurut kamera, jenis, aturan, hari, dan jam, lalu klik suatu kejadian untuk memutarnya.</p>
+<p>Di <strong lang="en">Problems</strong> Anda bisa melihat selama 90 hari kapan kamera hilang, tertutup, berubah arah, atau buram, kapan disk penuh, dan kapan ProSight tidak berjalan. Anda juga diberi tahu saat suatu masalah dimulai.</p>
+<p>Pemberitahuan gerakan dinyalakan di <strong lang="en">Settings</strong>, <strong lang="en">Movement</strong>. <span class="plus">Plus</span></p>
+<h2 id="detect">Orang, kendaraan, dan hewan</h2>
+<p>PC Anda mencarinya saat ada yang bergerak. Di pengaturan kamera Anda memilih apa yang dicari dan <strong lang="en">How sure it has to be</strong>: angka lebih tinggi berarti lebih sedikit kesalahan, tetapi juga lebih banyak yang terlewat.</p>
+<ul>
+<li>Di <strong lang="en">Settings</strong>, <strong lang="en">People, vehicles and animals</strong>, Anda menentukan seberapa besar prosesor boleh dipakai. Perekaman selalu didahulukan.</li>
+<li><strong lang="en">More accurate</strong> lebih jarang melewatkan yang kecil atau jauh, dan butuh kerja sekitar empat kali lipat. ProSight lebih dulu mengukur kemampuan PC Anda. <span class="plus">Plus</span></li>
+<li><strong lang="en">Use the graphics chip</strong> meringankan prosesor. Ini tidak memungkinkan lebih banyak kamera. <span class="plus">Plus</span></li>
+<li><strong lang="en">Also note what the camera notices itself</strong> menambahkan peringatan dari kamera sendiri, jika tersedia lewat ONVIF.</li>
+</ul>
+<p>Pengenalan bisa salah, terutama pada malam hari, saat hujan, dan di keramaian.</p>
+<h2 id="rules">Aturan keamanan <span class="plus">Plus</span></h2>
+<p>Aturan digambar pada tampilan, di pengaturan kamera pada bagian <strong lang="en">Security rules</strong>.</p>
+<ol>
+<li>Pilih jenisnya di samping <strong lang="en">Draw:</strong>.</li>
+<li>Klik sudut-sudut area di tanah, atau kedua ujung garis, lalu <strong lang="en">Done</strong>.</li>
+<li>Beri nama, pilih untuk siapa dan kapan berlaku. Selesaikan dengan <strong lang="en">Save</strong>.</li>
+</ol>
+<ul>
+<li><strong lang="en">Zone</strong>: seseorang masuk, keluar, atau berada di dalam.</li>
+<li><strong lang="en">Line</strong>: seseorang melintasinya, satu arah atau dua arah.</li>
+<li><strong lang="en">Staying too long</strong>: seseorang berada di area lebih lama dari jumlah detik yang Anda tentukan.</li>
+<li><strong lang="en">No parking zone</strong>: kendaraan berada di sana lebih lama dari jumlah menit yang Anda tentukan.</li>
+<li><strong lang="en">Too many people</strong>: lebih banyak orang sekaligus daripada yang Anda izinkan.</li>
+</ul>
+<figure class="shot rules"><img src="../../../img/pc/rules.png" width="618" height="700" loading="lazy" alt="Dua zona di sebuah jalan, salah satunya dengan hari dan jam."><figcaption>Dua zona di sebuah jalan, salah satunya dengan hari dan jam.</figcaption></figure>
+<p>Yang dihitung adalah letak kaki atau roda, jadi gambarlah area di tanah. Aturan melaporkan apa yang dilihat kamera. Ini bukan sistem alarm dan tidak tahu apa yang diperbolehkan.</p>
+<h2 id="count">Menghitung orang <span class="plus">Plus</span></h2>
+<ol>
+<li>Di pengaturan kamera, pada <strong lang="en">Security rules</strong>, pilih <strong lang="en">Counting line</strong> dan gambarlah melintang di seluruh pintu masuk.</li>
+<li>Periksa sisi mana yang “masuk”. <strong lang="en">Swap in and out</strong> membaliknya.</li>
+<li>Beri nama tempat yang sama untuk garis di beberapa pintu, maka jumlahnya digabung.</li>
+<li>Angkanya ada di halaman <strong lang="en">Counting</strong>, per hari, minggu, dan bulan. <strong lang="en">Save as CSV</strong> mengekspornya.</li>
+</ol>
+<figure class="shot counting"><img src="../../../img/pc/counting.png" width="1200" height="582" loading="lazy" alt="Halaman penghitungan. Angkanya rekaan."><figcaption>Halaman penghitungan. Angkanya rekaan.</figcaption></figure>
+<ul>
+<li>Pasang kamera tinggi di samping atau di atas pintu, miring ke bawah, dengan ruang untuk melihat orang di kedua sisi garis.</li>
+<li>Jumlah orang di dalam adalah perkiraan dan makin meleset sepanjang hari. <strong lang="en">Correct</strong> membetulkannya, dan hitungan mulai lagi dari 0 pada jam yang Anda pilih.</li>
+<li>Jam yang tidak diamati sepenuhnya diberi tanda. Hanya angka yang disimpan, tanpa gambar.</li>
+</ul>
+<h2 id="network">Melihat dari ponsel di rumah <span class="plus">Plus</span></h2>
+<ol>
+<li>Di <strong lang="en">Settings</strong>, <strong lang="en">Viewing on the home network</strong>, pilih <strong lang="en">Add an admin, to begin with</strong>. Lalu tambahkan semua yang boleh melihat, masing-masing dengan nama dan kata sandi. <strong lang="en">Look only</strong> tidak bisa mengubah apa pun.</li>
+<li>Centang <strong lang="en">Let other devices at home look</strong>. Jika Windows bertanya soal firewall, izinkan Node.js dan mediamtx hanya di jaringan privat.</li>
+<li>Ketik alamat yang ditampilkan di sana pada browser ponsel. Alamatnya diawali https:// dan diakhiri :47827.</li>
+<li>Browser memperingatkan pada kali pertama karena sertifikatnya dibuat di PC Anda. Bandingkan sidik jarinya dengan yang ada di ProSight, dan lanjutkan hanya jika sama.</li>
+</ol>
+<figure class="shot phone"><img src="../../../img/pc/phone.png" width="390" height="560" loading="lazy" alt="Tampilan langsung di browser ponsel."><figcaption>Tampilan langsung di browser ponsel.</figcaption></figure>
+<p>Ini hanya bekerja di jaringan rumah Anda. Jangan membuka port di router untuk ini.</p>
+<h2 id="copy">Salinan kedua <span class="plus">Plus</span></h2>
+<p>Di <strong lang="en">Settings</strong>, <strong lang="en">Second copy</strong>, rekaman yang memuat kejadian dan yang dilindungi disalin ke disk lain atau folder jaringan, untuk berjaga-jaga jika PC dicuri atau disknya rusak. Pilih folder, berapa banyak ruang yang boleh dipakai, dan apa yang disalin.</p>
+<p>Jika folder jaringan meminta kata sandi, buka sekali di Windows Explorer dan biarkan Windows mengingatnya. Salinannya tidak dienkripsi dan tetap ada saat Anda menghapus aslinya.</p>
+<h2 id="account">Akun dan langganan</h2>
+<p>Anda tidak perlu akun untuk melihat dan merekam. Untuk langganan, buka <strong lang="en">Account</strong> dan masuk dengan akun yang Anda pakai di ProSight untuk Android. Langganan belum bisa dibeli di PC.</p>
+<ul>
+<li>PC harus terhubung ke internet setidaknya setiap 14 hari untuk memastikan langganan.</li>
+<li>Saat langganan berakhir, semua yang sudah direkam tetap ada dan bisa diputar serta diunduh.</li>
+</ul>
+<h2 id="update">Memperbarui dan menghapus</h2>
+<ul>
+<li>Tidak ada pembaruan otomatis. Pasang versi baru di atas yang lama: ProSight menyelesaikan rekamannya dulu, dan kamera, pengaturan, serta rekaman tetap ada.</li>
+<li>Hapus di Windows lewat Pengaturan, Aplikasi. Rekaman dan pengaturan tetap di disk; hapus sendiri jika tidak diperlukan lagi. Pengaturannya ada di %LOCALAPPDATA%\EagleVision ProSight.</li>
+</ul>
+<h2 id="help">Jika ada yang tidak berfungsi</h2>
+<h3>Pemindaian tidak menemukan kamera saya</h3>
+<p>Nyalakan ONVIF di kamera, dan pastikan PC dan kamera berada di jaringan yang sama. Jaringan tamu memisahkan perangkat. Jika tidak bisa, gunakan <strong lang="en">Connect by IP</strong> atau <strong lang="en">Enter RTSP URL</strong>.</p>
+<h3>Kamera menolak kata sandi</h3>
+<p>Yang diperlukan adalah nama pengguna dan kata sandi kamera itu sendiri, yang sering berbeda dari aplikasi pembuatnya. Beberapa kamera terkunci sebentar setelah beberapa kali salah: tunggu beberapa menit.</p>
+<h3>Tampilan langsung tersendat atau tetap hitam</h3>
+<p>Pilih <strong lang="en">Low quality</strong> untuk kamera itu. Jika kamera mengirim H.265, atur aliran kecilnya ke H.264.</p>
+<h3>Kejadiannya terlalu banyak</h3>
+<p>Turunkan <strong lang="en">Sensitivity to movement</strong>, cari orang dan kendaraan saja, atau gambarlah sebuah zona.</p>
+<h3>Orang tidak dikenali</h3>
+<p>Pastikan <strong lang="en">Look for them when something moves</strong> dicentang. Jika <strong lang="en">Settings</strong> menyebutkan komponen Visual C++ tidak ada, pasang dari alamat Microsoft yang tertera di sana dan mulai ulang ProSight.</p>
+<h3>Ada rekaman yang hilang</h3>
+<p>Lihat di <strong lang="en">Events</strong>, <strong lang="en">Problems</strong>. Sering kali PC sedang tidur atau kamera tidak terjangkau.</p>
+<h3>Ponsel tidak bisa membuka halaman</h3>
+<p>Ponsel dan PC harus berada di jaringan yang sama, dan firewall harus mengizinkan Node.js di jaringan privat.</p>
+<h3>Langganan tidak dikenali</h3>
+<p>Masuk di PC dengan akun yang sama seperti di ponsel, lalu pilih <strong lang="en">Check again</strong> di <strong lang="en">Account</strong>.</p>
+<h3>Masih belum berfungsi</h3>
+<p>Kirim email ke <a href="mailto:support@dimitec.ca">support@dimitec.ca</a> dengan model kamera dan apa yang Anda lihat. Berkas lognya %LOCALAPPDATA%\EagleVision ProSight\prosight.log. Isinya bisa memuat nama dan alamat kamera Anda, jadi periksa dulu sebelum mengirimnya.</p>
+
+<p><a href="../">Tentang ProSight untuk Windows</a></p>
+</div></section></main>
+<footer><div class="wrap">
+  <div>EagleVision ProSight dibuat oleh <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a>, Kanada.
+  Pertanyaan: <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="../../../privacy.html">Kebijakan privasi</a> · <a href="../../../terms.html">Ketentuan layanan</a></div>
+</div></footer>
+</body></html>

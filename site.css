@@ -95,3 +95,6 @@ footer a { color: var(--muted); }
 .lang-menu li a[aria-current] { font-weight: 700; }
 @media (prefers-color-scheme: dark) { .lang-menu ul { background: #1b1b1b; } }
 @media (max-width: 640px) { .lang-menu ul { right: auto; left: 0; } }
+
+/* Korean breaks lines between words, not inside them. */
+:lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }

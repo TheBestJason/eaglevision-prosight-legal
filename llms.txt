@@ -16,6 +16,7 @@ Key facts:
 ## Pages
 
 - [ProSight for Windows, beta](https://prosight.dimitec.ca/windows/): recording program for the PC, what it does and does not do, download (also at /<lang>/windows/)
+- [ProSight for Windows, user manual](https://prosight.dimitec.ca/windows/manual/): installing, adding cameras, recording, finding events, security rules, people counting, viewing at home, troubleshooting (also at /<lang>/windows/manual/)
 - [Home](https://prosight.dimitec.ca/): the Android app, features, supported brands, privacy and limits
 - [FAQ](https://prosight.dimitec.ca/faq/): short answers to common questions (also in German, French, Spanish, Italian, Dutch, Polish, Turkish, Japanese, Korean, Indonesian and Brazilian Portuguese at /<lang>/faq/)
 - [ProSight vs tinyCam, IP Cam Viewer and Onvier](https://prosight.dimitec.ca/alternatives/)

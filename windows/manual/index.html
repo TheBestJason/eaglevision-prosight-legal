@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProSight for Windows: user manual</title>
+<meta name="description" content="How to install ProSight on a PC, add RTSP and ONVIF cameras, record, find events, set up security rules and people counting, and look from your phone at home.">
+<link rel="icon" href="../../img/icon.png">
+<link rel="stylesheet" href="../../site.css">
+<link rel="canonical" href="https://prosight.dimitec.ca/windows/manual/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/">
+<link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/windows/manual/">
+<link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/windows/manual/">
+<link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/windows/manual/">
+<link rel="alternate" hreflang="it" href="https://prosight.dimitec.ca/it/windows/manual/">
+<link rel="alternate" hreflang="nl" href="https://prosight.dimitec.ca/nl/windows/manual/">
+<link rel="alternate" hreflang="pl" href="https://prosight.dimitec.ca/pl/windows/manual/">
+<link rel="alternate" hreflang="tr" href="https://prosight.dimitec.ca/tr/windows/manual/">
+<link rel="alternate" hreflang="ja" href="https://prosight.dimitec.ca/ja/windows/manual/">
+<link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/windows/manual/">
+<link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/windows/manual/">
+<link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/windows/manual/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/">
+<meta property="og:title" content="ProSight for Windows: user manual">
+<meta property="og:description" content="How to install ProSight on a PC, add RTSP and ONVIF cameras, record, find events, set up security rules and people counting, and look from your phone at home.">
+<meta property="og:url" content="https://prosight.dimitec.ca/windows/manual/">
+<meta property="og:image" content="https://prosight.dimitec.ca/img/pc/live.png">
+<script>(function(){try{var d=document,h=d.documentElement,K="dimitec-lang",ua=navigator.userAgent;
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-lang"))}catch(x){}});
+if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
+var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
+var s=null;try{s=localStorage.getItem(K)}catch(x){}
+function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+if(s){if(s!=="en")go(s);return}
+var L=navigator.languages||[navigator.language||""];
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"ProSight for Windows: user manual","description":"How to install ProSight on a PC, add RTSP and ONVIF cameras, record, find events, set up security rules and people counting, and look from your phone at home.","url":"https://prosight.dimitec.ca/windows/manual/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
+<style>.manual h2{margin-top:2.75rem;scroll-margin-top:1rem}.manual h3{margin:1.5rem 0 .25rem}.manual li{margin:.4rem 0}.manual ol,.manual ul{padding-left:1.4rem}.manual .shot{margin:1.25rem 0}.manual .shot img{max-width:100%;height:auto}.plus{font-size:.72rem;font-weight:600;border:1px solid var(--line);border-radius:1rem;padding:.05rem .5rem;color:var(--muted);white-space:nowrap;vertical-align:middle}.toc{columns:2 16rem;list-style:none;padding:0!important}@media print{.top,footer{display:none}}</style>
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../../"><img src="../../img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="../../">Android</a><a href="../">Windows</a><a href="../../faq/">FAQ</a><a href="https://guides.dimitec.ca/">Camera guides</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="../../windows/manual/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="../../de/windows/manual/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../fr/windows/manual/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../es/windows/manual/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../it/windows/manual/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../nl/windows/manual/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../pl/windows/manual/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../tr/windows/manual/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../ja/windows/manual/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../ko/windows/manual/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../id/windows/manual/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../pt-br/windows/manual/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+  </nav>
+</div></div>
+<main><section><div class="wrap narrow manual">
+<h1>ProSight for Windows: user manual</h1>
+<p class="lede">From installing to counting people, step by step. For version 0.3.0 (beta).</p>
+<p class="notice">The program is in English, so buttons and settings are given here in bold as they appear on the screen. Parts marked <span class="plus">Plus</span> need the ProSight Plus subscription.</p>
+<p><strong>Contents</strong></p>
+<ul class="toc"><li><a href="#install">Install and start</a></li><li><a href="#add">Add a camera</a></li><li><a href="#live">Watch live</a></li><li><a href="#record">Choose what is recorded</a></li><li><a href="#space">Space on the disk</a></li><li><a href="#playback">Find and save a recording</a></li><li><a href="#events">Events and problems</a></li><li><a href="#detect">People, vehicles and animals</a></li><li><a href="#rules">Security rules</a></li><li><a href="#count">Count people</a></li><li><a href="#network">Look from your phone at home</a></li><li><a href="#copy">A second copy</a></li><li><a href="#account">Account and subscription</a></li><li><a href="#update">Update, move, uninstall</a></li><li><a href="#help">When something does not work</a></li></ul>
+<h2 id="install">Install and start</h2>
+<ol>
+<li>Download the installer from the <a href="../">ProSight for Windows</a> page and open it. Windows warns about an unknown publisher, because the beta is not signed yet. That page says what to do, and when it is better to wait.</li>
+<li>Follow the installer. No administrator is needed; it installs for your Windows user only.</li>
+<li>ProSight opens in a window of its own, with an icon beside the clock.</li>
+</ol>
+<ul>
+<li>Closing the window does not stop recording. To end it, right-click the icon and choose <strong lang="en">Quit and stop recording</strong>.</li>
+<li>To record after every restart, open <strong lang="en">Settings</strong> and tick <strong lang="en">Start with Windows and record in the background</strong>. It starts once you have signed in to Windows.</li>
+<li>A sleeping PC records nothing. In the Windows power settings, set sleep to “Never” while plugged in. The screen may go off.</li>
+</ul>
+<h2 id="add">Add a camera</h2>
+<p>Find out the camera’s user name and password first. Many cameras need RTSP or ONVIF switched on in the maker’s app or on the camera’s own page. The <a href="https://guides.dimitec.ca/">camera guides</a> show how, brand by brand.</p>
+<ol>
+<li>On the <strong lang="en">Live</strong> page choose <strong lang="en">Add camera</strong>, then <strong lang="en">Scan network</strong>.</li>
+<li>Choose your camera in the list, enter its user name and password, and choose <strong lang="en">Fetch streams</strong>.</li>
+<li>Take the largest picture with <strong lang="en">use as main</strong> and a small one with <strong lang="en">use as sub</strong>. The small one is used for detecting movement and saves the PC a lot of work.</li>
+<li>Give the camera a name, choose how to record, and finish with <strong lang="en">Add camera</strong>.</li>
+</ol>
+<figure class="shot add"><img src="../../img/pc/add.png" width="551" height="724" loading="lazy" alt="Adding a camera by its address."><figcaption>Adding a camera by its address.</figcaption></figure>
+<p>Is it not in the list? Type its address beside <strong lang="en">Camera not listed?</strong> and choose <strong lang="en">Connect by IP</strong>. Without ONVIF, open <strong lang="en">Enter RTSP URL</strong>: with the camera’s address, <strong lang="en">Find stream URL</strong> tries the usual addresses for you. <strong lang="en">Test connection</strong> shows whether it works.</p>
+<h2 id="live">Watch live</h2>
+<ul>
+<li>Move the mouse over a picture for its buttons: sound, <strong lang="en">High quality</strong> or <strong lang="en">Low quality</strong>, <strong lang="en">Save picture</strong>, <strong lang="en">Last 5 min</strong> and <strong lang="en">Full screen</strong>.</li>
+<li>Zoom into the picture with + and −.</li>
+<li><strong lang="en">Layout</strong> chooses fixed grids or one large camera with the rest beside it. <strong lang="en">Move on</strong> shows the next cameras by itself. <span class="plus">Plus</span></li>
+<li>Cameras that can turn have a <strong lang="en">Move</strong> button: hold an arrow to turn, + and − to zoom. The camera stops when you let go. Positions you save are kept in the camera itself.</li>
+</ul>
+<h2 id="record">Choose what is recorded</h2>
+<p>Open <strong lang="en">Settings</strong> beside the camera’s name.</p>
+<ul>
+<li><strong lang="en">Record events</strong> keeps what moves, with the seconds before and after it. New cameras start this way.</li>
+<li><strong lang="en">Record all the time</strong> keeps every minute and takes far more space.</li>
+<li><strong lang="en">Record on a schedule</strong> records only at the times you set. <span class="plus">Plus</span></li>
+<li><strong lang="en">Do not record</strong> shows live view only.</li>
+</ul>
+<p>With event recording, <strong lang="en">Any movement</strong> is the safe choice. <strong lang="en">Only when people or vehicles are seen</strong> saves space, but detection misses some, and what was not recorded cannot be found again.</p>
+<p>Is there too much or too little movement? Change <strong lang="en">Sensitivity to movement</strong>. How many seconds are kept before and after is under <strong lang="en">Settings</strong>, <strong lang="en">Movement</strong>.</p>
+<h2 id="space">Space on the disk</h2>
+<p>Under <strong lang="en">Settings</strong>, <strong lang="en">Where recordings go</strong>, you choose the folder, how much space recordings may use and how much always stays free. After about ten minutes of recording, ProSight shows how many days fit.</p>
+<ul>
+<li>When the space is full, the oldest recordings are deleted. You can choose <strong lang="en">Stop recording</strong> instead.</li>
+<li>Without a subscription recordings are kept for 3 days. With it you choose how long, and can use several disks and limits for single cameras. <span class="plus">Plus</span></li>
+<li>If a change would delete recordings, ProSight first says how many, and waits for your answer.</li>
+<li>Recordings are ordinary MP4 files, by default in the folder Videos\ProSight. They are not encrypted: use BitLocker if the PC could be stolen.</li>
+</ul>
+<h2 id="playback">Find and save a recording</h2>
+<ol>
+<li>Open <strong lang="en">Playback</strong> and choose the day and the camera. With the subscription up to 4 cameras play together. <span class="plus">Plus</span></li>
+<li>Click the timeline to go there. Scroll to zoom in. Colours show where there was movement, people, vehicles or animals.</li>
+<li>Drag across the timeline to select a stretch, or use <strong lang="en">Set start</strong> and <strong lang="en">Set end</strong>.</li>
+</ol>
+<ul>
+<li><strong lang="en">Protect</strong> keeps the selected recordings from being cleared to make room.</li>
+<li><strong lang="en">Export clip</strong> saves exactly the selected stretch as one MP4 file. <span class="plus">Plus</span></li>
+<li><strong lang="en">Download this file</strong> saves the whole recording file, and <strong lang="en">Save picture</strong> a still picture.</li>
+<li><strong lang="en">Delete</strong> removes whole files, so a little more than you selected. ProSight asks first.</li>
+</ul>
+<figure class="shot playback"><img src="../../img/pc/playback.png" width="1200" height="725" loading="lazy" alt="Playback with the timeline."><figcaption>Playback with the timeline.</figcaption></figure>
+<h2 id="events">Events and problems</h2>
+<p><strong lang="en">Events</strong> lists what moved, with a picture. Search by camera, kind, rule, day and time, and click an event to play it.</p>
+<p>Under <strong lang="en">Problems</strong> you see for 90 days when a camera was gone, covered, turned away or blurred, when a disk was full, and when ProSight was not running. You are also notified when a problem begins.</p>
+<p>Notices for movement are switched on under <strong lang="en">Settings</strong>, <strong lang="en">Movement</strong>. <span class="plus">Plus</span></p>
+<h2 id="detect">People, vehicles and animals</h2>
+<p>Your PC looks for them when something moves. In the camera’s settings you choose what to look for and <strong lang="en">How sure it has to be</strong>: a higher number means fewer mistakes, but also more that is missed.</p>
+<ul>
+<li>Under <strong lang="en">Settings</strong>, <strong lang="en">People, vehicles and animals</strong>, you set how much of the processor it may use. Recording always comes first.</li>
+<li><strong lang="en">More accurate</strong> misses less that is small or far away, and takes about four times the work. ProSight first measures what your PC can do. <span class="plus">Plus</span></li>
+<li><strong lang="en">Use the graphics chip</strong> relieves the processor. It does not make more cameras possible. <span class="plus">Plus</span></li>
+<li><strong lang="en">Also note what the camera notices itself</strong> adds the camera’s own alerts, if it offers them over ONVIF.</li>
+</ul>
+<p>Detection makes mistakes, above all at night, in rain and in crowds.</p>
+<h2 id="rules">Security rules <span class="plus">Plus</span></h2>
+<p>Rules are drawn on the picture, in the camera’s settings under <strong lang="en">Security rules</strong>.</p>
+<ol>
+<li>Choose a kind beside <strong lang="en">Draw:</strong>.</li>
+<li>Click the corners of the area on the ground, or the two ends of a line, then <strong lang="en">Done</strong>.</li>
+<li>Give it a name and choose whom it is for and when it applies. Finish with <strong lang="en">Save</strong>.</li>
+</ol>
+<ul>
+<li><strong lang="en">Zone</strong>: somebody enters, leaves or is inside.</li>
+<li><strong lang="en">Line</strong>: somebody crosses it, in one direction or both.</li>
+<li><strong lang="en">Staying too long</strong>: somebody stays in the area longer than the seconds you set.</li>
+<li><strong lang="en">No parking zone</strong>: a vehicle stands there longer than the minutes you set.</li>
+<li><strong lang="en">Too many people</strong>: more people at once than you allow.</li>
+</ul>
+<figure class="shot rules"><img src="../../img/pc/rules.png" width="618" height="700" loading="lazy" alt="Two zones on a street, one of them with days and times."><figcaption>Two zones on a street, one of them with days and times.</figcaption></figure>
+<p>What counts is where the feet or wheels are, so draw areas on the ground. Rules report what a camera saw. They are not an alarm system, and they do not know what is allowed.</p>
+<h2 id="count">Count people <span class="plus">Plus</span></h2>
+<ol>
+<li>In the camera’s settings, under <strong lang="en">Security rules</strong>, choose <strong lang="en">Counting line</strong> and draw it right across the doorway.</li>
+<li>Check which side is “in”. <strong lang="en">Swap in and out</strong> turns it round.</li>
+<li>Give lines at several doors the same place name, and they are added together.</li>
+<li>The numbers are on the <strong lang="en">Counting</strong> page, by day, week and month. <strong lang="en">Save as CSV</strong> exports them.</li>
+</ol>
+<figure class="shot counting"><img src="../../img/pc/counting.png" width="1200" height="582" loading="lazy" alt="The counting page. The numbers are made up."><figcaption>The counting page. The numbers are made up.</figcaption></figure>
+<ul>
+<li>Mount the camera high up beside or over the door, looking down at an angle, with room to see people on both sides of the line.</li>
+<li>The number inside is an estimate and drifts during the day. <strong lang="en">Correct</strong> sets it right, and it starts again at 0 at the time you choose.</li>
+<li>Hours that were not watched all the time are marked. Only numbers are stored, no pictures.</li>
+</ul>
+<h2 id="network">Look from your phone at home <span class="plus">Plus</span></h2>
+<ol>
+<li>Under <strong lang="en">Settings</strong>, <strong lang="en">Viewing on the home network</strong>, choose <strong lang="en">Add an admin, to begin with</strong>. Then add everybody who may look, each with a name and password. <strong lang="en">Look only</strong> cannot change anything.</li>
+<li>Tick <strong lang="en">Let other devices at home look</strong>. If Windows asks about the firewall, allow Node.js and mediamtx on private networks only.</li>
+<li>Type the address shown there into the browser of the phone. It begins with https:// and ends in :47827.</li>
+<li>The browser warns you the first time, because the certificate was made on your PC. Compare the fingerprint with the one in ProSight, and go on only if they are the same.</li>
+</ol>
+<figure class="shot phone"><img src="../../img/pc/phone.png" width="390" height="560" loading="lazy" alt="Live view in the browser of a phone."><figcaption>Live view in the browser of a phone.</figcaption></figure>
+<p>This works in your home network only. Do not open a port in your router for it.</p>
+<h2 id="copy">A second copy <span class="plus">Plus</span></h2>
+<p>Under <strong lang="en">Settings</strong>, <strong lang="en">Second copy</strong>, recordings with events and protected ones are copied to another disk or a network folder, in case the PC is stolen or its disk fails. Choose the folder, how much space it may use and what is copied.</p>
+<p>If the network folder needs a password, open it once in Windows Explorer and let Windows remember it. The copies are not encrypted, and they stay when you delete the original.</p>
+<h2 id="account">Account and subscription</h2>
+<p>You need no account to watch and record. For the subscription, open <strong lang="en">Account</strong> and sign in with the account you use in ProSight for Android. It cannot be bought on the PC yet.</p>
+<ul>
+<li>The PC has to reach the internet at least every 14 days to confirm the subscription.</li>
+<li>When it ends, everything recorded stays and can be played and downloaded.</li>
+</ul>
+<h2 id="update">Update, move, uninstall</h2>
+<ul>
+<li>There are no automatic updates. Install the new version over the old one: ProSight finishes its recordings first, and cameras, settings and recordings stay.</li>
+<li>Remove it in Windows under Settings, Apps. Recordings and settings stay on the disk; delete them yourself if you no longer want them. The settings are in %LOCALAPPDATA%\EagleVision ProSight.</li>
+</ul>
+<h2 id="help">When something does not work</h2>
+<h3>The scan does not find my camera</h3>
+<p>Switch ONVIF on in the camera, and check that PC and camera are in the same network. Guest networks keep devices apart. Otherwise use <strong lang="en">Connect by IP</strong> or <strong lang="en">Enter RTSP URL</strong>.</p>
+<h3>The camera refuses the password</h3>
+<p>It is the camera’s own user name and password, often not those of the maker’s app. Some cameras lock for a while after several wrong tries: wait a few minutes.</p>
+<h3>The live picture stutters or stays black</h3>
+<p>Choose <strong lang="en">Low quality</strong> for that camera. If the camera sends H.265, set its small stream to H.264.</p>
+<h3>There are too many events</h3>
+<p>Lower <strong lang="en">Sensitivity to movement</strong>, look for people and vehicles only, or draw a zone.</p>
+<h3>People are not recognised</h3>
+<p>Check that <strong lang="en">Look for them when something moves</strong> is ticked. If <strong lang="en">Settings</strong> says that the Visual C++ runtime is missing, install it from the Microsoft address given there and start ProSight again.</p>
+<h3>Recordings are missing</h3>
+<p>Look under <strong lang="en">Events</strong>, <strong lang="en">Problems</strong>. Often the PC was asleep or the camera was not reachable.</p>
+<h3>The phone cannot open the page</h3>
+<p>Phone and PC have to be in the same network, and the firewall has to allow Node.js on private networks.</p>
+<h3>The subscription is not recognised</h3>
+<p>Sign in on the PC with the same account as on the phone, then choose <strong lang="en">Check again</strong> under <strong lang="en">Account</strong>.</p>
+<h3>It still does not work</h3>
+<p>Write to <a href="mailto:support@dimitec.ca">support@dimitec.ca</a> with the camera’s model and what you see. The log is %LOCALAPPDATA%\EagleVision ProSight\prosight.log. It can contain names and addresses of your cameras, so look through it before you send it.</p>
+
+<p><a href="../">About ProSight for Windows</a></p>
+</div></section></main>
+<footer><div class="wrap">
+  <div>EagleVision ProSight is made by <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a>, Canada.
+  Questions: <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="../../privacy.html">Privacy policy</a> · <a href="../../terms.html">Terms of service</a></div>
+</div></footer>
+</body></html>

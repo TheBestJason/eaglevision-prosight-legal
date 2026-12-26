@@ -11,6 +11,21 @@ const url = l => `${SITE}/${dir(l)}`;
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const home = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 const redirect = home.match(/<script>\(function\(\)\{try\{var d=document[\s\S]*?<\/script>/)[0];
+// The link to the user manual, built by pc-manual-build.js.
+const MANUAL = {
+  'en': 'Read the user manual',
+  'de': 'Zur Anleitung',
+  'fr': 'Lire le mode d’emploi',
+  'es': 'Leer el manual de uso',
+  'it': 'Leggi il manuale d’uso',
+  'nl': 'Lees de handleiding',
+  'pl': 'Przeczytaj instrukcję obsługi',
+  'tr': 'Kullanım kılavuzunu okuyun',
+  'ja': '取扱説明書を読む',
+  'ko': '사용 설명서 보기',
+  'id': 'Baca panduan pengguna',
+  'pt-br': 'Ler o manual do usuário',
+};
 const mail = '<a href="mailto:support@dimitec.ca">support@dimitec.ca</a>';
 const SHOTS = [['live', 1200, 565], ['events', 1200, 545], ['rules', 618, 700], ['counting', 1200, 582]];
 if (!/^[0-9a-f]{64}$/.test(R.sha256)) throw new Error('pc-release.json: sha256');
@@ -59,6 +74,7 @@ ${redirect}
     <h1>${esc(p.h1)}</h1>
     <p class="lede">${esc(p.lede)}</p>
     <div class="actions"><a class="btn" href="${R.url}">${esc(p.btn)}</a><span class="small">${fill(p.meta)}</span></div>
+    <p><a href="manual/">${esc(MANUAL[l])}</a></p>
   </div>
   ${shot(0)}
 </div></div>

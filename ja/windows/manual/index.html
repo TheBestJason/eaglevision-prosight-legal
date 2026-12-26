@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows版 ProSight：取扱説明書</title>
+<meta name="description" content="ProSightのPCへのインストール、RTSP・ONVIFカメラの追加、録画、イベントの検索、セキュリティルールと人数カウント、家の中でスマートフォンから見る方法。">
+<link rel="icon" href="../../../img/icon.png">
+<link rel="stylesheet" href="../../../site.css">
+<link rel="canonical" href="https://prosight.dimitec.ca/ja/windows/manual/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/">
+<link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/windows/manual/">
+<link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/windows/manual/">
+<link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/windows/manual/">
+<link rel="alternate" hreflang="it" href="https://prosight.dimitec.ca/it/windows/manual/">
+<link rel="alternate" hreflang="nl" href="https://prosight.dimitec.ca/nl/windows/manual/">
+<link rel="alternate" hreflang="pl" href="https://prosight.dimitec.ca/pl/windows/manual/">
+<link rel="alternate" hreflang="tr" href="https://prosight.dimitec.ca/tr/windows/manual/">
+<link rel="alternate" hreflang="ja" href="https://prosight.dimitec.ca/ja/windows/manual/">
+<link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/windows/manual/">
+<link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/windows/manual/">
+<link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/windows/manual/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/">
+<meta property="og:title" content="Windows版 ProSight：取扱説明書">
+<meta property="og:description" content="ProSightのPCへのインストール、RTSP・ONVIFカメラの追加、録画、イベントの検索、セキュリティルールと人数カウント、家の中でスマートフォンから見る方法。">
+<meta property="og:url" content="https://prosight.dimitec.ca/ja/windows/manual/">
+<meta property="og:image" content="https://prosight.dimitec.ca/img/pc/live.png">
+<script>(function(){try{var d=document,h=d.documentElement,K="dimitec-lang",ua=navigator.userAgent;
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-lang"))}catch(x){}});
+if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
+var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
+var s=null;try{s=localStorage.getItem(K)}catch(x){}
+function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+if(s){if(s!=="en")go(s);return}
+var L=navigator.languages||[navigator.language||""];
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Windows版 ProSight：取扱説明書","description":"ProSightのPCへのインストール、RTSP・ONVIFカメラの追加、録画、イベントの検索、セキュリティルールと人数カウント、家の中でスマートフォンから見る方法。","url":"https://prosight.dimitec.ca/ja/windows/manual/","inLanguage":"ja","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
+<style>.manual h2{margin-top:2.75rem;scroll-margin-top:1rem}.manual h3{margin:1.5rem 0 .25rem}.manual li{margin:.4rem 0}.manual ol,.manual ul{padding-left:1.4rem}.manual .shot{margin:1.25rem 0}.manual .shot img{max-width:100%;height:auto}.plus{font-size:.72rem;font-weight:600;border:1px solid var(--line);border-radius:1rem;padding:.05rem .5rem;color:var(--muted);white-space:nowrap;vertical-align:middle}.toc{columns:2 16rem;list-style:none;padding:0!important}@media print{.top,footer{display:none}}</style>
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../../../ja/"><img src="../../../img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="../../../ja/">Android</a><a href="../">Windows</a><a href="../../../ja/faq/">よくある質問</a><a href="https://guides.dimitec.ca/ja/">カメラ設定ガイド</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 日本語</summary><ul><li><a href="../../../windows/manual/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../../de/windows/manual/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../../fr/windows/manual/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../../es/windows/manual/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../../it/windows/manual/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../../nl/windows/manual/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../../pl/windows/manual/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../../tr/windows/manual/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../../ja/windows/manual/" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li><li><a href="../../../ko/windows/manual/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../../id/windows/manual/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../../pt-br/windows/manual/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+  </nav>
+</div></div>
+<main><section><div class="wrap narrow manual">
+<h1>Windows版 ProSight：取扱説明書</h1>
+<p class="lede">インストールから人数カウントまで、順を追って説明します。バージョン 0.3.0（ベータ）用。</p>
+<p class="notice">画面表示は英語のため、ボタンや設定の名前は画面のとおりに太字で記載しています。 <span class="plus">Plus</span> の付いた項目には ProSight Plus のサブスクリプションが必要です。</p>
+<p><strong>目次</strong></p>
+<ul class="toc"><li><a href="#install">インストールと起動</a></li><li><a href="#add">カメラを追加する</a></li><li><a href="#live">ライブ映像を見る</a></li><li><a href="#record">録画する内容を選ぶ</a></li><li><a href="#space">ディスクの容量</a></li><li><a href="#playback">録画を探して保存する</a></li><li><a href="#events">イベントと問題</a></li><li><a href="#detect">人・車両・動物</a></li><li><a href="#rules">セキュリティルール</a></li><li><a href="#count">人数を数える</a></li><li><a href="#network">家の中でスマートフォンから見る</a></li><li><a href="#copy">二重保存</a></li><li><a href="#account">アカウントとサブスクリプション</a></li><li><a href="#update">更新と削除</a></li><li><a href="#help">うまくいかないとき</a></li></ul>
+<h2 id="install">インストールと起動</h2>
+<ol>
+<li><a href="../">Windows版 ProSight</a> のページからインストーラーをダウンロードして開きます。ベータ版にはまだ署名がないため、Windowsが「不明な発行元」と警告します。対処方法と、待ったほうがよい場合については、そのページをご覧ください。</li>
+<li>インストーラーの指示に従います。管理者権限は不要で、お使いのWindowsユーザーにだけインストールされます。</li>
+<li>ProSightが専用のウィンドウで開き、時計の横にアイコンが表示されます。</li>
+</ol>
+<ul>
+<li>ウィンドウを閉じても録画は止まりません。終了するには、アイコンを右クリックして <strong lang="en">Quit and stop recording</strong> を選びます。</li>
+<li>再起動のたびに録画を始めるには、<strong lang="en">Settings</strong> を開いて <strong lang="en">Start with Windows and record in the background</strong> にチェックを入れます。Windowsにサインインすると始まります。</li>
+<li>スリープ中のPCは何も録画しません。Windowsの電源設定で、電源接続時のスリープを「なし」にしてください。画面は消えてもかまいません。</li>
+</ul>
+<h2 id="add">カメラを追加する</h2>
+<p>先にカメラのユーザー名とパスワードを確認してください。多くのカメラでは、メーカーのアプリやカメラ自身の設定ページで、RTSPまたはONVIFを有効にする必要があります。<a href="https://guides.dimitec.ca/ja/">カメラ設定ガイド</a> でメーカーごとの方法を説明しています。</p>
+<ol>
+<li><strong lang="en">Live</strong> ページで <strong lang="en">Add camera</strong> を選び、次に <strong lang="en">Scan network</strong> を選びます。</li>
+<li>一覧からカメラを選び、ユーザー名とパスワードを入力して <strong lang="en">Fetch streams</strong> を選びます。</li>
+<li>いちばん大きい映像を <strong lang="en">use as main</strong> で、小さい映像を <strong lang="en">use as sub</strong> で指定します。小さい映像は動きの検出に使われ、PCの負担を大きく減らします。</li>
+<li>カメラに名前を付け、録画方法を選び、<strong lang="en">Add camera</strong> で完了します。</li>
+</ol>
+<figure class="shot add"><img src="../../../img/pc/add.png" width="551" height="724" loading="lazy" alt="アドレスを指定してカメラを追加する画面。"><figcaption>アドレスを指定してカメラを追加する画面。</figcaption></figure>
+<p>一覧にない場合は、<strong lang="en">Camera not listed?</strong> の横にアドレスを入力して <strong lang="en">Connect by IP</strong> を選びます。ONVIFがない場合は <strong lang="en">Enter RTSP URL</strong> を開きます。カメラのアドレスを入れて <strong lang="en">Find stream URL</strong> を選ぶと、よく使われるアドレスを順に試します。<strong lang="en">Test connection</strong> で接続を確認できます。</p>
+<h2 id="live">ライブ映像を見る</h2>
+<ul>
+<li>映像にマウスを重ねるとボタンが表示されます。音声、<strong lang="en">High quality</strong> または <strong lang="en">Low quality</strong>、<strong lang="en">Save picture</strong>、<strong lang="en">Last 5 min</strong>、<strong lang="en">Full screen</strong> があります。</li>
+<li>＋と−で映像を拡大・縮小できます。</li>
+<li><strong lang="en">Layout</strong> では、固定のグリッドや、1台を大きくして残りを横に並べる表示を選べます。<strong lang="en">Move on</strong> は次のカメラへ自動で切り替えます。 <span class="plus">Plus</span></li>
+<li>向きを変えられるカメラには <strong lang="en">Move</strong> ボタンがあります。矢印を押し続けると回転し、＋と−でズームします。離すと止まります。保存した位置はカメラ自体に記録されます。</li>
+</ul>
+<h2 id="record">録画する内容を選ぶ</h2>
+<p>カメラ名の横の <strong lang="en">Settings</strong> を開きます。</p>
+<ul>
+<li><strong lang="en">Record events</strong> は、動いたものを前後の数秒とともに残します。新しいカメラは最初この設定です。</li>
+<li><strong lang="en">Record all the time</strong> は、すべての時間を残します。必要な容量はずっと大きくなります。</li>
+<li><strong lang="en">Record on a schedule</strong> は、設定した時間だけ録画します。 <span class="plus">Plus</span></li>
+<li><strong lang="en">Do not record</strong> は、ライブ映像だけを表示します。</li>
+</ul>
+<p>イベント録画では <strong lang="en">Any movement</strong> が安全な選択です。<strong lang="en">Only when people or vehicles are seen</strong> は容量を節約できますが、検出が見落とすことがあり、録画されなかったものは後から探せません。</p>
+<p>動きの検出が多すぎる、または少なすぎる場合は、<strong lang="en">Sensitivity to movement</strong> を変更します。前後に残す秒数は <strong lang="en">Settings</strong> の <strong lang="en">Movement</strong> で設定します。</p>
+<h2 id="space">ディスクの容量</h2>
+<p><strong lang="en">Settings</strong> の <strong lang="en">Where recordings go</strong> で、フォルダー、録画に使える容量、常に空けておく容量を選びます。10分ほど録画すると、何日分残せるかが表示されます。</p>
+<ul>
+<li>容量がいっぱいになると、古い録画から削除されます。代わりに <strong lang="en">Stop recording</strong> を選ぶこともできます。</li>
+<li>サブスクリプションなしでは録画は3日間保存されます。登録すると期間を自由に選べ、複数のディスクやカメラごとの上限も使えます。 <span class="plus">Plus</span></li>
+<li>設定の変更で録画が削除される場合は、先にその量を表示し、返事を待ちます。</li>
+<li>録画は通常のMP4ファイルで、最初は Videos\ProSight フォルダーに保存されます。暗号化はされません。PCの盗難が心配な場合はBitLockerをお使いください。</li>
+</ul>
+<h2 id="playback">録画を探して保存する</h2>
+<ol>
+<li><strong lang="en">Playback</strong> を開き、日付とカメラを選びます。サブスクリプションがあれば、4台まで同時に再生できます。 <span class="plus">Plus</span></li>
+<li>タイムラインをクリックすると、その時刻に移動します。スクロールで拡大できます。色は、動き、人、車両、動物を表します。</li>
+<li>タイムライン上をドラッグして範囲を選ぶか、<strong lang="en">Set start</strong> と <strong lang="en">Set end</strong> を使います。</li>
+</ol>
+<ul>
+<li><strong lang="en">Protect</strong> は、選んだ録画が容量確保のために消されないようにします。</li>
+<li><strong lang="en">Export clip</strong> は、選んだ範囲だけを1つのMP4ファイルに保存します。 <span class="plus">Plus</span></li>
+<li><strong lang="en">Download this file</strong> は録画ファイル全体を、<strong lang="en">Save picture</strong> は静止画を保存します。</li>
+<li><strong lang="en">Delete</strong> はファイル単位で削除するため、選んだ範囲より少し多く消えます。先に確認が表示されます。</li>
+</ul>
+<figure class="shot playback"><img src="../../../img/pc/playback.png" width="1200" height="725" loading="lazy" alt="タイムライン付きの再生画面。"><figcaption>タイムライン付きの再生画面。</figcaption></figure>
+<h2 id="events">イベントと問題</h2>
+<p><strong lang="en">Events</strong> には、動いたものが画像付きで並びます。カメラ、種類、ルール、日付、時刻で絞り込み、イベントをクリックすると再生します。</p>
+<p><strong lang="en">Problems</strong> では、カメラの切断、覆い、向きのずれ、ぼけ、ディスクの満杯、ProSightが動いていなかった時間を90日間確認できます。問題が始まったときには通知も届きます。</p>
+<p>動きの通知は <strong lang="en">Settings</strong> の <strong lang="en">Movement</strong> で有効にします。 <span class="plus">Plus</span></p>
+<h2 id="detect">人・車両・動物</h2>
+<p>何かが動いたときに、PCが探します。カメラの設定で、探す対象と <strong lang="en">How sure it has to be</strong> を選びます。数値を上げると間違いは減りますが、見落としは増えます。</p>
+<ul>
+<li><strong lang="en">Settings</strong> の <strong lang="en">People, vehicles and animals</strong> で、使ってよいプロセッサーの割合を決めます。録画が常に優先されます。</li>
+<li><strong lang="en">More accurate</strong> は、小さいものや遠いものの見落としが少なく、処理量は約4倍です。先にPCの能力を測定します。 <span class="plus">Plus</span></li>
+<li><strong lang="en">Use the graphics chip</strong> はプロセッサーの負担を減らします。カメラの台数は増やせません。 <span class="plus">Plus</span></li>
+<li><strong lang="en">Also note what the camera notices itself</strong> は、カメラがONVIFで提供していれば、カメラ自身の通知も記録します。</li>
+</ul>
+<p>検出は間違えることがあります。特に夜間、雨、人混みでは間違いが増えます。</p>
+<h2 id="rules">セキュリティルール <span class="plus">Plus</span></h2>
+<p>ルールは、カメラの設定にある <strong lang="en">Security rules</strong> で、映像の上に描きます。</p>
+<ol>
+<li><strong lang="en">Draw:</strong> の横から種類を選びます。</li>
+<li>地面の範囲の角、またはラインの両端をクリックし、<strong lang="en">Done</strong> を選びます。</li>
+<li>名前を付け、対象と適用する時間を選びます。<strong lang="en">Save</strong> で完了します。</li>
+</ol>
+<ul>
+<li><strong lang="en">Zone</strong>：誰かが入る、出る、または中にいる。</li>
+<li><strong lang="en">Line</strong>：誰かが一方向または両方向に横切る。</li>
+<li><strong lang="en">Staying too long</strong>：設定した秒数より長く範囲内にとどまる。</li>
+<li><strong lang="en">No parking zone</strong>：設定した分数より長く車両が止まっている。</li>
+<li><strong lang="en">Too many people</strong>：許可した人数より多くの人が同時にいる。</li>
+</ul>
+<figure class="shot rules"><img src="../../../img/pc/rules.png" width="618" height="700" loading="lazy" alt="道路に描いた2つのゾーン。一方には曜日と時間帯を設定しています。"><figcaption>道路に描いた2つのゾーン。一方には曜日と時間帯を設定しています。</figcaption></figure>
+<p>足や車輪の位置で判定するため、範囲は地面に描いてください。ルールはカメラに映ったことを知らせるものです。警報システムではなく、何が許可されているかも判断できません。</p>
+<h2 id="count">人数を数える <span class="plus">Plus</span></h2>
+<ol>
+<li>カメラの設定の <strong lang="en">Security rules</strong> で <strong lang="en">Counting line</strong> を選び、入口の幅いっぱいに横切るように描きます。</li>
+<li>どちら側が「入」か確認します。<strong lang="en">Swap in and out</strong> で入れ替えられます。</li>
+<li>複数の入口のラインに同じ場所の名前を付けると、合計されます。</li>
+<li>結果は <strong lang="en">Counting</strong> ページで、日・週・月ごとに見られます。<strong lang="en">Save as CSV</strong> で書き出せます。</li>
+</ol>
+<figure class="shot counting"><img src="../../../img/pc/counting.png" width="1200" height="582" loading="lazy" alt="カウントのページ。数字は架空のものです。"><figcaption>カウントのページ。数字は架空のものです。</figcaption></figure>
+<ul>
+<li>カメラは入口の横か上の高い位置に、斜め下向きで取り付け、ラインの両側の人が見えるようにします。</li>
+<li>中にいる人数は推定で、一日のうちに少しずつずれます。<strong lang="en">Correct</strong> で修正でき、選んだ時刻に0に戻ります。</li>
+<li>一部しか観察できなかった時間帯には印が付きます。保存されるのは数字だけで、画像は残りません。</li>
+</ul>
+<h2 id="network">家の中でスマートフォンから見る <span class="plus">Plus</span></h2>
+<ol>
+<li><strong lang="en">Settings</strong> の <strong lang="en">Viewing on the home network</strong> で <strong lang="en">Add an admin, to begin with</strong> を選びます。続いて、見てよい人を名前とパスワード付きで追加します。<strong lang="en">Look only</strong> の人は何も変更できません。</li>
+<li><strong lang="en">Let other devices at home look</strong> にチェックを入れます。Windowsがファイアウォールについて尋ねたら、Node.js と mediamtx をプライベートネットワークでのみ許可します。</li>
+<li>表示されたアドレスを、スマートフォンのブラウザーに入力します。https:// で始まり、:47827 で終わります。</li>
+<li>証明書がお使いのPCで作られているため、初回はブラウザーが警告します。フィンガープリントをProSightの表示と比べ、同じ場合だけ進んでください。</li>
+</ol>
+<figure class="shot phone"><img src="../../../img/pc/phone.png" width="390" height="560" loading="lazy" alt="スマートフォンのブラウザーで見るライブ映像。"><figcaption>スマートフォンのブラウザーで見るライブ映像。</figcaption></figure>
+<p>ホームネットワークの中でのみ動作します。このためにルーターのポートを開けないでください。</p>
+<h2 id="copy">二重保存 <span class="plus">Plus</span></h2>
+<p><strong lang="en">Settings</strong> の <strong lang="en">Second copy</strong> では、PCの盗難やディスクの故障に備えて、イベントのある録画と保護した録画を、別のディスクやネットワークフォルダーにコピーします。フォルダー、使える容量、コピーする内容を選びます。</p>
+<p>ネットワークフォルダーにパスワードが必要な場合は、エクスプローラーで一度開き、Windowsに記憶させてください。コピーは暗号化されず、元の録画を削除しても残ります。</p>
+<h2 id="account">アカウントとサブスクリプション</h2>
+<p>視聴と録画にアカウントは必要ありません。サブスクリプションを使うには <strong lang="en">Account</strong> を開き、Android版 ProSightと同じアカウントでサインインします。PCではまだ購入できません。</p>
+<ul>
+<li>サブスクリプションの確認のため、PCは少なくとも14日ごとにインターネットに接続する必要があります。</li>
+<li>終了しても、録画したものはすべて残り、再生とダウンロードができます。</li>
+</ul>
+<h2 id="update">更新と削除</h2>
+<ul>
+<li>自動更新はありません。新しいバージョンを上書きインストールしてください。先に録画を完了させてから更新され、カメラ、設定、録画は残ります。</li>
+<li>削除は、Windowsの「設定」の「アプリ」から行います。録画と設定はディスクに残るので、不要な場合はご自身で削除してください。設定は %LOCALAPPDATA%\EagleVision ProSight にあります。</li>
+</ul>
+<h2 id="help">うまくいかないとき</h2>
+<h3>スキャンでカメラが見つからない</h3>
+<p>カメラでONVIFを有効にし、PCとカメラが同じネットワークにあるか確認してください。ゲスト用ネットワークでは機器同士が分離されます。それでも見つからない場合は <strong lang="en">Connect by IP</strong> または <strong lang="en">Enter RTSP URL</strong> を使います。</p>
+<h3>カメラがパスワードを受け付けない</h3>
+<p>必要なのはカメラ自体のユーザー名とパスワードで、メーカーのアプリのものとは違うことがよくあります。何度か間違えるとしばらくロックされるカメラもあるので、数分お待ちください。</p>
+<h3>ライブ映像が途切れる、または黒いまま</h3>
+<p>そのカメラで <strong lang="en">Low quality</strong> を選んでください。H.265で送っているカメラなら、小さいほうの映像をH.264に設定します。</p>
+<h3>イベントが多すぎる</h3>
+<p><strong lang="en">Sensitivity to movement</strong> を下げるか、人と車両だけを探すか、ゾーンを描いてください。</p>
+<h3>人が検出されない</h3>
+<p><strong lang="en">Look for them when something moves</strong> にチェックが入っているか確認してください。<strong lang="en">Settings</strong> に Visual C++ ランタイムがないと表示された場合は、そこに示されたMicrosoftのアドレスからインストールし、ProSightを起動し直します。</p>
+<h3>録画が抜けている</h3>
+<p><strong lang="en">Events</strong> の <strong lang="en">Problems</strong> を確認してください。PCがスリープしていたか、カメラに接続できなかったことが多いです。</p>
+<h3>スマートフォンでページが開かない</h3>
+<p>スマートフォンとPCが同じネットワークにあり、ファイアウォールがプライベートネットワークでNode.jsを許可している必要があります。</p>
+<h3>サブスクリプションが認識されない</h3>
+<p>PCでスマートフォンと同じアカウントにサインインし、<strong lang="en">Account</strong> の <strong lang="en">Check again</strong> を選んでください。</p>
+<h3>それでも解決しない</h3>
+<p>カメラの機種名と症状を <a href="mailto:support@dimitec.ca">support@dimitec.ca</a> までお知らせください。ログは %LOCALAPPDATA%\EagleVision ProSight\prosight.log にあります。カメラの名前やアドレスが含まれることがあるので、送る前に内容をご確認ください。</p>
+
+<p><a href="../">Windows版 ProSightについて</a></p>
+</div></section></main>
+<footer><div class="wrap">
+  <div>EagleVision ProSight はカナダの <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> が開発しています。
+  お問い合わせ： <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="../../../privacy.html">プライバシーポリシー</a> · <a href="../../../terms.html">利用規約</a></div>
+</div></footer>
+</body></html>
