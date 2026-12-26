@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProSight for Windows: record your IP cameras on your PC (beta)</title>
+<meta name="description" content="Turn a Windows PC into a recorder for RTSP and ONVIF cameras. Records around movement, recognises people and vehicles on the PC, with security rules and people counting.">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../site.css">
+<link rel="canonical" href="https://prosight.dimitec.ca/windows/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/">
+<link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/windows/">
+<link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/windows/">
+<link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/windows/">
+<link rel="alternate" hreflang="it" href="https://prosight.dimitec.ca/it/windows/">
+<link rel="alternate" hreflang="nl" href="https://prosight.dimitec.ca/nl/windows/">
+<link rel="alternate" hreflang="pl" href="https://prosight.dimitec.ca/pl/windows/">
+<link rel="alternate" hreflang="tr" href="https://prosight.dimitec.ca/tr/windows/">
+<link rel="alternate" hreflang="ja" href="https://prosight.dimitec.ca/ja/windows/">
+<link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/windows/">
+<link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/windows/">
+<link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/windows/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/">
+<meta property="og:title" content="ProSight for Windows: record your IP cameras on your PC (beta)">
+<meta property="og:description" content="Turn a Windows PC into a recorder for RTSP and ONVIF cameras. Records around movement, recognises people and vehicles on the PC, with security rules and people counting.">
+<meta property="og:url" content="https://prosight.dimitec.ca/windows/">
+<meta property="og:image" content="https://prosight.dimitec.ca/img/pc/live.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var d=document,h=d.documentElement,K="dimitec-lang",ua=navigator.userAgent;
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-lang"))}catch(x){}});
+if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
+var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
+var s=null;try{s=localStorage.getItem(K)}catch(x){}
+function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+if(s){if(s!=="en")go(s);return}
+var L=navigator.languages||[navigator.language||""];
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","url":"https://prosight.dimitec.ca/windows/","description":"Turn a Windows PC into a recorder for RTSP and ONVIF cameras. Records around movement, recognises people and vehicles on the PC, with security rules and people counting.","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication","softwareVersion":"0.3.0 beta","fileSize":"316 MB","downloadUrl":"https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.3.0-beta/ProSight-Setup-0.3.0.exe","inLanguage":"en","screenshot":"https://prosight.dimitec.ca/img/pc/live.png","publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
+<style>.sha{font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere;color:var(--muted)}.beta p{margin:.6rem 0}</style>
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><img src="../img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="../">Android</a><a href="./" aria-current="page">Windows</a><a href="../faq/">FAQ</a><a href="https://guides.dimitec.ca/">Camera guides</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="../windows/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="../de/windows/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../fr/windows/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../es/windows/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../it/windows/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../nl/windows/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../pl/windows/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../tr/windows/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../ja/windows/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../ko/windows/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../id/windows/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../pt-br/windows/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+  </nav>
+</div></div>
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">EagleVision ProSight · for Windows · beta</p>
+    <h1>Your Windows PC as a recorder for your IP cameras.</h1>
+    <p class="lede">ProSight for Windows records RTSP and ONVIF cameras to your own disk, finds the moments with people and vehicles in them, and tells you when a rule you drew is met. The recordings and the detection stay on your PC.</p>
+    <div class="actions"><a class="btn" href="https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.3.0-beta/ProSight-Setup-0.3.0.exe">Download the beta</a><span class="small">Beta 0.3.0 · 316 MB · Windows 10 or 11, 64-bit · the program is in English</span></div>
+  </div>
+  <figure class="shot"><img src="../img/pc/live.png" width="1200" height="565" alt="Live view."><figcaption>Live view. Illustrative camera pictures.</figcaption></figure>
+</div></div>
+
+<section><div class="wrap narrow"><h2>Before you install the beta</h2>
+<div class="notice beta"><p>This is a test version. So far it has mostly been tested with simulated cameras, so expect rough edges with real ones. If your camera does not work, write to <a href="mailto:support@dimitec.ca">support@dimitec.ca</a> with its model.</p>
+<p>Windows will warn you about an unknown publisher, because the installer is not signed yet. If you downloaded it from this page, choose “More info”, then “Run anyway”.</p>
+<p>If Smart App Control is on, expect Windows to block the installer. Please do not switch that protection off for us: wait for the version we are preparing for the Microsoft Store.</p></div>
+<p class="small">To check the file, its SHA-256 is:<br><span class="sha">75c1164967f00404e29a3cecefa077ee782fcf381df360a25705edb912043a70</span></p>
+</div></section>
+
+<section><div class="wrap"><h2>What it does</h2>
+<div class="grid">
+<div class="card"><h3>Records the way you want</h3><p>All the time, on a schedule, or only around movement with the seconds before it. Ordinary MP4 files that play anywhere.</p></div>
+<div class="card"><h3>People, vehicles and animals</h3><p>Recognised by your own PC, with any camera. No picture is uploaded for it.</p></div>
+<div class="card"><h3>Find the moment</h3><p>A timeline for every camera, and a list of events with pictures, by camera, kind and time.</p></div>
+<div class="card"><h3>Security rules</h3><p>Draw zones and lines on the picture: entering, leaving, crossing, staying too long, a vehicle parked too long, too many people. Each with its own days and hours.</p></div>
+<div class="card"><h3>People counting</h3><p>In, out and an estimate of how many are inside, by hour, day and month, for several entrances together, with export to CSV. Only numbers are kept.</p></div>
+<div class="card"><h3>Look from your phone</h3><p>Open live view and recordings in the browser of a phone or another computer on your home network. Everybody has a name and password of their own.</p></div>
+<div class="card"><h3>Turn cameras</h3><p>Pan, tilt, zoom and saved positions for cameras that offer them over ONVIF.</p></div>
+<div class="card"><h3>Tells you when something is wrong</h3><p>A camera that is gone, covered, turned away or blurred, or a disk that is full or missing.</p></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="shots">
+<figure class="shot"><img src="../img/pc/events.png" width="1200" height="545" loading="lazy" alt="Events, by kind and camera."><figcaption>Events, by kind and camera. Illustrative camera pictures.</figcaption></figure>
+<figure class="shot"><img src="../img/pc/rules.png" width="618" height="700" loading="lazy" alt="Drawing a no-parking zone."><figcaption>Drawing a no-parking zone. Illustrative camera pictures.</figcaption></figure>
+<figure class="shot"><img src="../img/pc/counting.png" width="1200" height="582" loading="lazy" alt="People counting. The numbers are made up."><figcaption>People counting. The numbers are made up.</figcaption></figure>
+</div></div></section>
+
+<section><div class="wrap narrow"><h2>What you need, and what it will not do</h2>
+<ul class="ticks limits">
+<li>A 64-bit PC with Windows 10 or 11 that stays on and awake. When it sleeps, nothing is recorded.</li>
+<li>Cameras with RTSP or ONVIF, on the same network as the PC.</li>
+<li>For recognising people and vehicles, Microsoft’s Visual C++ runtime. Most PCs have it; if yours does not, ProSight tells you where to get it.</li>
+<li>How many cameras a PC manages depends on the PC. When it is too busy, some pictures are not looked at; recording comes first.</li>
+<li>It works on your home network. There is no viewing from outside, and no talking through the camera.</li>
+<li>Detection and counting make mistakes, above all at night, in rain and in crowds. It does not recognise faces or number plates.</li>
+</ul></div></section>
+
+<section><div class="wrap narrow"><h2>Where your video goes</h2><p>From the camera to your PC across your own network, and onto your own disk. It does not pass through our servers. An account is only needed for the subscription. Detection on the graphics chip uses a Microsoft component (DirectML), which may report to Microsoft how it is used; it is off unless you switch it on.</p></div></section>
+
+<section><div class="wrap narrow"><h2>With and without a subscription</h2><p>Without an account you can watch and record up to 4 cameras, with movement, people and vehicle detection, the event list and playback. Recordings are kept for 3 days. A ProSight Plus subscription adds:</p>
+<ul class="ticks">
+<li>Up to 32 cameras, and recordings kept for as long as you choose</li>
+<li>Security rules and people counting</li>
+<li>Viewing from other devices at home, and a second copy on another disk</li>
+<li>Schedules, notices when something moves, several cameras played together, and exact clips</li>
+<li>A more accurate detection model, and detection on the graphics chip</li>
+<li>Several disks, limits for each camera, and more screen layouts</li>
+</ul><p class="small">It is the same subscription as in the Android app: sign in on the PC with the same account. It cannot be bought in the PC program yet, only in ProSight for Android on Google Play.</p></div></section>
+
+<section><div class="wrap narrow"><h2>Please read</h2><p>ProSight is a monitoring aid, not an alarm system. It will not call anyone or summon help. Point your cameras at your own property: many places have rules about filming neighbours, the street or people at work, and about telling them.</p></div></section>
+</main>
+<footer><div class="wrap">
+  <div>EagleVision ProSight is made by <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a>, Canada.
+  Questions: <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="../privacy.html">Privacy policy</a> · <a href="../terms.html">Terms of service</a></div>
+</div></footer>
+</body></html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows için ProSight: IP kameralarınızı bilgisayara kaydedin (beta)</title>
+<meta name="description" content="Windows bilgisayarınızı RTSP ve ONVIF kameralar için kayıt cihazına dönüştürün: hareket olunca kayıt, bilgisayarda kişi ve araç tanıma, güvenlik kuralları ve kişi sayımı.">
+<link rel="icon" href="../../img/icon.png">
+<link rel="stylesheet" href="../../site.css">
+<link rel="canonical" href="https://prosight.dimitec.ca/tr/windows/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/">
+<link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/windows/">
+<link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/windows/">
+<link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/windows/">
+<link rel="alternate" hreflang="it" href="https://prosight.dimitec.ca/it/windows/">
+<link rel="alternate" hreflang="nl" href="https://prosight.dimitec.ca/nl/windows/">
+<link rel="alternate" hreflang="pl" href="https://prosight.dimitec.ca/pl/windows/">
+<link rel="alternate" hreflang="tr" href="https://prosight.dimitec.ca/tr/windows/">
+<link rel="alternate" hreflang="ja" href="https://prosight.dimitec.ca/ja/windows/">
+<link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/windows/">
+<link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/windows/">
+<link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/windows/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/">
+<meta property="og:title" content="Windows için ProSight: IP kameralarınızı bilgisayara kaydedin (beta)">
+<meta property="og:description" content="Windows bilgisayarınızı RTSP ve ONVIF kameralar için kayıt cihazına dönüştürün: hareket olunca kayıt, bilgisayarda kişi ve araç tanıma, güvenlik kuralları ve kişi sayımı.">
+<meta property="og:url" content="https://prosight.dimitec.ca/tr/windows/">
+<meta property="og:image" content="https://prosight.dimitec.ca/img/pc/live.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var d=document,h=d.documentElement,K="dimitec-lang",ua=navigator.userAgent;
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-lang"))}catch(x){}});
+if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
+var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
+var s=null;try{s=localStorage.getItem(K)}catch(x){}
+function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+if(s){if(s!=="en")go(s);return}
+var L=navigator.languages||[navigator.language||""];
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","url":"https://prosight.dimitec.ca/tr/windows/","description":"Windows bilgisayarınızı RTSP ve ONVIF kameralar için kayıt cihazına dönüştürün: hareket olunca kayıt, bilgisayarda kişi ve araç tanıma, güvenlik kuralları ve kişi sayımı.","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication","softwareVersion":"0.3.0 beta","fileSize":"316 MB","downloadUrl":"https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.3.0-beta/ProSight-Setup-0.3.0.exe","inLanguage":"en","screenshot":"https://prosight.dimitec.ca/img/pc/live.png","publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
+<style>.sha{font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere;color:var(--muted)}.beta p{margin:.6rem 0}</style>
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../../tr/"><img src="../../img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="../../tr/">Android</a><a href="./" aria-current="page">Windows</a><a href="../../tr/faq/">SSS</a><a href="https://guides.dimitec.ca/tr/">Kamera kılavuzları</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 Türkçe</summary><ul><li><a href="../../windows/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../de/windows/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../fr/windows/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../es/windows/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../it/windows/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../nl/windows/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../pl/windows/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../tr/windows/" hreflang="tr" lang="tr" data-lang="tr" aria-current="true">Türkçe</a></li><li><a href="../../ja/windows/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../ko/windows/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../id/windows/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../pt-br/windows/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+  </nav>
+</div></div>
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">EagleVision ProSight · Windows için · beta</p>
+    <h1>Windows bilgisayarınız, IP kameralarınızın kayıt cihazı olsun.</h1>
+    <p class="lede">Windows için ProSight, RTSP ve ONVIF kameraları kendi diskinize kaydeder, kişi ve araç görülen anları bulur ve çizdiğiniz bir kural gerçekleştiğinde size bildirir. Kayıtlar ve tanıma bilgisayarınızda kalır.</p>
+    <div class="actions"><a class="btn" href="https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.3.0-beta/ProSight-Setup-0.3.0.exe">Betayı indir</a><span class="small">Beta 0.3.0 · 316 MB · Windows 10 veya 11, 64 bit · program İngilizcedir</span></div>
+  </div>
+  <figure class="shot"><img src="../../img/pc/live.png" width="1200" height="565" alt="Canlı görüntü."><figcaption>Canlı görüntü. Kamera görüntüleri temsilidir.</figcaption></figure>
+</div></div>
+
+<section><div class="wrap narrow"><h2>Betayı kurmadan önce</h2>
+<div class="notice beta"><p>Bu bir deneme sürümüdür. Şimdiye kadar daha çok simüle edilmiş kameralarla denendi; gerçek kameralarla pürüzler çıkabilir. Kameranız çalışmazsa modelini <a href="mailto:support@dimitec.ca">support@dimitec.ca</a> adresine yazın.</p>
+<p>Kurulum dosyası henüz imzalı olmadığı için Windows bilinmeyen yayımcı uyarısı gösterir. Dosyayı bu sayfadan indirdiyseniz “Ek bilgi”yi, ardından “Yine de çalıştır”ı seçin.</p>
+<p>Akıllı Uygulama Denetimi (Smart App Control) açıksa Windows büyük olasılıkla kurulumu engeller. Bu korumayı bizim için kapatmayın: Microsoft Store için hazırladığımız sürümü bekleyin.</p></div>
+<p class="small">Dosyayı denetlemek için SHA-256 değeri:<br><span class="sha">75c1164967f00404e29a3cecefa077ee782fcf381df360a25705edb912043a70</span></p>
+</div></section>
+
+<section><div class="wrap"><h2>Neler yapar</h2>
+<div class="grid">
+<div class="card"><h3>İstediğiniz gibi kaydeder</h3><p>Sürekli, bir programa göre veya yalnızca hareket olduğunda, öncesindeki saniyelerle birlikte. Her yerde açılan sıradan MP4 dosyaları.</p></div>
+<div class="card"><h3>Kişiler, araçlar ve hayvanlar</h3><p>Hangi kamera olursa olsun kendi bilgisayarınız tanır. Bunun için hiçbir görüntü yüklenmez.</p></div>
+<div class="card"><h3>Doğru anı bulun</h3><p>Her kamera için bir zaman çizelgesi ve kameraya, türe ve saate göre resimli olay listesi.</p></div>
+<div class="card"><h3>Güvenlik kuralları</h3><p>Görüntüye bölgeler ve çizgiler çizin: giriş, çıkış, geçiş, fazla uzun kalma, fazla uzun park eden araç, fazla kalabalık. Her birinin kendi günleri ve saatleri olur.</p></div>
+<div class="card"><h3>Kişi sayımı</h3><p>Giren, çıkan ve içeride kaç kişi olduğunun tahmini; saat, gün ve ay bazında, birden çok giriş birlikte, CSV olarak dışa aktarma ile. Yalnızca sayılar saklanır.</p></div>
+<div class="card"><h3>Telefonunuzdan bakın</h3><p>Canlı görüntüyü ve kayıtları ev ağınızdaki bir telefonun veya başka bir bilgisayarın tarayıcısında açın. Herkesin kendi adı ve parolası olur.</p></div>
+<div class="card"><h3>Kameraları döndürün</h3><p>Bunu ONVIF üzerinden sunan kameralarda çevirme, eğme, yakınlaştırma ve kayıtlı konumlar.</p></div>
+<div class="card"><h3>Bir sorun olduğunda söyler</h3><p>Kamera yanıt vermiyor, örtülmüş, çevrilmiş veya bulanık; ya da disk dolu veya yok.</p></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="shots">
+<figure class="shot"><img src="../../img/pc/events.png" width="1200" height="545" loading="lazy" alt="Türe ve kameraya göre olaylar."><figcaption>Türe ve kameraya göre olaylar. Kamera görüntüleri temsilidir.</figcaption></figure>
+<figure class="shot"><img src="../../img/pc/rules.png" width="618" height="700" loading="lazy" alt="Park yasağı bölgesi çizimi."><figcaption>Park yasağı bölgesi çizimi. Kamera görüntüleri temsilidir.</figcaption></figure>
+<figure class="shot"><img src="../../img/pc/counting.png" width="1200" height="582" loading="lazy" alt="Kişi sayımı. Sayılar uydurmadır."><figcaption>Kişi sayımı. Sayılar uydurmadır.</figcaption></figure>
+</div></div></section>
+
+<section><div class="wrap narrow"><h2>Neye ihtiyacınız var ve neleri yapmaz</h2>
+<ul class="ticks limits">
+<li>Açık ve uyanık kalan, Windows 10 veya 11 yüklü 64 bit bir bilgisayar. Uyku modunda hiçbir şey kaydedilmez.</li>
+<li>Bilgisayarla aynı ağda, RTSP veya ONVIF destekleyen kameralar.</li>
+<li>Kişi ve araç tanıma için Microsoft’un Visual C++ çalışma zamanı. Çoğu bilgisayarda vardır; yoksa ProSight nereden alacağınızı söyler.</li>
+<li>Kaç kamerayı kaldıracağı bilgisayara bağlıdır. Bilgisayar çok meşgulse bazı görüntüler incelenmez; önce kayıt gelir.</li>
+<li>Ev ağınızda çalışır. Dışarıdan izleme ve kamera üzerinden konuşma yoktur.</li>
+<li>Tanıma ve sayım özellikle gece, yağmurda ve kalabalıkta hata yapar. Yüzleri ve plakaları tanımaz.</li>
+</ul></div></section>
+
+<section><div class="wrap narrow"><h2>Videonuz nereye gider</h2><p>Kameradan kendi ağınız üzerinden bilgisayarınıza ve kendi diskinize. Sunucularımızdan geçmez. Hesap yalnızca abonelik için gerekir. Grafik çipinde tanıma, Microsoft’un bir bileşenini (DirectML) kullanır; bu bileşen nasıl kullanıldığını Microsoft’a bildirebilir. Siz açmadıkça kapalıdır.</p></div></section>
+
+<section><div class="wrap narrow"><h2>Aboneliksiz ve abonelikle</h2><p>Hesap açmadan 4 kameraya kadar izleyip kaydedebilirsiniz; hareket, kişi ve araç algılama, olay listesi ve oynatma dahildir. Kayıtlar 3 gün saklanır. ProSight Plus aboneliği şunları ekler:</p>
+<ul class="ticks">
+<li>32 kameraya kadar ve istediğiniz süre saklanan kayıtlar</li>
+<li>Güvenlik kuralları ve kişi sayımı</li>
+<li>Evdeki diğer cihazlardan izleme ve başka bir diske ikinci kopya</li>
+<li>Kayıt programları, hareket bildirimleri, birkaç kamerayı birlikte oynatma ve tam kesilmiş klipler</li>
+<li>Daha isabetli bir tanıma modeli ve grafik çipinde tanıma</li>
+<li>Birden çok disk, kamera başına sınırlar ve daha fazla ekran düzeni</li>
+</ul><p class="small">Android uygulamasındaki abonelikle aynıdır: bilgisayarda aynı hesapla oturum açın. Bilgisayar programından henüz satın alınamaz; yalnızca Google Play’deki Android için ProSight’tan alınabilir.</p></div></section>
+
+<section><div class="wrap narrow"><h2>Lütfen okuyun</h2><p>ProSight izlemeye yardımcı olur, alarm sistemi değildir. Kimseyi aramaz ve yardım çağırmaz. Kameralarınızı kendi mülkünüze yöneltin: birçok yerde komşuları, sokağı veya çalışanları kaydetmek ve onları bilgilendirmekle ilgili kurallar vardır.</p></div></section>
+</main>
+<footer><div class="wrap">
+  <div>EagleVision ProSight, <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> (Kanada) tarafından geliştirilmektedir.
+  Sorular: <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="../../privacy.html">Gizlilik politikası</a> · <a href="../../terms.html">Kullanım koşulları</a></div>
+</div></footer>
+</body></html>

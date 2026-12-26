@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows용 ProSight: IP 카메라를 PC에 녹화 (베타)</title>
+<meta name="description" content="Windows PC를 RTSP·ONVIF 카메라 녹화기로 사용하세요. 움직임 전후 녹화, PC에서 사람과 차량 감지, 보안 규칙과 인원 계수를 지원합니다.">
+<link rel="icon" href="../../img/icon.png">
+<link rel="stylesheet" href="../../site.css">
+<link rel="canonical" href="https://prosight.dimitec.ca/ko/windows/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/">
+<link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/windows/">
+<link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/windows/">
+<link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/windows/">
+<link rel="alternate" hreflang="it" href="https://prosight.dimitec.ca/it/windows/">
+<link rel="alternate" hreflang="nl" href="https://prosight.dimitec.ca/nl/windows/">
+<link rel="alternate" hreflang="pl" href="https://prosight.dimitec.ca/pl/windows/">
+<link rel="alternate" hreflang="tr" href="https://prosight.dimitec.ca/tr/windows/">
+<link rel="alternate" hreflang="ja" href="https://prosight.dimitec.ca/ja/windows/">
+<link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/windows/">
+<link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/windows/">
+<link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/windows/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/">
+<meta property="og:title" content="Windows용 ProSight: IP 카메라를 PC에 녹화 (베타)">
+<meta property="og:description" content="Windows PC를 RTSP·ONVIF 카메라 녹화기로 사용하세요. 움직임 전후 녹화, PC에서 사람과 차량 감지, 보안 규칙과 인원 계수를 지원합니다.">
+<meta property="og:url" content="https://prosight.dimitec.ca/ko/windows/">
+<meta property="og:image" content="https://prosight.dimitec.ca/img/pc/live.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var d=document,h=d.documentElement,K="dimitec-lang",ua=navigator.userAgent;
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-lang"))}catch(x){}});
+if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
+var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
+var s=null;try{s=localStorage.getItem(K)}catch(x){}
+function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+if(s){if(s!=="en")go(s);return}
+var L=navigator.languages||[navigator.language||""];
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","url":"https://prosight.dimitec.ca/ko/windows/","description":"Windows PC를 RTSP·ONVIF 카메라 녹화기로 사용하세요. 움직임 전후 녹화, PC에서 사람과 차량 감지, 보안 규칙과 인원 계수를 지원합니다.","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication","softwareVersion":"0.3.0 beta","fileSize":"316 MB","downloadUrl":"https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.3.0-beta/ProSight-Setup-0.3.0.exe","inLanguage":"en","screenshot":"https://prosight.dimitec.ca/img/pc/live.png","publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
+<style>.sha{font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere;color:var(--muted)}.beta p{margin:.6rem 0}</style>
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../../ko/"><img src="../../img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="../../ko/">Android</a><a href="./" aria-current="page">Windows</a><a href="../../ko/faq/">자주 묻는 질문</a><a href="https://guides.dimitec.ca/ko/">카메라 설정 가이드</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 한국어</summary><ul><li><a href="../../windows/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../de/windows/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../fr/windows/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../es/windows/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../it/windows/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../nl/windows/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../pl/windows/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../tr/windows/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../ja/windows/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../ko/windows/" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li><li><a href="../../id/windows/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../pt-br/windows/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+  </nav>
+</div></div>
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">EagleVision ProSight · Windows용 · 베타</p>
+    <h1>사용 중인 Windows PC를 IP 카메라 녹화기로.</h1>
+    <p class="lede">Windows용 ProSight는 RTSP·ONVIF 카메라를 내 디스크에 녹화하고, 사람과 차량이 나온 순간을 찾아 주며, 직접 그린 규칙의 조건이 맞으면 알려 줍니다. 녹화와 감지는 모두 내 PC 안에서 이루어집니다.</p>
+    <div class="actions"><a class="btn" href="https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.3.0-beta/ProSight-Setup-0.3.0.exe">베타 다운로드</a><span class="small">베타 0.3.0 · 316 MB · Windows 10 또는 11, 64비트 · 프로그램 언어는 영어</span></div>
+  </div>
+  <figure class="shot"><img src="../../img/pc/live.png" width="1200" height="565" alt="실시간 화면."><figcaption>실시간 화면. 카메라 화면은 예시입니다.</figcaption></figure>
+</div></div>
+
+<section><div class="wrap narrow"><h2>베타를 설치하기 전에</h2>
+<div class="notice beta"><p>시험 버전입니다. 지금까지는 주로 가상 카메라로 시험했기 때문에 실제 카메라에서는 문제가 있을 수 있습니다. 카메라가 작동하지 않으면 모델명을 <a href="mailto:support@dimitec.ca">support@dimitec.ca</a>(으)로 보내 주세요.</p>
+<p>설치 파일에 아직 서명이 없어 Windows가 알 수 없는 게시자라고 경고합니다. 이 페이지에서 받은 파일이라면 “추가 정보”를 누른 다음 “실행”을 선택하세요.</p>
+<p>스마트 앱 컨트롤(Smart App Control)이 켜져 있으면 Windows가 설치 파일을 차단할 가능성이 높습니다. 이 보호 기능을 끄지 말고, 준비 중인 Microsoft Store 버전을 기다려 주세요.</p></div>
+<p class="small">파일 확인용 SHA-256:<br><span class="sha">75c1164967f00404e29a3cecefa077ee782fcf381df360a25705edb912043a70</span></p>
+</div></section>
+
+<section><div class="wrap"><h2>주요 기능</h2>
+<div class="grid">
+<div class="card"><h3>원하는 방식으로 녹화</h3><p>항상, 일정에 따라, 또는 움직임이 있을 때만(직전 몇 초 포함) 녹화합니다. 어디서나 재생되는 일반 MP4 파일입니다.</p></div>
+<div class="card"><h3>사람, 차량, 동물</h3><p>어떤 카메라든 내 PC가 직접 구분합니다. 이를 위해 업로드되는 영상은 없습니다.</p></div>
+<div class="card"><h3>필요한 순간 찾기</h3><p>카메라별 타임라인과, 카메라·종류·시간으로 찾는 사진이 있는 이벤트 목록을 제공합니다.</p></div>
+<div class="card"><h3>보안 규칙</h3><p>화면에 구역과 선을 그리세요. 들어옴, 나감, 통과, 너무 오래 머무름, 너무 오래 주차된 차량, 너무 많은 사람. 규칙마다 요일과 시간을 정할 수 있습니다.</p></div>
+<div class="card"><h3>인원 계수</h3><p>입장, 퇴장, 현재 안에 있는 인원 추정치를 시간·일·월별로 보여 줍니다. 여러 출입구를 합산하고 CSV로 내보낼 수 있습니다. 숫자만 저장합니다.</p></div>
+<div class="card"><h3>휴대폰에서 보기</h3><p>홈 네트워크에 있는 휴대폰이나 다른 컴퓨터의 브라우저에서 실시간 화면과 녹화를 열 수 있습니다. 사람마다 이름과 비밀번호가 따로 있습니다.</p></div>
+<div class="card"><h3>카메라 방향 조절</h3><p>ONVIF로 지원하는 카메라에서 회전, 기울이기, 확대, 저장된 위치를 사용할 수 있습니다.</p></div>
+<div class="card"><h3>문제가 생기면 알림</h3><p>카메라가 끊기거나 가려지거나 돌아가거나 흐려졌을 때, 디스크가 가득 차거나 없을 때 알려 줍니다.</p></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="shots">
+<figure class="shot"><img src="../../img/pc/events.png" width="1200" height="545" loading="lazy" alt="종류와 카메라별 이벤트."><figcaption>종류와 카메라별 이벤트. 카메라 화면은 예시입니다.</figcaption></figure>
+<figure class="shot"><img src="../../img/pc/rules.png" width="618" height="700" loading="lazy" alt="주차 금지 구역 그리기."><figcaption>주차 금지 구역 그리기. 카메라 화면은 예시입니다.</figcaption></figure>
+<figure class="shot"><img src="../../img/pc/counting.png" width="1200" height="582" loading="lazy" alt="인원 계수. 숫자는 꾸며 낸 것입니다."><figcaption>인원 계수. 숫자는 꾸며 낸 것입니다.</figcaption></figure>
+</div></div></section>
+
+<section><div class="wrap narrow"><h2>필요한 것과 할 수 없는 것</h2>
+<ul class="ticks limits">
+<li>계속 켜져 있고 절전 상태로 들어가지 않는 64비트 Windows 10 또는 11 PC. 절전 중에는 녹화되지 않습니다.</li>
+<li>PC와 같은 네트워크에 있는 RTSP 또는 ONVIF 카메라.</li>
+<li>사람과 차량을 감지하려면 Microsoft의 Visual C++ 런타임이 필요합니다. 대부분의 PC에는 이미 있으며, 없으면 ProSight가 받을 곳을 알려 줍니다.</li>
+<li>카메라를 몇 대까지 처리할지는 PC에 따라 다릅니다. PC가 너무 바쁘면 일부 화면은 분석하지 않으며, 녹화를 우선합니다.</li>
+<li>홈 네트워크에서 작동합니다. 외부에서 보거나 카메라로 대화할 수는 없습니다.</li>
+<li>감지와 계수는 틀릴 수 있으며 특히 밤, 비, 붐비는 곳에서 그렇습니다. 얼굴이나 번호판은 인식하지 않습니다.</li>
+</ul></div></section>
+
+<section><div class="wrap narrow"><h2>영상이 가는 곳</h2><p>카메라에서 내 네트워크를 거쳐 PC로, 그리고 내 디스크로 저장됩니다. 당사 서버를 거치지 않습니다. 계정은 구독에만 필요합니다. 그래픽 칩 감지는 Microsoft의 구성 요소(DirectML)를 사용하며, 이 구성 요소가 사용 방식을 Microsoft에 보고할 수 있습니다. 직접 켜기 전에는 꺼져 있습니다.</p></div></section>
+
+<section><div class="wrap narrow"><h2>구독 없이, 그리고 구독하면</h2><p>계정 없이 카메라 4대까지 보고 녹화할 수 있으며 움직임·사람·차량 감지, 이벤트 목록, 재생이 포함됩니다. 녹화는 3일간 보관됩니다. ProSight Plus를 구독하면 다음이 추가됩니다.</p>
+<ul class="ticks">
+<li>카메라 최대 32대, 원하는 기간만큼 녹화 보관</li>
+<li>보안 규칙과 인원 계수</li>
+<li>집 안의 다른 기기에서 보기, 다른 디스크에 두 번째 사본 저장</li>
+<li>일정 녹화, 움직임 알림, 여러 카메라 동시 재생, 정확한 구간 클립</li>
+<li>더 정확한 감지 모델과 그래픽 칩을 이용한 감지</li>
+<li>여러 디스크, 카메라별 한도, 추가 화면 배치</li>
+</ul><p class="small">Android 앱과 같은 구독입니다. PC에서 같은 계정으로 로그인하세요. PC 프로그램에서는 아직 구매할 수 없으며, Google Play의 Android용 ProSight에서만 구매할 수 있습니다.</p></div></section>
+
+<section><div class="wrap narrow"><h2>꼭 읽어 주세요</h2><p>ProSight는 살펴보기를 돕는 도구이며 경보 시스템이 아닙니다. 누구에게 전화하거나 도움을 요청하지 않습니다. 카메라는 자신의 소유지를 향하게 하세요. 이웃, 거리, 직장 내 사람을 촬영하고 이를 알리는 것에 관한 규정이 있는 곳이 많습니다.</p></div></section>
+</main>
+<footer><div class="wrap">
+  <div>EagleVision ProSight는 캐나다의 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a>에서 만듭니다.
+  문의: <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="../../privacy.html">개인정보처리방침</a> · <a href="../../terms.html">이용약관</a></div>
+</div></footer>
+</body></html>

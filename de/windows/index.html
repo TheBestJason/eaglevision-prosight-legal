@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProSight für Windows: IP-Kameras auf dem PC aufzeichnen (Beta)</title>
+<meta name="description" content="Mach aus einem Windows-PC einen Rekorder für RTSP- und ONVIF-Kameras: Aufnahme bei Bewegung, Erkennung von Personen und Fahrzeugen auf dem PC, Sicherheitsregeln und Personenzählung.">
+<link rel="icon" href="../../img/icon.png">
+<link rel="stylesheet" href="../../site.css">
+<link rel="canonical" href="https://prosight.dimitec.ca/de/windows/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/">
+<link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/windows/">
+<link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/windows/">
+<link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/windows/">
+<link rel="alternate" hreflang="it" href="https://prosight.dimitec.ca/it/windows/">
+<link rel="alternate" hreflang="nl" href="https://prosight.dimitec.ca/nl/windows/">
+<link rel="alternate" hreflang="pl" href="https://prosight.dimitec.ca/pl/windows/">
+<link rel="alternate" hreflang="tr" href="https://prosight.dimitec.ca/tr/windows/">
+<link rel="alternate" hreflang="ja" href="https://prosight.dimitec.ca/ja/windows/">
+<link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/windows/">
+<link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/windows/">
+<link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/windows/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/">
+<meta property="og:title" content="ProSight für Windows: IP-Kameras auf dem PC aufzeichnen (Beta)">
+<meta property="og:description" content="Mach aus einem Windows-PC einen Rekorder für RTSP- und ONVIF-Kameras: Aufnahme bei Bewegung, Erkennung von Personen und Fahrzeugen auf dem PC, Sicherheitsregeln und Personenzählung.">
+<meta property="og:url" content="https://prosight.dimitec.ca/de/windows/">
+<meta property="og:image" content="https://prosight.dimitec.ca/img/pc/live.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var d=document,h=d.documentElement,K="dimitec-lang",ua=navigator.userAgent;
+d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-lang"))}catch(x){}});
+if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
+var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
+var s=null;try{s=localStorage.getItem(K)}catch(x){}
+function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+if(s){if(s!=="en")go(s);return}
+var L=navigator.languages||[navigator.language||""];
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","url":"https://prosight.dimitec.ca/de/windows/","description":"Mach aus einem Windows-PC einen Rekorder für RTSP- und ONVIF-Kameras: Aufnahme bei Bewegung, Erkennung von Personen und Fahrzeugen auf dem PC, Sicherheitsregeln und Personenzählung.","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication","softwareVersion":"0.3.0 beta","fileSize":"316 MB","downloadUrl":"https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.3.0-beta/ProSight-Setup-0.3.0.exe","inLanguage":"en","screenshot":"https://prosight.dimitec.ca/img/pc/live.png","publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
+<style>.sha{font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere;color:var(--muted)}.beta p{margin:.6rem 0}</style>
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../../de/"><img src="../../img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="../../de/">Android</a><a href="./" aria-current="page">Windows</a><a href="../../de/faq/">FAQ</a><a href="https://guides.dimitec.ca/de/">Kamera-Anleitungen</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 Deutsch</summary><ul><li><a href="../../windows/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../de/windows/" hreflang="de" lang="de" data-lang="de" aria-current="true">Deutsch</a></li><li><a href="../../fr/windows/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../es/windows/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../it/windows/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../nl/windows/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../pl/windows/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../tr/windows/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../ja/windows/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../ko/windows/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../id/windows/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../pt-br/windows/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+  </nav>
+</div></div>
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">EagleVision ProSight · für Windows · Beta</p>
+    <h1>Dein Windows-PC als Rekorder für deine IP-Kameras.</h1>
+    <p class="lede">ProSight für Windows zeichnet RTSP- und ONVIF-Kameras auf deine eigene Festplatte auf, findet die Momente mit Personen und Fahrzeugen und meldet sich, wenn eine von dir gezeichnete Regel zutrifft. Aufnahmen und Erkennung bleiben auf deinem PC.</p>
+    <div class="actions"><a class="btn" href="https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.3.0-beta/ProSight-Setup-0.3.0.exe">Beta herunterladen</a><span class="small">Beta 0.3.0 · 316 MB · Windows 10 oder 11, 64 Bit · Programm auf Englisch</span></div>
+  </div>
+  <figure class="shot"><img src="../../img/pc/live.png" width="1200" height="565" alt="Live-Bild."><figcaption>Live-Bild. Kamerabilder nur zur Veranschaulichung.</figcaption></figure>
+</div></div>
+
+<section><div class="wrap narrow"><h2>Bevor du die Beta installierst</h2>
+<div class="notice beta"><p>Dies ist eine Testversion. Bisher wurde sie vor allem mit simulierten Kameras getestet; mit echten kann es noch haken. Wenn deine Kamera nicht funktioniert, schreib an <a href="mailto:support@dimitec.ca">support@dimitec.ca</a> und nenne das Modell.</p>
+<p>Windows warnt vor einem unbekannten Herausgeber, weil das Installationsprogramm noch nicht signiert ist. Wenn du es von dieser Seite geladen hast, wähle „Weitere Informationen“ und dann „Trotzdem ausführen“.</p>
+<p>Ist die intelligente App-Steuerung (Smart App Control) eingeschaltet, blockiert Windows das Installationsprogramm voraussichtlich. Bitte schalte diesen Schutz nicht für uns aus, sondern warte auf die Version, die wir für den Microsoft Store vorbereiten.</p></div>
+<p class="small">Zum Prüfen der Datei, ihr SHA-256-Wert:<br><span class="sha">75c1164967f00404e29a3cecefa077ee782fcf381df360a25705edb912043a70</span></p>
+</div></section>
+
+<section><div class="wrap"><h2>Was es kann</h2>
+<div class="grid">
+<div class="card"><h3>Aufnehmen, wie du willst</h3><p>Durchgehend, nach Zeitplan oder nur bei Bewegung, mit den Sekunden davor. Normale MP4-Dateien, die überall laufen.</p></div>
+<div class="card"><h3>Personen, Fahrzeuge und Tiere</h3><p>Dein eigener PC erkennt sie, bei jeder Kamera. Dafür wird kein Bild hochgeladen.</p></div>
+<div class="card"><h3>Den Moment finden</h3><p>Eine Zeitleiste für jede Kamera und eine Ereignisliste mit Bildern, nach Kamera, Art und Zeit.</p></div>
+<div class="card"><h3>Sicherheitsregeln</h3><p>Zeichne Zonen und Linien ins Bild: Betreten, Verlassen, Überqueren, zu langes Verweilen, zu lange geparkte Fahrzeuge, zu viele Personen. Jede Regel mit eigenen Tagen und Uhrzeiten.</p></div>
+<div class="card"><h3>Personenzählung</h3><p>Hinein, hinaus und eine Schätzung, wie viele drinnen sind, nach Stunde, Tag und Monat, für mehrere Eingänge zusammen, mit CSV-Export. Gespeichert werden nur Zahlen.</p></div>
+<div class="card"><h3>Vom Handy aus ansehen</h3><p>Öffne Live-Bild und Aufnahmen im Browser eines Handys oder eines anderen Computers in deinem Heimnetz. Jeder hat einen eigenen Namen und ein eigenes Passwort.</p></div>
+<div class="card"><h3>Kameras drehen</h3><p>Schwenken, Neigen, Zoomen und gespeicherte Positionen bei Kameras, die das über ONVIF anbieten.</p></div>
+<div class="card"><h3>Meldet, wenn etwas nicht stimmt</h3><p>Eine Kamera ist weg, verdeckt, verdreht oder unscharf, oder eine Festplatte ist voll oder fehlt.</p></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="shots">
+<figure class="shot"><img src="../../img/pc/events.png" width="1200" height="545" loading="lazy" alt="Ereignisse nach Art und Kamera."><figcaption>Ereignisse nach Art und Kamera. Kamerabilder nur zur Veranschaulichung.</figcaption></figure>
+<figure class="shot"><img src="../../img/pc/rules.png" width="618" height="700" loading="lazy" alt="Eine Parkverbotszone zeichnen."><figcaption>Eine Parkverbotszone zeichnen. Kamerabilder nur zur Veranschaulichung.</figcaption></figure>
+<figure class="shot"><img src="../../img/pc/counting.png" width="1200" height="582" loading="lazy" alt="Personenzählung. Die Zahlen sind erfunden."><figcaption>Personenzählung. Die Zahlen sind erfunden.</figcaption></figure>
+</div></div></section>
+
+<section><div class="wrap narrow"><h2>Was du brauchst, und was es nicht kann</h2>
+<ul class="ticks limits">
+<li>Einen 64-Bit-PC mit Windows 10 oder 11, der eingeschaltet und wach bleibt. Im Ruhezustand wird nichts aufgezeichnet.</li>
+<li>Kameras mit RTSP oder ONVIF im selben Netzwerk wie der PC.</li>
+<li>Für die Erkennung von Personen und Fahrzeugen die Visual-C++-Laufzeit von Microsoft. Die meisten PCs haben sie; fehlt sie, sagt dir ProSight, wo du sie bekommst.</li>
+<li>Wie viele Kameras ein PC schafft, hängt vom PC ab. Ist er zu beschäftigt, werden manche Bilder nicht ausgewertet; die Aufnahme geht vor.</li>
+<li>Es funktioniert in deinem Heimnetz. Kein Zugriff von außerhalb und kein Sprechen über die Kamera.</li>
+<li>Erkennung und Zählung machen Fehler, vor allem nachts, bei Regen und in Menschenmengen. Gesichter und Kennzeichen werden nicht erkannt.</li>
+</ul></div></section>
+
+<section><div class="wrap narrow"><h2>Wohin dein Video geht</h2><p>Von der Kamera über dein eigenes Netzwerk zu deinem PC und auf deine eigene Festplatte. Es läuft nicht über unsere Server. Ein Konto brauchst du nur für das Abo. Die Erkennung auf dem Grafikchip nutzt eine Komponente von Microsoft (DirectML), die Microsoft melden kann, wie sie benutzt wird; sie ist aus, solange du sie nicht einschaltest.</p></div></section>
+
+<section><div class="wrap narrow"><h2>Mit und ohne Abo</h2><p>Ohne Konto kannst du bis zu 4 Kameras ansehen und aufzeichnen, mit Erkennung von Bewegung, Personen und Fahrzeugen, Ereignisliste und Wiedergabe. Aufnahmen bleiben 3 Tage. Ein ProSight-Plus-Abo ergänzt:</p>
+<ul class="ticks">
+<li>Bis zu 32 Kameras, und Aufnahmen bleiben so lange, wie du willst</li>
+<li>Sicherheitsregeln und Personenzählung</li>
+<li>Ansehen auf anderen Geräten zu Hause und eine zweite Kopie auf einer anderen Festplatte</li>
+<li>Zeitpläne, Hinweise bei Bewegung, mehrere Kameras gleichzeitig abspielen und genaue Clips</li>
+<li>Ein genaueres Erkennungsmodell und Erkennung auf dem Grafikchip</li>
+<li>Mehrere Festplatten, Grenzen je Kamera und weitere Bildschirmaufteilungen</li>
+</ul><p class="small">Es ist dasselbe Abo wie in der Android-App: Melde dich am PC mit demselben Konto an. Im PC-Programm kann man es noch nicht kaufen, nur in ProSight für Android bei Google Play.</p></div></section>
+
+<section><div class="wrap narrow"><h2>Bitte lesen</h2><p>ProSight hilft beim Überwachen, ist aber keine Alarmanlage. Es ruft niemanden an und holt keine Hilfe. Richte deine Kameras auf dein eigenes Grundstück: Vielerorts gibt es Regeln für das Filmen von Nachbarn, Straße oder Beschäftigten und dafür, sie zu informieren.</p></div></section>
+</main>
+<footer><div class="wrap">
+  <div>EagleVision ProSight wird von <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a>, Kanada, entwickelt.
+  Fragen: <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="../../privacy.html">Datenschutzerklärung</a> · <a href="../../terms.html">Nutzungsbedingungen</a></div>
+</div></footer>
+</body></html>
