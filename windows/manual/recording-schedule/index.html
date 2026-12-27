@@ -5,6 +5,7 @@
 <meta name="description" content="Set the days and hours at which a camera records with ProSight for Windows: times past midnight, whole days, several blocks, clock changes, and examples.">
 <link rel="canonical" href="https://prosight.dimitec.ca/windows/manual/recording-schedule/">
 <link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/recording-schedule/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/recording-schedule/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/recording-schedule/">
 <meta property="og:title" content="Record IP cameras on a schedule: ProSight for Windows"><meta property="og:description" content="Set the days and hours at which a camera records with ProSight for Windows: times past midnight, whole days, several blocks, clock changes, and examples."><meta property="og:url" content="https://prosight.dimitec.ca/windows/manual/recording-schedule/">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Record on a schedule","description":"Set the days and hours at which a camera records with ProSight for Windows: times past midnight, whole days, several blocks, clock changes, and examples.","url":"https://prosight.dimitec.ca/windows/manual/recording-schedule/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"ProSight for Windows: user manual","item":"https://prosight.dimitec.ca/windows/manual/"},{"@type":"ListItem","position":3,"name":"Record on a schedule","item":"https://prosight.dimitec.ca/windows/manual/recording-schedule/"}]}]</script>
@@ -14,7 +15,7 @@
 <div class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="/windows/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
-    
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="/windows/manual/recording-schedule/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh/windows/manual/recording-schedule/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul></details>
   </nav>
 </div></div>
 <div class="book wrap">
@@ -36,23 +37,23 @@
 <p> <span class="plus">Plus</span> The function in this chapter needs the ProSight subscription.</p>
 <h2 id="set">Set the times</h2>
 <ol>
-<li>Open the camera's <strong lang="en">Settings</strong>.</li>
-<li>Under <strong lang="en">Record</strong>, choose <strong lang="en">Record on a schedule</strong>.</li>
+<li>Open the camera's <strong>Settings</strong>.</li>
+<li>Under <strong>Record</strong>, choose <strong>Record on a schedule</strong>.</li>
 <li>Choose the days, and the times beside them.</li>
-<li>Choose <strong lang="en">Add another time</strong> for more. Then choose <strong lang="en">Save</strong>.</li>
+<li>Choose <strong>Add another time</strong> for more. Then choose <strong>Save</strong>.</li>
 </ol>
 <figure class="shot"><a href="/img/pc/manual/schedule.png"><img src="/img/pc/manual/schedule.png" width="594" height="213" style="max-width:min(100%,594px)" loading="lazy" alt="Weekday nights from 18:00 to 08:00, and the whole weekend."></a><figcaption>Weekday nights from 18:00 to 08:00, and the whole weekend.</figcaption></figure>
 <div class="tw"><table><thead><tr><th scope="col">Control</th><th scope="col">What it does</th></tr></thead><tbody>
-<tr><td><strong lang="en">Sun</strong> to <strong lang="en">Sat</strong></td><td>The days on which this time <strong lang="en">begins</strong>. Blue is chosen</td></tr>
+<tr><td><strong>Sun</strong> to <strong>Sat</strong></td><td>The days on which this time <strong>begins</strong>. Blue is chosen</td></tr>
 <tr><td>From, to</td><td>Beginning and end, by the clock of this PC</td></tr>
-<tr><td><strong lang="en">ends the next morning</strong></td><td>Appears when the end is earlier than the beginning</td></tr>
-<tr><td><strong lang="en">Remove</strong></td><td>Deletes this time</td></tr>
-<tr><td><strong lang="en">Add another time</strong></td><td>Adds a block. It starts with Saturday and Sunday, all day</td></tr>
+<tr><td><strong>ends the next morning</strong></td><td>Appears when the end is earlier than the beginning</td></tr>
+<tr><td><strong>Remove</strong></td><td>Deletes this time</td></tr>
+<tr><td><strong>Add another time</strong></td><td>Adds a block. It starts with Saturday and Sunday, all day</td></tr>
 </tbody></table></div>
 <p>The first time is filled in as Monday to Friday, 18:00 to 08:00. Up to 50 times can be set for a camera.</p>
 <h2 id="rules">How times are read</h2>
 <ul>
-<li>The same beginning and end, such as 00:00 to 00:00, means <strong lang="en">the whole day</strong>.</li>
+<li>The same beginning and end, such as 00:00 to 00:00, means <strong>the whole day</strong>.</li>
 <li>A time that ends the next morning belongs to the day on which it begins. Friday 18:00 to 08:00 ends on Saturday morning.</li>
 <li>Times may overlap. The camera records if any of them applies.</li>
 <li>The clock of the PC counts, also when it changes to summer time and back. Whether you see 6 PM or 18:00 depends on Windows.</li>
@@ -64,10 +65,10 @@
 <tr><td>The whole weekend</td><td>Sat, Sun</td><td>00:00 to 00:00</td></tr>
 </tbody></table></div>
 <h2 id="events">Schedule and events</h2>
-<p>A schedule records <strong lang="en">everything</strong> in its times. Recording only events, and only at certain times, is not possible in one camera's settings. If you want fewer notices at certain times instead, use <a href="/windows/manual/security-rules/#times">times in a security rule</a>.</p>
-<p>Outside the schedule movement is still noticed and appears in <strong lang="en">Events</strong>, marked &quot;Not recorded&quot;, as long as <strong lang="en">Mark movement on the timeline</strong> is on.</p>
+<p>A schedule records <strong>everything</strong> in its times. Recording only events, and only at certain times, is not possible in one camera's settings. If you want fewer notices at certain times instead, use <a href="/windows/manual/security-rules/#times">times in a security rule</a>.</p>
+<p>Outside the schedule movement is still noticed and appears in <strong>Events</strong>, marked &quot;Not recorded&quot;, as long as <strong>Mark movement on the timeline</strong> is on.</p>
 <h2 id="ended">When the subscription ends</h2>
-<p>The times stay in the settings, but are not used. The camera then records <strong lang="en">all the time</strong>, so that nothing is missing without your noticing.</p>
+<p>The times stay in the settings, but are not used. The camera then records <strong>all the time</strong>, so that nothing is missing without your noticing.</p>
 
 <nav class="pn"><a class="prev" href="/windows/manual/recording-modes/"><span>Previous</span>When a camera records</a><a class="next" href="/windows/manual/movement/"><span>Next</span>Movement: sensitivity and seconds</a></nav></main></div>
 <script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>

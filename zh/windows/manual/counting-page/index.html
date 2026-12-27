@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>客流统计报表和 CSV 导出：ProSight Windows 版</title>
+<meta name="description" content="ProSight Windows 版的“计数”页：今天的进出人数、现在里面有多少人、按日周月显示的图表、超过上限时通知、导出 CSV 以及删除数字。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/windows/manual/counting-page/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/counting-page/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/counting-page/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/counting-page/">
+<meta property="og:title" content="客流统计报表和 CSV 导出：ProSight Windows 版"><meta property="og:description" content="ProSight Windows 版的“计数”页：今天的进出人数、现在里面有多少人、按日周月显示的图表、超过上限时通知、导出 CSV 以及删除数字。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/windows/manual/counting-page/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"“计数”页","description":"ProSight Windows 版的“计数”页：今天的进出人数、现在里面有多少人、按日周月显示的图表、超过上限时通知、导出 CSV 以及删除数字。","url":"https://prosight.dimitec.ca/zh/windows/manual/counting-page/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"ProSight Windows 版使用说明书","item":"https://prosight.dimitec.ca/zh/windows/manual/"},{"@type":"ListItem","position":3,"name":"“计数”页","item":"https://prosight.dimitec.ca/zh/windows/manual/counting-page/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/windows/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/windows/manual/counting-page/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/windows/manual/counting-page/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/windows/manual/requirements/">需要准备什么</a></li><li><a href="/zh/windows/manual/install/">安装</a></li><li><a href="/zh/windows/manual/first-start/">第一次启动</a></li><li><a href="/zh/windows/manual/window-and-tray-icon/">窗口和时钟旁的图标</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/windows/manual/prepare-a-camera/">准备摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera/">添加摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera-by-address/">按地址添加摄像头</a></li><li><a href="/zh/windows/manual/main-and-sub-stream/">主码流和子码流</a></li><li><a href="/zh/windows/manual/camera-settings/">摄像头的设置</a></li><li><a href="/zh/windows/manual/rename-or-remove-a-camera/">重命名、移除或更换摄像头</a></li><li><a href="/zh/windows/manual/camera-events/">摄像头自己发现的情况</a></li><li><a href="/zh/windows/manual/covered-or-moved-camera/">摄像头被遮挡、移动或失焦时</a></li></ul>
+<p class="pt">观看实时画面</p><ul><li><a href="/zh/windows/manual/live-view/">实时画面</a></li><li><a href="/zh/windows/manual/layouts/">布局、分页和自动翻页</a></li><li><a href="/zh/windows/manual/zoom-sound-and-pictures/">缩放、声音和保存图片</a></li><li><a href="/zh/windows/manual/turn-a-camera/">转动摄像头（云台）</a></li></ul>
+<p class="pt">录像</p><ul><li><a href="/zh/windows/manual/recording-modes/">摄像头什么时候录像</a></li><li><a href="/zh/windows/manual/recording-schedule/">按时间表录像</a></li><li><a href="/zh/windows/manual/movement/">移动：灵敏度和秒数</a></li><li><a href="/zh/windows/manual/storage-space/">硬盘空间</a></li><li><a href="/zh/windows/manual/keep-recordings/">录像保留多久</a></li><li><a href="/zh/windows/manual/several-disks/">使用多块硬盘</a></li><li><a href="/zh/windows/manual/second-copy/">第二份备份</a></li><li><a href="/zh/windows/manual/recording-files/">录像文件</a></li></ul>
+<p class="pt">查找录像</p><ul><li><a href="/zh/windows/manual/playback/">回放</a></li><li><a href="/zh/windows/manual/timeline/">时间轴</a></li><li><a href="/zh/windows/manual/export-a-clip/">导出片段</a></li><li><a href="/zh/windows/manual/protect-and-delete/">保护和删除录像</a></li><li><a href="/zh/windows/manual/events/">事件</a></li><li><a href="/zh/windows/manual/problems/">问题</a></li><li><a href="/zh/windows/manual/notifications/">通知</a></li></ul>
+<p class="pt">人、车辆和动物</p><ul><li><a href="/zh/windows/manual/detection/">人、车辆和动物</a></li><li><a href="/zh/windows/manual/detection-model/">标准还是更准确</a></li><li><a href="/zh/windows/manual/graphics-chip/">使用显卡</a></li></ul>
+<p class="pt">安防规则和计数</p><ul><li><a href="/zh/windows/manual/security-rules/">安防规则</a></li><li><a href="/zh/windows/manual/zone/">区域</a></li><li><a href="/zh/windows/manual/line/">警戒线</a></li><li><a href="/zh/windows/manual/staying-too-long/">滞留过久</a></li><li><a href="/zh/windows/manual/no-parking-zone/">禁停区</a></li><li><a href="/zh/windows/manual/too-many-people/">人数过多</a></li><li><a href="/zh/windows/manual/counting-line/">计数线</a></li><li><a href="/zh/windows/manual/counting-page/" aria-current="page">“计数”页</a></li></ul>
+<p class="pt">在家里的其他设备上观看</p><ul><li><a href="/zh/windows/manual/network-viewing/">在家里的其他设备上观看</a></li><li><a href="/zh/windows/manual/network-users/">用户名、密码和权限</a></li><li><a href="/zh/windows/manual/view-on-a-phone/">在手机或平板上</a></li></ul>
+<p class="pt">账号和订阅</p><ul><li><a href="/zh/windows/manual/account/">账号</a></li><li><a href="/zh/windows/manual/subscription/">订阅</a></li></ul>
+<p class="pt">维护 ProSight</p><ul><li><a href="/zh/windows/manual/update/">更新</a></li><li><a href="/zh/windows/manual/move-to-another-pc/">换到另一台电脑或硬盘</a></li><li><a href="/zh/windows/manual/uninstall/">卸载</a></li><li><a href="/zh/windows/manual/files-and-log/">文件、日志和网络端口</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/windows/manual/camera-problems/">摄像头问题</a></li><li><a href="/zh/windows/manual/recording-problems/">录像问题</a></li><li><a href="/zh/windows/manual/network-and-account-problems/">网络和账号问题</a></li><li><a href="/zh/windows/manual/settings-reference/">所有设置、默认值和范围</a></li><li><a href="/zh/windows/manual/keyboard-and-mouse/">键盘和鼠标</a></li><li><a href="/zh/windows/manual/glossary/">术语表</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/windows/manual/">ProSight Windows 版使用说明书</a></p>
+<h1>“计数”页</h1>
+<p class="lede">查看进出了多少人、里面大约有多少人，以及今天与前一天相比怎样。</p>
+<nav class="here" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#today">今天</a></li><li><a href="#correct">更正里面的人数</a></li><li><a href="#chart">日、周和月</a></li><li><a href="#numbers">用表格查看数字</a></li><li><a href="#settings">地点的设置</a></li><li><a href="#csv">保存为 CSV</a></li><li><a href="#delete">删除数字</a></li><li><a href="#ended">订阅结束后</a></li></ul></nav>
+<p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<figure class="shot"><a href="/img/pc/manual/counting.png"><img src="/img/pc/manual/counting.png" width="1256" height="1004" style="max-width:min(100%,1256px)" loading="lazy" alt="某个地点的“计数”页。所有数字都是虚构的。"></a><figcaption>某个地点的“计数”页。所有数字都是虚构的。</figcaption></figure>
+<p>如果还没有计数，页面会提示你先画一条<a href="/zh/windows/manual/counting-line/">计数线</a>。</p>
+<figure class="shot"><a href="/img/pc/manual/counting-empty.png"><img src="/img/pc/manual/counting-empty.png" width="1252" height="188" style="max-width:min(100%,1252px)" loading="lazy" alt="画第一条线之前的页面。"></a><figcaption>画第一条线之前的页面。</figcaption></figure>
+<p>有多个地点时，请在顶部选择。</p>
+<h2 id="today">今天</h2>
+<figure class="shot"><a href="/img/pc/manual/counting-today.png"><img src="/img/pc/manual/counting-today.png" width="1252" height="138" style="max-width:min(100%,1252px)" loading="lazy" alt="进、出，以及里面人数的估计值。"></a><figcaption>进、出，以及里面人数的估计值。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">数字</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td><strong>今天进入</strong>、<strong>今天离开</strong></td><td>从午夜算起</td></tr>
+<tr><td><strong>现在里面（估计）</strong></td><td>从清零时间算起，进入减去离开。不会低于 0</td></tr>
+</tbody></table></div>
+<p>里面的人数一天下来会逐渐偏离，因为漏掉的人会一直影响这个数字。</p>
+<h2 id="correct">更正里面的人数</h2>
+<ol>
+<li>数一数有多少人，然后点<strong>更正</strong>。</li>
+<li>输入人数（0 到 100000），然后点<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/counting-correct.png"><img src="/img/pc/manual/counting-correct.png" width="419" height="152" style="max-width:min(100%,419px)" loading="lazy" alt="手动设定人数。"></a><figcaption>手动设定人数。</figcaption></figure>
+<p>此后会从你输入的数字开始计算。页面会显示更正的时间。</p>
+<h2 id="chart">日、周和月</h2>
+<figure class="shot"><a href="/img/pc/manual/counting-day.png"><img src="/img/pc/manual/counting-day.png" width="980" height="384" style="max-width:min(100%,980px)" loading="lazy" alt="按小时显示的一天。带条纹的那个小时没有全程观看。"></a><figcaption>按小时显示的一天。带条纹的那个小时没有全程观看。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/counting-week.png"><img src="/img/pc/manual/counting-week.png" width="980" height="384" style="max-width:min(100%,980px)" loading="lazy" alt="一周，从周一开始。"></a><figcaption>一周，从周一开始。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/counting-month.png"><img src="/img/pc/manual/counting-month.png" width="980" height="407" style="max-width:min(100%,980px)" loading="lazy" alt="按天显示的一个月。"></a><figcaption>按天显示的一个月。</figcaption></figure>
+<p>绿色是进，蓝色是出。点 <strong>‹</strong> 和 <strong>›</strong> 可以查看前一段或后一段时间。下方的一行会与前一段时间比较。如果这段时间还没有结束，只比较到同一时刻为止。</p>
+<p><strong>条纹</strong>表示这段时间里，摄像头曾经断开、电脑太忙，或 ProSight 没有运行。这时数字会偏低。</p>
+<h2 id="numbers">用表格查看数字</h2>
+<figure class="shot"><a href="/img/pc/manual/counting-numbers.png"><img src="/img/pc/manual/counting-numbers.png" width="958" height="953" style="max-width:min(100%,958px)" loading="lazy" alt="点“数字”会用表格显示同样的数值。"></a><figcaption>点“数字”会用表格显示同样的数值。</figcaption></figure>
+<h2 id="settings">地点的设置</h2>
+<figure class="shot"><a href="/img/pc/manual/counting-settings.png"><img src="/img/pc/manual/counting-settings.png" width="980" height="312" style="max-width:min(100%,980px)" loading="lazy" alt="页面末尾的设置和导出。"></a><figcaption>页面末尾的设置和导出。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>清零时间</strong></td><td>每天到这个时间，里面的人数归零。请选择里面没有人的时间</td><td>4:00</td><td>任何时间</td></tr>
+<tr><td><strong>通知我：超过…在里面时</strong></td><td>显示<a href="/zh/windows/manual/notifications/">通知</a>，最多每 10 分钟一次。不需要开启移动通知</td><td>关闭</td><td>从 1 开始</td></tr>
+</tbody></table></div>
+<h2 id="csv">保存为 CSV</h2>
+<p>选择第一天和最后一天，然后点<strong>保存为 CSV</strong>。预先填好的是最近 30 天，最长约两年。文件中每小时一行，可以用 Excel 和其他程序打开。文件的列标题是英文。</p>
+<div class="tw"><table><thead><tr><th scope="col">列</th><th scope="col">内容</th></tr></thead><tbody>
+<tr><td>Place、Date、Hour</td><td>地点、日期、小时</td></tr>
+<tr><td>Counted</td><td>计数对象：人或车辆</td></tr>
+<tr><td>In、Out</td><td>进和出的数量</td></tr>
+<tr><td>Watched %</td><td>这个小时有多少时间在观看</td></tr>
+<tr><td>State</td><td>这个小时是否完整</td></tr>
+</tbody></table></div>
+<p>一个小时至少观看了 98%，就算完整。做比较时，请不要使用不完整的小时。</p>
+<h2 id="delete">删除数字</h2>
+<p><strong>删除这些数字</strong>会彻底删除这个地点的所有数字。这些数字不会自动消失，也与录像保留多久无关。</p>
+<h2 id="ended">订阅结束后</h2>
+<p>计数会停止，已有的数字仍然可以查看。</p>
+
+<nav class="pn"><a class="prev" href="/zh/windows/manual/counting-line/"><span>上一页</span>计数线</a><a class="next" href="/zh/windows/manual/network-viewing/"><span>下一页</span>在家里的其他设备上观看</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

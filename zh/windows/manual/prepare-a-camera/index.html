@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开启 RTSP 和 ONVIF：ProSight Windows 版</title>
+<meta name="description" content="把网络摄像头添加到 ProSight Windows 版之前：开启 RTSP 和 ONVIF，找到摄像头的用户名和密码，固定 IP 地址，并设置好子码流。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/windows/manual/prepare-a-camera/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/prepare-a-camera/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/prepare-a-camera/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/prepare-a-camera/">
+<meta property="og:title" content="开启 RTSP 和 ONVIF：ProSight Windows 版"><meta property="og:description" content="把网络摄像头添加到 ProSight Windows 版之前：开启 RTSP 和 ONVIF，找到摄像头的用户名和密码，固定 IP 地址，并设置好子码流。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/windows/manual/prepare-a-camera/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"准备摄像头","description":"把网络摄像头添加到 ProSight Windows 版之前：开启 RTSP 和 ONVIF，找到摄像头的用户名和密码，固定 IP 地址，并设置好子码流。","url":"https://prosight.dimitec.ca/zh/windows/manual/prepare-a-camera/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"ProSight Windows 版使用说明书","item":"https://prosight.dimitec.ca/zh/windows/manual/"},{"@type":"ListItem","position":3,"name":"准备摄像头","item":"https://prosight.dimitec.ca/zh/windows/manual/prepare-a-camera/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/windows/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/windows/manual/prepare-a-camera/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/windows/manual/prepare-a-camera/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/windows/manual/requirements/">需要准备什么</a></li><li><a href="/zh/windows/manual/install/">安装</a></li><li><a href="/zh/windows/manual/first-start/">第一次启动</a></li><li><a href="/zh/windows/manual/window-and-tray-icon/">窗口和时钟旁的图标</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/windows/manual/prepare-a-camera/" aria-current="page">准备摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera/">添加摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera-by-address/">按地址添加摄像头</a></li><li><a href="/zh/windows/manual/main-and-sub-stream/">主码流和子码流</a></li><li><a href="/zh/windows/manual/camera-settings/">摄像头的设置</a></li><li><a href="/zh/windows/manual/rename-or-remove-a-camera/">重命名、移除或更换摄像头</a></li><li><a href="/zh/windows/manual/camera-events/">摄像头自己发现的情况</a></li><li><a href="/zh/windows/manual/covered-or-moved-camera/">摄像头被遮挡、移动或失焦时</a></li></ul>
+<p class="pt">观看实时画面</p><ul><li><a href="/zh/windows/manual/live-view/">实时画面</a></li><li><a href="/zh/windows/manual/layouts/">布局、分页和自动翻页</a></li><li><a href="/zh/windows/manual/zoom-sound-and-pictures/">缩放、声音和保存图片</a></li><li><a href="/zh/windows/manual/turn-a-camera/">转动摄像头（云台）</a></li></ul>
+<p class="pt">录像</p><ul><li><a href="/zh/windows/manual/recording-modes/">摄像头什么时候录像</a></li><li><a href="/zh/windows/manual/recording-schedule/">按时间表录像</a></li><li><a href="/zh/windows/manual/movement/">移动：灵敏度和秒数</a></li><li><a href="/zh/windows/manual/storage-space/">硬盘空间</a></li><li><a href="/zh/windows/manual/keep-recordings/">录像保留多久</a></li><li><a href="/zh/windows/manual/several-disks/">使用多块硬盘</a></li><li><a href="/zh/windows/manual/second-copy/">第二份备份</a></li><li><a href="/zh/windows/manual/recording-files/">录像文件</a></li></ul>
+<p class="pt">查找录像</p><ul><li><a href="/zh/windows/manual/playback/">回放</a></li><li><a href="/zh/windows/manual/timeline/">时间轴</a></li><li><a href="/zh/windows/manual/export-a-clip/">导出片段</a></li><li><a href="/zh/windows/manual/protect-and-delete/">保护和删除录像</a></li><li><a href="/zh/windows/manual/events/">事件</a></li><li><a href="/zh/windows/manual/problems/">问题</a></li><li><a href="/zh/windows/manual/notifications/">通知</a></li></ul>
+<p class="pt">人、车辆和动物</p><ul><li><a href="/zh/windows/manual/detection/">人、车辆和动物</a></li><li><a href="/zh/windows/manual/detection-model/">标准还是更准确</a></li><li><a href="/zh/windows/manual/graphics-chip/">使用显卡</a></li></ul>
+<p class="pt">安防规则和计数</p><ul><li><a href="/zh/windows/manual/security-rules/">安防规则</a></li><li><a href="/zh/windows/manual/zone/">区域</a></li><li><a href="/zh/windows/manual/line/">警戒线</a></li><li><a href="/zh/windows/manual/staying-too-long/">滞留过久</a></li><li><a href="/zh/windows/manual/no-parking-zone/">禁停区</a></li><li><a href="/zh/windows/manual/too-many-people/">人数过多</a></li><li><a href="/zh/windows/manual/counting-line/">计数线</a></li><li><a href="/zh/windows/manual/counting-page/">“计数”页</a></li></ul>
+<p class="pt">在家里的其他设备上观看</p><ul><li><a href="/zh/windows/manual/network-viewing/">在家里的其他设备上观看</a></li><li><a href="/zh/windows/manual/network-users/">用户名、密码和权限</a></li><li><a href="/zh/windows/manual/view-on-a-phone/">在手机或平板上</a></li></ul>
+<p class="pt">账号和订阅</p><ul><li><a href="/zh/windows/manual/account/">账号</a></li><li><a href="/zh/windows/manual/subscription/">订阅</a></li></ul>
+<p class="pt">维护 ProSight</p><ul><li><a href="/zh/windows/manual/update/">更新</a></li><li><a href="/zh/windows/manual/move-to-another-pc/">换到另一台电脑或硬盘</a></li><li><a href="/zh/windows/manual/uninstall/">卸载</a></li><li><a href="/zh/windows/manual/files-and-log/">文件、日志和网络端口</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/windows/manual/camera-problems/">摄像头问题</a></li><li><a href="/zh/windows/manual/recording-problems/">录像问题</a></li><li><a href="/zh/windows/manual/network-and-account-problems/">网络和账号问题</a></li><li><a href="/zh/windows/manual/settings-reference/">所有设置、默认值和范围</a></li><li><a href="/zh/windows/manual/keyboard-and-mouse/">键盘和鼠标</a></li><li><a href="/zh/windows/manual/glossary/">术语表</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/windows/manual/">ProSight Windows 版使用说明书</a></p>
+<h1>准备摄像头</h1>
+<p class="lede">添加摄像头时的大多数问题，要在摄像头上解决，而不是在录像机上。请先检查下面五点。</p>
+<nav class="here" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#on">RTSP 或 ONVIF 开启了吗？</a></li><li><a href="#password">用哪个用户名和密码？</a></li><li><a href="#address">使用固定地址</a></li><li><a href="#streams">两路视频流</a></li><li><a href="#clock">摄像头的时钟</a></li></ul></nav>
+<h2 id="on">RTSP 或 ONVIF 开启了吗？</h2>
+<p>许多厂家默认把两者都关闭。开关在厂家的应用里，或在摄像头自己的网页上；在浏览器中输入摄像头的地址就能打开这个网页。请找“网络”“高级”“集成”“本地访问”或“NVR”之类的字样。有些摄像头改完后需要重启。</p>
+<p><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>按品牌列出了具体步骤。在程序中，<strong>添加摄像头</strong>窗口里的<strong>查询型号 ↗</strong>会打开一份公开的摄像头型号列表。</p>
+<h2 id="password">用哪个用户名和密码？</h2>
+<p>要用<strong>摄像头</strong>的用户，而不是厂家应用的账号。常见的有三种情况：</p>
+<ul>
+<li>第一次打开摄像头时，它让你设置了密码。用户名通常是 admin。</li>
+<li>厂家的应用里有单独的页面，用来设置 RTSP 或 ONVIF 密码。</li>
+<li>摄像头里有单独的 ONVIF 用户列表。请在那里添加一个有观看权限的用户；如果想转动摄像头，则需要操作员权限。</li>
+</ul>
+<p class="notice">有些摄像头在输错几次密码后会锁定几分钟，这时正确的密码也不行。如果不确定，请等一等再试。</p>
+<h2 id="address">使用固定地址</h2>
+<p>路由器重启后可能会分配新的地址。请在路由器中为每台摄像头保留一个地址，这项功能通常叫“DHCP 保留”或“静态地址分配”。如果通过网络查找添加的摄像头换了地址，ProSight 会在三次检查失败后按 ONVIF 标识查找它，找到后继续工作。只用地址添加的摄像头无法这样找回。</p>
+<h2 id="streams">两路视频流</h2>
+<p>几乎所有摄像头都能同时传出一大一小两路画面。请把两路都开启。小的那路选择 H.264，尺寸约 640 × 360。原因请看<a href="/zh/windows/manual/main-and-sub-stream/">主码流和子码流</a>。</p>
+<h2 id="clock">摄像头的时钟</h2>
+<p>ProSight 的时间轴使用电脑的时钟，不用摄像头的时钟。印在画面里的时间则来自摄像头。请把它调准，或关闭画面上的时间，以免两者不一致。</p>
+
+<nav class="pn"><a class="prev" href="/zh/windows/manual/window-and-tray-icon/"><span>上一页</span>窗口和时钟旁的图标</a><a class="next" href="/zh/windows/manual/add-a-camera/"><span>下一页</span>添加摄像头</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

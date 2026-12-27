@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>摄像头的全部设置：ProSight Windows 版</title>
+<meta name="description" content="ProSight Windows 版中单台摄像头的每个设置：录像方式、事件、声音、灵敏度、识别、安防规则、空间、保留天数和 ONVIF 端口。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/windows/manual/camera-settings/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/camera-settings/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/camera-settings/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/camera-settings/">
+<meta property="og:title" content="摄像头的全部设置：ProSight Windows 版"><meta property="og:description" content="ProSight Windows 版中单台摄像头的每个设置：录像方式、事件、声音、灵敏度、识别、安防规则、空间、保留天数和 ONVIF 端口。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/windows/manual/camera-settings/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"摄像头的设置","description":"ProSight Windows 版中单台摄像头的每个设置：录像方式、事件、声音、灵敏度、识别、安防规则、空间、保留天数和 ONVIF 端口。","url":"https://prosight.dimitec.ca/zh/windows/manual/camera-settings/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"ProSight Windows 版使用说明书","item":"https://prosight.dimitec.ca/zh/windows/manual/"},{"@type":"ListItem","position":3,"name":"摄像头的设置","item":"https://prosight.dimitec.ca/zh/windows/manual/camera-settings/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/windows/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/windows/manual/camera-settings/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/windows/manual/camera-settings/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/windows/manual/requirements/">需要准备什么</a></li><li><a href="/zh/windows/manual/install/">安装</a></li><li><a href="/zh/windows/manual/first-start/">第一次启动</a></li><li><a href="/zh/windows/manual/window-and-tray-icon/">窗口和时钟旁的图标</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/windows/manual/prepare-a-camera/">准备摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera/">添加摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera-by-address/">按地址添加摄像头</a></li><li><a href="/zh/windows/manual/main-and-sub-stream/">主码流和子码流</a></li><li><a href="/zh/windows/manual/camera-settings/" aria-current="page">摄像头的设置</a></li><li><a href="/zh/windows/manual/rename-or-remove-a-camera/">重命名、移除或更换摄像头</a></li><li><a href="/zh/windows/manual/camera-events/">摄像头自己发现的情况</a></li><li><a href="/zh/windows/manual/covered-or-moved-camera/">摄像头被遮挡、移动或失焦时</a></li></ul>
+<p class="pt">观看实时画面</p><ul><li><a href="/zh/windows/manual/live-view/">实时画面</a></li><li><a href="/zh/windows/manual/layouts/">布局、分页和自动翻页</a></li><li><a href="/zh/windows/manual/zoom-sound-and-pictures/">缩放、声音和保存图片</a></li><li><a href="/zh/windows/manual/turn-a-camera/">转动摄像头（云台）</a></li></ul>
+<p class="pt">录像</p><ul><li><a href="/zh/windows/manual/recording-modes/">摄像头什么时候录像</a></li><li><a href="/zh/windows/manual/recording-schedule/">按时间表录像</a></li><li><a href="/zh/windows/manual/movement/">移动：灵敏度和秒数</a></li><li><a href="/zh/windows/manual/storage-space/">硬盘空间</a></li><li><a href="/zh/windows/manual/keep-recordings/">录像保留多久</a></li><li><a href="/zh/windows/manual/several-disks/">使用多块硬盘</a></li><li><a href="/zh/windows/manual/second-copy/">第二份备份</a></li><li><a href="/zh/windows/manual/recording-files/">录像文件</a></li></ul>
+<p class="pt">查找录像</p><ul><li><a href="/zh/windows/manual/playback/">回放</a></li><li><a href="/zh/windows/manual/timeline/">时间轴</a></li><li><a href="/zh/windows/manual/export-a-clip/">导出片段</a></li><li><a href="/zh/windows/manual/protect-and-delete/">保护和删除录像</a></li><li><a href="/zh/windows/manual/events/">事件</a></li><li><a href="/zh/windows/manual/problems/">问题</a></li><li><a href="/zh/windows/manual/notifications/">通知</a></li></ul>
+<p class="pt">人、车辆和动物</p><ul><li><a href="/zh/windows/manual/detection/">人、车辆和动物</a></li><li><a href="/zh/windows/manual/detection-model/">标准还是更准确</a></li><li><a href="/zh/windows/manual/graphics-chip/">使用显卡</a></li></ul>
+<p class="pt">安防规则和计数</p><ul><li><a href="/zh/windows/manual/security-rules/">安防规则</a></li><li><a href="/zh/windows/manual/zone/">区域</a></li><li><a href="/zh/windows/manual/line/">警戒线</a></li><li><a href="/zh/windows/manual/staying-too-long/">滞留过久</a></li><li><a href="/zh/windows/manual/no-parking-zone/">禁停区</a></li><li><a href="/zh/windows/manual/too-many-people/">人数过多</a></li><li><a href="/zh/windows/manual/counting-line/">计数线</a></li><li><a href="/zh/windows/manual/counting-page/">“计数”页</a></li></ul>
+<p class="pt">在家里的其他设备上观看</p><ul><li><a href="/zh/windows/manual/network-viewing/">在家里的其他设备上观看</a></li><li><a href="/zh/windows/manual/network-users/">用户名、密码和权限</a></li><li><a href="/zh/windows/manual/view-on-a-phone/">在手机或平板上</a></li></ul>
+<p class="pt">账号和订阅</p><ul><li><a href="/zh/windows/manual/account/">账号</a></li><li><a href="/zh/windows/manual/subscription/">订阅</a></li></ul>
+<p class="pt">维护 ProSight</p><ul><li><a href="/zh/windows/manual/update/">更新</a></li><li><a href="/zh/windows/manual/move-to-another-pc/">换到另一台电脑或硬盘</a></li><li><a href="/zh/windows/manual/uninstall/">卸载</a></li><li><a href="/zh/windows/manual/files-and-log/">文件、日志和网络端口</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/windows/manual/camera-problems/">摄像头问题</a></li><li><a href="/zh/windows/manual/recording-problems/">录像问题</a></li><li><a href="/zh/windows/manual/network-and-account-problems/">网络和账号问题</a></li><li><a href="/zh/windows/manual/settings-reference/">所有设置、默认值和范围</a></li><li><a href="/zh/windows/manual/keyboard-and-mouse/">键盘和鼠标</a></li><li><a href="/zh/windows/manual/glossary/">术语表</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/windows/manual/">ProSight Windows 版使用说明书</a></p>
+<h1>摄像头的设置</h1>
+<p class="lede">每台摄像头有自己的设置窗口，这里的设置只对这台摄像头有效。对所有摄像头有效的设置在“设置”页。</p>
+<nav class="here" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#open">打开设置窗口</a></li><li><a href="#all">窗口中的所有设置</a></li><li><a href="#connection">连接</a></li><li><a href="#not-here">这里不能更改什么</a></li></ul></nav>
+<h2 id="open">打开设置窗口</h2>
+<p>在<strong>实时</strong>页点摄像头下方的<strong>设置</strong>，或在<strong>设置</strong>页顶部的列表中点摄像头名称旁的“设置”。点<strong>保存</strong>后更改才会生效。点<strong>关闭</strong>则一切保持原样。</p>
+<figure class="shot"><a href="/img/pc/manual/camera-settings.png"><img src="/img/pc/manual/camera-settings.png" width="610" height="428" style="max-width:min(100%,610px)" loading="lazy" alt="摄像头设置的上半部分。"></a><figcaption>摄像头设置的上半部分。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/settings-cameras.png"><img src="/img/pc/manual/settings-cameras.png" width="980" height="255" style="max-width:min(100%,980px)" loading="lazy" alt="“设置”页上的摄像头列表，显示每台摄像头的当前状态。"></a><figcaption>“设置”页上的摄像头列表，显示每台摄像头的当前状态。</figcaption></figure>
+<h2 id="all">窗口中的所有设置</h2>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>名称</strong></td><td>显示在画面下方、事件和通知中，也用于新文件夹的名称</td><td>添加时填写的名称</td><td>文字</td></tr>
+<tr><td><strong>录像</strong></td><td><a href="/zh/windows/manual/recording-modes/">什么时候录像</a></td><td><strong>事件录像</strong></td><td>事件、全天、<a href="/zh/windows/manual/recording-schedule/">时间表</a> <span class="plus">Plus</span>、不录像</td></tr>
+<tr><td><strong>什么算作事件</strong></td><td><a href="/zh/windows/manual/recording-modes/#what-counts">事件录像时保留什么</a></td><td><strong>任何移动</strong></td><td>任何移动，或只有人和车辆</td></tr>
+<tr><td><strong>录制声音</strong></td><td>录像中包含摄像头的声音</td><td>开启</td><td>开启、关闭</td></tr>
+<tr><td><strong>在时间轴上标出移动</strong></td><td>侦测移动并记录为事件</td><td>开启</td><td>开启、关闭</td></tr>
+<tr><td><strong>摄像头被遮挡、被转开或严重失焦时通知我</strong></td><td><a href="/zh/windows/manual/covered-or-moved-camera/">留意画面是否正常</a></td><td>开启</td><td>开启、关闭</td></tr>
+<tr><td><strong>同时记录摄像头自己发现的情况</strong></td><td><a href="/zh/windows/manual/camera-events/">来自摄像头的事件</a>。只有摄像头提供事件时才显示</td><td>关闭</td><td>开启、关闭</td></tr>
+<tr><td><strong>移动灵敏度</strong></td><td><a href="/zh/windows/manual/movement/#sensitivity">多小的变化就算移动</a></td><td>50</td><td>1 到 100</td></tr>
+<tr><td><strong>有移动时进行识别</strong></td><td><a href="/zh/windows/manual/detection/">识别</a>人、车辆和动物</td><td>开启，识别人和车辆</td><td>至少选一种</td></tr>
+<tr><td><strong>需要的把握程度</strong></td><td><a href="/zh/windows/manual/detection/#sure">识别结果必须达到的程度</a></td><td>50%</td><td>20% 到 95%，每级 5%</td></tr>
+<tr><td><strong>安防规则</strong> <span class="plus">Plus</span></td><td>画面上的<a href="/zh/windows/manual/security-rules/">区域、警戒线和提醒</a></td><td>无</td><td>最多 16 条</td></tr>
+<tr><td><strong>录像保存到</strong> <span class="plus">Plus</span></td><td><a href="/zh/windows/manual/several-disks/">使用哪个文件夹</a>。有多个文件夹时才显示</td><td>第一个文件夹</td><td>你添加的文件夹</td></tr>
+<tr><td><strong>最多占用</strong> <span class="plus">Plus</span></td><td><a href="/zh/windows/manual/keep-recordings/#one-camera">这台摄像头的空间</a></td><td><strong>按文件夹的上限</strong></td><td>以 GB 为单位的数值</td></tr>
+<tr><td><strong>保留</strong> <span class="plus">Plus</span></td><td><a href="/zh/windows/manual/keep-recordings/#one-camera">这台摄像头的保留天数</a></td><td><strong>与所有摄像头相同</strong></td><td>1 到 3650 天</td></tr>
+<tr><td><strong>ONVIF 端口</strong></td><td>见<a href="/zh/windows/manual/camera-settings/#connection">下文</a></td><td>查找到的值</td><td>1 到 65535</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/pc/manual/camera-switches.png"><img src="/img/pc/manual/camera-switches.png" width="598" height="188" style="max-width:min(100%,598px)" loading="lazy" alt="窗口中间部分：声音、移动、画面检查、灵敏度和识别。"></a><figcaption>窗口中间部分：声音、移动、画面检查、灵敏度和识别。</figcaption></figure>
+<h2 id="connection">连接</h2>
+<p>打开窗口最后的<strong>连接</strong>。</p>
+<figure class="shot"><a href="/img/pc/manual/camera-connection.png"><img src="/img/pc/manual/camera-connection.png" width="598" height="223" style="max-width:min(100%,598px)" loading="lazy" alt="ONVIF 端口，以及摄像头表示自己能做什么。"></a><figcaption>ONVIF 端口，以及摄像头表示自己能做什么。</figcaption></figure>
+<ul>
+<li>转动摄像头和接收它自己报告的事件，都需要 <strong>ONVIF 端口</strong>。通过查找添加时会自动填好。如果是用 RTSP 地址添加的，请自己输入，通常是 80、8000 或 2020。摄像头没有 ONVIF 时请留空。</li>
+<li><strong>再次询问摄像头</strong>会重新询问摄像头能做什么，例如在升级摄像头或开启 ONVIF 之后使用。</li>
+</ul>
+<div class="tw"><table><thead><tr><th scope="col">回答</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>它可以转动和变焦：请在实时画面中点“转动”</td><td>可以<a href="/zh/windows/manual/turn-a-camera/">转动</a></td></tr>
+<tr><td>这台摄像头没有表示自己可以转动</td><td>这是固定摄像头，或者它的 ONVIF 用户没有转动权限</td></tr>
+<tr><td>还不知道这台摄像头能否转动</td><td>摄像头到现在还没有应答。请检查端口、用户名和密码</td></tr>
+</tbody></table></div>
+<h2 id="not-here">这里不能更改什么</h2>
+<p>0.4.0 版中，RTSP 地址、用户名和密码在添加之后不能更改。如果摄像头里的这些信息变了，请<a href="/zh/windows/manual/rename-or-remove-a-camera/#new">移除摄像头再重新添加</a>。以前的录像会保留。</p>
+
+<nav class="pn"><a class="prev" href="/zh/windows/manual/main-and-sub-stream/"><span>上一页</span>主码流和子码流</a><a class="next" href="/zh/windows/manual/rename-or-remove-a-camera/"><span>下一页</span>重命名、移除或更换摄像头</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

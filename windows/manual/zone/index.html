@@ -5,6 +5,7 @@
 <meta name="description" content="Limit events to part of the camera picture with a zone in ProSight for Windows: is inside, enters or leaves, for people, vehicles or animals, by time.">
 <link rel="canonical" href="https://prosight.dimitec.ca/windows/manual/zone/">
 <link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/zone/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/zone/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/zone/">
 <meta property="og:title" content="Camera detection zone: ProSight for Windows"><meta property="og:description" content="Limit events to part of the camera picture with a zone in ProSight for Windows: is inside, enters or leaves, for people, vehicles or animals, by time."><meta property="og:url" content="https://prosight.dimitec.ca/windows/manual/zone/">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Zone","description":"Limit events to part of the camera picture with a zone in ProSight for Windows: is inside, enters or leaves, for people, vehicles or animals, by time.","url":"https://prosight.dimitec.ca/windows/manual/zone/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"ProSight for Windows: user manual","item":"https://prosight.dimitec.ca/windows/manual/"},{"@type":"ListItem","position":3,"name":"Zone","item":"https://prosight.dimitec.ca/windows/manual/zone/"}]}]</script>
@@ -14,7 +15,7 @@
 <div class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="/windows/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
-    
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="/windows/manual/zone/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh/windows/manual/zone/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul></details>
   </nav>
 </div></div>
 <div class="book wrap">
@@ -38,25 +39,25 @@
 <h2 id="set">Set it up</h2>
 <p>Draw it as described under <a href="/windows/manual/security-rules/#draw">Security rules</a>, then choose:</p>
 <div class="tw"><table><thead><tr><th scope="col">Setting</th><th scope="col">Choices</th><th scope="col">Default</th></tr></thead><tbody>
-<tr><td>What counts</td><td><strong lang="en">is inside</strong>, <strong lang="en">enters</strong>, <strong lang="en">leaves</strong></td><td><strong lang="en">is inside</strong></td></tr>
-<tr><td>Whom it is for</td><td><strong lang="en">People</strong>, <strong lang="en">Vehicles</strong>, <strong lang="en">Animals</strong></td><td>People and vehicles</td></tr>
-<tr><td>When</td><td><strong lang="en">At all times</strong>, <strong lang="en">Only at these times</strong></td><td><strong lang="en">At all times</strong></td></tr>
+<tr><td>What counts</td><td><strong>is inside</strong>, <strong>enters</strong>, <strong>leaves</strong></td><td><strong>is inside</strong></td></tr>
+<tr><td>Whom it is for</td><td><strong>People</strong>, <strong>Vehicles</strong>, <strong>Animals</strong></td><td>People and vehicles</td></tr>
+<tr><td>When</td><td><strong>At all times</strong>, <strong>Only at these times</strong></td><td><strong>At all times</strong></td></tr>
 </tbody></table></div>
 <h2 id="choice">Which one?</h2>
 <div class="tw"><table><thead><tr><th scope="col">Choice</th><th scope="col">Counts</th><th scope="col">Good for</th></tr></thead><tbody>
-<tr><td><strong lang="en">is inside</strong></td><td>Everybody who is in the area while something moves</td><td>A garden, a drive</td></tr>
-<tr><td><strong lang="en">enters</strong></td><td>Those seen first outside and then inside</td><td>A gate, a path to the door</td></tr>
-<tr><td><strong lang="en">leaves</strong></td><td>Those seen first inside and then outside</td><td>A yard that things should not leave</td></tr>
+<tr><td><strong>is inside</strong></td><td>Everybody who is in the area while something moves</td><td>A garden, a drive</td></tr>
+<tr><td><strong>enters</strong></td><td>Those seen first outside and then inside</td><td>A gate, a path to the door</td></tr>
+<tr><td><strong>leaves</strong></td><td>Those seen first inside and then outside</td><td>A yard that things should not leave</td></tr>
 </tbody></table></div>
 <p>&quot;Enters&quot; and &quot;leaves&quot; need to see somebody on both sides of the edge. Whoever steps out of a door in the middle of the zone has not entered it. Leave some room around the zone, and do not draw it up to the edge of the picture on the side from which people come.</p>
 <h2 id="result">What you get</h2>
-<p>The event has the name of the zone, and the notice says for example: Person entered &quot;Lawn&quot;. Under <strong lang="en">Events</strong> you can filter by <strong lang="en">Zone</strong>.</p>
+<p>The event has the name of the zone, and the notice says for example: Person entered &quot;Lawn&quot;. Under <strong>Events</strong> you can filter by <strong>Zone</strong>.</p>
 <p>Movement outside is still noticed, but only as &quot;Movement&quot;. To record only what the zone catches, also choose <a href="/windows/manual/recording-modes/#what-counts">Only when people or vehicles are seen</a>.</p>
 <h2 id="tips">If it does not work</h2>
 <ul>
 <li>Nobody is caught: look where the feet are in the picture. Make the area larger towards the camera.</li>
 <li>The street is still caught: large vehicles reach into the area with their lower edge. Move the border away from the street.</li>
-<li>With <strong lang="en">enters</strong> somebody is missed: they came too quickly or were not seen outside. Try <strong lang="en">is inside</strong>.</li>
+<li>With <strong>enters</strong> somebody is missed: they came too quickly or were not seen outside. Try <strong>is inside</strong>.</li>
 </ul>
 
 <nav class="pn"><a class="prev" href="/windows/manual/security-rules/"><span>Previous</span>Security rules</a><a class="next" href="/windows/manual/line/"><span>Next</span>Line</a></nav></main></div>

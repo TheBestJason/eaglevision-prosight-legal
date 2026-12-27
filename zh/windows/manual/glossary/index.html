@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>摄像头和录像机术语解释：ProSight Windows 版</title>
+<meta name="description" content="简单解释 RTSP、ONVIF、NVR、主码流和子码流、H.264、H.265、关键帧、云台、DHCP、NAS，以及 ProSight Windows 版说明书中的其他术语。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/windows/manual/glossary/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/glossary/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/glossary/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/glossary/">
+<meta property="og:title" content="摄像头和录像机术语解释：ProSight Windows 版"><meta property="og:description" content="简单解释 RTSP、ONVIF、NVR、主码流和子码流、H.264、H.265、关键帧、云台、DHCP、NAS，以及 ProSight Windows 版说明书中的其他术语。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/windows/manual/glossary/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"术语表","description":"简单解释 RTSP、ONVIF、NVR、主码流和子码流、H.264、H.265、关键帧、云台、DHCP、NAS，以及 ProSight Windows 版说明书中的其他术语。","url":"https://prosight.dimitec.ca/zh/windows/manual/glossary/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"ProSight Windows 版使用说明书","item":"https://prosight.dimitec.ca/zh/windows/manual/"},{"@type":"ListItem","position":3,"name":"术语表","item":"https://prosight.dimitec.ca/zh/windows/manual/glossary/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/windows/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/windows/manual/glossary/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/windows/manual/glossary/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/windows/manual/requirements/">需要准备什么</a></li><li><a href="/zh/windows/manual/install/">安装</a></li><li><a href="/zh/windows/manual/first-start/">第一次启动</a></li><li><a href="/zh/windows/manual/window-and-tray-icon/">窗口和时钟旁的图标</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/windows/manual/prepare-a-camera/">准备摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera/">添加摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera-by-address/">按地址添加摄像头</a></li><li><a href="/zh/windows/manual/main-and-sub-stream/">主码流和子码流</a></li><li><a href="/zh/windows/manual/camera-settings/">摄像头的设置</a></li><li><a href="/zh/windows/manual/rename-or-remove-a-camera/">重命名、移除或更换摄像头</a></li><li><a href="/zh/windows/manual/camera-events/">摄像头自己发现的情况</a></li><li><a href="/zh/windows/manual/covered-or-moved-camera/">摄像头被遮挡、移动或失焦时</a></li></ul>
+<p class="pt">观看实时画面</p><ul><li><a href="/zh/windows/manual/live-view/">实时画面</a></li><li><a href="/zh/windows/manual/layouts/">布局、分页和自动翻页</a></li><li><a href="/zh/windows/manual/zoom-sound-and-pictures/">缩放、声音和保存图片</a></li><li><a href="/zh/windows/manual/turn-a-camera/">转动摄像头（云台）</a></li></ul>
+<p class="pt">录像</p><ul><li><a href="/zh/windows/manual/recording-modes/">摄像头什么时候录像</a></li><li><a href="/zh/windows/manual/recording-schedule/">按时间表录像</a></li><li><a href="/zh/windows/manual/movement/">移动：灵敏度和秒数</a></li><li><a href="/zh/windows/manual/storage-space/">硬盘空间</a></li><li><a href="/zh/windows/manual/keep-recordings/">录像保留多久</a></li><li><a href="/zh/windows/manual/several-disks/">使用多块硬盘</a></li><li><a href="/zh/windows/manual/second-copy/">第二份备份</a></li><li><a href="/zh/windows/manual/recording-files/">录像文件</a></li></ul>
+<p class="pt">查找录像</p><ul><li><a href="/zh/windows/manual/playback/">回放</a></li><li><a href="/zh/windows/manual/timeline/">时间轴</a></li><li><a href="/zh/windows/manual/export-a-clip/">导出片段</a></li><li><a href="/zh/windows/manual/protect-and-delete/">保护和删除录像</a></li><li><a href="/zh/windows/manual/events/">事件</a></li><li><a href="/zh/windows/manual/problems/">问题</a></li><li><a href="/zh/windows/manual/notifications/">通知</a></li></ul>
+<p class="pt">人、车辆和动物</p><ul><li><a href="/zh/windows/manual/detection/">人、车辆和动物</a></li><li><a href="/zh/windows/manual/detection-model/">标准还是更准确</a></li><li><a href="/zh/windows/manual/graphics-chip/">使用显卡</a></li></ul>
+<p class="pt">安防规则和计数</p><ul><li><a href="/zh/windows/manual/security-rules/">安防规则</a></li><li><a href="/zh/windows/manual/zone/">区域</a></li><li><a href="/zh/windows/manual/line/">警戒线</a></li><li><a href="/zh/windows/manual/staying-too-long/">滞留过久</a></li><li><a href="/zh/windows/manual/no-parking-zone/">禁停区</a></li><li><a href="/zh/windows/manual/too-many-people/">人数过多</a></li><li><a href="/zh/windows/manual/counting-line/">计数线</a></li><li><a href="/zh/windows/manual/counting-page/">“计数”页</a></li></ul>
+<p class="pt">在家里的其他设备上观看</p><ul><li><a href="/zh/windows/manual/network-viewing/">在家里的其他设备上观看</a></li><li><a href="/zh/windows/manual/network-users/">用户名、密码和权限</a></li><li><a href="/zh/windows/manual/view-on-a-phone/">在手机或平板上</a></li></ul>
+<p class="pt">账号和订阅</p><ul><li><a href="/zh/windows/manual/account/">账号</a></li><li><a href="/zh/windows/manual/subscription/">订阅</a></li></ul>
+<p class="pt">维护 ProSight</p><ul><li><a href="/zh/windows/manual/update/">更新</a></li><li><a href="/zh/windows/manual/move-to-another-pc/">换到另一台电脑或硬盘</a></li><li><a href="/zh/windows/manual/uninstall/">卸载</a></li><li><a href="/zh/windows/manual/files-and-log/">文件、日志和网络端口</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/windows/manual/camera-problems/">摄像头问题</a></li><li><a href="/zh/windows/manual/recording-problems/">录像问题</a></li><li><a href="/zh/windows/manual/network-and-account-problems/">网络和账号问题</a></li><li><a href="/zh/windows/manual/settings-reference/">所有设置、默认值和范围</a></li><li><a href="/zh/windows/manual/keyboard-and-mouse/">键盘和鼠标</a></li><li><a href="/zh/windows/manual/glossary/" aria-current="page">术语表</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/windows/manual/">ProSight Windows 版使用说明书</a></p>
+<h1>术语表</h1>
+<p class="lede">本说明书和摄像头菜单中使用的术语。</p>
+
+<div class="tw"><table><thead><tr><th scope="col">术语</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>管理员</td><td>在家里的其他设备上：还可以更改摄像头和设置的人</td></tr>
+<tr><td>提醒</td><td>由<a href="/zh/windows/manual/security-rules/">规则</a>产生的单独事件，例如有人滞留过久</td></tr>
+<tr><td>码率</td><td>摄像头每秒传送多少数据。码率越高，画面越好，占用的硬盘空间也越多</td></tr>
+<tr><td>证书、指纹</td><td>用来证明设备连接的是正确的电脑。<a href="/zh/windows/manual/network-viewing/#fingerprint">指纹</a>是证书的简短编号</td></tr>
+<tr><td>片段</td><td>保存为一个<a href="/zh/windows/manual/export-a-clip/">文件</a>的一段时间</td></tr>
+<tr><td>编解码格式</td><td>视频的压缩方式，这里是 H.264 或 H.265</td></tr>
+<tr><td>识别</td><td>在画面中认出<a href="/zh/windows/manual/detection/">人、车辆和动物</a></td></tr>
+<tr><td>DHCP 保留</td><td>路由器中的一项设置，让设备始终使用同一个地址</td></tr>
+<tr><td>DirectML</td><td>Windows 的一个组件，程序通过它使用<a href="/zh/windows/manual/graphics-chip/">显卡</a></td></tr>
+<tr><td>事件</td><td>一次移动，有开始、结束和一张图片</td></tr>
+<tr><td>防火墙</td><td>Windows 的一部分，决定从网络上可以访问哪些程序</td></tr>
+<tr><td>固定摄像头</td><td>没有电机的摄像头</td></tr>
+<tr><td>H.264</td><td>常见的视频压缩方式，几乎所有设备都能播放</td></tr>
+<tr><td>H.265、HEVC</td><td>较新的压缩方式，占用空间更少，但不是每台设备都能播放</td></tr>
+<tr><td>IP 地址</td><td>设备在网络中的编号，例如 192.168.1.50</td></tr>
+<tr><td>关键帧、I 帧</td><td>视频中的完整画面。录像和片段都从关键帧开始</td></tr>
+<tr><td>标准模型</td><td>两个<a href="/zh/windows/manual/detection-model/">识别模型</a>中较小、较快的一个</td></tr>
+<tr><td>主码流</td><td>摄像头的大画面，<a href="/zh/windows/manual/main-and-sub-stream/">录像</a>用的就是它</td></tr>
+<tr><td>mediamtx</td><td>随 ProSight 提供的程序，把实时视频传到窗口</td></tr>
+<tr><td>MP4</td><td>保存录像所用的文件格式</td></tr>
+<tr><td>NAS</td><td>家中在网络里提供硬盘空间的设备，可以存放<a href="/zh/windows/manual/second-copy/">第二份备份</a></td></tr>
+<tr><td>Node.js</td><td>运行 ProSight 录像程序的软件，在防火墙中显示为这个名称</td></tr>
+<tr><td>NVR</td><td>网络录像机。有了 ProSight，你的电脑就是一台</td></tr>
+<tr><td>ONVIF</td><td>一种标准，用来查找摄像头、获取视频流和转动摄像头</td></tr>
+<tr><td>地点</td><td>一个名称，多条<a href="/zh/windows/manual/counting-line/">计数线</a>可以用它合并计数</td></tr>
+<tr><td>端口</td><td>一个数字，表示要使用设备的哪项服务，例如 RTSP 是 554</td></tr>
+<tr><td>预置位、已保存的位置</td><td>保存在可转动摄像头中的一个朝向</td></tr>
+<tr><td>受保护</td><td><a href="/zh/windows/manual/protect-and-delete/">绝不会</a>为了腾空间而清除的录像</td></tr>
+<tr><td>云台（PTZ）</td><td>左右转动、上下转动和变焦：可以<a href="/zh/windows/manual/turn-a-camera/">转动</a>的摄像头</td></tr>
+<tr><td>RTSP</td><td>摄像头在网络中传送视频的方式</td></tr>
+<tr><td>智能应用控制</td><td>Windows 11 的一项保护，会阻止没有已知签名的程序。请保持开启</td></tr>
+<tr><td>子码流</td><td>摄像头的小画面，用于移动侦测和更轻松地显示实时画面</td></tr>
+<tr><td>时间轴</td><td>“回放”中的长条，显示什么时候有<a href="/zh/windows/manual/timeline/">录像</a></td></tr>
+<tr><td>转码</td><td>转换成另一种格式，这里指为实时画面把 H.265 转成 H.264</td></tr>
+<tr><td>托盘</td><td>Windows 时钟旁放置小图标的地方</td></tr>
+<tr><td>观看者</td><td>在家里的其他设备上：只能观看的人</td></tr>
+<tr><td>WebRTC</td><td>把实时视频快速传到窗口的方式</td></tr>
+<tr><td>区域</td><td>画在画面上的范围，决定<a href="/zh/windows/manual/zone/">什么算数</a></td></tr>
+</tbody></table></div>
+
+<nav class="pn"><a class="prev" href="/zh/windows/manual/keyboard-and-mouse/"><span>上一页</span>键盘和鼠标</a><span></span></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

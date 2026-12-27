@@ -5,6 +5,7 @@
 <meta name="description" content="Fix recording problems in ProSight for Windows: missing recordings, a full disk, too many or too few events, people not recognised, playback and high load.">
 <link rel="canonical" href="https://prosight.dimitec.ca/windows/manual/recording-problems/">
 <link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/recording-problems/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/recording-problems/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/recording-problems/">
 <meta property="og:title" content="Missing recordings and too many events: ProSight for Windows"><meta property="og:description" content="Fix recording problems in ProSight for Windows: missing recordings, a full disk, too many or too few events, people not recognised, playback and high load."><meta property="og:url" content="https://prosight.dimitec.ca/windows/manual/recording-problems/">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Recording problems","description":"Fix recording problems in ProSight for Windows: missing recordings, a full disk, too many or too few events, people not recognised, playback and high load.","url":"https://prosight.dimitec.ca/windows/manual/recording-problems/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"ProSight for Windows: user manual","item":"https://prosight.dimitec.ca/windows/manual/"},{"@type":"ListItem","position":3,"name":"Recording problems","item":"https://prosight.dimitec.ca/windows/manual/recording-problems/"}]}]</script>
@@ -14,7 +15,7 @@
 <div class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="/windows/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
-    
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="/windows/manual/recording-problems/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh/windows/manual/recording-problems/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul></details>
   </nav>
 </div></div>
 <div class="book wrap">
@@ -35,11 +36,11 @@
 <nav class="here" aria-label="On this page"><p>On this page</p><ul><li><a href="#missing">Recordings are missing</a></li><li><a href="#folder">&quot;The recording folder is not available&quot;</a></li><li><a href="#full">Recording has stopped: no space</a></li><li><a href="#many">There are too many events</a></li><li><a href="#few">Something moved, but there is no event</a></li><li><a href="#detection">People or vehicles are not recognised</a></li><li><a href="#slow">The PC is slow or loud</a></li><li><a href="#play">A recording cannot be played</a></li><li><a href="#clip">A clip begins too early or has jumps</a></li></ul></nav>
 <h2 id="missing">Recordings are missing</h2>
 <ol>
-<li>Open <strong lang="en">Events</strong>, <a href="/windows/manual/problems/">Problems</a>, and look at the time in question.</li>
+<li>Open <strong>Events</strong>, <a href="/windows/manual/problems/">Problems</a>, and look at the time in question.</li>
 <li>&quot;ProSight was not running&quot;: the PC was off, asleep, or nobody had signed in to Windows. Set <a href="/windows/manual/first-start/#sleep">sleep to Never</a> and tick <a href="/windows/manual/first-start/#autostart">Start with Windows</a>.</li>
 <li>&quot;… is offline&quot; or &quot;is not recording&quot;: see <a href="/windows/manual/camera-problems/#offline">Camera problems</a>.</li>
-<li>No problem listed: the camera records only events, and nothing was noticed. Raise the <a href="/windows/manual/movement/#sensitivity">sensitivity</a>, or choose <strong lang="en">Record all the time</strong>.</li>
-<li><strong lang="en">Only when people or vehicles are seen</strong> is chosen: detection may have missed it. Choose <strong lang="en">Any movement</strong>.</li>
+<li>No problem listed: the camera records only events, and nothing was noticed. Raise the <a href="/windows/manual/movement/#sensitivity">sensitivity</a>, or choose <strong>Record all the time</strong>.</li>
+<li><strong>Only when people or vehicles are seen</strong> is chosen: detection may have missed it. Choose <strong>Any movement</strong>.</li>
 <li>Older days are missing: the space or the number of days was reached. <a href="/windows/manual/keep-recordings/">How long recordings are kept</a></li>
 </ol>
 <h2 id="folder">&quot;The recording folder is not available&quot;</h2>
@@ -47,31 +48,31 @@
 <h2 id="full">Recording has stopped: no space</h2>
 <ul>
 <li>Look at the bar under <a href="/windows/manual/storage-space/#bar">Where recordings go</a>. Are other files filling the disk?</li>
-<li>Raise <strong lang="en">Space for recordings</strong>, if the disk has room.</li>
-<li>Choose <strong lang="en">Delete the oldest recordings</strong> instead of <strong lang="en">Stop recording</strong>.</li>
+<li>Raise <strong>Space for recordings</strong>, if the disk has room.</li>
+<li>Choose <strong>Delete the oldest recordings</strong> instead of <strong>Stop recording</strong>.</li>
 <li>Stop protecting old recordings, and delete clips you no longer need from the folder <code>Exports</code>.</li>
 </ul>
 <h2 id="many">There are too many events</h2>
 <ul>
-<li>Lower <strong lang="en">Sensitivity to movement</strong> in steps of 10.</li>
-<li>Leave <strong lang="en">Show all movement</strong> off under <strong lang="en">Events</strong>.</li>
+<li>Lower <strong>Sensitivity to movement</strong> in steps of 10.</li>
+<li>Leave <strong>Show all movement</strong> off under <strong>Events</strong>.</li>
 <li>Draw a <a href="/windows/manual/zone/">zone</a> around what matters. <span class="plus">Plus</span></li>
 <li>Clean the lens, and keep branches out of the picture. <a href="/windows/manual/movement/#fewer">Fewer false events</a></li>
 </ul>
 <h2 id="few">Something moved, but there is no event</h2>
 <ul>
-<li><strong lang="en">Events</strong> shows only people and vehicles at first. Choose <strong lang="en">Show all movement</strong>.</li>
+<li><strong>Events</strong> shows only people and vehicles at first. Choose <strong>Show all movement</strong>.</li>
 <li>Raise the sensitivity.</li>
-<li><strong lang="en">Mark movement on the timeline</strong> has to be ticked.</li>
+<li><strong>Mark movement on the timeline</strong> has to be ticked.</li>
 <li>Small or slow things far away are often too little change. Move the camera closer.</li>
 </ul>
 <h2 id="detection">People or vehicles are not recognised</h2>
 <ul>
-<li><strong lang="en">Look for them when something moves</strong> has to be ticked in the camera's <strong lang="en">Settings</strong>, and <strong lang="en">People</strong> or <strong lang="en">Vehicles</strong> chosen.</li>
-<li>Lower <strong lang="en">How sure it has to be</strong>.</li>
+<li><strong>Look for them when something moves</strong> has to be ticked in the camera's <strong>Settings</strong>, and <strong>People</strong> or <strong>Vehicles</strong> chosen.</li>
+<li>Lower <strong>How sure it has to be</strong>.</li>
 <li>With a zone or line, only what they catch counts. Are the feet inside? <a href="/windows/manual/security-rules/#feet">Security rules</a></li>
 <li>Far away, at night, or from straight above much is missed. The <a href="/windows/manual/detection-model/">more accurate model</a> misses less. <span class="plus">Plus</span></li>
-<li>Read the line at the end of <strong lang="en">People, vehicles and animals</strong> on the <strong lang="en">Settings</strong> page. If it gives an error, restart ProSight.</li>
+<li>Read the line at the end of <strong>People, vehicles and animals</strong> on the <strong>Settings</strong> page. If it gives an error, restart ProSight.</li>
 </ul>
 <div class="tw"><table><thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead><tbody>
 <tr><td>The detection model is damaged. Install ProSight again.</td><td><a href="/windows/manual/update/">Install</a> the same version over itself</td></tr>
@@ -82,9 +83,9 @@
 <ul>
 <li>Close the window. Recording goes on, and live video no longer has to be shown.</li>
 <li>Give every camera a <a href="/windows/manual/main-and-sub-stream/">sub stream</a> in H.264.</li>
-<li>Lower <strong lang="en">Processor time it may use</strong>. More pictures are then skipped.</li>
-<li>Go back to the <strong lang="en">Standard</strong> model, or let the <a href="/windows/manual/graphics-chip/">graphics chip</a> do the detection. <span class="plus">Plus</span></li>
-<li>Take off <strong lang="en">Look for them when something moves</strong> where you do not need it.</li>
+<li>Lower <strong>Processor time it may use</strong>. More pictures are then skipped.</li>
+<li>Go back to the <strong>Standard</strong> model, or let the <a href="/windows/manual/graphics-chip/">graphics chip</a> do the detection. <span class="plus">Plus</span></li>
+<li>Take off <strong>Look for them when something moves</strong> where you do not need it.</li>
 </ul>
 <h2 id="play">A recording cannot be played</h2>
 <ul>

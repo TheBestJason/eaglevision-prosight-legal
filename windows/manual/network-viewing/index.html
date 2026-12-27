@@ -5,6 +5,7 @@
 <meta name="description" content="Open live view and recordings of your PC recorder on a phone at home with ProSight for Windows: password, address, fingerprint and Windows Firewall.">
 <link rel="canonical" href="https://prosight.dimitec.ca/windows/manual/network-viewing/">
 <link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/network-viewing/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/network-viewing/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/network-viewing/">
 <meta property="og:title" content="View cameras from a phone at home: ProSight for Windows"><meta property="og:description" content="Open live view and recordings of your PC recorder on a phone at home with ProSight for Windows: password, address, fingerprint and Windows Firewall."><meta property="og:url" content="https://prosight.dimitec.ca/windows/manual/network-viewing/">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Viewing from other devices at home","description":"Open live view and recordings of your PC recorder on a phone at home with ProSight for Windows: password, address, fingerprint and Windows Firewall.","url":"https://prosight.dimitec.ca/windows/manual/network-viewing/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"ProSight for Windows: user manual","item":"https://prosight.dimitec.ca/windows/manual/"},{"@type":"ListItem","position":3,"name":"Viewing from other devices at home","item":"https://prosight.dimitec.ca/windows/manual/network-viewing/"}]}]</script>
@@ -14,7 +15,7 @@
 <div class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="/windows/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
-    
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="/windows/manual/network-viewing/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh/windows/manual/network-viewing/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul></details>
   </nav>
 </div></div>
 <div class="book wrap">
@@ -38,10 +39,10 @@
 <h2 id="on">Switch it on</h2>
 <p>Do this on the PC that records.</p>
 <ol>
-<li>On the <strong lang="en">Settings</strong> page, go to <strong lang="en">Viewing on the home network</strong>.</li>
-<li>Choose <strong lang="en">Add an admin, to begin with</strong>. Enter a name and a password of at least 10 characters, twice, and choose <strong lang="en">Save</strong>. More about this under <a href="/windows/manual/network-users/">Names and passwords</a>.</li>
-<li>Tick <strong lang="en">Let other devices at home look</strong>. Read the box and choose <strong lang="en">Switch it on</strong>.</li>
-<li>If Windows asks about <strong lang="en">Node.js</strong> and <strong lang="en">mediamtx</strong>, allow both on <strong lang="en">private</strong> networks and not on public ones.</li>
+<li>On the <strong>Settings</strong> page, go to <strong>Viewing on the home network</strong>.</li>
+<li>Choose <strong>Add an admin, to begin with</strong>. Enter a name and a password of at least 10 characters, twice, and choose <strong>Save</strong>. More about this under <a href="/windows/manual/network-users/">Names and passwords</a>.</li>
+<li>Tick <strong>Let other devices at home look</strong>. Read the box and choose <strong>Switch it on</strong>.</li>
+<li>If Windows asks about <strong>Node.js</strong> and <strong>mediamtx</strong>, allow both on <strong>private</strong> networks and not on public ones.</li>
 </ol>
 <figure class="shot"><a href="/img/pc/manual/network-off.png"><img src="/img/pc/manual/network-off.png" width="980" height="205" style="max-width:min(100%,980px)" loading="lazy" alt="Before the first admin is added."></a><figcaption>Before the first admin is added.</figcaption></figure>
 <figure class="shot"><a href="/img/pc/manual/network-switch-on.png"><img src="/img/pc/manual/network-switch-on.png" width="962" height="225" style="max-width:min(100%,962px)" loading="lazy" alt="What you should know before switching it on."></a><figcaption>What you should know before switching it on.</figcaption></figure>
@@ -58,8 +59,8 @@
 <p>The connection is encrypted with a certificate made on your PC. No outside authority has signed it, and that is what the browser warns about. To make sure that you are really connected to your PC:</p>
 <ol>
 <li>On the warning page, open the details of the certificate and find its SHA-256 fingerprint.</li>
-<li>Compare it with the one on the <strong lang="en">Settings</strong> page of ProSight.</li>
-<li>Go on only if they are the same. In most browsers this is under <strong lang="en">Advanced</strong>.</li>
+<li>Compare it with the one on the <strong>Settings</strong> page of ProSight.</li>
+<li>Go on only if they are the same. In most browsers this is under <strong>Advanced</strong>.</li>
 </ol>
 <p>The certificate is good for 820 days and is renewed in its last month. Each device then warns once more.</p>
 <h2 id="firewall">Windows Firewall</h2>
@@ -68,7 +69,7 @@
 <tr><td>Node.js</td><td>TCP 47827</td><td>The pages, pictures and recordings</td></tr>
 <tr><td>mediamtx</td><td>UDP 47826</td><td>Live video. Without it live video still comes, one to two seconds later</td></tr>
 </tbody></table></div>
-<p>If you chose wrongly when Windows asked, search in the Start menu for &quot;Allow an app through Windows Firewall&quot;, and tick both programs in the column <strong lang="en">Private</strong>. Also check that Windows treats your home network as a private one, under Settings, Network &amp; internet.</p>
+<p>If you chose wrongly when Windows asked, search in the Start menu for &quot;Allow an app through Windows Firewall&quot;, and tick both programs in the column <strong>Private</strong>. Also check that Windows treats your home network as a private one, under Settings, Network &amp; internet.</p>
 <p>Do not switch the firewall off.</p>
 <h2 id="messages">Messages</h2>
 <div class="tw"><table><thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead><tbody>

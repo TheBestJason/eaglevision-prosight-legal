@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>云台控制和预置位：ProSight Windows 版</title>
+<meta name="description" content="在 ProSight Windows 版中通过 ONVIF 转动云台摄像头并变焦：方向箭头、速度、停止、保存位置，以及关于用户和端口的消息是什么意思。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/windows/manual/turn-a-camera/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/turn-a-camera/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/turn-a-camera/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/turn-a-camera/">
+<meta property="og:title" content="云台控制和预置位：ProSight Windows 版"><meta property="og:description" content="在 ProSight Windows 版中通过 ONVIF 转动云台摄像头并变焦：方向箭头、速度、停止、保存位置，以及关于用户和端口的消息是什么意思。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/windows/manual/turn-a-camera/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"转动摄像头（云台）","description":"在 ProSight Windows 版中通过 ONVIF 转动云台摄像头并变焦：方向箭头、速度、停止、保存位置，以及关于用户和端口的消息是什么意思。","url":"https://prosight.dimitec.ca/zh/windows/manual/turn-a-camera/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"ProSight Windows 版使用说明书","item":"https://prosight.dimitec.ca/zh/windows/manual/"},{"@type":"ListItem","position":3,"name":"转动摄像头（云台）","item":"https://prosight.dimitec.ca/zh/windows/manual/turn-a-camera/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/windows/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/windows/manual/turn-a-camera/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/windows/manual/turn-a-camera/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/windows/manual/requirements/">需要准备什么</a></li><li><a href="/zh/windows/manual/install/">安装</a></li><li><a href="/zh/windows/manual/first-start/">第一次启动</a></li><li><a href="/zh/windows/manual/window-and-tray-icon/">窗口和时钟旁的图标</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/windows/manual/prepare-a-camera/">准备摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera/">添加摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera-by-address/">按地址添加摄像头</a></li><li><a href="/zh/windows/manual/main-and-sub-stream/">主码流和子码流</a></li><li><a href="/zh/windows/manual/camera-settings/">摄像头的设置</a></li><li><a href="/zh/windows/manual/rename-or-remove-a-camera/">重命名、移除或更换摄像头</a></li><li><a href="/zh/windows/manual/camera-events/">摄像头自己发现的情况</a></li><li><a href="/zh/windows/manual/covered-or-moved-camera/">摄像头被遮挡、移动或失焦时</a></li></ul>
+<p class="pt">观看实时画面</p><ul><li><a href="/zh/windows/manual/live-view/">实时画面</a></li><li><a href="/zh/windows/manual/layouts/">布局、分页和自动翻页</a></li><li><a href="/zh/windows/manual/zoom-sound-and-pictures/">缩放、声音和保存图片</a></li><li><a href="/zh/windows/manual/turn-a-camera/" aria-current="page">转动摄像头（云台）</a></li></ul>
+<p class="pt">录像</p><ul><li><a href="/zh/windows/manual/recording-modes/">摄像头什么时候录像</a></li><li><a href="/zh/windows/manual/recording-schedule/">按时间表录像</a></li><li><a href="/zh/windows/manual/movement/">移动：灵敏度和秒数</a></li><li><a href="/zh/windows/manual/storage-space/">硬盘空间</a></li><li><a href="/zh/windows/manual/keep-recordings/">录像保留多久</a></li><li><a href="/zh/windows/manual/several-disks/">使用多块硬盘</a></li><li><a href="/zh/windows/manual/second-copy/">第二份备份</a></li><li><a href="/zh/windows/manual/recording-files/">录像文件</a></li></ul>
+<p class="pt">查找录像</p><ul><li><a href="/zh/windows/manual/playback/">回放</a></li><li><a href="/zh/windows/manual/timeline/">时间轴</a></li><li><a href="/zh/windows/manual/export-a-clip/">导出片段</a></li><li><a href="/zh/windows/manual/protect-and-delete/">保护和删除录像</a></li><li><a href="/zh/windows/manual/events/">事件</a></li><li><a href="/zh/windows/manual/problems/">问题</a></li><li><a href="/zh/windows/manual/notifications/">通知</a></li></ul>
+<p class="pt">人、车辆和动物</p><ul><li><a href="/zh/windows/manual/detection/">人、车辆和动物</a></li><li><a href="/zh/windows/manual/detection-model/">标准还是更准确</a></li><li><a href="/zh/windows/manual/graphics-chip/">使用显卡</a></li></ul>
+<p class="pt">安防规则和计数</p><ul><li><a href="/zh/windows/manual/security-rules/">安防规则</a></li><li><a href="/zh/windows/manual/zone/">区域</a></li><li><a href="/zh/windows/manual/line/">警戒线</a></li><li><a href="/zh/windows/manual/staying-too-long/">滞留过久</a></li><li><a href="/zh/windows/manual/no-parking-zone/">禁停区</a></li><li><a href="/zh/windows/manual/too-many-people/">人数过多</a></li><li><a href="/zh/windows/manual/counting-line/">计数线</a></li><li><a href="/zh/windows/manual/counting-page/">“计数”页</a></li></ul>
+<p class="pt">在家里的其他设备上观看</p><ul><li><a href="/zh/windows/manual/network-viewing/">在家里的其他设备上观看</a></li><li><a href="/zh/windows/manual/network-users/">用户名、密码和权限</a></li><li><a href="/zh/windows/manual/view-on-a-phone/">在手机或平板上</a></li></ul>
+<p class="pt">账号和订阅</p><ul><li><a href="/zh/windows/manual/account/">账号</a></li><li><a href="/zh/windows/manual/subscription/">订阅</a></li></ul>
+<p class="pt">维护 ProSight</p><ul><li><a href="/zh/windows/manual/update/">更新</a></li><li><a href="/zh/windows/manual/move-to-another-pc/">换到另一台电脑或硬盘</a></li><li><a href="/zh/windows/manual/uninstall/">卸载</a></li><li><a href="/zh/windows/manual/files-and-log/">文件、日志和网络端口</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/windows/manual/camera-problems/">摄像头问题</a></li><li><a href="/zh/windows/manual/recording-problems/">录像问题</a></li><li><a href="/zh/windows/manual/network-and-account-problems/">网络和账号问题</a></li><li><a href="/zh/windows/manual/settings-reference/">所有设置、默认值和范围</a></li><li><a href="/zh/windows/manual/keyboard-and-mouse/">键盘和鼠标</a></li><li><a href="/zh/windows/manual/glossary/">术语表</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/windows/manual/">ProSight Windows 版使用说明书</a></p>
+<h1>转动摄像头（云台）</h1>
+<p class="lede">带电机的摄像头可以通过 ONVIF 转动和变焦，也可以转到保存在摄像头里的位置。</p>
+<nav class="here" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#needs">需要什么</a></li><li><a href="#move">转动</a></li><li><a href="#positions">已保存的位置</a></li><li><a href="#effects">转动对录像的影响</a></li><li><a href="#messages">消息</a></li></ul></nav>
+<h2 id="needs">需要什么</h2>
+<ul>
+<li>能转动或变焦的摄像头，并且开启了 ONVIF。</li>
+<li><a href="/zh/windows/manual/camera-settings/#connection">摄像头的设置</a>中填写了正确的 <strong>ONVIF 端口</strong>。</li>
+<li>有转动权限的摄像头用户。有些摄像头要求操作员或管理员。</li>
+</ul>
+<p>满足这些条件时，摄像头画面上会出现<strong>转动</strong>。在其他设备上，只有可以更改摄像头的人才能看到它。</p>
+<h2 id="move">转动</h2>
+<figure class="shot"><a href="/img/pc/manual/ptz.png"><img src="/img/pc/manual/ptz.png" width="609" height="528" style="max-width:min(100%,609px)" loading="lazy" alt="打开了转动面板的摄像头。"></a><figcaption>打开了转动面板的摄像头。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/ptz-panel.png"><img src="/img/pc/manual/ptz-panel.png" width="619" height="161" style="max-width:min(100%,619px)" loading="lazy" alt="方向箭头、变焦、速度，以及保存在摄像头里的位置。"></a><figcaption>方向箭头、变焦、速度，以及保存在摄像头里的位置。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">控件</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td>八个箭头</td><td>按住时转动，可以用鼠标，也可以用空格键或回车键</td></tr>
+<tr><td><strong>■</strong></td><td>立即停止</td></tr>
+<tr><td><strong>+</strong> 和 <strong>−</strong></td><td>按住时用镜头变焦</td></tr>
+<tr><td><strong>速度</strong></td><td><strong>慢</strong>、<strong>中</strong>（默认）或<strong>快</strong></td></tr>
+<tr><td><strong>转动</strong></td><td>打开和关闭面板</td></tr>
+</tbody></table></div>
+<p>松开按钮、窗口失去焦点或页面被隐藏时，摄像头就会停止。为防止连接中断，ProSight 还会告诉摄像头在 3 秒后自行停止。</p>
+<h2 id="positions">已保存的位置</h2>
+<div class="tw"><table><thead><tr><th scope="col">想要</th><th scope="col">这样做</th></tr></thead><tbody>
+<tr><td>转到某个位置</td><td>点名称旁的<strong>前往</strong></td></tr>
+<tr><td>保存现在的朝向</td><td>输入名称（最多 40 个字符），点<strong>保存</strong>，再点一次<strong>保存</strong>确认</td></tr>
+<tr><td>删除某个位置</td><td>点旁边的<strong>删除</strong>，再点一次<strong>删除</strong>确认</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/pc/manual/ptz-save.png"><img src="/img/pc/manual/ptz-save.png" width="619" height="237" style="max-width:min(100%,619px)" loading="lazy" alt="保存位置时会再确认一次，因为位置存在摄像头里。"></a><figcaption>保存位置时会再确认一次，因为位置存在摄像头里。</figcaption></figure>
+<p>位置保存<strong>在摄像头里</strong>，不在电脑上。所有使用这台摄像头的程序都能看到这些位置；你删除后，它们也会失去这些位置。没有名称的位置显示为“Position 1”等。</p>
+<figure class="shot"><a href="/img/pc/manual/ptz-delete.png"><img src="/img/pc/manual/ptz-delete.png" width="619" height="237" style="max-width:min(100%,619px)" loading="lazy" alt="删除位置时也会再确认一次。"></a><figcaption>删除位置时也会再确认一次。</figcaption></figure>
+<h2 id="effects">转动对录像的影响</h2>
+<ul>
+<li>画面转动也算移动，因此可能会录下一个事件。</li>
+<li>区域和线是画在画面上的，不是画在地面上。只有摄像头仍朝着画线时的方向，它们才对得上。规则和计数请使用位置固定不动的摄像头。</li>
+</ul>
+<h2 id="messages">消息</h2>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">怎么办</th></tr></thead><tbody>
+<tr><td>这台摄像头没有表示自己可以转动</td><td>这是固定摄像头，或者它的 ONVIF 用户没有权限</td></tr>
+<tr><td>这台摄像头不能那样转动</td><td>例如，它能转动但不能变焦</td></tr>
+<tr><td>摄像头不接受用这组用户名和密码访问 ONVIF</td><td>有些摄像头的 ONVIF 要用单独的用户。请用同样的用户名和密码创建一个</td></tr>
+<tr><td>请先输入摄像头的 ONVIF 端口</td><td>打开摄像头的<strong>设置</strong>，再打开<strong>连接</strong></td></tr>
+<tr><td>摄像头没有确认已停止转动</td><td>看一下画面，再按一次 <strong>■</strong></td></tr>
+</tbody></table></div>
+<p>没有在各个位置之间自动巡航的功能，也不会自动跟踪人。</p>
+
+<nav class="pn"><a class="prev" href="/zh/windows/manual/zoom-sound-and-pictures/"><span>上一页</span>缩放、声音和保存图片</a><a class="next" href="/zh/windows/manual/recording-modes/"><span>下一页</span>摄像头什么时候录像</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

@@ -5,6 +5,7 @@
 <meta name="description" content="Continuous recording, events, a schedule or no recording: what each mode of ProSight for Windows keeps, how much space it takes, and which one to pick.">
 <link rel="canonical" href="https://prosight.dimitec.ca/windows/manual/recording-modes/">
 <link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/recording-modes/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/recording-modes/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/recording-modes/">
 <meta property="og:title" content="Record events or 24/7 from IP cameras: ProSight for Windows"><meta property="og:description" content="Continuous recording, events, a schedule or no recording: what each mode of ProSight for Windows keeps, how much space it takes, and which one to pick."><meta property="og:url" content="https://prosight.dimitec.ca/windows/manual/recording-modes/">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"When a camera records","description":"Continuous recording, events, a schedule or no recording: what each mode of ProSight for Windows keeps, how much space it takes, and which one to pick.","url":"https://prosight.dimitec.ca/windows/manual/recording-modes/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"ProSight for Windows: user manual","item":"https://prosight.dimitec.ca/windows/manual/"},{"@type":"ListItem","position":3,"name":"When a camera records","item":"https://prosight.dimitec.ca/windows/manual/recording-modes/"}]}]</script>
@@ -14,7 +15,7 @@
 <div class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="/windows/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
-    
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="/windows/manual/recording-modes/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh/windows/manual/recording-modes/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul></details>
   </nav>
 </div></div>
 <div class="book wrap">
@@ -36,25 +37,25 @@
 <figure class="shot"><a href="/img/pc/manual/record-mode.png"><img src="/img/pc/manual/record-mode.png" width="594" height="180" style="max-width:min(100%,594px)" loading="lazy" alt="The four choices, with how far back each reaches on this disk."></a><figcaption>The four choices, with how far back each reaches on this disk.</figcaption></figure>
 <h2 id="modes">The four choices</h2>
 <div class="tw"><table><thead><tr><th scope="col">Choice</th><th scope="col">What is kept</th><th scope="col">Good for</th></tr></thead><tbody>
-<tr><td><strong lang="en">Record events</strong></td><td>What moves, with the seconds before and after. Default</td><td>Most places</td></tr>
-<tr><td><strong lang="en">Record all the time</strong></td><td>Everything</td><td>Places where nothing may be missing, if the disk is large enough</td></tr>
-<tr><td><strong lang="en">Record on a schedule</strong> <span class="plus">Plus</span></td><td>Everything during <a href="/windows/manual/recording-schedule/">the times you set</a></td><td>Shops at night, hours when nobody is home</td></tr>
-<tr><td><strong lang="en">Do not record</strong></td><td>Nothing</td><td>Watching only</td></tr>
+<tr><td><strong>Record events</strong></td><td>What moves, with the seconds before and after. Default</td><td>Most places</td></tr>
+<tr><td><strong>Record all the time</strong></td><td>Everything</td><td>Places where nothing may be missing, if the disk is large enough</td></tr>
+<tr><td><strong>Record on a schedule</strong> <span class="plus">Plus</span></td><td>Everything during <a href="/windows/manual/recording-schedule/">the times you set</a></td><td>Shops at night, hours when nobody is home</td></tr>
+<tr><td><strong>Do not record</strong></td><td>Nothing</td><td>Watching only</td></tr>
 </tbody></table></div>
 <p>In all of them the video is stored exactly as the camera sends it, without converting it. The quality is that of the camera's main stream.</p>
 <p>The number of days beside a choice is worked out from what your cameras really sent. It appears after about ten minutes of recording and is an estimate.</p>
 <h2 id="events">How event recording works</h2>
-<p>ProSight receives the video all the time and holds the last seconds. When something moves, it keeps them, everything while it moves, and some seconds after. The rest is thrown away. The seconds are set for all cameras on the <strong lang="en">Settings</strong> page: <a href="/windows/manual/movement/#before-after">before 5, after 10</a>. Pieces are about 10 seconds long and begin at a key frame, so you often get a little more than you set.</p>
+<p>ProSight receives the video all the time and holds the last seconds. When something moves, it keeps them, everything while it moves, and some seconds after. The rest is thrown away. The seconds are set for all cameras on the <strong>Settings</strong> page: <a href="/windows/manual/movement/#before-after">before 5, after 10</a>. Pieces are about 10 seconds long and begin at a key frame, so you often get a little more than you set.</p>
 <p class="notice">Event recording can miss something: a small or slow movement far away, or somebody who looks like the background. If you must not miss anything, record all the time. Movement is marked on the timeline there too.</p>
 <h2 id="what-counts">What counts as an event</h2>
 <figure class="shot"><a href="/img/pc/manual/what-counts.png"><img src="/img/pc/manual/what-counts.png" width="594" height="130" style="max-width:min(100%,594px)" loading="lazy" alt="Any movement, or only people and vehicles."></a><figcaption>Any movement, or only people and vehicles.</figcaption></figure>
 <div class="tw"><table><thead><tr><th scope="col">Choice</th><th scope="col">What is kept in event mode</th></tr></thead><tbody>
-<tr><td><strong lang="en">Any movement</strong></td><td>Everything that moves. People, vehicles and animals are named if they are recognised. Default</td></tr>
-<tr><td><strong lang="en">Only when people or vehicles are seen</strong></td><td>Only movement in which detection finds what you look for. Takes less space</td></tr>
+<tr><td><strong>Any movement</strong></td><td>Everything that moves. People, vehicles and animals are named if they are recognised. Default</td></tr>
+<tr><td><strong>Only when people or vehicles are seen</strong></td><td>Only movement in which detection finds what you look for. Takes less space</td></tr>
 </tbody></table></div>
 <p>With the second choice, what detection misses is not recorded and cannot be found again. Detection misses more at night and far away. Movement that the PC had no time to look at is kept to be safe.</p>
 <h2 id="sound">Sound</h2>
-<p><strong lang="en">Record sound</strong> is on by default. A camera without a microphone is recorded without sound. If you switch it off, later recordings are silent. Earlier ones keep their sound.</p>
+<p><strong>Record sound</strong> is on by default. A camera without a microphone is recorded without sound. If you switch it off, later recordings are silent. Earlier ones keep their sound.</p>
 <h2 id="states">What it says when it does not record</h2>
 <div class="tw"><table><thead><tr><th scope="col">Message</th><th scope="col">Reason</th></tr></thead><tbody>
 <tr><td>Outside the schedule.</td><td>Normal. It starts at the next time</td></tr>

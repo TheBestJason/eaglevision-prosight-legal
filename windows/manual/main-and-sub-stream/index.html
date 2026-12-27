@@ -5,6 +5,7 @@
 <meta name="description" content="What the main and sub stream of an IP camera are used for in ProSight for Windows, which settings to choose in the camera, and how H.264 and H.265 differ.">
 <link rel="canonical" href="https://prosight.dimitec.ca/windows/manual/main-and-sub-stream/">
 <link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/main-and-sub-stream/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/main-and-sub-stream/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/main-and-sub-stream/">
 <meta property="og:title" content="Main stream and sub stream explained: ProSight for Windows"><meta property="og:description" content="What the main and sub stream of an IP camera are used for in ProSight for Windows, which settings to choose in the camera, and how H.264 and H.265 differ."><meta property="og:url" content="https://prosight.dimitec.ca/windows/manual/main-and-sub-stream/">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Main and sub stream","description":"What the main and sub stream of an IP camera are used for in ProSight for Windows, which settings to choose in the camera, and how H.264 and H.265 differ.","url":"https://prosight.dimitec.ca/windows/manual/main-and-sub-stream/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"ProSight for Windows: user manual","item":"https://prosight.dimitec.ca/windows/manual/"},{"@type":"ListItem","position":3,"name":"Main and sub stream","item":"https://prosight.dimitec.ca/windows/manual/main-and-sub-stream/"}]}]</script>
@@ -14,7 +15,7 @@
 <div class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="/windows/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
-    
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="/windows/manual/main-and-sub-stream/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh/windows/manual/main-and-sub-stream/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul></details>
   </nav>
 </div></div>
 <div class="book wrap">
@@ -37,11 +38,11 @@
 <div class="tw"><table><thead><tr><th scope="col">Use</th><th scope="col">Stream</th></tr></thead><tbody>
 <tr><td>Recording, export, downloaded files</td><td>Main</td></tr>
 <tr><td>Detecting movement, people, vehicles and animals</td><td>Sub. Main if there is no sub stream</td></tr>
-<tr><td>Live view with <strong lang="en">High quality</strong></td><td>Main</td></tr>
-<tr><td>Live view with <strong lang="en">Low quality</strong></td><td>Sub</td></tr>
+<tr><td>Live view with <strong>High quality</strong></td><td>Main</td></tr>
+<tr><td>Live view with <strong>Low quality</strong></td><td>Sub</td></tr>
 <tr><td>Pictures of events</td><td>The stream used for detecting</td></tr>
-<tr><td><strong lang="en">Save picture</strong> in Live</td><td>The one you are watching</td></tr>
-<tr><td><strong lang="en">Save picture</strong> in Playback</td><td>The recording, so main</td></tr>
+<tr><td><strong>Save picture</strong> in Live</td><td>The one you are watching</td></tr>
+<tr><td><strong>Save picture</strong> in Playback</td><td>The recording, so main</td></tr>
 </tbody></table></div>
 <p>Without a sub stream everything still works, but the PC has to decode the full picture of the camera all day only to see whether something moves.</p>
 <h2 id="camera">What to set in the camera</h2>
@@ -53,11 +54,11 @@
 </tbody></table></div>
 <p>Key frames, also called I-frames, are whole pictures inside the video. A recording can only begin at one. If the camera sends one only every ten seconds, an exported clip can start noticeably earlier than you chose.</p>
 <h2 id="h265">H.264 or H.265</h2>
-<p>H.265 needs less disk space for the same picture. Its drawback is live view: a browser window cannot always show it, so ProSight converts it to H.264 while you watch. The tile then says <strong lang="en">transcoded</strong>. The name of the encoder in the top bar shows whether graphics hardware does it. Recordings are never converted. They stay as the camera sent them.</p>
+<p>H.265 needs less disk space for the same picture. Its drawback is live view: a browser window cannot always show it, so ProSight converts it to H.264 while you watch. The tile then says <strong>transcoded</strong>. The name of the encoder in the top bar shows whether graphics hardware does it. Recordings are never converted. They stay as the camera sent them.</p>
 <ul>
-<li>For H.265 cameras with a sub stream, live view starts with <strong lang="en">Low quality</strong>. You can switch to <strong lang="en">High quality</strong> at any time.</li>
-<li>An H.265 recording may not play in <strong lang="en">Playback</strong> if Windows has no decoder for it. It can still be <a href="/windows/manual/playback/#files">downloaded</a> and opened in another player.</li>
-<li>If live view of such a camera stutters, set its sub stream to H.264 and watch in <strong lang="en">Low quality</strong>.</li>
+<li>For H.265 cameras with a sub stream, live view starts with <strong>Low quality</strong>. You can switch to <strong>High quality</strong> at any time.</li>
+<li>An H.265 recording may not play in <strong>Playback</strong> if Windows has no decoder for it. It can still be <a href="/windows/manual/playback/#files">downloaded</a> and opened in another player.</li>
+<li>If live view of such a camera stutters, set its sub stream to H.264 and watch in <strong>Low quality</strong>.</li>
 </ul>
 <h2 id="change">Change the streams later</h2>
 <p>The addresses are read when the camera is added. In version 0.4.0 there is no field to change them afterwards. If you changed them in the camera, <a href="/windows/manual/rename-or-remove-a-camera/#new">remove the camera and add it again</a>. Changes of size or format under the same address need nothing. ProSight reads them from the stream.</p>

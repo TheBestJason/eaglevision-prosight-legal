@@ -19,7 +19,7 @@ lede: The terms used in this manual and in the menus of cameras.
 | H.265, HEVC | A newer way that needs less space, but not every device can play it |
 | IP address | The number of a device in the network, such as 192.168.1.50 |
 | Key frame, I-frame | A whole picture inside the video. Recordings and clips begin at one |
-| Light model, standard model | The smaller of the two [detection models](detection-model) |
+| Standard model | The smaller and quicker of the two [detection models](detection-model) |
 | Main stream | The large picture of a camera. It is what gets [recorded](main-and-sub-stream) |
 | mediamtx | A program that comes with ProSight and brings live video to the window |
 | MP4 | The kind of file in which recordings are saved |

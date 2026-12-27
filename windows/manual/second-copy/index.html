@@ -5,6 +5,7 @@
 <meta name="description" content="Copy event recordings to a second disk or a network folder with ProSight for Windows: what is copied, the space it takes, network passwords and messages.">
 <link rel="canonical" href="https://prosight.dimitec.ca/windows/manual/second-copy/">
 <link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/second-copy/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/second-copy/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/second-copy/">
 <meta property="og:title" content="Back up camera recordings to a NAS: ProSight for Windows"><meta property="og:description" content="Copy event recordings to a second disk or a network folder with ProSight for Windows: what is copied, the space it takes, network passwords and messages."><meta property="og:url" content="https://prosight.dimitec.ca/windows/manual/second-copy/">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Second copy","description":"Copy event recordings to a second disk or a network folder with ProSight for Windows: what is copied, the space it takes, network passwords and messages.","url":"https://prosight.dimitec.ca/windows/manual/second-copy/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"ProSight for Windows: user manual","item":"https://prosight.dimitec.ca/windows/manual/"},{"@type":"ListItem","position":3,"name":"Second copy","item":"https://prosight.dimitec.ca/windows/manual/second-copy/"}]}]</script>
@@ -14,7 +15,7 @@
 <div class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="/windows/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
-    
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="/windows/manual/second-copy/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh/windows/manual/second-copy/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul></details>
   </nav>
 </div></div>
 <div class="book wrap">
@@ -36,22 +37,22 @@
 <p> <span class="plus">Plus</span> The function in this chapter needs the ProSight subscription.</p>
 <h2 id="on">Switch it on</h2>
 <ol>
-<li>On the <strong lang="en">Settings</strong> page, go to <strong lang="en">Second copy</strong> and tick <strong lang="en">Make a second copy</strong>.</li>
+<li>On the <strong>Settings</strong> page, go to <strong>Second copy</strong> and tick <strong>Make a second copy</strong>.</li>
 <li>Choose the folder. It has to be on another disk, or a network folder like <code>\\server\share</code>.</li>
 <li>Set how much space it may use, and what is copied.</li>
-<li>Choose <strong lang="en">Save</strong>.</li>
+<li>Choose <strong>Save</strong>.</li>
 </ol>
 <figure class="shot"><a href="/img/pc/manual/second-copy.png"><img src="/img/pc/manual/second-copy.png" width="980" height="543" style="max-width:min(100%,980px)" loading="lazy" alt="The settings of the second copy."></a><figcaption>The settings of the second copy.</figcaption></figure>
 <div class="tw"><table><thead><tr><th scope="col">Setting</th><th scope="col">What it does</th><th scope="col">Default</th><th scope="col">Range</th></tr></thead><tbody>
-<tr><td><strong lang="en">Folder</strong></td><td>Where copies go. ProSight makes a folder <code>ProSight copies</code> in it</td><td>None</td><td>Another disk or a network folder</td></tr>
-<tr><td><strong lang="en">At most</strong></td><td>The space copies may take. After that the oldest make room</td><td>100 GB</td><td>From 1 GB</td></tr>
-<tr><td><strong lang="en">What is copied</strong></td><td>See below</td><td><strong lang="en">People, vehicles and animals, and what a rule caught</strong></td><td>Two choices</td></tr>
+<tr><td><strong>Folder</strong></td><td>Where copies go. ProSight makes a folder <code>ProSight copies</code> in it</td><td>None</td><td>Another disk or a network folder</td></tr>
+<tr><td><strong>At most</strong></td><td>The space copies may take. After that the oldest make room</td><td>100 GB</td><td>From 1 GB</td></tr>
+<tr><td><strong>What is copied</strong></td><td>See below</td><td><strong>People, vehicles and animals, and what a rule caught</strong></td><td>Two choices</td></tr>
 </tbody></table></div>
 <p>This can only be set on the PC itself, not from another device.</p>
 <h2 id="what">What is copied</h2>
 <div class="tw"><table><thead><tr><th scope="col">Choice</th><th scope="col">Copied</th></tr></thead><tbody>
-<tr><td><strong lang="en">People, vehicles and animals, and what a rule caught</strong></td><td>Recordings in which detection found something, or a rule did. Also movement there was no time to look at</td></tr>
-<tr><td><strong lang="en">Any movement</strong></td><td>Every recording with an event in it</td></tr>
+<tr><td><strong>People, vehicles and animals, and what a rule caught</strong></td><td>Recordings in which detection found something, or a rule did. Also movement there was no time to look at</td></tr>
+<tr><td><strong>Any movement</strong></td><td>Every recording with an event in it</td></tr>
 </tbody></table></div>
 <p><a href="/windows/manual/protect-and-delete/#protect">Protected recordings</a> are always copied, however old they are. Everything else is copied from the moment you switch it on. Whole files are copied, the newest first. A recording without any event is not copied.</p>
 <h2 id="network">A network folder</h2>
@@ -63,20 +64,20 @@
 <div class="tw"><table><thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead><tbody>
 <tr><td>The folder for the second copy is not there</td><td>Connect the disk, or switch the other device on</td></tr>
 <tr><td>Windows does not allow writing to the folder</td><td>Check the rights, or open the folder once in Explorer and sign in</td></tr>
-<tr><td>There is no room left for the second copy, and what is there is protected</td><td>Raise <strong lang="en">At most</strong>, or stop protecting old recordings</td></tr>
-<tr><td>A file does not fit in the space the second copy may use</td><td>Raise <strong lang="en">At most</strong>, or choose shorter <a href="/windows/manual/keep-recordings/#length">files</a></td></tr>
+<tr><td>There is no room left for the second copy, and what is there is protected</td><td>Raise <strong>At most</strong>, or stop protecting old recordings</td></tr>
+<tr><td>A file does not fit in the space the second copy may use</td><td>Raise <strong>At most</strong>, or choose shorter <a href="/windows/manual/keep-recordings/#length">files</a></td></tr>
 <tr><td>The second copy cannot be in the folder that recordings go to</td><td>Choose another folder</td></tr>
 <tr><td>This folder is on the same disk as recordings</td><td>It does not help if that disk fails. Choose another disk</td></tr>
 </tbody></table></div>
 <p>At least 1 GB always stays free on the disk of the copies.</p>
 <h2 id="delete">Deleting</h2>
 <ul>
-<li>Deleting a recording in ProSight does <strong lang="en">not</strong> delete its copy. To remove it everywhere, also delete the file in <code>ProSight copies</code>.</li>
+<li>Deleting a recording in ProSight does <strong>not</strong> delete its copy. To remove it everywhere, also delete the file in <code>ProSight copies</code>.</li>
 <li>Copies of protected recordings stay when others are cleared.</li>
 <li>Copies are ordinary MP4 files and are not encrypted. Whoever can open the folder can watch them.</li>
 </ul>
 <h2 id="limits">What it is not</h2>
-<p>The second copy does not appear in <strong lang="en">Playback</strong> by itself. Open its files with any video player. It is a copy of the recordings, not of cameras and settings. When the subscription ends nothing more is copied. The copies already made stay.</p>
+<p>The second copy does not appear in <strong>Playback</strong> by itself. Open its files with any video player. It is a copy of the recordings, not of cameras and settings. When the subscription ends nothing more is copied. The copies already made stay.</p>
 
 <nav class="pn"><a class="prev" href="/windows/manual/several-disks/"><span>Previous</span>Several disks</a><a class="next" href="/windows/manual/recording-files/"><span>Next</span>The recording files</a></nav></main></div>
 <script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>

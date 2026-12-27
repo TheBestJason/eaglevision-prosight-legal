@@ -70,7 +70,7 @@ for (const man of manuals) {
     const partName = i => D._index.meta['part.' + (i + 1)] || parts[i][0];
     const href = (s, a) => `/${base}${s === '_index' ? '' : s + '/'}${a ? '#' + a : ''}`;
     const badge = `<span class="plus">${esc(u.plus)}</span>`;
-    const inline = (s, self, print) => esc(s).replace(/`(.+?)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, '<strong lang="en">$1</strong>')
+    const inline = (s, self, print) => esc(s).replace(/`(.+?)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, (man.own || []).includes(l) || l === 'en' ? '<strong>$1</strong>' : '<strong lang="en">$1</strong>')
       .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, t, h) => { if (/^(https?:|mailto:|\.\.?\/)/.test(h)) return `<a href="${h === guides ? h + pre(l) : h}">${t}</a>`; const [p, a] = h.split('#'), to = p || self; return `<a href="${print ? '#' + to + (a ? '--' + a : '') : href(to, a)}">${t}</a>`; })
       .replace(/ ?\{P\}/g, ` ${badge}`);
     const body = (s, print) => {

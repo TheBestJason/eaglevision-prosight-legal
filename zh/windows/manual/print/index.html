@@ -1,0 +1,2046 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProSight Windows 版使用说明书</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/windows/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/windows/manual/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/windows/manual/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li></ul></details>
+  </nav>
+</div></div>
+<main class="manual book-print"><div class="wrap narrow"><h1>ProSight Windows 版使用说明书</h1><p class="lede">这个程序把 Windows 电脑变成网络摄像头的录像机。本说明书介绍它的每个页面、按钮和设置，适用于 0.4.0 版（测试版）。</p><p>第一次使用？请依次阅读<a href="#requirements">需要准备什么</a>、<a href="#install">安装</a>、<a href="#first-start">第一次启动</a>和<a href="#add-a-camera">添加摄像头</a>。读完并照做，电脑就开始录像了。</p>
+<p>遇到问题？请看<a href="#camera-problems">摄像头问题</a>、<a href="#recording-problems">录像问题</a>或<a href="#network-and-account-problems">网络和账号问题</a>。所有设置及其默认值和范围，都列在<a href="#settings-reference">所有设置</a>中。</p>
+<ul>
+<li>程序有英文、简体中文和波斯文界面，可以在<strong>设置</strong>中<a href="#first-start--language">选择语言</a>。本说明书中的按钮和设置名称用粗体表示，与程序的中文界面完全一致；截图中显示的是英文界面。</li>
+<li> <span class="plus">Plus</span> 表示这项功能需要 ProSight 订阅。没有这个标记的功能，不用账号也能使用。</li>
+<li>说明书中的摄像头画面仅作示意。截图里的名称、地址、日期和数字都是虚构的。</li>
+</ul>
+<p class="notice">ProSight 是辅助查看的工具，不是报警系统。它不会给任何人打电话。识别和计数都会出错。请只让摄像头对着自己的地方，并遵守当地关于拍摄他人的规定。</p>
+
+<ol class="ptoc"><li><a href="#requirements">需要准备什么</a></li><li><a href="#install">安装</a></li><li><a href="#first-start">第一次启动</a></li><li><a href="#window-and-tray-icon">窗口和时钟旁的图标</a></li><li><a href="#prepare-a-camera">准备摄像头</a></li><li><a href="#add-a-camera">添加摄像头</a></li><li><a href="#add-a-camera-by-address">按地址添加摄像头</a></li><li><a href="#main-and-sub-stream">主码流和子码流</a></li><li><a href="#camera-settings">摄像头的设置</a></li><li><a href="#rename-or-remove-a-camera">重命名、移除或更换摄像头</a></li><li><a href="#camera-events">摄像头自己发现的情况</a></li><li><a href="#covered-or-moved-camera">摄像头被遮挡、移动或失焦时</a></li><li><a href="#live-view">实时画面</a></li><li><a href="#layouts">布局、分页和自动翻页</a></li><li><a href="#zoom-sound-and-pictures">缩放、声音和保存图片</a></li><li><a href="#turn-a-camera">转动摄像头（云台）</a></li><li><a href="#recording-modes">摄像头什么时候录像</a></li><li><a href="#recording-schedule">按时间表录像</a></li><li><a href="#movement">移动：灵敏度和秒数</a></li><li><a href="#storage-space">硬盘空间</a></li><li><a href="#keep-recordings">录像保留多久</a></li><li><a href="#several-disks">使用多块硬盘</a></li><li><a href="#second-copy">第二份备份</a></li><li><a href="#recording-files">录像文件</a></li><li><a href="#playback">回放</a></li><li><a href="#timeline">时间轴</a></li><li><a href="#export-a-clip">导出片段</a></li><li><a href="#protect-and-delete">保护和删除录像</a></li><li><a href="#events">事件</a></li><li><a href="#problems">问题</a></li><li><a href="#notifications">通知</a></li><li><a href="#detection">人、车辆和动物</a></li><li><a href="#detection-model">标准还是更准确</a></li><li><a href="#graphics-chip">使用显卡</a></li><li><a href="#security-rules">安防规则</a></li><li><a href="#zone">区域</a></li><li><a href="#line">警戒线</a></li><li><a href="#staying-too-long">滞留过久</a></li><li><a href="#no-parking-zone">禁停区</a></li><li><a href="#too-many-people">人数过多</a></li><li><a href="#counting-line">计数线</a></li><li><a href="#counting-page">“计数”页</a></li><li><a href="#network-viewing">在家里的其他设备上观看</a></li><li><a href="#network-users">用户名、密码和权限</a></li><li><a href="#view-on-a-phone">在手机或平板上</a></li><li><a href="#account">账号</a></li><li><a href="#subscription">订阅</a></li><li><a href="#update">更新</a></li><li><a href="#move-to-another-pc">换到另一台电脑或硬盘</a></li><li><a href="#uninstall">卸载</a></li><li><a href="#files-and-log">文件、日志和网络端口</a></li><li><a href="#camera-problems">摄像头问题</a></li><li><a href="#recording-problems">录像问题</a></li><li><a href="#network-and-account-problems">网络和账号问题</a></li><li><a href="#settings-reference">所有设置、默认值和范围</a></li><li><a href="#keyboard-and-mouse">键盘和鼠标</a></li><li><a href="#glossary">术语表</a></li></ol>
+<section id="requirements" class="ch"><p class="crumb">开始使用</p><h2>需要准备什么</h2><p class="lede">一台一直开着的 64 位 Windows 电脑、支持 RTSP 或 ONVIF 的摄像头，以及有足够空间的硬盘。不需要另外购买或租用任何东西。</p><h3 id="requirements--pc">电脑</h3>
+<div class="tw"><table><thead><tr><th scope="col">项目</th><th scope="col">ProSight 的要求</th></tr></thead><tbody>
+<tr><td>Windows</td><td>Windows 10 或 11，64 位</td></tr>
+<tr><td>权限</td><td>普通 Windows 用户即可，安装时不需要管理员</td></tr>
+<tr><td>运行时间</td><td>电脑必须开着，并且没有睡眠。睡眠或关机的电脑不会录像</td></tr>
+<tr><td>硬盘</td><td>默认始终留出至少 10 GB 可用空间。此外用多少，由你<a href="#storage-space">自己设定</a></td></tr>
+<tr><td>网络</td><td>与摄像头在同一个家庭或办公室网络中。网线比 Wi-Fi 稳定</td></tr>
+<tr><td>互联网</td><td>观看和录像不需要。登录时需要；使用<a href="#subscription">订阅</a>时，至少每 14 天要连一次网</td></tr>
+</tbody></table></div>
+<p>一台电脑能带多少台摄像头，取决于电脑和摄像头本身。录像的负担很小，因为视频按摄像头传来的原样保存。费力的是三件事：识别人和车辆、显示 H.265 摄像头的实时画面，以及同时显示很多大画面。电脑忙不过来时，ProSight 会先跳过一部分要识别的图片。录像始终优先。</p>
+<h3 id="requirements--cameras">摄像头</h3>
+<ul>
+<li>摄像头必须能通过 <strong>RTSP</strong> 提供视频。这是网络摄像头常用的标准。只能通过厂家云服务使用的摄像头没有这项功能。</li>
+<li><strong>ONVIF</strong> 帮助 ProSight 找到摄像头和它的视频流、转动摄像头，并接收摄像头自己发现的情况。它不是必需的。</li>
+<li>支持 H.264 和 H.265 视频。哪种对电脑更轻松，请看<a href="#main-and-sub-stream">主码流和子码流</a>。</li>
+<li>许多摄像头出厂时没有开启 RTSP 或 ONVIF。<a href="#prepare-a-camera">准备摄像头</a>介绍了要检查什么。</li>
+<li>电池摄像头平时通常处于休眠状态，也不提供 RTSP，因此无法用这种方式录像。</li>
+</ul>
+<h3 id="requirements--how-many">可以用多少台摄像头</h3>
+<p>没有账号时，最多可以录 4 台摄像头。订阅后最多 32 台。 <span class="plus">Plus</span></p>
+<h3 id="requirements--space">需要多少硬盘空间</h3>
+<p>这取决于摄像头的码率和录像方式。码率为每秒 2 兆比特的摄像头全天录像，每天约占 21 GB；4 兆比特时约为 43 GB。只在有移动时录像，占用的空间少得多，具体要看移动有多频繁。录像十分钟后，ProSight 会根据你的摄像头实测，并显示<a href="#storage-space--estimate">能存多少天</a>。</p>
+<h3 id="requirements--not">ProSight 不能做什么</h3>
+<ul>
+<li>不能在家庭网络之外观看摄像头。</li>
+<li>不能通过摄像头的扬声器对讲。</li>
+<li>不能识别人脸或车牌。</li>
+<li>它不是报警系统，不会给任何人打电话。</li>
+</ul>
+</section>
+<section id="install" class="ch"><p class="crumb">开始使用</p><h2>安装</h2><p class="lede">只有一个安装程序，不需要管理员权限。测试版还没有签名，所以 Windows 会警告发布者未知。</p><h3 id="install--download">下载</h3>
+<p>请只从 <a href="https://prosight.dimitec.ca/windows/">ProSight Windows 版</a>页面下载安装程序。文件名是 <code>ProSight-Setup-0.4.0.exe</code>。页面上还列出了它的 SHA-256 值。要核对，请在文件所在的文件夹中打开 PowerShell，输入 <code>Get-FileHash ProSight-Setup-0.4.0.exe</code>。如果两个值不一样，不要打开这个文件，请重新下载。</p>
+<h3 id="install--warning">Windows 的警告</h3>
+<p>Windows 会显示发布者未知的警告，因为这个测试版还没有发布者签名。如果文件是从上面的页面下载的，请点<strong>更多信息</strong>，再点<strong>仍要运行</strong>。</p>
+<p class="notice">如果开启了智能应用控制，Windows 很可能会阻止安装程序或程序的某些部分。请保持保护功能开启。不要为了 ProSight 关闭智能应用控制、杀毒软件或其他任何保护。请等待正在为微软商店准备的版本。</p>
+<h3 id="install--steps">安装步骤</h3>
+<ol>
+<li>打开安装程序。安装界面是英文的。</li>
+<li>选择程序的安装文件夹，或保留建议的位置。这不是存放录像的文件夹，录像文件夹以后在<strong>设置</strong>中选择。</li>
+<li>等待安装完成，然后启动 ProSight。</li>
+</ol>
+<p>ProSight 只为你的 Windows 用户安装。用其他 Windows 用户登录这台电脑的人看不到它。</p>
+<h3 id="install--what">安装程序做什么，不做什么</h3>
+<div class="tw"><table><thead><tr><th scope="col">项目</th><th scope="col">会怎样</th></tr></thead><tbody>
+<tr><td>旧版本</td><td>如果 ProSight 正在运行，会让它先完成录像并关闭，然后替换程序文件。摄像头、设置和录像都会保留</td></tr>
+<tr><td>Windows 防火墙</td><td>不会放行任何程序。开启<a href="#network-viewing">在其他设备上观看</a>时，Windows 会询问你</td></tr>
+<tr><td>随 Windows 启动</td><td>默认关闭，需要你来<a href="#first-start--autostart">开启</a></td></tr>
+<tr><td>自动更新</td><td>没有。请看<a href="#update">更新</a></td></tr>
+<tr><td>账号</td><td>不需要</td></tr>
+</tbody></table></div>
+<h3 id="install--next">下一步</h3>
+<p>接着阅读<a href="#first-start">第一次启动</a>。</p>
+</section>
+<section id="first-start" class="ch"><p class="crumb">开始使用</p><h2>第一次启动</h2><p class="lede">五个步骤，大约十分钟：添加摄像头、随 Windows 启动、不让电脑睡眠、留够空间、测试。</p><p>第一次打开 ProSight 时，会看到<strong>实时</strong>页，上面显示“还没有摄像头”。</p>
+<figure class="shot"><a href="/img/pc/manual/first-start.png"><img src="/img/pc/manual/first-start.png" width="1280" height="800" style="max-width:min(100%,1280px)" loading="lazy" alt="添加第一台摄像头之前的“实时”页。"></a><figcaption>添加第一台摄像头之前的“实时”页。</figcaption></figure>
+<h3 id="first-start--language">语言</h3>
+<p>如果 Windows 的语言是中文或波斯文，ProSight 启动后就使用这种语言，否则使用英文。要更改，请打开<strong>设置</strong>，在<strong>本程序</strong>上方找到<strong>语言</strong>。页面会用新的语言重新打开，通知和时钟旁图标的菜单也会跟着改变。</p>
+<p>语言是按设备选择的。<a href="#view-on-a-phone">用手机观看</a>的人可以在登录页上选择。安装程序、识别摄像头型号后给出的设置步骤，以及直接来自 Windows 的消息仍是英文。</p>
+<h3 id="first-start--camera">1. 添加摄像头</h3>
+<p>点<strong>添加摄像头</strong>，然后按<a href="#add-a-camera">添加摄像头</a>中的步骤操作。新添加的摄像头会立即开始录像，只录有移动的时候。</p>
+<h3 id="first-start--autostart">2. 随 Windows 启动</h3>
+<ol>
+<li>打开<strong>设置</strong>，到页面最后的<strong>本程序</strong>。</li>
+<li>勾选<strong>随 Windows 启动并在后台录像</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/settings-program.png"><img src="/img/pc/manual/settings-program.png" width="980" height="122" style="max-width:min(100%,980px)" loading="lazy" alt="“本程序”是“设置”页的最后一部分。"></a><figcaption>“本程序”是“设置”页的最后一部分。</figcaption></figure>
+<p>此后 ProSight 会自动启动，但不打开窗口，你只会看到时钟旁的图标。它在你<strong>登录</strong> Windows 之后才启动。停电恢复后，如果电脑停在登录界面，就还没有开始录像。</p>
+<h3 id="first-start--sleep">3. 不让电脑睡眠</h3>
+<p>电脑睡眠时不会录像。请在 Windows 中打开“设置 &gt; 系统 &gt; 电源”，把接通电源时的睡眠设为“从不”。屏幕可以关闭。笔记本电脑还要设置合上盖子时的操作。ProSight 不会自行更改这些设置。</p>
+<h3 id="first-start--space">4. 查看空间</h3>
+<p>在<strong>设置</strong>的<strong>录像保存位置</strong>中，查看录像存在哪块硬盘上、最多可以占用多少空间。默认文件夹是当前 Windows 用户的 <code>Videos\ProSight</code>；先留出始终不动的 10 GB，剩余可用空间的一半给录像使用。每一项的说明请看<a href="#storage-space">硬盘空间</a>。</p>
+<h3 id="first-start--test">5. 测试</h3>
+<ol>
+<li>在摄像头前走一走，然后等大约二十秒。</li>
+<li>打开<strong>事件</strong>。应该会出现一张带有你的画面的卡片。</li>
+<li>点这张卡片。<strong>回放</strong>会打开并播放那一刻。</li>
+<li>如果缺了什么，请看<a href="#recording-problems">录像问题</a>。</li>
+</ol>
+<p class="notice">请隔一段时间测试一次，每次更改摄像头后也要测试。录像机出了问题，往往要到找不到录像时才被发现。</p>
+</section>
+<section id="window-and-tray-icon" class="ch"><p class="crumb">开始使用</p><h2>窗口和时钟旁的图标</h2><p class="lede">关闭窗口不会停止录像。时钟旁的图标才是程序本身，窗口只是用来查看它。</p><h3 id="window-and-tray-icon--bar">顶栏</h3>
+<figure class="shot"><a href="/img/pc/manual/top-bar.png"><img src="/img/pc/manual/top-bar.png" width="1280" height="56" style="max-width:min(100%,1280px)" loading="lazy" alt="顶栏：左边是六个页面，右边是运行状态。"></a><figcaption>顶栏：左边是六个页面，右边是运行状态。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">页面</th><th scope="col">用途</th></tr></thead><tbody>
+<tr><td><strong>实时</strong></td><td><a href="#live-view">观看摄像头</a>、添加摄像头、打开摄像头的设置</td></tr>
+<tr><td><strong>回放</strong></td><td>在时间轴上<a href="#playback">播放录像</a>，保存和保护录像</td></tr>
+<tr><td><strong>事件</strong></td><td><a href="#events">哪里有移动</a>，以及<a href="#problems">出过什么问题</a></td></tr>
+<tr><td><strong>计数</strong></td><td><a href="#counting-page">进出了多少人</a> <span class="plus">Plus</span></td></tr>
+<tr><td><strong>设置</strong></td><td><a href="#settings-reference">硬盘空间、移动、识别、网络</a></td></tr>
+<tr><td><strong>账号</strong></td><td><a href="#account">登录</a>和<a href="#subscription">订阅</a></td></tr>
+</tbody></table></div>
+<h3 id="window-and-tray-icon--dots">彩色圆点</h3>
+<div class="tw"><table><thead><tr><th scope="col">标志</th><th scope="col">绿色</th><th scope="col">其他颜色</th></tr></thead><tbody>
+<tr><td><strong>服务</strong></td><td>录像程序有应答</td><td>红色：窗口连接不到录像程序。ProSight 会自动重新启动它。如果一直是红色，请退出并重新启动 ProSight</td></tr>
+<tr><td><strong>视频</strong></td><td>实时视频走快速方式</td><td>琥珀色，并显示<strong>视频（简易）</strong>：名为 mediamtx 的组件没有运行。实时画面仍可使用，只是晚一两秒。把鼠标停在上面可以看到原因</td></tr>
+<tr><td>编码器的名称</td><td>H.265 摄像头的实时画面由显卡硬件转码</td><td>琥珀色：由处理器转码，电脑的负担更重</td></tr>
+<tr><td><strong>v0.4.0</strong></td><td>版本号。把鼠标停在上面可以看到详细信息</td><td></td></tr>
+</tbody></table></div>
+<p>状态每 10 秒更新一次。这些圆点不表示单台摄像头的状态，每台摄像头<a href="#live-view--bar">有自己的圆点</a>。</p>
+<h3 id="window-and-tray-icon--warning">横幅提示</h3>
+<p>硬盘有需要处理的情况时，每个页面的顶栏下方都会出现一行提示，直到原因消除为止。</p>
+<figure class="shot"><a href="/img/pc/manual/warning.png"><img src="/img/pc/manual/warning.png" width="1280" height="96" style="max-width:min(100%,1280px)" loading="lazy" alt="关于硬盘的提示，同时实时视频正在使用简易方式。"></a><figcaption>关于硬盘的提示，同时实时视频正在使用简易方式。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">横幅内容</th><th scope="col">怎么办</th></tr></thead><tbody>
+<tr><td>录像文件夹不可用</td><td>重新接好硬盘。硬盘恢复后会继续录像</td></tr>
+<tr><td>录像已停止：空间已满，并且设置为停止录像而不是删除最旧的</td><td>增加空间、删除录像，或选择<strong>删除最旧的录像</strong></td></tr>
+<tr><td>录像已暂停：硬盘可用空间不足 10 GB，也没有可以清除的录像</td><td>在硬盘上腾出空间，或取消旧录像的保护</td></tr>
+<tr><td>录像超过了上限，而剩下的都受保护或正在使用</td><td>取消不再需要的保护，或提高上限</td></tr>
+</tbody></table></div>
+<h3 id="window-and-tray-icon--tray">时钟旁的图标</h3>
+<p>Windows 常常会隐藏新图标。请点时钟旁的小箭头。如果想一直看到 ProSight 图标，可以把它拖到任务栏上。</p>
+<div class="tw"><table><thead><tr><th scope="col">操作</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td>点图标</td><td>打开窗口</td></tr>
+<tr><td>右键点图标，选<strong>打开 ProSight</strong></td><td>同上</td></tr>
+<tr><td>右键点图标，选<strong>退出并停止录像</strong></td><td>先完成正在写入的文件（最多 15 秒），然后结束程序。重新启动之前不会录像</td></tr>
+<tr><td>把鼠标停在上面</td><td>显示名称；需要时还会显示“正在完成录像…”或“没有在录像”</td></tr>
+</tbody></table></div>
+<h3 id="window-and-tray-icon--close">关闭窗口</h3>
+<p>像平时一样点 X 关闭窗口。第一次关闭时，会出现通知“ProSight 仍在录像”。窗口关闭后不再解码实时视频，电脑更省力。录像、识别和通知照常进行。</p>
+<p>ProSight 同一时间只运行一个。再次启动时，会把已经在运行的窗口显示到最前面。</p>
+<h3 id="window-and-tray-icon--trouble">录像程序本身出错时</h3>
+<p>录像程序与窗口是分开运行的。如果它意外终止，ProSight 会重新启动它，第一次在两秒后，之后间隔逐渐变长，最长一分钟。如果连续两次失败，Windows 会显示通知“ProSight 没有在录像”。原因记录在<a href="#files-and-log--log">日志</a>中。</p>
+</section>
+<section id="prepare-a-camera" class="ch"><p class="crumb">摄像头</p><h2>准备摄像头</h2><p class="lede">添加摄像头时的大多数问题，要在摄像头上解决，而不是在录像机上。请先检查下面五点。</p><h3 id="prepare-a-camera--on">RTSP 或 ONVIF 开启了吗？</h3>
+<p>许多厂家默认把两者都关闭。开关在厂家的应用里，或在摄像头自己的网页上；在浏览器中输入摄像头的地址就能打开这个网页。请找“网络”“高级”“集成”“本地访问”或“NVR”之类的字样。有些摄像头改完后需要重启。</p>
+<p><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>按品牌列出了具体步骤。在程序中，<strong>添加摄像头</strong>窗口里的<strong>查询型号 ↗</strong>会打开一份公开的摄像头型号列表。</p>
+<h3 id="prepare-a-camera--password">用哪个用户名和密码？</h3>
+<p>要用<strong>摄像头</strong>的用户，而不是厂家应用的账号。常见的有三种情况：</p>
+<ul>
+<li>第一次打开摄像头时，它让你设置了密码。用户名通常是 admin。</li>
+<li>厂家的应用里有单独的页面，用来设置 RTSP 或 ONVIF 密码。</li>
+<li>摄像头里有单独的 ONVIF 用户列表。请在那里添加一个有观看权限的用户；如果想转动摄像头，则需要操作员权限。</li>
+</ul>
+<p class="notice">有些摄像头在输错几次密码后会锁定几分钟，这时正确的密码也不行。如果不确定，请等一等再试。</p>
+<h3 id="prepare-a-camera--address">使用固定地址</h3>
+<p>路由器重启后可能会分配新的地址。请在路由器中为每台摄像头保留一个地址，这项功能通常叫“DHCP 保留”或“静态地址分配”。如果通过网络查找添加的摄像头换了地址，ProSight 会在三次检查失败后按 ONVIF 标识查找它，找到后继续工作。只用地址添加的摄像头无法这样找回。</p>
+<h3 id="prepare-a-camera--streams">两路视频流</h3>
+<p>几乎所有摄像头都能同时传出一大一小两路画面。请把两路都开启。小的那路选择 H.264，尺寸约 640 × 360。原因请看<a href="#main-and-sub-stream">主码流和子码流</a>。</p>
+<h3 id="prepare-a-camera--clock">摄像头的时钟</h3>
+<p>ProSight 的时间轴使用电脑的时钟，不用摄像头的时钟。印在画面里的时间则来自摄像头。请把它调准，或关闭画面上的时间，以免两者不一致。</p>
+</section>
+<section id="add-a-camera" class="ch"><p class="crumb">摄像头</p><h2>添加摄像头</h2><p class="lede">ProSight 会在网络中查找 ONVIF 摄像头，并读取它们的视频地址。你需要知道摄像头的用户名和密码。</p><h3 id="add-a-camera--scan">在网络中查找</h3>
+<ol>
+<li>在<strong>实时</strong>页点<strong>添加摄像头</strong>。窗口打开时显示的是<strong>在网络中查找</strong>。</li>
+<li>点<strong>查找摄像头</strong>。按钮会显示<strong>正在查找…</strong>，持续大约十秒。ProSight 会询问三次，因为摄像头不一定第一次就应答。</li>
+<li>在列表中点你的摄像头。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/add-camera.png"><img src="/img/pc/manual/add-camera.png" width="620" height="303" style="max-width:min(100%,620px)" loading="lazy" alt="查找之前的“添加摄像头”窗口。"></a><figcaption>查找之前的“添加摄像头”窗口。</figcaption></figure>
+<p>每一行会显示型号（如果摄像头提供）、地址，以及已知的厂家。没有说明自己是什么的摄像头显示为 <strong>ONVIF 设备</strong>。<strong>已添加</strong>表示这个地址已经添加过。列表里的设备不一定都是摄像头，录像机和门铃也会应答。</p>
+<h3 id="add-a-camera--sign-in">登录摄像头</h3>
+<ol>
+<li>输入摄像头的<strong>用户名</strong>和<strong>密码</strong>。</li>
+<li><strong>ONVIF 端口</strong>保持查找到的值不变。</li>
+<li>点<strong>获取视频流</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/add-camera-scan.png"><img src="/img/pc/manual/add-camera-scan.png" width="620" height="771" style="max-width:min(100%,360px)" loading="lazy" alt="从列表中选中的摄像头，已填写用户名和密码。"></a><figcaption>从列表中选中的摄像头，已填写用户名和密码。</figcaption></figure>
+<h3 id="add-a-camera--streams">选择视频流</h3>
+<p>ProSight 会列出各路视频流的尺寸和格式，把像素最多的作为主码流，最小的作为子码流。要更改，请点某一行旁边的<strong>用作主码流</strong>或<strong>用作子码流</strong>。地址会出现在下面的两个输入框中，也可以在那里修改。</p>
+<figure class="shot"><a href="/img/pc/manual/add-camera-streams.png"><img src="/img/pc/manual/add-camera-streams.png" width="598" height="681" style="max-width:min(100%,360px)" loading="lazy" alt="找到了两路视频流。大的是主码流，小的是子码流。"></a><figcaption>找到了两路视频流。大的是主码流，小的是子码流。</figcaption></figure>
+<h3 id="add-a-camera--record">选择录像方式</h3>
+<div class="tw"><table><thead><tr><th scope="col">选项</th><th scope="col">保留什么</th></tr></thead><tbody>
+<tr><td><strong>事件录像</strong></td><td>有移动的时候，包括前后几秒。这是默认方式</td></tr>
+<tr><td><strong>全天录像</strong></td><td>每一分钟，直到因空间或期限被清除。占用空间大得多</td></tr>
+<tr><td><strong>不录像</strong></td><td>什么都不保留，只看实时画面</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/pc/manual/add-camera-record.png"><img src="/img/pc/manual/add-camera-record.png" width="598" height="305" style="max-width:min(100%,598px)" loading="lazy" alt="新摄像头的录像方式。这些以后都可以更改。"></a><figcaption>新摄像头的录像方式。这些以后都可以更改。</figcaption></figure>
+<p>现有摄像头录像满十分钟后，每个选项旁会显示硬盘大约能存多少天。时间表可以在添加之后到<a href="#recording-schedule">摄像头的设置</a>中设定。 <span class="plus">Plus</span></p>
+<h3 id="add-a-camera--finish">测试并添加</h3>
+<ol>
+<li>给摄像头填写<strong>名称</strong>，例如“前门”。文件夹、事件和通知都会用到它。</li>
+<li>点<strong>测试连接</strong>。显示“已连接”以及格式和尺寸，说明密码和地址都正确。</li>
+<li>点<strong>添加摄像头</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/test-connection.png"><img src="/img/pc/manual/test-connection.png" width="598" height="143" style="max-width:min(100%,598px)" loading="lazy" alt="测试成功。这台摄像头传来的是 H.265，实时画面会转码。"></a><figcaption>测试成功。这台摄像头传来的是 H.265，实时画面会转码。</figcaption></figure>
+<h3 id="add-a-camera--defaults">新摄像头的默认设置</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">默认值</th></tr></thead><tbody>
+<tr><td>录像</td><td><strong>事件录像</strong>，任何移动都算事件</td></tr>
+<tr><td>声音</td><td>摄像头传来声音时会录制</td></tr>
+<tr><td><strong>在时间轴上标出移动</strong></td><td>开启</td></tr>
+<tr><td><strong>移动灵敏度</strong></td><td>50（最高 100）</td></tr>
+<tr><td>人、车辆和动物</td><td>识别人和车辆，把握程度 50%</td></tr>
+<tr><td><strong>摄像头被遮挡、被转开或严重失焦时通知我</strong></td><td>开启</td></tr>
+<tr><td>单独的限制</td><td>无</td></tr>
+</tbody></table></div>
+<h3 id="add-a-camera--limits">可以添加多少台</h3>
+<p>没有订阅时 4 台，订阅后 32 台。 <span class="plus">Plus</span> 达到上限时，ProSight 会提示你，并且不再添加。</p>
+<h3 id="add-a-camera--not-found">列表里没有我的摄像头</h3>
+<p>如果什么都没找到，会显示“没有 ONVIF 设备应答”。可能是 ONVIF 没有开启，也可能是路由器不转发这类查找，在 Wi-Fi 与网线之间或在访客网络中尤其常见。请改用<a href="#add-a-camera-by-address">按地址添加摄像头</a>。</p>
+<figure class="shot"><a href="/img/pc/manual/scan-nothing.png"><img src="/img/pc/manual/scan-nothing.png" width="620" height="378" style="max-width:min(100%,620px)" loading="lazy" alt="没有找到摄像头。请改用地址连接。"></a><figcaption>没有找到摄像头。请改用地址连接。</figcaption></figure>
+</section>
+<section id="add-a-camera-by-address" class="ch"><p class="crumb">摄像头</p><h2>按地址添加摄像头</h2><p class="lede">查找不到的摄像头，有三种添加方法：通过 ONVIF 用 IP 连接、让 ProSight 试常见的 RTSP 地址，或自己输入 RTSP 地址。</p><h3 id="add-a-camera-by-address--find-ip">找到摄像头的地址</h3>
+<p>请查看路由器中的已连接设备列表，或厂家应用中的设备信息。地址的样子类似 <code>192.168.1.57</code>。</p>
+<h3 id="add-a-camera-by-address--ip">通过 ONVIF 用 IP 连接</h3>
+<ol>
+<li>在<strong>添加摄像头</strong>的<strong>在网络中查找</strong>选项卡中，找到<strong>没有列出你的摄像头？</strong>这一行。</li>
+<li>输入地址。端口一般是 80，除非摄像头的设置中显示的是别的数字。8000、8080 和 2020 也很常见。</li>
+<li>点<strong>用 IP 连接</strong>，输入用户名和密码，然后点<strong>获取视频流</strong>，后面的步骤与<a href="#add-a-camera--sign-in">添加摄像头</a>相同。</li>
+</ol>
+<h3 id="add-a-camera-by-address--find-url">让 ProSight 查找 RTSP 地址</h3>
+<ol>
+<li>打开<strong>输入 RTSP 地址</strong>选项卡。</li>
+<li>输入名称，以及摄像头的用户名和密码。</li>
+<li>在<strong>不知道地址？</strong>旁边输入摄像头的 IP 地址，然后点<strong>查找视频流地址</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/add-by-address.png"><img src="/img/pc/manual/add-by-address.png" width="620" height="849" style="max-width:min(100%,360px)" loading="lazy" alt="不使用 ONVIF 添加摄像头的选项卡。"></a><figcaption>不使用 ONVIF 添加摄像头的选项卡。</figcaption></figure>
+<p>ProSight 会在端口 554 上最多尝试 24 个常见地址，先试最可能的厂家。整个过程最多约 45 秒。找到可用的地址后，会自动填好主码流和子码流。</p>
+<figure class="shot"><a href="/img/pc/manual/find-stream.png"><img src="/img/pc/manual/find-stream.png" width="620" height="1035" style="max-width:min(100%,360px)" loading="lazy" alt="已找到地址，并显示了这类摄像头的设置步骤。"></a><figcaption>已找到地址，并显示了这类摄像头的设置步骤。</figcaption></figure>
+<p>选项卡上方可能会出现一个面板，显示这可能是什么摄像头：<strong>确定</strong>、<strong>很可能</strong>或<strong>不确定</strong>。<strong>判断依据</strong>列出理由，<strong>设置步骤</strong>说明这个厂家的摄像头怎样开启 RTSP 或 ONVIF。这些只供参考，可能会有错。</p>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>找到…类型的视频流</td><td>成功了，并给出尺寸和子码流</td></tr>
+<tr><td>所有地址都拒绝了这组用户名和密码</td><td>摄像头有应答，但用户名或密码不对</td></tr>
+<tr><td>尝试…次后…不再应答</td><td>摄像头限制尝试次数。请等一分钟再试</td></tr>
+<tr><td>试了…个已知的 RTSP 地址，都不行</td><td>RTSP 可能没有开启，或者地址比较特殊。请查看摄像头的说明书</td></tr>
+</tbody></table></div>
+<h3 id="add-a-camera-by-address--url">自己输入 RTSP 地址</h3>
+<p>请输入到<strong>主码流 RTSP 地址</strong>中。地址以 <code>rtsp://</code> 开头，类似 <code>rtsp://192.168.1.50:554/Streaming/Channels/101</code>。端口后面的部分各厂家不同，<a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>列出了许多品牌的写法。也可以使用以 <code>rtsps://</code> 开头的地址。</p>
+<p><strong>子码流 RTSP 地址</strong>是可选的。如果摄像头有子码流，请填上：它用于移动侦测，能大大减轻电脑的负担。</p>
+<p>用户名和密码可以填在两个输入框里，也可以写进地址，例如 <code>rtsp://user:password@192.168.1.50/…</code>。写进地址时，ProSight 会把它们取出来单独保存。</p>
+<h3 id="add-a-camera-by-address--test">测试连接</h3>
+<p><strong>测试连接</strong>会打开主码流，最多等待 12 秒。</p>
+<figure class="shot"><a href="/img/pc/manual/password-refused.png"><img src="/img/pc/manual/password-refused.png" width="598" height="143" style="max-width:min(100%,598px)" loading="lazy" alt="摄像头有应答，但不接受这个密码。"></a><figcaption>摄像头有应答，但不接受这个密码。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">怎么办</th></tr></thead><tbody>
+<tr><td>已连接</td><td>一切正常。点<strong>添加摄像头</strong></td></tr>
+<tr><td>摄像头拒绝了用户名或密码（401）</td><td>检查用户名和密码。如果已经试了几次，请等几分钟</td></tr>
+<tr><td>摄像头不允许这个用户访问（403）</td><td>这个用户存在，但没有观看权限。请在摄像头中给它权限，或换一个用户</td></tr>
+<tr><td>摄像头没有及时应答</td><td>地址不对、摄像头没有开机，或连接它的程序太多</td></tr>
+<tr><td>在这个地址连接不到摄像头</td><td>检查地址，并确认电脑和摄像头在同一个网络中</td></tr>
+<tr><td>这台摄像头上没有这个 RTSP 路径（404）</td><td>IP 地址和密码可能是对的，但端口后面的部分不对</td></tr>
+<tr><td>没有找到视频流</td><td>地址能打开，但里面没有画面</td></tr>
+<tr><td>摄像头的地址以 rtsp:// 开头</td><td>输入的是别的内容，例如网页地址</td></tr>
+</tbody></table></div>
+<p>测试没有成功，也可以点<strong>添加摄像头</strong>。ProSight 会一直尝试连接。摄像头暂时关机时，这很有用。</p>
+<h3 id="add-a-camera-by-address--recorder">接在其他录像机上的摄像头</h3>
+<p>许多录像机会为所接的每台摄像头提供一个带通道号的 RTSP 地址。请把每个通道当作一台摄像头添加，使用录像机的地址和密码。</p>
+</section>
+<section id="main-and-sub-stream" class="ch"><p class="crumb">摄像头</p><h2>主码流和子码流</h2><p class="lede">录像用的是主码流。子码流是一路较小的画面，ProSight 用它来侦测移动；想减轻电脑负担时，也可以用它看实时画面。</p><h3 id="main-and-sub-stream--use">各自的用途</h3>
+<div class="tw"><table><thead><tr><th scope="col">用途</th><th scope="col">视频流</th></tr></thead><tbody>
+<tr><td>录像、导出、下载的文件</td><td>主码流</td></tr>
+<tr><td>侦测移动，识别人、车辆和动物</td><td>子码流。没有子码流时用主码流</td></tr>
+<tr><td>用<strong>高画质</strong>看实时画面</td><td>主码流</td></tr>
+<tr><td>用<strong>低画质</strong>看实时画面</td><td>子码流</td></tr>
+<tr><td>事件的图片</td><td>用于识别的那一路</td></tr>
+<tr><td>“实时”页中的<strong>保存图片</strong></td><td>正在观看的那一路</td></tr>
+<tr><td>“回放”页中的<strong>保存图片</strong></td><td>录像，也就是主码流</td></tr>
+</tbody></table></div>
+<p>没有子码流时一切照常，但电脑必须整天解码摄像头的完整画面，只为了看有没有移动。</p>
+<h3 id="main-and-sub-stream--camera">摄像头里怎样设置</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">主码流</th><th scope="col">子码流</th></tr></thead><tbody>
+<tr><td>格式</td><td>H.264 或 H.265</td><td>H.264</td></tr>
+<tr><td>尺寸</td><td>摄像头的最大尺寸</td><td>约 640 × 360 或 640 × 480</td></tr>
+<tr><td>每秒帧数</td><td>多数场所 10 到 20 就够了</td><td>5 到 15</td></tr>
+<tr><td>关键帧间隔</td><td>1 到 2 秒</td><td>1 到 2 秒</td></tr>
+</tbody></table></div>
+<p>关键帧也叫 I 帧，是视频中的完整画面。录像只能从关键帧开始。如果摄像头每十秒才有一个关键帧，导出的片段可能会比你选的起点明显提前。</p>
+<h3 id="main-and-sub-stream--h265">H.264 还是 H.265</h3>
+<p>同样的画面，H.265 占用的硬盘空间更少。缺点在实时画面上：浏览器窗口不一定能显示 H.265，所以观看时 ProSight 会把它转码成 H.264，画面下方会显示<strong>已转码</strong>。顶栏中的编码器名称表示是否由显卡硬件转码。录像从不转码，始终是摄像头传来的原样。</p>
+<ul>
+<li>有子码流的 H.265 摄像头，实时画面默认使用<strong>低画质</strong>。你随时可以切换到<strong>高画质</strong>。</li>
+<li>如果 Windows 没有相应的解码器，H.265 录像可能无法在<strong>回放</strong>中播放。仍然可以<a href="#playback--files">下载</a>，用其他播放器打开。</li>
+<li>如果这类摄像头的实时画面卡顿，请把它的子码流设为 H.264，并用<strong>低画质</strong>观看。</li>
+</ul>
+<h3 id="main-and-sub-stream--change">以后更改视频流</h3>
+<p>视频流地址在添加摄像头时读取。0.4.0 版中没有可以事后修改地址的地方。如果在摄像头里改了地址，请<a href="#rename-or-remove-a-camera--new">移除摄像头再重新添加</a>。地址不变，只改尺寸或格式时，不需要做什么，ProSight 会从视频流中读取。</p>
+</section>
+<section id="camera-settings" class="ch"><p class="crumb">摄像头</p><h2>摄像头的设置</h2><p class="lede">每台摄像头有自己的设置窗口，这里的设置只对这台摄像头有效。对所有摄像头有效的设置在“设置”页。</p><h3 id="camera-settings--open">打开设置窗口</h3>
+<p>在<strong>实时</strong>页点摄像头下方的<strong>设置</strong>，或在<strong>设置</strong>页顶部的列表中点摄像头名称旁的“设置”。点<strong>保存</strong>后更改才会生效。点<strong>关闭</strong>则一切保持原样。</p>
+<figure class="shot"><a href="/img/pc/manual/camera-settings.png"><img src="/img/pc/manual/camera-settings.png" width="610" height="428" style="max-width:min(100%,610px)" loading="lazy" alt="摄像头设置的上半部分。"></a><figcaption>摄像头设置的上半部分。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/settings-cameras.png"><img src="/img/pc/manual/settings-cameras.png" width="980" height="255" style="max-width:min(100%,980px)" loading="lazy" alt="“设置”页上的摄像头列表，显示每台摄像头的当前状态。"></a><figcaption>“设置”页上的摄像头列表，显示每台摄像头的当前状态。</figcaption></figure>
+<h3 id="camera-settings--all">窗口中的所有设置</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>名称</strong></td><td>显示在画面下方、事件和通知中，也用于新文件夹的名称</td><td>添加时填写的名称</td><td>文字</td></tr>
+<tr><td><strong>录像</strong></td><td><a href="#recording-modes">什么时候录像</a></td><td><strong>事件录像</strong></td><td>事件、全天、<a href="#recording-schedule">时间表</a> <span class="plus">Plus</span>、不录像</td></tr>
+<tr><td><strong>什么算作事件</strong></td><td><a href="#recording-modes--what-counts">事件录像时保留什么</a></td><td><strong>任何移动</strong></td><td>任何移动，或只有人和车辆</td></tr>
+<tr><td><strong>录制声音</strong></td><td>录像中包含摄像头的声音</td><td>开启</td><td>开启、关闭</td></tr>
+<tr><td><strong>在时间轴上标出移动</strong></td><td>侦测移动并记录为事件</td><td>开启</td><td>开启、关闭</td></tr>
+<tr><td><strong>摄像头被遮挡、被转开或严重失焦时通知我</strong></td><td><a href="#covered-or-moved-camera">留意画面是否正常</a></td><td>开启</td><td>开启、关闭</td></tr>
+<tr><td><strong>同时记录摄像头自己发现的情况</strong></td><td><a href="#camera-events">来自摄像头的事件</a>。只有摄像头提供事件时才显示</td><td>关闭</td><td>开启、关闭</td></tr>
+<tr><td><strong>移动灵敏度</strong></td><td><a href="#movement--sensitivity">多小的变化就算移动</a></td><td>50</td><td>1 到 100</td></tr>
+<tr><td><strong>有移动时进行识别</strong></td><td><a href="#detection">识别</a>人、车辆和动物</td><td>开启，识别人和车辆</td><td>至少选一种</td></tr>
+<tr><td><strong>需要的把握程度</strong></td><td><a href="#detection--sure">识别结果必须达到的程度</a></td><td>50%</td><td>20% 到 95%，每级 5%</td></tr>
+<tr><td><strong>安防规则</strong> <span class="plus">Plus</span></td><td>画面上的<a href="#security-rules">区域、警戒线和提醒</a></td><td>无</td><td>最多 16 条</td></tr>
+<tr><td><strong>录像保存到</strong> <span class="plus">Plus</span></td><td><a href="#several-disks">使用哪个文件夹</a>。有多个文件夹时才显示</td><td>第一个文件夹</td><td>你添加的文件夹</td></tr>
+<tr><td><strong>最多占用</strong> <span class="plus">Plus</span></td><td><a href="#keep-recordings--one-camera">这台摄像头的空间</a></td><td><strong>按文件夹的上限</strong></td><td>以 GB 为单位的数值</td></tr>
+<tr><td><strong>保留</strong> <span class="plus">Plus</span></td><td><a href="#keep-recordings--one-camera">这台摄像头的保留天数</a></td><td><strong>与所有摄像头相同</strong></td><td>1 到 3650 天</td></tr>
+<tr><td><strong>ONVIF 端口</strong></td><td>见<a href="#camera-settings--connection">下文</a></td><td>查找到的值</td><td>1 到 65535</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/pc/manual/camera-switches.png"><img src="/img/pc/manual/camera-switches.png" width="598" height="188" style="max-width:min(100%,598px)" loading="lazy" alt="窗口中间部分：声音、移动、画面检查、灵敏度和识别。"></a><figcaption>窗口中间部分：声音、移动、画面检查、灵敏度和识别。</figcaption></figure>
+<h3 id="camera-settings--connection">连接</h3>
+<p>打开窗口最后的<strong>连接</strong>。</p>
+<figure class="shot"><a href="/img/pc/manual/camera-connection.png"><img src="/img/pc/manual/camera-connection.png" width="598" height="223" style="max-width:min(100%,598px)" loading="lazy" alt="ONVIF 端口，以及摄像头表示自己能做什么。"></a><figcaption>ONVIF 端口，以及摄像头表示自己能做什么。</figcaption></figure>
+<ul>
+<li>转动摄像头和接收它自己报告的事件，都需要 <strong>ONVIF 端口</strong>。通过查找添加时会自动填好。如果是用 RTSP 地址添加的，请自己输入，通常是 80、8000 或 2020。摄像头没有 ONVIF 时请留空。</li>
+<li><strong>再次询问摄像头</strong>会重新询问摄像头能做什么，例如在升级摄像头或开启 ONVIF 之后使用。</li>
+</ul>
+<div class="tw"><table><thead><tr><th scope="col">回答</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>它可以转动和变焦：请在实时画面中点“转动”</td><td>可以<a href="#turn-a-camera">转动</a></td></tr>
+<tr><td>这台摄像头没有表示自己可以转动</td><td>这是固定摄像头，或者它的 ONVIF 用户没有转动权限</td></tr>
+<tr><td>还不知道这台摄像头能否转动</td><td>摄像头到现在还没有应答。请检查端口、用户名和密码</td></tr>
+</tbody></table></div>
+<h3 id="camera-settings--not-here">这里不能更改什么</h3>
+<p>0.4.0 版中，RTSP 地址、用户名和密码在添加之后不能更改。如果摄像头里的这些信息变了，请<a href="#rename-or-remove-a-camera--new">移除摄像头再重新添加</a>。以前的录像会保留。</p>
+</section>
+<section id="rename-or-remove-a-camera" class="ch"><p class="crumb">摄像头</p><h2>重命名、移除或更换摄像头</h2><p class="lede">移除摄像头不会删除它的录像。录像会留在硬盘上，仍可在“回放”中观看。</p><h3 id="rename-or-remove-a-camera--rename">重命名</h3>
+<ol>
+<li>打开摄像头的<strong>设置</strong>。</li>
+<li>更改<strong>名称</strong>，然后点<strong>保存</strong>。</li>
+</ol>
+<p><strong>实时</strong>页中的摄像头按名称排序。想自己决定顺序，可以在前面加数字，例如“1 前门”。新录像会存到用新名称命名的文件夹，以前的文件留在旧名称的文件夹里，ProSight 两边都能找到。</p>
+<h3 id="rename-or-remove-a-camera--pause">暂时停用一台摄像头</h3>
+<p>选择<strong>不录像</strong>；如果也不需要事件，再取消勾选<strong>在时间轴上标出移动</strong>。实时画面照常显示，不必移除摄像头。</p>
+<h3 id="rename-or-remove-a-camera--remove">移除</h3>
+<ol>
+<li>打开摄像头的<strong>设置</strong>。</li>
+<li>点<strong>移除摄像头</strong>并确认。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/camera-foot.png"><img src="/img/pc/manual/camera-foot.png" width="578" height="61" style="max-width:min(100%,578px)" loading="lazy" alt="“移除摄像头”在窗口左下角。"></a><figcaption>“移除摄像头”在窗口左下角。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">项目</th><th scope="col">移除之后</th></tr></thead><tbody>
+<tr><td>录像</td><td>留在硬盘上。在<strong>回放</strong>中，这台摄像头会标注“（已移除）”</td></tr>
+<tr><td>空间和天数限制</td><td>仍然有效。旧文件会像其他摄像头的一样被清除</td></tr>
+<tr><td>受保护的录像和导出的片段</td><td>保留</td></tr>
+<tr><td>摄像头的设置和规则</td><td>不再保留</td></tr>
+<tr><td>摄像头本身</td><td>没有任何改变</td></tr>
+</tbody></table></div>
+<p>如果也不想要录像，请<a href="#protect-and-delete--delete">在“回放”中删除</a>。</p>
+<h3 id="rename-or-remove-a-camera--new">换了密码、地址或设备</h3>
+<p>0.4.0 版中，摄像头的地址和密码只能在添加时设置。</p>
+<ol>
+<li>记下想保留的设置和规则。</li>
+<li>移除摄像头。</li>
+<li>用新的信息<a href="#add-a-camera">重新添加</a>，并照原来的样子设置好。</li>
+</ol>
+<p>之后<strong>回放</strong>中会有两项：标注“（已移除）”的原摄像头，以及新的摄像头。</p>
+<p>如果只是<strong>地址</strong>变了，请先等一分钟。ONVIF 标识已知的摄像头，会在三次检查失败后自动查找，找到后画面上会显示“在…找到”和新地址。</p>
+</section>
+<section id="camera-events" class="ch"><p class="crumb">摄像头</p><h2>摄像头自己发现的情况</h2><p class="lede">许多摄像头自己就能识别移动、人或车辆。ProSight 可以通过 ONVIF 接收这些信息，与自己的事件一起记录。</p><h3 id="camera-events--on">开启</h3>
+<ol>
+<li>在厂家的应用或摄像头的网页中，设置好摄像头自带的侦测功能。</li>
+<li>在 ProSight 中打开这台摄像头的<strong>设置</strong>。</li>
+<li>勾选<strong>同时记录摄像头自己发现的情况</strong>，然后点<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/own-events.png"><img src="/img/pc/manual/own-events.png" width="598" height="54" style="max-width:min(100%,598px)" loading="lazy" alt="只有摄像头通过 ONVIF 提供事件时，才会出现这个开关。"></a><figcaption>只有摄像头通过 ONVIF 提供事件时，才会出现这个开关。</figcaption></figure>
+<p>如果没有这个开关，请填写 <a href="#camera-settings--connection">ONVIF 端口</a>，点<strong>再次询问摄像头</strong>，然后重新打开设置窗口。</p>
+<h3 id="camera-events--read">读取哪些内容</h3>
+<div class="tw"><table><thead><tr><th scope="col">摄像头报告的内容</th><th scope="col">“事件”中显示</th></tr></thead><tbody>
+<tr><td>移动</td><td>“移动（摄像头发现）”</td></tr>
+<tr><td>人、车辆、动物</td><td>“人（摄像头发现）”等</td></tr>
+<tr><td>门铃或访客</td><td>“门口有人”</td></tr>
+<tr><td>摄像头自己设置的线或区域</td><td>显示为越过警戒线或进入区域</td></tr>
+</tbody></table></div>
+<p>关于声音的消息，以及有人破坏摄像头的消息，不会读取。</p>
+<figure class="shot"><a href="/img/pc/manual/event-camera.png"><img src="/img/pc/manual/event-camera.png" width="251" height="212" style="max-width:min(100%,251px)" loading="lazy" alt="由摄像头自己报告的一辆车。"></a><figcaption>由摄像头自己报告的一辆车。</figcaption></figure>
+<h3 id="camera-events--how">处理方式</h3>
+<ul>
+<li>报告什么由摄像头决定，ProSight 不做核对。因此 ProSight 的灵敏度和把握程度设置对它不起作用。</li>
+<li>间隔不到 5 秒的会合并成一个事件。一个事件最长 10 分钟。</li>
+<li>连接中断后，ProSight 会在 5 秒后重试，之后间隔逐渐变长，最长 5 分钟。密码被拒绝后会等 30 分钟，以免摄像头被锁定。</li>
+<li>在<strong>事件</strong>中选择<strong>摄像头自己发现的</strong>，就只显示这些事件。</li>
+</ul>
+<p class="notice">这取决于摄像头对 ONVIF 标准的支持程度。有些摄像头声称提供事件，却从不发送。在依靠它之前，请先从摄像头前走过，再到<strong>事件</strong>中查看。</p>
+</section>
+<section id="covered-or-moved-camera" class="ch"><p class="crumb">摄像头</p><h2>摄像头被遮挡、移动或失焦时</h2><p class="lede">ProSight 会把当前画面与摄像头平时的画面对比，画面不对时通知你。</p><h3 id="covered-or-moved-camera--what">会发现哪些情况</h3>
+<div class="tw"><table><thead><tr><th scope="col">通知</th><th scope="col">需要持续</th><th scope="col">可能的原因</th></tr></thead><tbody>
+<tr><td>摄像头“画面空白”</td><td>20 秒</td><td>镜头前有东西</td></tr>
+<tr><td>“画面变黑”</td><td>1 分钟</td><td>被遮住，或没有光线又没有夜视功能</td></tr>
+<tr><td>“画面变了”</td><td>1 分钟</td><td>摄像头被转动或移动</td></tr>
+<tr><td>“画面模糊”</td><td>2 分钟</td><td>失焦、镜头脏了、有雾气或水</td></tr>
+</tbody></table></div>
+<p>它会出现在<strong>事件</strong>的<a href="#problems">问题</a>中，Windows 也会显示通知。画面恢复正常后，问题就结束了。</p>
+<h3 id="covered-or-moved-camera--moved">如果是你自己移动了摄像头</h3>
+<p>不需要做什么。15 分钟后，新的画面会被当作正常画面。<a href="#turn-a-camera">能在 ProSight 中转动</a>的摄像头，不检查是否被转动。</p>
+<h3 id="covered-or-moved-camera--off">关闭</h3>
+<p>在摄像头的<strong>设置</strong>中，取消勾选<strong>摄像头被遮挡、被转开或严重失焦时通知我</strong>。如果房间夜里会完全变黑，就适合关闭，因为黑暗的房间看起来和摄像头被遮住一样。</p>
+<h3 id="covered-or-moved-camera--limits">需要知道的</h3>
+<ul>
+<li>摄像头在录像或检测移动时，这项功能才起作用。</li>
+<li>它宁可漏掉一些情况，也不会频繁打扰你。摄像头稍微偏一点，往往不会被发现。</li>
+<li>它不能防止有人破坏摄像头。如果有人切断电源，会显示为“已离线”，而不是在这里报告。</li>
+</ul>
+</section>
+<section id="live-view" class="ch"><p class="crumb">观看实时画面</p><h2>实时画面</h2><p class="lede">所有摄像头都在一页上。每个画面下方会显示它是否在录像。</p><figure class="shot"><a href="/img/pc/manual/live.png"><img src="/img/pc/manual/live.png" width="1280" height="800" style="max-width:min(100%,1280px)" loading="lazy" alt="有五台摄像头的“实时”页。"></a><figcaption>有五台摄像头的“实时”页。</figcaption></figure>
+<h3 id="live-view--buttons">画面上方的按钮</h3>
+<figure class="shot"><a href="/img/pc/manual/live-tools.png"><img src="/img/pc/manual/live-tools.png" width="1244" height="49" style="max-width:min(100%,1244px)" loading="lazy" alt="“实时”页顶部的按钮。"></a><figcaption>“实时”页顶部的按钮。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">按钮</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td><strong>布局</strong></td><td><a href="#layouts">画面怎样排列</a>。有两台或更多摄像头时显示</td></tr>
+<tr><td><strong>全屏</strong></td><td>让画面占满整个屏幕。按 Esc 退出</td></tr>
+<tr><td><strong>添加摄像头</strong></td><td><a href="#add-a-camera">添加一台摄像头</a></td></tr>
+</tbody></table></div>
+<h3 id="live-view--bar">画面下方的一行</h3>
+<figure class="shot"><a href="/img/pc/manual/tile-bar.png"><img src="/img/pc/manual/tile-bar.png" width="607" height="36" style="max-width:min(100%,607px)" loading="lazy" alt="名称、录像状态和视频格式。"></a><figcaption>名称、录像状态和视频格式。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">部分</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>圆点</td><td>绿色：摄像头有应答。红色：没有应答。灰色：还不知道</td></tr>
+<tr><td><strong>正在录像</strong></td><td>每一分钟都在录</td></tr>
+<tr><td><strong>正在录制移动</strong></td><td>有移动，正在保留</td></tr>
+<tr><td><strong>等待移动</strong></td><td>已就绪。最近几秒会先存着，这样移动之前的内容也能保留</td></tr>
+<tr><td><strong>正在启动</strong></td><td>正在连接摄像头</td></tr>
+<tr><td><strong>未录像</strong></td><td>本应录像，但录不了。把鼠标停在上面可以看到原因</td></tr>
+<tr><td><strong>已暂停</strong></td><td>空间或上限已用完</td></tr>
+<tr><td><strong>现在不录像</strong></td><td>不在时间表内</td></tr>
+<tr><td><strong>录像已关闭</strong></td><td>选择了<strong>不录像</strong></td></tr>
+<tr><td>H264 · 1280×720</td><td>摄像头视频的格式和尺寸。<strong>已转码</strong>：为了显示实时画面而转换了格式</td></tr>
+<tr><td><strong>设置</strong></td><td>打开<a href="#camera-settings">摄像头的设置</a></td></tr>
+</tbody></table></div>
+<h3 id="live-view--picture">画面上的按钮</h3>
+<p>把鼠标移到画面上，就会显示这些按钮。</p>
+<figure class="shot"><a href="/img/pc/manual/tile.png"><img src="/img/pc/manual/tile.png" width="609" height="379" style="max-width:min(100%,609px)" loading="lazy" alt="摄像头画面上的按钮。"></a><figcaption>摄像头画面上的按钮。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">按钮</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td><strong>声音关</strong> / <strong>声音开</strong></td><td><a href="#zoom-sound-and-pictures--sound">听摄像头的声音</a></td></tr>
+<tr><td><strong>高画质</strong> / <strong>低画质</strong></td><td>显示当前使用的画质。点一下可在主码流和子码流之间切换。摄像头有子码流时才显示</td></tr>
+<tr><td><strong>转动</strong></td><td><a href="#turn-a-camera">转动摄像头</a>。摄像头能转动时才显示</td></tr>
+<tr><td><strong>保存图片</strong></td><td><a href="#zoom-sound-and-pictures--picture">保存当前画面</a></td></tr>
+<tr><td><strong>最近 5 分钟</strong></td><td>打开<strong>回放</strong>，从五分钟前开始播放。摄像头不间断录像时才显示</td></tr>
+<tr><td><strong>全屏</strong></td><td>让这台摄像头占满整个屏幕。按 Esc 退出</td></tr>
+<tr><td><strong>+</strong> 和 <strong>−</strong></td><td><a href="#zoom-sound-and-pictures--zoom">缩放</a></td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/pc/manual/tile-continuous.png"><img src="/img/pc/manual/tile-continuous.png" width="609" height="379" style="max-width:min(100%,609px)" loading="lazy" alt="全天录像的摄像头还会有“最近 5 分钟”按钮。"></a><figcaption>全天录像的摄像头还会有“最近 5 分钟”按钮。</figcaption></figure>
+<p>这台电脑会记住每台摄像头用的是<strong>高画质</strong>还是<strong>低画质</strong>。H.265 摄像头默认用低画质，其他摄像头默认用高画质。</p>
+<h3 id="live-view--overlay">画面上的文字</h3>
+<div class="tw"><table><thead><tr><th scope="col">文字</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>正在加载视频…、正在连接…</td><td>第一个画面正在传来，可能需要几秒</td></tr>
+<tr><td>正在重新连接…</td><td>连接中断了。ProSight 会自动重试</td></tr>
+<tr><td>视频不可用</td><td>摄像头没有提供视频。请看<a href="#camera-problems">摄像头问题</a></td></tr>
+<tr><td>正在等待摄像头的视频流</td><td>录像程序还在连接</td></tr>
+<tr><td>在…找到</td><td>摄像头换了地址，已重新找到</td></tr>
+</tbody></table></div>
+<h3 id="live-view--late">画面延迟多少？</h3>
+<p>实时视频会稍有延迟，通常不超过一两秒。如果顶栏显示<strong>视频（简易）</strong>，还会再晚一两秒。关键帧间隔较长的摄像头，要更久才会出现第一个画面。</p>
+</section>
+<section id="layouts" class="ch"><p class="crumb">观看实时画面</p><h2>布局、分页和自动翻页</h2><p class="lede">选择同时显示多少台摄像头，也可以让 ProSight 自动轮流显示。</p><h3 id="layouts--layout">布局</h3>
+<div class="tw"><table><thead><tr><th scope="col">布局</th><th scope="col">显示</th></tr></thead><tbody>
+<tr><td><strong>自动</strong></td><td>所有摄像头，窗口能放下几列就排几列。这是默认布局</td></tr>
+<tr><td><strong>2 × 2</strong> <span class="plus">Plus</span></td><td>每页 4 台摄像头</td></tr>
+<tr><td><strong>3 × 3</strong> <span class="plus">Plus</span></td><td>每页 9 台摄像头</td></tr>
+<tr><td><strong>4 × 4</strong> <span class="plus">Plus</span></td><td>每页 16 台摄像头</td></tr>
+<tr><td><strong>一大多小</strong> <span class="plus">Plus</span></td><td>一个大画面，其他小画面排在旁边</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/pc/manual/layout-2x2.png"><img src="/img/pc/manual/layout-2x2.png" width="1280" height="860" style="max-width:min(100%,1280px)" loading="lazy" alt="2 × 2 布局，有第二页，每 10 秒自动翻页。"></a><figcaption>2 × 2 布局，有第二页，每 10 秒自动翻页。</figcaption></figure>
+<p>如果摄像头多于位置数，会出现<strong>上一页</strong>和<strong>下一页</strong>，中间显示页码。</p>
+<h3 id="layouts--large">一大多小 <span class="plus">Plus</span></h3>
+<figure class="shot"><a href="/img/pc/manual/layout-one-large.png"><img src="/img/pc/manual/layout-one-large.png" width="1280" height="800" style="max-width:min(100%,1280px)" loading="lazy" alt="一个大画面，其他画面在旁边。"></a><figcaption>一个大画面，其他画面在旁边。</figcaption></figure>
+<p>双击一个小画面，就能把它变成大画面。</p>
+<h3 id="layouts--move-on">自动翻页 <span class="plus">Plus</span></h3>
+<p><strong>自动翻页</strong>会在一段时间后显示下一页，或把下一台摄像头换成大画面。可以选择<strong>从不</strong>（默认），或每 5、10、20、30、60 秒。有多页或使用<strong>一大多小</strong>布局时才会出现。</p>
+<h3 id="layouts--monitor">让显示器一直显示摄像头</h3>
+<ol>
+<li>选择布局和<strong>自动翻页</strong>的时间。</li>
+<li>点<strong>全屏</strong>。</li>
+<li>在 Windows 中把屏幕设为一直开启。</li>
+</ol>
+<p>显示的每个画面都要解码。如果电脑变慢，请减少同时显示的摄像头，或使用<strong>低画质</strong>。</p>
+<h3 id="layouts--who">布局对谁有效</h3>
+<p>布局保存在程序中，而不只是在这个窗口里，所以重新启动后也不变。只能观看的人在<a href="#network-viewing">其他设备</a>上选择的布局，不会影响别人。</p>
+</section>
+<section id="zoom-sound-and-pictures" class="ch"><p class="crumb">观看实时画面</p><h2>缩放、声音和保存图片</h2><p class="lede">每个实时画面都可以进行这三种操作，在“回放”中也一样。</p><h3 id="zoom-sound-and-pictures--zoom">放大画面</h3>
+<figure class="shot"><a href="/img/pc/manual/tile-zoom.png"><img src="/img/pc/manual/tile-zoom.png" width="609" height="379" style="max-width:min(100%,609px)" loading="lazy" alt="放大到 2.3 倍的画面。点带数字的按钮可恢复显示整个画面。"></a><figcaption>放大到 2.3 倍的画面。点带数字的按钮可恢复显示整个画面。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">想要</th><th scope="col">这样做</th></tr></thead><tbody>
+<tr><td>放大</td><td>点 <strong>+</strong>，或按住 Ctrl 滚动鼠标滚轮。放大之后或在全屏时，直接用滚轮就行</td></tr>
+<tr><td>缩小</td><td>点 <strong>−</strong>，或反方向滚动滚轮</td></tr>
+<tr><td>移动看到的部分</td><td>按住鼠标左键拖动</td></tr>
+<tr><td>重新看到全部</td><td>点带数字的按钮，例如 <strong>2.3×</strong></td></tr>
+</tbody></table></div>
+<p>最多可放大到 8 倍。这是数字变焦：只是把摄像头传来的画面放大显示，不会增加细节。放大时请使用<strong>高画质</strong>。录像不受影响。想移动镜头本身，请看<a href="#turn-a-camera">转动摄像头</a>。</p>
+<h3 id="zoom-sound-and-pictures--sound">听声音</h3>
+<p>点<strong>声音关</strong>就能打开声音，按钮随后显示<strong>声音开</strong>。同一时间只能听一台摄像头；打开另一台的声音，前一台就会关闭。</p>
+<figure class="shot"><a href="/img/pc/manual/tile-sound.png"><img src="/img/pc/manual/tile-sound.png" width="609" height="379" style="max-width:min(100%,609px)" loading="lazy" alt="这台摄像头的声音已打开。"></a><figcaption>这台摄像头的声音已打开。</figcaption></figure>
+<p>如果按钮不能点，说明添加这台摄像头时它没有传来声音。请在摄像头中开启麦克风，然后<a href="#rename-or-remove-a-camera--new">移除摄像头再重新添加</a>。录像里<strong>有没有</strong>声音，由摄像头设置中的<strong>录制声音</strong>决定。</p>
+<p class="notice">在许多地方，录下别人说的话比录制视频受到更严格的限制。如果不确定，请关闭<strong>录制声音</strong>。</p>
+<h3 id="zoom-sound-and-pictures--picture">保存图片</h3>
+<p><strong>保存图片</strong>会把看到的画面保存为 JPG 文件。在程序中，Windows 会询问保存位置；在其他设备的浏览器中，图片会存到下载文件夹。建议的文件名包含摄像头名称、日期和时间，例如 <code>Front door 2026-12-26 14-10-00.jpg</code>。</p>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>图片已保存。</td><td>完成</td></tr>
+<tr><td>还没有画面。</td><td>请等视频开始播放</td></tr>
+<tr><td>图片未能保存。</td><td>请再试一次。如果那一刻视频正好中断，就没有画面可以保存</td></tr>
+</tbody></table></div>
+<p>图片尺寸与正在观看的视频流相同。想要最好的图片，请先切换到<strong>高画质</strong>，或在<a href="#playback--files">回放</a>中从录像保存。</p>
+</section>
+<section id="turn-a-camera" class="ch"><p class="crumb">观看实时画面</p><h2>转动摄像头（云台）</h2><p class="lede">带电机的摄像头可以通过 ONVIF 转动和变焦，也可以转到保存在摄像头里的位置。</p><h3 id="turn-a-camera--needs">需要什么</h3>
+<ul>
+<li>能转动或变焦的摄像头，并且开启了 ONVIF。</li>
+<li><a href="#camera-settings--connection">摄像头的设置</a>中填写了正确的 <strong>ONVIF 端口</strong>。</li>
+<li>有转动权限的摄像头用户。有些摄像头要求操作员或管理员。</li>
+</ul>
+<p>满足这些条件时，摄像头画面上会出现<strong>转动</strong>。在其他设备上，只有可以更改摄像头的人才能看到它。</p>
+<h3 id="turn-a-camera--move">转动</h3>
+<figure class="shot"><a href="/img/pc/manual/ptz.png"><img src="/img/pc/manual/ptz.png" width="609" height="528" style="max-width:min(100%,609px)" loading="lazy" alt="打开了转动面板的摄像头。"></a><figcaption>打开了转动面板的摄像头。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/ptz-panel.png"><img src="/img/pc/manual/ptz-panel.png" width="619" height="161" style="max-width:min(100%,619px)" loading="lazy" alt="方向箭头、变焦、速度，以及保存在摄像头里的位置。"></a><figcaption>方向箭头、变焦、速度，以及保存在摄像头里的位置。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">控件</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td>八个箭头</td><td>按住时转动，可以用鼠标，也可以用空格键或回车键</td></tr>
+<tr><td><strong>■</strong></td><td>立即停止</td></tr>
+<tr><td><strong>+</strong> 和 <strong>−</strong></td><td>按住时用镜头变焦</td></tr>
+<tr><td><strong>速度</strong></td><td><strong>慢</strong>、<strong>中</strong>（默认）或<strong>快</strong></td></tr>
+<tr><td><strong>转动</strong></td><td>打开和关闭面板</td></tr>
+</tbody></table></div>
+<p>松开按钮、窗口失去焦点或页面被隐藏时，摄像头就会停止。为防止连接中断，ProSight 还会告诉摄像头在 3 秒后自行停止。</p>
+<h3 id="turn-a-camera--positions">已保存的位置</h3>
+<div class="tw"><table><thead><tr><th scope="col">想要</th><th scope="col">这样做</th></tr></thead><tbody>
+<tr><td>转到某个位置</td><td>点名称旁的<strong>前往</strong></td></tr>
+<tr><td>保存现在的朝向</td><td>输入名称（最多 40 个字符），点<strong>保存</strong>，再点一次<strong>保存</strong>确认</td></tr>
+<tr><td>删除某个位置</td><td>点旁边的<strong>删除</strong>，再点一次<strong>删除</strong>确认</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/pc/manual/ptz-save.png"><img src="/img/pc/manual/ptz-save.png" width="619" height="237" style="max-width:min(100%,619px)" loading="lazy" alt="保存位置时会再确认一次，因为位置存在摄像头里。"></a><figcaption>保存位置时会再确认一次，因为位置存在摄像头里。</figcaption></figure>
+<p>位置保存<strong>在摄像头里</strong>，不在电脑上。所有使用这台摄像头的程序都能看到这些位置；你删除后，它们也会失去这些位置。没有名称的位置显示为“Position 1”等。</p>
+<figure class="shot"><a href="/img/pc/manual/ptz-delete.png"><img src="/img/pc/manual/ptz-delete.png" width="619" height="237" style="max-width:min(100%,619px)" loading="lazy" alt="删除位置时也会再确认一次。"></a><figcaption>删除位置时也会再确认一次。</figcaption></figure>
+<h3 id="turn-a-camera--effects">转动对录像的影响</h3>
+<ul>
+<li>画面转动也算移动，因此可能会录下一个事件。</li>
+<li>区域和线是画在画面上的，不是画在地面上。只有摄像头仍朝着画线时的方向，它们才对得上。规则和计数请使用位置固定不动的摄像头。</li>
+</ul>
+<h3 id="turn-a-camera--messages">消息</h3>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">怎么办</th></tr></thead><tbody>
+<tr><td>这台摄像头没有表示自己可以转动</td><td>这是固定摄像头，或者它的 ONVIF 用户没有权限</td></tr>
+<tr><td>这台摄像头不能那样转动</td><td>例如，它能转动但不能变焦</td></tr>
+<tr><td>摄像头不接受用这组用户名和密码访问 ONVIF</td><td>有些摄像头的 ONVIF 要用单独的用户。请用同样的用户名和密码创建一个</td></tr>
+<tr><td>请先输入摄像头的 ONVIF 端口</td><td>打开摄像头的<strong>设置</strong>，再打开<strong>连接</strong></td></tr>
+<tr><td>摄像头没有确认已停止转动</td><td>看一下画面，再按一次 <strong>■</strong></td></tr>
+</tbody></table></div>
+<p>没有在各个位置之间自动巡航的功能，也不会自动跟踪人。</p>
+</section>
+<section id="recording-modes" class="ch"><p class="crumb">录像</p><h2>摄像头什么时候录像</h2><p class="lede">每台摄像头都有自己的录像方式，在摄像头设置的“录像”中选择。</p><figure class="shot"><a href="/img/pc/manual/record-mode.png"><img src="/img/pc/manual/record-mode.png" width="594" height="180" style="max-width:min(100%,594px)" loading="lazy" alt="四个选项，以及每种方式在这块硬盘上能回看多久。"></a><figcaption>四个选项，以及每种方式在这块硬盘上能回看多久。</figcaption></figure>
+<h3 id="recording-modes--modes">四个选项</h3>
+<div class="tw"><table><thead><tr><th scope="col">选项</th><th scope="col">保留什么</th><th scope="col">适合</th></tr></thead><tbody>
+<tr><td><strong>事件录像</strong></td><td>有移动的时候，包括前后几秒。默认</td><td>多数场所</td></tr>
+<tr><td><strong>全天录像</strong></td><td>全部内容</td><td>一点都不能漏的地方，前提是硬盘足够大</td></tr>
+<tr><td><strong>按时间表录像</strong> <span class="plus">Plus</span></td><td><a href="#recording-schedule">你设定的时间</a>内的全部内容</td><td>夜间的店铺，家里没有人的时段</td></tr>
+<tr><td><strong>不录像</strong></td><td>什么都不保留</td><td>只看实时画面</td></tr>
+</tbody></table></div>
+<p>不论哪种方式，视频都按摄像头传来的原样保存，不转码。画质就是摄像头主码流的画质。</p>
+<p>选项旁的天数，是根据摄像头实际传来的数据算出来的。录像大约十分钟后才会显示，只是估计值。</p>
+<h3 id="recording-modes--events">事件录像的工作方式</h3>
+<p>ProSight 一直在接收视频，并暂存最近几秒。有移动时，会保留这几秒、移动期间的全部内容，以及之后的几秒，其余的都丢弃。这个秒数在<strong>设置</strong>页中为所有摄像头统一设定：<a href="#movement--before-after">之前 5 秒，之后 10 秒</a>。视频每段约 10 秒，从关键帧开始，所以录到的往往比设定的稍多一点。</p>
+<p class="notice">事件录像可能会漏掉一些内容：远处很小或很慢的移动，或者与背景相似的人。如果什么都不能漏，请选择全天录像，时间轴上同样会标出移动。</p>
+<h3 id="recording-modes--what-counts">什么算作事件</h3>
+<figure class="shot"><a href="/img/pc/manual/what-counts.png"><img src="/img/pc/manual/what-counts.png" width="594" height="130" style="max-width:min(100%,594px)" loading="lazy" alt="任何移动，或只有人和车辆。"></a><figcaption>任何移动，或只有人和车辆。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">选项</th><th scope="col">事件录像时保留什么</th></tr></thead><tbody>
+<tr><td><strong>任何移动</strong></td><td>所有移动。识别出的人、车辆和动物会标出来。默认</td></tr>
+<tr><td><strong>只在看到人或车辆时</strong></td><td>只保留识别到指定目标的移动。占用空间更少</td></tr>
+</tbody></table></div>
+<p>选择第二项时，识别漏掉的内容不会录下来，也无法找回。夜间和远处漏得更多。电脑来不及识别的移动会保留，以防万一。</p>
+<h3 id="recording-modes--sound">声音</h3>
+<p><strong>录制声音</strong>默认开启。没有麦克风的摄像头，录像就没有声音。关闭之后的录像没有声音，以前的录像仍保留声音。</p>
+<h3 id="recording-modes--states">没有录像时显示什么</h3>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">原因</th></tr></thead><tbody>
+<tr><td>不在时间表内。</td><td>正常。到下一个时间段就会开始</td></tr>
+<tr><td>时间表包含在订阅中，因此这台摄像头全天录像。</td><td>时间表会保留，但不起作用</td></tr>
+<tr><td>未录像：当前方案可录 4 台摄像头。</td><td>摄像头数量超过了方案可录的数量。以前的录像会保留</td></tr>
+<tr><td>已暂停：录像空间已满。</td><td><a href="#storage-space--full">存储空间</a></td></tr>
+<tr><td>已暂停：这台摄像头已达到自己的上限。</td><td><a href="#keep-recordings--one-camera">单台摄像头的上限</a></td></tr>
+<tr><td>摄像头拒绝了用户名或密码。</td><td><a href="#camera-problems--password">摄像头问题</a></td></tr>
+<tr><td>摄像头没有应答。</td><td><a href="#camera-problems--offline">摄像头问题</a></td></tr>
+<tr><td>摄像头有应答，但没有传来画面。</td><td>重启摄像头，并检查它的视频流设置</td></tr>
+<tr><td>录像文件夹不可用。</td><td>重新接好硬盘</td></tr>
+</tbody></table></div>
+<p>如果摄像头连续 30 秒什么都没传来，ProSight 会断开连接再重新连接。</p>
+</section>
+<section id="recording-schedule" class="ch"><p class="crumb">录像</p><h2>按时间表录像</h2><p class="lede">在你设定的时间内，摄像头会录下全部内容；其他时间不录像。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<h3 id="recording-schedule--set">设定时间</h3>
+<ol>
+<li>打开摄像头的<strong>设置</strong>。</li>
+<li>在<strong>录像</strong>中选择<strong>按时间表录像</strong>。</li>
+<li>选择日子，以及旁边的时间。</li>
+<li>需要更多时间段时，点<strong>再加一个时间段</strong>。然后点<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/schedule.png"><img src="/img/pc/manual/schedule.png" width="594" height="213" style="max-width:min(100%,594px)" loading="lazy" alt="工作日夜间 18:00 到 08:00，以及整个周末。"></a><figcaption>工作日夜间 18:00 到 08:00，以及整个周末。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">控件</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td><strong>日</strong>到<strong>六</strong></td><td>这个时间段从星期几<strong>开始</strong>。蓝色表示已选中</td></tr>
+<tr><td>从、到</td><td>开始和结束时间，以这台电脑的时钟为准</td></tr>
+<tr><td><strong>次日早上结束</strong></td><td>结束时间早于开始时间时显示</td></tr>
+<tr><td><strong>移除</strong></td><td>删除这个时间段</td></tr>
+<tr><td><strong>再加一个时间段</strong></td><td>添加一个时间段，初始值为周六和周日全天</td></tr>
+</tbody></table></div>
+<p>第一个时间段预先填好了周一到周五 18:00 到 08:00。每台摄像头最多可以设 50 个时间段。</p>
+<h3 id="recording-schedule--rules">时间怎样计算</h3>
+<ul>
+<li>开始和结束相同，例如 00:00 到 00:00，表示<strong>一整天</strong>。</li>
+<li>次日早上结束的时间段，属于它开始的那一天。周五 18:00 到 08:00，会在周六早上结束。</li>
+<li>时间段可以重叠。只要在其中任何一个之内，就会录像。</li>
+<li>以电脑的时钟为准，夏令时开始和结束时也一样。显示“下午 6 点”还是 18:00，取决于 Windows 的设置。</li>
+</ul>
+<h3 id="recording-schedule--examples">例子</h3>
+<div class="tw"><table><thead><tr><th scope="col">需求</th><th scope="col">日子</th><th scope="col">从、到</th></tr></thead><tbody>
+<tr><td>店铺每晚关门后</td><td>每天</td><td>19:00 到 07:00</td></tr>
+<tr><td>工作日家里没有人</td><td>周一到周五</td><td>08:00 到 17:30</td></tr>
+<tr><td>整个周末</td><td>周六、周日</td><td>00:00 到 00:00</td></tr>
+</tbody></table></div>
+<h3 id="recording-schedule--events">时间表和事件</h3>
+<p>按时间表录像时，会录下时间段内的<strong>全部内容</strong>。一台摄像头不能设成“只在某些时间录事件”。如果只是想在某些时间少收通知，请使用<a href="#security-rules--times">安防规则中的时间</a>。</p>
+<p>只要开启了<strong>在时间轴上标出移动</strong>，时间表之外的移动仍会被发现，并出现在<strong>事件</strong>中，标注为“未录像”。</p>
+<h3 id="recording-schedule--ended">订阅结束后</h3>
+<p>时间会保留在设置中，但不起作用。这时摄像头会<strong>全天录像</strong>，以免在你没注意到时漏掉内容。</p>
+</section>
+<section id="movement" class="ch"><p class="crumb">录像</p><h2>移动：灵敏度和秒数</h2><p class="lede">ProSight 每秒查看每台摄像头的两张小图片，并进行对比。有变化就是有移动。</p><h3 id="movement--sensitivity">移动灵敏度</h3>
+<p>在每台摄像头的<strong>设置</strong>中分别设定。范围是 1 到 100，默认 50。数字越大，越小的变化也会算作移动。</p>
+<div class="tw"><table><thead><tr><th scope="col">遇到的情况</th><th scope="col">试试</th></tr></thead><tbody>
+<tr><td>树叶、雨水或影子引起事件</td><td>调低，每次 10</td></tr>
+<tr><td>远处的人没有被发现</td><td>调高，每次 10</td></tr>
+<tr><td>两种情况都有</td><td>用<a href="#zone">区域</a> <span class="plus">Plus</span>只看画面的一部分，或调整摄像头的朝向</td></tr>
+</tbody></table></div>
+<p>改完后等一天，再打开<strong>事件</strong>，点<strong>显示所有移动</strong>查看效果。每次只改一项，最容易看出区别。</p>
+<h3 id="movement--how">怎样判断</h3>
+<ul>
+<li>变化必须在连续两张图片中都出现。一闪而过的不算。</li>
+<li>整个画面同时变化时不算，例如开灯或摄像头切换到夜视。</li>
+<li>5 秒没有移动，事件就结束。如果持续超过 5 分钟，会开始一个新的事件。</li>
+<li>摄像头有<a href="#main-and-sub-stream">子码流</a>时使用子码流。</li>
+</ul>
+<h3 id="movement--before-after">之前和之后的秒数</h3>
+<p>这些设置对所有摄像头统一有效，在<strong>设置</strong>页的<strong>移动</strong>中。</p>
+<figure class="shot"><a href="/img/pc/manual/settings-movement.png"><img src="/img/pc/manual/settings-movement.png" width="966" height="262" style="max-width:min(100%,966px)" loading="lazy" alt="对所有摄像头有效的移动设置。"></a><figcaption>对所有摄像头有效的移动设置。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>保留移动之前</strong></td><td>事件开始之前保留多长时间</td><td>5 秒</td><td>0 到 60</td></tr>
+<tr><td><strong>保留移动之后</strong></td><td>移动结束后继续录多长时间</td><td>10 秒</td><td>0 到 300</td></tr>
+<tr><td><strong>摄像头看到移动时通知我</strong> <span class="plus">Plus</span></td><td>有事件时显示<a href="#notifications--movement">通知</a></td><td>关闭</td><td>开启、关闭</td></tr>
+<tr><td><strong>只通知识别到的目标</strong></td><td>只在识别到人、车辆或动物时通知</td><td>开启</td><td>开启、关闭</td></tr>
+</tbody></table></div>
+<p>之前的秒数多一些，就能看到人是从哪里来的。这只对事件录像有意义；全天录像的摄像头本来就有这些内容。</p>
+<h3 id="movement--mark">在时间轴上标出移动</h3>
+<p>摄像头设置中的这个开关默认开启。关闭后，全天录像的摄像头就没有事件，时间轴上也没有标记，识别也没有可看的内容。设为<strong>事件录像</strong>的摄像头始终会侦测移动，否则就无法录像。</p>
+<h3 id="movement--fewer">减少误报</h3>
+<ul>
+<li>清洁镜头。夜视灯前的蜘蛛网是最常见的原因。</li>
+<li>避免让晃动的树枝和繁忙的街道进入画面。</li>
+<li>关闭印在画面里的大号时钟。</li>
+<li>只识别<a href="#detection">人和车辆</a>，并且不要开启<strong>显示所有移动</strong>。</li>
+</ul>
+</section>
+<section id="storage-space" class="ch"><p class="crumb">录像</p><h2>硬盘空间</h2><p class="lede">录像存到哪个文件夹、最多占用多少 GB，由你决定。ProSight 会清除最旧的文件，不超过这个上限。</p><p>这些设置都在<strong>设置</strong>页的<strong>录像保存位置</strong>中。在这一部分的末尾点<strong>保存</strong>之前，不会有任何改变。</p>
+<figure class="shot"><a href="/img/pc/manual/settings-page.png"><img src="/img/pc/manual/settings-page.png" width="1280" height="1000" style="max-width:min(100%,1280px)" loading="lazy" alt="“设置”页最前面是摄像头和录像保存位置。"></a><figcaption>“设置”页最前面是摄像头和录像保存位置。</figcaption></figure>
+<h3 id="storage-space--folder">文件夹</h3>
+<figure class="shot"><a href="/img/pc/manual/storage-folder.png"><img src="/img/pc/manual/storage-folder.png" width="962" height="253" style="max-width:min(100%,962px)" loading="lazy" alt="文件夹、显示硬盘使用情况的空间条，以及录像空间。"></a><figcaption>文件夹、显示硬盘使用情况的空间条，以及录像空间。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>文件夹</strong></td><td>录像存到哪里。可以输入完整路径，或点<strong>选择…</strong></td><td>当前 Windows 用户的 <code>Videos\ProSight</code></td><td>你有写入权限的文件夹</td></tr>
+<tr><td><strong>录像空间</strong></td><td>录像在这块硬盘上最多占用多少</td><td>扣除留出的空间后，剩余可用空间的一半</td><td>从 1 GB 到硬盘能容纳的大小</td></tr>
+<tr><td><strong>硬盘始终留出</strong></td><td>留给 Windows 和其他程序的空间</td><td>10 GB</td><td>1 GB 以上</td></tr>
+</tbody></table></div>
+<p>只能在运行 ProSight 的电脑上选择文件夹，不能在其他设备上选择。更改文件夹后，新录像存到新文件夹；已有的录像留在原处，仍可在<strong>回放</strong>中观看。</p>
+<h3 id="storage-space--bar">空间条</h3>
+<div class="tw"><table><thead><tr><th scope="col">部分</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>其他文件</td><td>硬盘上所有不属于 ProSight 的内容</td></tr>
+<tr><td>录像</td><td>录像目前占用的空间</td></tr>
+<tr><td>录像还可用</td><td>在开始清除最旧的录像之前，还能占用多少</td></tr>
+<tr><td>留空</td><td>即使到了那时仍然空着的部分</td></tr>
+</tbody></table></div>
+<h3 id="storage-space--estimate">能存多少天</h3>
+<p>录像大约十分钟后，会显示<strong>大约可存…天</strong>。这是根据摄像头实际传来的数据测算的，所以会随天气、季节和设置而变化。<strong>这块硬盘最多可存…</strong>告诉你上限最高设到多少才有意义。如果你设得更高，ProSight 会提醒硬盘将先写满。</p>
+<h3 id="storage-space--full">空间用满时</h3>
+<figure class="shot"><a href="/img/pc/manual/when-full.png"><img src="/img/pc/manual/when-full.png" width="958" height="100" style="max-width:min(100%,958px)" loading="lazy" alt="达到上限时怎么办。"></a><figcaption>达到上限时怎么办。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">选项</th><th scope="col">会怎样</th></tr></thead><tbody>
+<tr><td><strong>删除最旧的录像</strong></td><td>清除最旧的文件，继续录像。默认</td></tr>
+<tr><td><strong>停止录像</strong></td><td>什么都不删除。录像停止，并通知你。腾出空间后会继续录像</td></tr>
+</tbody></table></div>
+<p><a href="#protect-and-delete">受保护的录像</a>和<a href="#export-a-clip">导出的片段</a>绝不会为了腾空间而清除。如果只剩下这些文件，录像会暂停，直到你腾出空间。</p>
+<h3 id="storage-space--save">保存会删除录像时</h3>
+<p>如果新的限制小于现有录像的大小，ProSight 不会直接保存，而是先列出会被删除的内容。</p>
+<figure class="shot"><a href="/img/pc/manual/deletes-recordings.png"><img src="/img/pc/manual/deletes-recordings.png" width="620" height="416" style="max-width:min(100%,620px)" loading="lazy" alt="删除之前，可以看到涉及哪些摄像头和哪些日期。"></a><figcaption>删除之前，可以看到涉及哪些摄像头和哪些日期。</figcaption></figure>
+<ul>
+<li><strong>保留录像，不做更改</strong>：设置和录像都保持原样。</li>
+<li><strong>删除并保存</strong>：立即删除这些文件，无法撤销。</li>
+</ul>
+<h3 id="storage-space--messages">消息</h3>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">怎么办</th></tr></thead><tbody>
+<tr><td>请填写录像文件夹的完整路径。</td><td>从盘符开始写，例如 <code>D:\Recordings</code></td></tr>
+<tr><td>ProSight 无法写入…</td><td>选择你的 Windows 用户有写入权限的文件夹</td></tr>
+<tr><td>…所在的硬盘最多可存…GB 录像。</td><td>调低上限，或使用另一块硬盘</td></tr>
+<tr><td>录像不能放在第二份备份的文件夹里。</td><td>使用另一个文件夹</td></tr>
+<tr><td>只能在运行 ProSight 的电脑上选择文件夹。</td><td>到那台电脑上更改</td></tr>
+</tbody></table></div>
+<h3 id="storage-space--which-disk">哪种硬盘合适？</h3>
+<ul>
+<li>内置硬盘，或始终接着的 USB 硬盘。如果被拔掉，录到这块硬盘的录像就会停止，并通知你。</li>
+<li>为全天候录像设计的硬盘，比普通硬盘更耐用。</li>
+<li>与云端同步的文件夹不合适，会把所有录像都上传。</li>
+<li>录像没有加密。如果电脑有被盗的可能，请在 Windows 中开启 BitLocker 或设备加密。</li>
+</ul>
+</section>
+<section id="keep-recordings" class="ch"><p class="crumb">录像</p><h2>录像保留多久</h2><p class="lede">有两个限制同时起作用：空间和天数。先达到哪一个，就按哪一个清除最旧的文件。</p><figure class="shot"><a href="/img/pc/manual/keep-free-and-days.png"><img src="/img/pc/manual/keep-free-and-days.png" width="962" height="219" style="max-width:min(100%,962px)" loading="lazy" alt="始终留出的空间、保留天数和每个文件的长度。"></a><figcaption>始终留出的空间、保留天数和每个文件的长度。</figcaption></figure>
+<h3 id="keep-recordings--days">录像保留</h3>
+<p>没有订阅时，录像保留 3 天。订阅后可以选择： <span class="plus">Plus</span></p>
+<ul>
+<li><strong>空间够用就保留</strong>（默认）</li>
+<li>1、3、7、14、30、60、90、180 或 365 天</li>
+</ul>
+<p>如果规定不允许保留太久，或者你不想保留太久，请选择天数。“空间够用就保留”会用满你给的全部空间。</p>
+<p>录像按整个文件清除，所以保留的内容可能比设定的天数多出几分钟。<a href="#protect-and-delete--protect">受保护的录像</a>、导出的片段和<a href="#second-copy">第二份备份</a>各有自己的规则。</p>
+<h3 id="keep-recordings--length">每个文件的长度</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">默认值</th><th scope="col">选项</th></tr></thead><tbody>
+<tr><td><strong>每个文件的长度</strong></td><td>10 分钟</td><td>5、10、15、30 或 60 分钟</td></tr>
+</tbody></table></div>
+<p>全天录像的摄像头，每过这段时间就会开始一个新文件。文件短一些，清除和下载时每次涉及的内容更少，电脑断电时可能损失的内容也更少。文件长一些，文件数量就少一些。播放时没有区别，因为<strong>回放</strong>会把它们连起来。事件录像的文件长度与事件相同。</p>
+<h3 id="keep-recordings--one-camera">单台摄像头的限制 <span class="plus">Plus</span></h3>
+<p>打开摄像头的<strong>设置</strong>，找到<strong>空间</strong>。</p>
+<figure class="shot"><a href="/img/pc/manual/camera-space.png"><img src="/img/pc/manual/camera-space.png" width="580" height="183" style="max-width:min(100%,580px)" loading="lazy" alt="一台摄像头的文件夹、上限和保留天数。"></a><figcaption>一台摄像头的文件夹、上限和保留天数。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>录像保存到</strong></td><td>这台摄像头使用的<a href="#several-disks">文件夹</a>。有多个文件夹时才显示</td><td>第一个文件夹</td><td>你添加的文件夹</td></tr>
+<tr><td><strong>最多占用</strong></td><td>这台摄像头可以占用的空间</td><td><strong>按文件夹的上限</strong></td><td>以 GB 为单位的数值，初始填入 20</td></tr>
+<tr><td><strong>保留</strong></td><td>这台摄像头的保留天数</td><td><strong>与所有摄像头相同</strong></td><td>1 到 3650，初始填入 7</td></tr>
+</tbody></table></div>
+<p>单台摄像头的上限，在所用文件夹的上限之内起作用。如果某台摄像头录得特别多，会挤掉其他摄像头的录像，就适合给它设一个上限。</p>
+<p class="notice">如果空间用满时的处理方式是<strong>停止录像</strong>，达到自己上限的摄像头也会停止录像，并显示“已暂停：这台摄像头已达到自己的上限。”</p>
+<h3 id="keep-recordings--ended">订阅结束后</h3>
+<p>订阅期间录下的内容会保留，直到按你自己设定的限制清除，仍可照常播放和下载。之后录下的内容保留 3 天。为单台摄像头设定的天数会留在设置中，但不起作用。</p>
+</section>
+<section id="several-disks" class="ch"><p class="crumb">录像</p><h2>使用多块硬盘</h2><p class="lede">在另一块硬盘上添加文件夹，并为每台摄像头选择录到哪里。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<h3 id="several-disks--add">添加文件夹</h3>
+<ol>
+<li>在<strong>设置</strong>页的<strong>录像保存位置</strong>中，点<strong>添加另一块硬盘上的文件夹</strong>。</li>
+<li>选择文件夹并设定它的<strong>录像空间</strong>，初始值为 50 GB。</li>
+<li>点<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/several-disks.png"><img src="/img/pc/manual/several-disks.png" width="962" height="544" style="max-width:min(100%,962px)" loading="lazy" alt="两个文件夹，各有自己的上限。"></a><figcaption>两个文件夹，各有自己的上限。</figcaption></figure>
+<p>在第一个文件夹之外，最多还能添加 8 个。<strong>硬盘始终留出</strong>、<strong>空间用满时</strong>和<strong>录像保留</strong>对所有文件夹都有效。两个文件夹不能相同，也不能一个在另一个里面。</p>
+<h3 id="several-disks--assign">让摄像头录到这里</h3>
+<p>新文件夹在有摄像头使用之前是空的，页面上会显示“没有摄像头录到这里。”</p>
+<ol>
+<li>打开摄像头的<strong>设置</strong>。</li>
+<li>在<strong>空间</strong>的<strong>录像保存到</strong>中选择这个文件夹。</li>
+<li>点<strong>保存</strong>。</li>
+</ol>
+<p>一台摄像头同一时间只录到一个文件夹。它以前的录像留在旧文件夹中，仍可在<strong>回放</strong>中观看，不会被移动。ProSight 不会把一台摄像头的录像分散到多块硬盘，也不会在一块硬盘写满时自动换到另一块。</p>
+<h3 id="several-disks--stop">停用文件夹</h3>
+<p>点文件夹旁的<strong>不再使用</strong>，然后点<strong>保存</strong>。原来录到那里的摄像头会改回第一个文件夹，文件仍留在硬盘上。</p>
+<h3 id="several-disks--missing">硬盘不在时</h3>
+<p>如果某块硬盘不在，只有录到这块硬盘的摄像头会停止录像，并有横幅和<a href="#problems">通知</a>提醒你。硬盘恢复后会自动继续录像。硬盘不在不等于录像被删除：恢复后，上面的录像会重新出现。</p>
+<p class="notice">使用多个文件夹不等于有备份，每段录像仍然只有一份。需要备份，请看<a href="#second-copy">第二份备份</a>。</p>
+</section>
+<section id="second-copy" class="ch"><p class="crumb">录像</p><h2>第二份备份</h2><p class="lede">重要的录像会再复制到另一块硬盘，或家里其他设备上的文件夹，以防电脑被盗或硬盘损坏。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<h3 id="second-copy--on">开启</h3>
+<ol>
+<li>在<strong>设置</strong>页找到<strong>第二份备份</strong>，勾选<strong>保存第二份备份</strong>。</li>
+<li>选择文件夹。它必须在另一块硬盘上，或者是 <code>\\server\share</code> 这样的网络文件夹。</li>
+<li>设定最多可以占用多少空间，以及复制哪些内容。</li>
+<li>点<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/second-copy.png"><img src="/img/pc/manual/second-copy.png" width="980" height="543" style="max-width:min(100%,980px)" loading="lazy" alt="第二份备份的设置。"></a><figcaption>第二份备份的设置。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>文件夹</strong></td><td>备份存到哪里。ProSight 会在其中创建文件夹 <code>ProSight copies</code></td><td>无</td><td>另一块硬盘或网络文件夹</td></tr>
+<tr><td><strong>最多占用</strong></td><td>备份可以占用的空间。超过之后，最旧的备份会腾出空间</td><td>100 GB</td><td>1 GB 以上</td></tr>
+<tr><td><strong>复制哪些内容</strong></td><td>见下文</td><td><strong>人、车辆和动物，以及规则捕捉到的内容</strong></td><td>两个选项</td></tr>
+</tbody></table></div>
+<p>这项功能只能在电脑本机上设置，不能在其他设备上设置。</p>
+<h3 id="second-copy--what">复制哪些内容</h3>
+<div class="tw"><table><thead><tr><th scope="col">选项</th><th scope="col">复制的内容</th></tr></thead><tbody>
+<tr><td><strong>人、车辆和动物，以及规则捕捉到的内容</strong></td><td>识别到目标或被规则捕捉到的录像，也包括来不及识别的移动</td></tr>
+<tr><td><strong>任何移动</strong></td><td>所有包含事件的录像</td></tr>
+</tbody></table></div>
+<p><a href="#protect-and-delete--protect">受保护的录像</a>不论新旧都会复制，其他内容从开启时起开始复制。复制的是整个文件，最新的先复制。没有任何事件的录像不会复制。</p>
+<h3 id="second-copy--network">网络文件夹</h3>
+<p>请先在文件资源管理器中打开一次这个文件夹。如果 Windows 要求输入用户名和密码，请让 Windows 记住。ProSight 不会询问，也不会保存这些信息。</p>
+<h3 id="second-copy--state">都复制好了吗？</h3>
+<figure class="shot"><a href="/img/pc/manual/second-copy-state.png"><img src="/img/pc/manual/second-copy-state.png" width="966" height="134" style="max-width:min(100%,966px)" loading="lazy" alt="已全部复制。"></a><figcaption>已全部复制。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/second-copy-missing.png"><img src="/img/pc/manual/second-copy-missing.png" width="966" height="205" style="max-width:min(100%,966px)" loading="lazy" alt="无法访问文件夹。录像会等待，稍后再复制。"></a><figcaption>无法访问文件夹。录像会等待，稍后再复制。</figcaption></figure>
+<p>出问题时，ProSight 每 5 分钟重试一次，录像照常进行。<a href="#problems">问题</a>中会出现“第二份备份不是最新的”。</p>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">怎么办</th></tr></thead><tbody>
+<tr><td>找不到第二份备份的文件夹</td><td>接好硬盘，或打开另一台设备</td></tr>
+<tr><td>Windows 不允许写入文件夹</td><td>检查权限，或在文件资源管理器中打开一次文件夹并登录</td></tr>
+<tr><td>第二份备份没有空间了，而现有的都是受保护的</td><td>提高<strong>最多占用</strong>，或取消旧录像的保护</td></tr>
+<tr><td>有一个文件放不进第二份备份的可用空间</td><td>提高<strong>最多占用</strong>，或选择较短的<a href="#keep-recordings--length">文件长度</a></td></tr>
+<tr><td>第二份备份不能放在录像文件夹里</td><td>选择另一个文件夹</td></tr>
+<tr><td>这个文件夹和录像在同一块硬盘上</td><td>这块硬盘损坏时，备份就没有用了。请选择另一块硬盘</td></tr>
+</tbody></table></div>
+<p>备份所在的硬盘始终会留出至少 1 GB 可用空间。</p>
+<h3 id="second-copy--delete">删除</h3>
+<ul>
+<li>在 ProSight 中删除录像，<strong>不会</strong>删除它的备份。要彻底删除，还需要删除 <code>ProSight copies</code> 中的文件。</li>
+<li>清除其他备份时，受保护录像的备份会保留。</li>
+<li>备份是普通的 MP4 文件，没有加密。能打开这个文件夹的人都能观看。</li>
+</ul>
+<h3 id="second-copy--limits">它不能做什么</h3>
+<p>第二份备份不会自动出现在<strong>回放</strong>中，请用任意视频播放器打开这些文件。它备份的是录像，不包括摄像头和设置。订阅结束后不再复制，已有的备份会保留。</p>
+</section>
+<section id="recording-files" class="ch"><p class="crumb">录像</p><h2>录像文件</h2><p class="lede">录像是普通的 MP4 文件，不用 ProSight 也能打开。</p><h3 id="recording-files--layout">文件夹和名称</h3>
+<p>录像在<strong>设置</strong>中指定的文件夹里，路径类似这样：</p>
+<p><code>Front door [1a2b3c4d]\2026-12-26\2026-12-26 14-10-00 -0500.mp4</code></p>
+<div class="tw"><table><thead><tr><th scope="col">部分</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td><code>Front door [1a2b3c4d]</code></td><td>每台摄像头一个文件夹。ProSight 靠方括号中的部分辨认是哪台摄像头</td></tr>
+<tr><td><code>2026-12-26</code></td><td>每天一个文件夹</td></tr>
+<tr><td><code>14-10-00 -0500</code></td><td>文件的开始时间，以及当时与世界标准时间的时差</td></tr>
+<tr><td><code>Exports</code></td><td>你导出的<a href="#export-a-clip">片段</a>。绝不会自动清除</td></tr>
+<tr><td><code>.partial</code></td><td>正在写入的文件，请不要动</td></tr>
+</tbody></table></div>
+<h3 id="recording-files--open">打开</h3>
+<p>用任意视频播放器都能打开。播放 H.265 时，播放器需要有相应的解码器。视频就是摄像头传来的内容，没有再次压缩。</p>
+<h3 id="recording-files--touch">在文件资源管理器中可以做什么</h3>
+<div class="tw"><table><thead><tr><th scope="col">操作</th><th scope="col">结果</th></tr></thead><tbody>
+<tr><td>复制文件</td><td>没有问题</td></tr>
+<tr><td>删除文件</td><td>下次启动 ProSight 后，它会从<strong>回放</strong>中消失。最好<a href="#protect-and-delete--delete">在“回放”中删除</a></td></tr>
+<tr><td>重命名文件或文件夹</td><td>ProSight 会找不到它。请先复制，再给复制出来的文件改名</td></tr>
+<tr><td>把整个文件夹移到另一块硬盘</td><td>请看<a href="#move-to-another-pc--folder">换到另一台电脑</a></td></tr>
+</tbody></table></div>
+<h3 id="recording-files--crash">停电之后</h3>
+<p>下次启动时，ProSight 会检查 <code>.partial</code> 中没有写完的文件，能修复的就修复并放回原位。通常只会缺少断电前的最后几秒。停电期间，<strong>问题</strong>中会显示“ProSight 当时没有运行”。</p>
+</section>
+<section id="playback" class="ch"><p class="crumb">查找录像</p><h2>回放</h2><p class="lede">选择日期和摄像头，再点时间轴。当天的所有录像会连成一条。</p><figure class="shot"><a href="/img/pc/manual/playback.png"><img src="/img/pc/manual/playback.png" width="1280" height="900" style="max-width:min(100%,1280px)" loading="lazy" alt="正在播放 Front yard（前院）摄像头的某一刻，下面是全天的时间轴。"></a><figcaption>正在播放 Front yard（前院）摄像头的某一刻，下面是全天的时间轴。</figcaption></figure>
+<h3 id="playback--open">怎样打开</h3>
+<ul>
+<li>点顶栏中的<strong>回放</strong>。</li>
+<li>点<strong>事件</strong>中的一张卡片，会从事件前 3 秒开始播放。</li>
+<li>在<strong>实时</strong>页点摄像头上的<strong>最近 5 分钟</strong>（不间断录像时才有）。</li>
+</ul>
+<h3 id="playback--day">选择日期</h3>
+<figure class="shot"><a href="/img/pc/manual/playback-days.png"><img src="/img/pc/manual/playback-days.png" width="1244" height="49" style="max-width:min(100%,1244px)" loading="lazy" alt="前一天、日历和后一天。"></a><figcaption>前一天、日历和后一天。</figcaption></figure>
+<p>点 <strong>‹</strong> 和 <strong>›</strong> 可以前后翻一天，点日期会打开日历。如果当天没有内容，点<strong>最新录像</strong>可以跳到最后一段录像。</p>
+<h3 id="playback--cameras">选择摄像头</h3>
+<p>点摄像头的名称。已移除的摄像头会标注“（已移除）”，只要还有录像就能播放。</p>
+<p>订阅后，最多可以选择 4 台摄像头，并排播放同一时刻。 <span class="plus">Plus</span></p>
+<figure class="shot"><a href="/img/pc/manual/playback-four.png"><img src="/img/pc/manual/playback-four.png" width="1280" height="1000" style="max-width:min(100%,1280px)" loading="lazy" alt="四台摄像头的同一时刻。其中一台在这一刻没有录像。"></a><figcaption>四台摄像头的同一时刻。其中一台在这一刻没有录像。</figcaption></figure>
+<p>再点一次已选中的名称，就会取消这台摄像头。每台摄像头在时间轴上有自己的一行。<strong>保存图片</strong>和<strong>下载这个文件</strong>针对最先选择的摄像头。</p>
+<h3 id="playback--controls">播放、速度和声音</h3>
+<figure class="shot"><a href="/img/pc/manual/playback-controls.png"><img src="/img/pc/manual/playback-controls.png" width="1248" height="53" style="max-width:min(100%,1248px)" loading="lazy" alt="画面下方的按钮。"></a><figcaption>画面下方的按钮。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">控件</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td><strong>播放</strong> / <strong>暂停</strong></td><td>开始和停止</td></tr>
+<tr><td><strong>−10 s</strong>、<strong>+10 s</strong></td><td>后退或前进 10 秒</td></tr>
+<tr><td>时间</td><td>这一刻的时钟时间</td></tr>
+<tr><td><strong>速度</strong></td><td>0.5、1、2、4、8 或 16 倍</td></tr>
+<tr><td><strong>声音</strong></td><td>播放声音（录制了声音时）</td></tr>
+<tr><td><strong>保存图片</strong></td><td>把这一刻保存为 JPG</td></tr>
+<tr><td><strong>下载这个文件</strong></td><td>保存当前所在的整个录像文件，按钮上会显示大小</td></tr>
+</tbody></table></div>
+<p>缩放方法与<a href="#zoom-sound-and-pictures--zoom">实时画面</a>相同。播放到没有录像的地方时，会自动跳到下一段，所以只有事件录像的日子也不用等待。<a href="#timeline">时间轴</a>另有一章介绍。</p>
+<h3 id="playback--files">图片和整个文件</h3>
+<p><strong>保存图片</strong>得到的图片与录像尺寸相同，通常是能得到的最好画质。<strong>下载这个文件</strong>会按录制的原样保存 MP4。要保存准确起止时间的内容，请使用<a href="#export-a-clip">导出片段</a>。 <span class="plus">Plus</span></p>
+<h3 id="playback--messages">消息</h3>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>还没有录像</td><td>这台摄像头到现在还没有录下任何内容</td></tr>
+<tr><td>这个时间没有录像</td><td>这里是空档。请点时间轴上有颜色的地方</td></tr>
+<tr><td>这段录像无法在这里播放，但仍然可以下载。</td><td>这台电脑无法解码这种格式，或者文件已损坏。请换一个播放器试试</td></tr>
+<tr><td>最多可以同时播放 4 台摄像头。</td><td>请先取消一台</td></tr>
+</tbody></table></div>
+<p>如果不应该有空档，请查看<a href="#problems">问题</a>中同一时间的记录。</p>
+</section>
+<section id="timeline" class="ch"><p class="crumb">查找录像</p><h2>时间轴</h2><p class="lede">每台摄像头一行，从午夜到午夜。颜色表示哪里有值得看的内容。</p><figure class="shot"><a href="/img/pc/manual/timeline.png"><img src="/img/pc/manual/timeline.png" width="1252" height="108" style="max-width:min(100%,1252px)" loading="lazy" alt="一整天。白线是正在观看的时刻。"></a><figcaption>一整天。白线是正在观看的时刻。</figcaption></figure>
+<h3 id="timeline--colours">颜色</h3>
+<div class="tw"><table><thead><tr><th scope="col">颜色</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>蓝色</td><td>有录像</td></tr>
+<tr><td>橙色</td><td>移动</td></tr>
+<tr><td>红色</td><td>人</td></tr>
+<tr><td>浅蓝色</td><td>车辆</td></tr>
+<tr><td>紫色</td><td>动物</td></tr>
+<tr><td>绿色</td><td>受保护，不会被清除</td></tr>
+<tr><td>深色</td><td>没有录像</td></tr>
+</tbody></table></div>
+<p>时间轴下方的<strong>标出</strong>用来选择给哪些内容上色：全部、人、车辆、动物或其他移动。它只改变颜色，不影响录像。</p>
+<h3 id="timeline--mouse">使用鼠标</h3>
+<div class="tw"><table><thead><tr><th scope="col">操作</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td>点击</td><td>跳到这一刻</td></tr>
+<tr><td>拖动</td><td><a href="#timeline--select">选择</a>一段时间</td></tr>
+<tr><td>滚轮</td><td>以鼠标位置为中心缩放，最小显示 10 分钟</td></tr>
+<tr><td>按住 Shift 滚动滚轮</td><td>移到更早或更晚</td></tr>
+<tr><td>左侧的 <strong>+</strong> 和 <strong>−</strong></td><td>放大和缩小</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/pc/manual/timeline-zoomed.png"><img src="/img/pc/manual/timeline-zoomed.png" width="1252" height="108" style="max-width:min(100%,1252px)" loading="lazy" alt="放大之后。每个小色块是一个事件，包括前后几秒。"></a><figcaption>放大之后。每个小色块是一个事件，包括前后几秒。</figcaption></figure>
+<h3 id="timeline--keys">使用键盘</h3>
+<p>先点一下时间轴，或用 Tab 键移到时间轴上。</p>
+<div class="tw"><table><thead><tr><th scope="col">按键</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td>← 和 →</td><td>后退或前进 10 秒</td></tr>
+<tr><td>Page Down、Page Up</td><td>后退或前进 10 分钟</td></tr>
+</tbody></table></div>
+<h3 id="timeline--select">选择一段时间</h3>
+<p>有两种方法：</p>
+<ul>
+<li>在时间轴上拖动。</li>
+<li>跳到开始的那一刻，点<strong>设为起点</strong>；再跳到结束的那一刻，点<strong>设为终点</strong>。</li>
+</ul>
+<figure class="shot"><a href="/img/pc/manual/playback-selection.png"><img src="/img/pc/manual/playback-selection.png" width="1252" height="158" style="max-width:min(100%,1252px)" loading="lazy" alt="选中的一段时间，以及可以进行的操作。"></a><figcaption>选中的一段时间，以及可以进行的操作。</figcaption></figure>
+<p>选中后会显示起点、终点和长度，最短 10 秒。然后可以点<strong>导出片段</strong>、<strong>保护</strong>或<strong>删除</strong>。点<strong>取消选择</strong>会取消选中的这段时间。</p>
+<p class="notice">选了多台摄像头时，<strong>导出片段</strong>、<strong>保护</strong>和<strong>删除</strong>会对<strong>所有</strong>选中的摄像头生效。如果只针对一台，请只选一台摄像头。</p>
+<h3 id="timeline--clock">夏令时</h3>
+<p>时间轴以电脑的时钟为准。在夏令时开始和结束的那两天，一天有 23 或 25 小时。</p>
+</section>
+<section id="export-a-clip" class="ch"><p class="crumb">查找录像</p><h2>导出片段</h2><p class="lede">导出的片段是一个 MP4 文件，从你选的起点到终点，即使这段内容分布在多个录像文件中。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<h3 id="export-a-clip--how">怎样导出</h3>
+<ol>
+<li>在<strong>回放</strong>中选择日期和摄像头。</li>
+<li>在时间轴上<a href="#timeline--select">选择一段时间</a>。</li>
+<li>点<strong>导出片段</strong>。</li>
+<li>完成后，片段会出现在<strong>导出的片段</strong>中。点<strong>下载</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/exported-clips.png"><img src="/img/pc/manual/exported-clips.png" width="980" height="139" style="max-width:min(100%,980px)" loading="lazy" alt="已完成的片段。这一行还会显示其中有多长时间没有录像。"></a><figcaption>已完成的片段。这一行还会显示其中有多长时间没有录像。</figcaption></figure>
+<p>如果选了多台摄像头，每台会得到一个片段。</p>
+<h3 id="export-a-clip--know">需要知道的</h3>
+<div class="tw"><table><thead><tr><th scope="col">项目</th><th scope="col">说明</th></tr></thead><tbody>
+<tr><td>长度</td><td>10 秒到 24 小时</td></tr>
+<tr><td>画质</td><td>与录像相同，不会再次压缩</td></tr>
+<tr><td>开头</td><td>从你所选起点之前的关键帧开始，所以可能提前几秒</td></tr>
+<tr><td>空档</td><td>没有录像的时间会略去，那一行会显示一共有多长</td></tr>
+<tr><td>保存位置</td><td>录像旁边的 <code>Exports</code> 文件夹</td></tr>
+<tr><td>清除</td><td>片段不会自动清除。不再需要时，请在文件资源管理器中删除</td></tr>
+<tr><td>多个片段</td><td>逐个生成，录像照常进行</td></tr>
+</tbody></table></div>
+<h3 id="export-a-clip--messages">消息</h3>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">怎么办</th></tr></thead><tbody>
+<tr><td>这段时间没有录像。</td><td>请选择时间轴上有颜色的一段</td></tr>
+<tr><td>片段最长 24 小时。</td><td>分成两个片段</td></tr>
+<tr><td>摄像头的视频格式在…发生了变化。请把之前和之后分别导出为两个片段。</td><td>摄像头在那时改了尺寸或格式。请导出到那一刻为止的一段，再导出从那一刻开始的一段</td></tr>
+<tr><td>片段未能保存。</td><td>检查硬盘的可用空间，然后再试一次</td></tr>
+</tbody></table></div>
+<h3 id="export-a-clip--hand-on">交给别人</h3>
+<ul>
+<li>请同时保留原始录像。把同一段时间<a href="#protect-and-delete--protect">保护</a>起来，以免被清除。</li>
+<li>如果当时电脑或摄像头的时钟不准，请说明。</li>
+<li>片段会显示摄像头看到的一切，包括与事情无关的人。只提供必要的部分，并遵守你所在国家或地区的规定。</li>
+</ul>
+<p>没有订阅时，可以保存<a href="#playback--files">整个录像文件</a>。</p>
+</section>
+<section id="protect-and-delete" class="ch"><p class="crumb">查找录像</p><h2>保护和删除录像</h2><p class="lede">受保护的录像绝不会为了腾空间而清除。删除的录像则无法恢复。</p><p>两种操作都从<strong>回放</strong>开始：选择日期和摄像头，然后<a href="#timeline--select">选择一段时间</a>。</p>
+<h3 id="protect-and-delete--protect">保护</h3>
+<p>点<strong>保护</strong>。这段时间在时间轴上变成绿色，并列在<strong>受保护</strong>中。</p>
+<figure class="shot"><a href="/img/pc/manual/protected.png"><img src="/img/pc/manual/protected.png" width="980" height="109" style="max-width:min(100%,980px)" loading="lazy" alt="受保护的时间段列表。点其中一段可以跳到那里。"></a><figcaption>受保护的时间段列表。点其中一段可以跳到那里。</figcaption></figure>
+<ul>
+<li>空间上限和保留天数都不会清除它们。</li>
+<li>保留的是整个文件，所以前后可能会多保留几分钟。</li>
+<li>它们仍计入录像空间。保护得太多，留给新录像的空间就少了。</li>
+<li>开启了<a href="#second-copy">第二份备份</a>时，它们也会复制过去。 <span class="plus">Plus</span></li>
+</ul>
+<p>点<strong>取消保护</strong>就会结束保护。此后这些录像与其他录像一样，轮到时就会被清除。如果已经比较旧，可能很快就会清除。</p>
+<p class="notice">保护只能防止自动清除。如果硬盘损坏，或有人在文件资源管理器中删除文件，保护不起作用。</p>
+<h3 id="protect-and-delete--delete">删除</h3>
+<ol>
+<li>选择一段时间，然后点<strong>删除</strong>。</li>
+<li>ProSight 会显示涉及多少个文件、多大空间。请看清楚再确认。</li>
+</ol>
+<p>删除的是整个文件，所以可能比选中的稍多一些。受保护的录像不会删除，需要先取消保护。删除后无法撤销。</p>
+<p>以下内容会保留：</p>
+<ul>
+<li>导出的片段。请在 <code>Exports</code> 文件夹中删除。</li>
+<li>另一块硬盘上的备份。请看<a href="#second-copy--delete">第二份备份</a>。</li>
+</ul>
+<h3 id="protect-and-delete--who">谁可以这样做</h3>
+<p>在电脑上，能打开程序的人都可以。在其他设备上，只有可以<a href="#network-users--rights">更改摄像头和设置</a>的人才行。</p>
+</section>
+<section id="events" class="ch"><p class="crumb">查找录像</p><h2>事件</h2><p class="lede">每次有移动都有一张图片。点图片就能播放那一刻。</p><figure class="shot"><a href="/img/pc/manual/events.png"><img src="/img/pc/manual/events.png" width="1280" height="900" style="max-width:min(100%,1280px)" loading="lazy" alt="“事件”页。方框标出识别到的目标。"></a><figcaption>“事件”页。方框标出识别到的目标。</figcaption></figure>
+<h3 id="events--first">刚打开时看到什么</h3>
+<p>打开<strong>事件</strong>时，默认选中<strong>人</strong>和<strong>车辆</strong>，最新的在最前面。其余事件的数量显示在上方的一行中，例如“另有 111 个事件没有显示”。点<strong>显示所有移动</strong>就能看到它们。你的选择保存在页面地址中，所以从<strong>回放</strong>返回时，看到的还是同一份列表。</p>
+<h3 id="events--filters">筛选</h3>
+<figure class="shot"><a href="/img/pc/manual/events-filters.png"><img src="/img/pc/manual/events-filters.png" width="1248" height="53" style="max-width:min(100%,1248px)" loading="lazy" alt="摄像头、种类、规则和日期。"></a><figcaption>摄像头、种类、规则和日期。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">筛选条件</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td>摄像头</td><td><strong>所有摄像头</strong>或其中一台</td></tr>
+<tr><td><strong>人</strong>、<strong>车辆</strong>、<strong>动物</strong></td><td>识别到这些目标的事件，可以多选</td></tr>
+<tr><td><strong>其他移动</strong></td><td>什么都没有识别到的事件</td></tr>
+<tr><td>规则</td><td>见<a href="#events--rules">下文</a></td></tr>
+<tr><td>日期</td><td>某一天。选择后旁边会出现两个时间</td></tr>
+<tr><td>从、到</td><td>只看一天中的这段时间</td></tr>
+<tr><td><strong>显示全部</strong></td><td>取消所有筛选</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/pc/manual/events-search.png"><img src="/img/pc/manual/events-search.png" width="1280" height="900" style="max-width:min(100%,1280px)" loading="lazy" alt="某天上午，所有摄像头，所有种类。"></a><figcaption>某天上午，所有摄像头，所有种类。</figcaption></figure>
+<p>点列表末尾的<strong>显示更早的</strong>会加载更多。</p>
+<h3 id="events--rules">按规则筛选</h3>
+<div class="tw"><table><thead><tr><th scope="col">选项</th><th scope="col">显示</th></tr></thead><tbody>
+<tr><td><strong>不限规则</strong></td><td>全部</td></tr>
+<tr><td><strong>区域</strong>、<strong>警戒线</strong></td><td><a href="#zone">区域</a>或<a href="#line">警戒线</a>捕捉到的内容</td></tr>
+<tr><td><strong>滞留过久</strong></td><td>有人停留过久的提醒</td></tr>
+<tr><td><strong>车辆停放过久</strong></td><td>车辆停放的提醒</td></tr>
+<tr><td><strong>人数过多</strong></td><td>人群聚集的提醒</td></tr>
+<tr><td><strong>摄像头自己发现的</strong></td><td><a href="#camera-events">来自摄像头的事件</a></td></tr>
+</tbody></table></div>
+<h3 id="events--card">看懂事件卡片</h3>
+<figure class="shot"><a href="/img/pc/manual/event-staying.png"><img src="/img/pc/manual/event-staying.png" width="251" height="228" style="max-width:min(100%,251px)" loading="lazy" alt="一条提醒：是什么、哪条规则、哪台摄像头、何时、从何时起、持续多久。"></a><figcaption>一条提醒：是什么、哪条规则、哪台摄像头、何时、从何时起、持续多久。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">部分</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>第一行</td><td>识别到什么；有多个时显示数量，有规则时显示规则名称</td></tr>
+<tr><td>第二行</td><td>摄像头</td></tr>
+<tr><td>第三行</td><td>何时开始，持续多久</td></tr>
+<tr><td><strong>正在进行</strong></td><td>还没有结束</td></tr>
+<tr><td><strong>未录像</strong></td><td>发现了，但没有录像，或录像已被清除</td></tr>
+<tr><td><strong>没有图片</strong></td><td>没有这个事件的图片</td></tr>
+<tr><td>图片中的方框</td><td>人、车辆或动物所在的位置</td></tr>
+</tbody></table></div>
+<p>点卡片会从事件前 3 秒开始播放录像。</p>
+<h3 id="events--name">事件的名称是怎么来的</h3>
+<p>事件从移动开始。移动期间，<a href="#detection">识别</a>会查看其中一些图片，识别到什么，事件就叫什么。“移动”表示没有找到你要识别的目标，或者来不及识别。识别既可能漏掉，也可能认错。</p>
+<h3 id="events--keep">事件保留多久</h3>
+<p>事件与它的录像保留一样久。从不录像的摄像头，事件保留 30 天。</p>
+</section>
+<section id="problems" class="ch"><p class="crumb">查找录像</p><h2>问题</h2><p class="lede">这里列出最近 90 天内所有影响 ProSight 正常工作的情况。</p><p>打开<strong>事件</strong>，选择<strong>问题</strong>。</p>
+<figure class="shot"><a href="/img/pc/manual/problems.png"><img src="/img/pc/manual/problems.png" width="1252" height="571" style="max-width:min(100%,1252px)" loading="lazy" alt="出了什么问题，从何时到何时，持续了多久。"></a><figcaption>出了什么问题，从何时到何时，持续了多久。</figcaption></figure>
+<p>红点和“正在进行”表示问题还没有解决。情况持续一分钟后才会报告，同时你会收到<a href="#notifications">通知</a>。同一个问题在 15 分钟内不会重复报告。</p>
+<h3 id="problems--list">可能出现的内容</h3>
+<div class="tw"><table><thead><tr><th scope="col">问题</th><th scope="col">含义和处理方法</th></tr></thead><tbody>
+<tr><td>…已离线</td><td>摄像头没有应答。<a href="#camera-problems--offline">摄像头问题</a></td></tr>
+<tr><td>…没有在录像</td><td>摄像头在，但录像失败。原因显示在下方，例如密码被拒绝</td></tr>
+<tr><td>…画面空白、画面变黑、画面变了、画面模糊</td><td><a href="#covered-or-moved-camera">摄像头的画面</a>发生了变化</td></tr>
+<tr><td>找不到录像文件夹</td><td>硬盘不在。请重新接好，之后会自动继续录像</td></tr>
+<tr><td>录像已停止：没有空间</td><td>空间已用完。<a href="#storage-space--full">存储空间</a></td></tr>
+<tr><td>第二份备份不是最新的</td><td>无法写入<a href="#second-copy--state">第二份备份</a>的文件夹</td></tr>
+<tr><td>识别没有工作</td><td>移动仍会录下来，但不会识别任何目标。<a href="#recording-problems--detection">识别问题</a></td></tr>
+<tr><td>识别跟不上</td><td>跳过了很多图片。<a href="#detection--processor">怎样改善</a></td></tr>
+<tr><td>识别已改回由处理器完成</td><td><a href="#graphics-chip--fails">显卡</a>出错。识别不用显卡，继续进行</td></tr>
+<tr><td>ProSight 当时没有运行</td><td>程序被关闭，或意外终止，例如停电。这段时间没有录像</td></tr>
+</tbody></table></div>
+<p>中断超过两分钟，就会记录“ProSight 当时没有运行”。电脑睡眠也会造成这种情况。</p>
+<h3 id="problems--back">问题结束后</h3>
+<p>这一条记录会加上结束时间。多数问题结束时你也会收到通知，例如“前门 已恢复连接”或“录像文件夹已恢复”。</p>
+<h3 id="problems--use">一个好习惯</h3>
+<p>每周看一次这份列表。如果某台摄像头每天都离线几分钟，通常是 Wi-Fi 信号弱或供电不稳。</p>
+<p>在其他设备上，只能观看的人看不到这份列表。</p>
+</section>
+<section id="notifications" class="ch"><p class="crumb">查找录像</p><h2>通知</h2><p class="lede">ProSight 会在屏幕角落显示 Windows 通知，窗口关闭时也一样。</p><h3 id="notifications--problems">出问题时</h3>
+<p>摄像头停止录像、硬盘不见了或写满，以及出现<a href="#problems">问题</a>中的其他情况时，一定会通知你，不需要另外开启。</p>
+<h3 id="notifications--movement">有移动时 <span class="plus">Plus</span></h3>
+<ol>
+<li>在<strong>设置</strong>页找到<strong>移动</strong>。</li>
+<li>勾选<strong>摄像头看到移动时通知我</strong>，然后点<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/settings-notices.png"><img src="/img/pc/manual/settings-notices.png" width="962" height="74" style="max-width:min(100%,962px)" loading="lazy" alt="移动通知，只限于识别到的目标。"></a><figcaption>移动通知，只限于识别到的目标。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th></tr></thead><tbody>
+<tr><td><strong>摄像头看到移动时通知我</strong></td><td>有事件时通知，也包括<a href="#security-rules">安防规则</a>的提醒</td><td>关闭</td></tr>
+<tr><td><strong>只通知识别到的目标</strong></td><td>开启了识别的摄像头，会等到识别出人、车辆或动物才通知。单纯的移动不再通知</td><td>开启</td></tr>
+</tbody></table></div>
+<p>每台摄像头每分钟最多通知一次。规则提醒单独计算这一分钟，所以有人路过不会占用规则提醒的机会。</p>
+<p class="notice">“滞留过久”之类的提醒总会记录在<strong>事件</strong>中。但只有开启了移动通知，才会收到这些提醒的<strong>通知</strong>。</p>
+<h3 id="notifications--text">通知的内容</h3>
+<div class="tw"><table><thead><tr><th scope="col">通知</th><th scope="col">何时出现</th></tr></thead><tbody>
+<tr><td>看到人。</td><td>识别到人</td></tr>
+<tr><td>车辆越过了“道路”。</td><td><a href="#line">警戒线</a>捕捉到目标</td></tr>
+<tr><td>人进入了“草坪”。</td><td><a href="#zone">区域</a>捕捉到目标</td></tr>
+<tr><td>人在“门前”滞留：已有 60 秒。</td><td><a href="#staying-too-long">滞留过久</a></td></tr>
+<tr><td>车辆在“掉头处”停放过久：已有 5 分钟。</td><td><a href="#no-parking-zone">禁停区</a></td></tr>
+<tr><td>6 人聚集在“草坪”内。</td><td><a href="#too-many-people">人数过多</a></td></tr>
+<tr><td>看到移动，但来不及全部识别。</td><td>电脑忙不过来，ProSight 还是告诉你，以防万一</td></tr>
+<tr><td>现在里面大约有 41 人，超过了 40。</td><td><a href="#counting-page--settings">“计数”页</a>中设定的上限</td></tr>
+</tbody></table></div>
+<p>点通知会打开 ProSight。</p>
+<h3 id="notifications--missing">看不到通知</h3>
+<ul>
+<li>在 Windows 中打开“设置 &gt; 系统 &gt; 通知”。通知必须开启，并且允许 EagleVision ProSight 发送通知。</li>
+<li>“免打扰”和“专注”会拦下通知。</li>
+<li>看看<strong>事件</strong>中有没有这个事件。如果没有，说明没有发现任何情况。请看<a href="#movement">移动</a>。</li>
+</ul>
+<h3 id="notifications--devices">手机上</h3>
+<p>ProSight Windows 版不会向手机推送消息，也不会发送电子邮件或短信。在其他设备上，只有页面打开时，才会在页面里看到通知。</p>
+</section>
+<section id="detection" class="ch"><p class="crumb">人、车辆和动物</p><h2>人、车辆和动物</h2><p class="lede">有移动时，ProSight 会查看画面并说明那是什么。识别在你的电脑上进行，画面不会发送到任何地方，也不需要互联网。</p><p class="notice">识别会出错。它会漏掉人和车辆，也会把别的东西当成人。夜间、下雨、距离远、人互相遮挡，以及摄像头垂直向下时，漏得更多。它不是报警系统。</p>
+<h3 id="detection--camera">每台摄像头的设置</h3>
+<p>打开摄像头的<strong>设置</strong>，找到<strong>人、车辆和动物</strong>。</p>
+<figure class="shot"><a href="/img/pc/manual/camera-detection.png"><img src="/img/pc/manual/camera-detection.png" width="594" height="650" style="max-width:min(100%,360px)" loading="lazy" alt="识别什么、需要多大把握，以及用来画安防规则的画面。"></a><figcaption>识别什么、需要多大把握，以及用来画安防规则的画面。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>有移动时进行识别</strong></td><td>为这台摄像头开启识别</td><td>开启</td><td>开启、关闭</td></tr>
+<tr><td><strong>人</strong>、<strong>车辆</strong>、<strong>动物</strong></td><td>识别哪些目标，至少选一种</td><td>人和车辆</td><td></td></tr>
+<tr><td><strong>需要的把握程度</strong></td><td>见下文</td><td>50%</td><td>20% 到 95%，每级 5%</td></tr>
+</tbody></table></div>
+<p>车辆包括轿车、卡车、公交车、摩托车和自行车。动物包括猫、狗、鸟、马等。</p>
+<h3 id="detection--sure">需要的把握程度</h3>
+<p>程序对找到的每个目标，都会给出有多大把握。低于你设定的数值，就会忽略。</p>
+<div class="tw"><table><thead><tr><th scope="col">遇到的情况</th><th scope="col">试试</th></tr></thead><tbody>
+<tr><td>灌木或门把手被当成人</td><td>调高，例如 60% 或 65%</td></tr>
+<tr><td>有人时常常只显示“移动”</td><td>调低，例如 40%</td></tr>
+</tbody></table></div>
+<p>这个数值不代表识别的正确率。50% 并不是说一半的结果是错的。</p>
+<h3 id="detection--what-for">识别有什么用</h3>
+<ul>
+<li>事件会有名称，可以<a href="#events--filters">按名称筛选</a>。</li>
+<li><a href="#timeline--colours">时间轴</a>用不同颜色显示人、车辆和动物。</li>
+<li><a href="#recording-modes--what-counts">事件录像</a>可以只保留人和车辆。</li>
+<li><a href="#notifications--movement">通知</a>可以略去单纯的移动。 <span class="plus">Plus</span></li>
+<li><a href="#security-rules">安防规则</a>和<a href="#counting-line">计数</a>需要用到识别。 <span class="plus">Plus</span></li>
+</ul>
+<h3 id="detection--processor">对所有摄像头有效的设置</h3>
+<p>这些设置在<strong>设置</strong>页的<strong>人、车辆和动物</strong>中。</p>
+<figure class="shot"><a href="/img/pc/manual/settings-detection.png"><img src="/img/pc/manual/settings-detection.png" width="966" height="443" style="max-width:min(100%,966px)" loading="lazy" alt="模型、在哪里运行，以及最多可占用多少处理器时间。"></a><figcaption>模型、在哪里运行，以及最多可占用多少处理器时间。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>模型</strong></td><td><a href="#detection-model">标准或更准确</a></td><td><strong>标准</strong></td><td>两个选项。更准确 <span class="plus">Plus</span></td></tr>
+<tr><td><strong>使用显卡</strong> <span class="plus">Plus</span></td><td><a href="#graphics-chip">减轻处理器的负担</a></td><td>关闭</td><td>开启、关闭</td></tr>
+<tr><td><strong>可占用的处理器时间</strong></td><td>识别占用处理器的上限</td><td>30%</td><td>5% 到 80%，每级 5%</td></tr>
+</tbody></table></div>
+<p>下方有一行显示每张图片用时多久，以及最近的图片中有多少不得不跳过。如果跳过了很多：</p>
+<ul>
+<li>如果电脑还有余力，请允许占用更多处理器时间。</li>
+<li>改回<strong>标准</strong>模型。</li>
+<li>为不需要识别的摄像头关闭识别。</li>
+<li>有些摄像头总是看到移动，请调低它们的<a href="#movement--sensitivity">灵敏度</a>。</li>
+</ul>
+<p>录像始终优先。来不及识别的图片会跳过，那一刻按移动保留。</p>
+<h3 id="detection--how">工作方式</h3>
+<ul>
+<li>它每秒查看两次摄像头的小画面，而且只在有移动时才看。<a href="#security-rules--still">有些规则</a>还需要查看静止的目标。</li>
+<li>几台摄像头同时有移动时，会轮流识别。</li>
+<li>旁边的树叶动一下，不会让停着的车再次被报告。</li>
+<li>不论怎样设置，起决定作用的都是<a href="#main-and-sub-stream">子码流</a>的画面。如果人在画面里只有几个像素高，就无法识别。</li>
+</ul>
+<h3 id="detection--not">不能做什么</h3>
+<p>它不能识别人脸或车牌，不知道以前是否见过某个人，也不会发现包裹或其他遗留的物品。</p>
+</section>
+<section id="detection-model" class="ch"><p class="crumb">人、车辆和动物</p><h2>标准还是更准确</h2><p class="lede">有两个模型可以识别人、车辆和动物。第二个漏得更少，但运算量约为四倍。</p><div class="tw"><table><thead><tr><th scope="col"></th><th scope="col"><strong>标准</strong></th><th scope="col"><strong>更准确</strong> <span class="plus">Plus</span></th></tr></thead><tbody>
+<tr><td>漏掉的目标</td><td>较小或较远的漏得多一些</td><td>漏得少一些</td></tr>
+<tr><td>电脑的负担</td><td>较小</td><td>约为四倍</td></tr>
+<tr><td>适合</td><td>多数场所，以及多台摄像头</td><td>摄像头不多、目标较远、电脑较快</td></tr>
+</tbody></table></div>
+<p>两个模型都会出错，也都不能识别人脸或车牌。</p>
+<h3 id="detection-model--change">更换模型</h3>
+<ol>
+<li>在<strong>设置</strong>页找到<strong>人、车辆和动物</strong>。</li>
+<li>选择<strong>更准确</strong>。ProSight 会在你的电脑上测试，需要稍等片刻。</li>
+<li>看完结果后点<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/more-accurate-model.png"><img src="/img/pc/manual/more-accurate-model.png" width="958" height="179" style="max-width:min(100%,958px)" loading="lazy" alt="保存之前显示的测试结果。数字仅为示例。"></a><figcaption>保存之前显示的测试结果。数字仅为示例。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">显示内容</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>在这台电脑上，大约能同时处理…台摄像头的移动画面；你有…台</td><td>如果第一个数不小于第二个，所有摄像头都来得及识别。否则，所有摄像头同时有移动时会轮流识别，这在多数场所很少发生</td></tr>
+<tr><td>…连 1 台摄像头也跟不上</td><td>最好继续用<strong>标准</strong></td></tr>
+</tbody></table></div>
+<p>不论结果如何，你都可以使用它，也可以随时改回来。</p>
+<h3 id="detection-model--later">如果用起来还是太慢</h3>
+<p>这时<a href="#problems">问题</a>中会出现“识别跟不上”，<strong>设置</strong>页也会说明更准确的模型跳过了很多图片。跳过的片段按移动保留，所以录像不会丢失，只是能标出名称的目标变少了。ProSight 不会自动改回标准模型。请自己选择<strong>标准</strong>，或试试<a href="#graphics-chip">显卡</a>。</p>
+<h3 id="detection-model--ended">订阅结束后</h3>
+<p>识别会继续进行，使用标准模型，由处理器完成。你的选择会保留。</p>
+</section>
+<section id="graphics-chip" class="ch"><p class="crumb">人、车辆和动物</p><h2>使用显卡</h2><p class="lede">显卡可以代替处理器进行识别。好处是处理器更空闲，而不是能带更多摄像头。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<h3 id="graphics-chip--on">开启</h3>
+<ol>
+<li>在<strong>设置</strong>页的<strong>人、车辆和动物</strong>中，找到<strong>在哪里运行</strong>。</li>
+<li>勾选<strong>使用显卡</strong>。测试会开始，第一次可能需要几分钟。</li>
+<li>看完结果后点<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/graphics-testing.png"><img src="/img/pc/manual/graphics-testing.png" width="958" height="149" style="max-width:min(100%,958px)" loading="lazy" alt="使用显卡之前先进行测试。"></a><figcaption>使用显卡之前先进行测试。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/graphics-tested.png"><img src="/img/pc/manual/graphics-tested.png" width="958" height="257" style="max-width:min(100%,958px)" loading="lazy" alt="通过测试的显卡。名称和数字仅为示例。"></a><figcaption>通过测试的显卡。名称和数字仅为示例。</figcaption></figure>
+<p>测试时，显卡和处理器会识别同样的图片。结果不一致的显卡不会使用。测试结果会显示两者识别每张图片各用多长时间，以及处理器的占用减少多少。</p>
+<h3 id="graphics-chip--chip">有多块显卡时</h3>
+<p>如果电脑有不止一块显卡，会出现一个列表。选择<strong>最快的：…</strong>，就会使用通过测试的显卡中最好的一块。也可以自己选择。没有通过测试的显卡会标明，并且不能选择。</p>
+<h3 id="graphics-chip--result">可能的结果</h3>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">怎么办</th></tr></thead><tbody>
+<tr><td>…结果与处理器一致。</td><td>可以使用</td></tr>
+<tr><td>但它识别的画面会比处理器少…</td><td>能用，但单靠处理器识别得更多。最好不要开启</td></tr>
+<tr><td>这台电脑上没有找到可用的显卡。</td><td>识别仍由处理器完成</td></tr>
+<tr><td>这台电脑的显卡无法使用。</td><td>同上，并会说明原因</td></tr>
+<tr><td>已有测试在进行，请等它完成。</td><td>请等几分钟</td></tr>
+</tbody></table></div>
+<h3 id="graphics-chip--fails">如果显卡停止工作</h3>
+<p>显卡有时会出问题，例如更新驱动程序时，或电脑睡眠之后。ProSight 会再试一次。如果十分钟内再次出错，识别就改由处理器继续，<a href="#problems">问题</a>中会出现“识别已改回由处理器完成”。录像不受影响。想再试一次，请在<strong>设置</strong>页关闭后重新开启。</p>
+<p>如果更换了显卡或驱动程序，会自动重新测试。</p>
+<h3 id="graphics-chip--privacy">微软 DirectML</h3>
+<p>画面只留在这台电脑上。显卡是通过 DirectML 使用的，这是微软的 Windows 组件，可能会向微软报告使用情况。如果你不希望这样，请不要开启这项设置。</p>
+<h3 id="graphics-chip--other">不要混淆</h3>
+<p>这项设置只用于识别。<a href="#window-and-tray-icon--dots">顶栏</a>中的编码器名称，说的是为实时画面转码 H.265，由 ProSight 自动选择。</p>
+</section>
+<section id="security-rules" class="ch"><p class="crumb">安防规则和计数</p><h2>安防规则</h2><p class="lede">在摄像头画面上画出区域和线，并设定在那里谁算数、什么时候算数。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<p class="notice">规则告诉你摄像头看到了什么。它不是报警系统，也不知道什么是允许的。它会犯与<a href="#detection">识别</a>相同的错误。</p>
+<h3 id="security-rules--kinds">六种规则</h3>
+<div class="tw"><table><thead><tr><th scope="col">规则</th><th scope="col">何时触发</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td><a href="#zone">区域</a></td><td>有人在里面、进入或离开</td><td>决定什么算作事件</td></tr>
+<tr><td><a href="#line">警戒线</a></td><td>有人越过</td><td>同上</td></tr>
+<tr><td><a href="#staying-too-long">滞留过久</a></td><td>有人停留超过若干秒</td><td>单独的提醒</td></tr>
+<tr><td><a href="#no-parking-zone">禁停区</a></td><td>车辆停放超过若干分钟</td><td>单独的提醒</td></tr>
+<tr><td><a href="#too-many-people">人数过多</a></td><td>人数超过你允许的数量</td><td>单独的提醒</td></tr>
+<tr><td><a href="#counting-line">计数线</a></td><td>有人进出</td><td>在“计数”页显示数字，不产生事件</td></tr>
+</tbody></table></div>
+<h3 id="security-rules--draw">画一条规则</h3>
+<ol>
+<li>打开摄像头的<strong>设置</strong>，找到<strong>安防规则</strong>。必须先勾选<strong>有移动时进行识别</strong>。</li>
+<li>等待画面出现。如果摄像头没有应答，也可以在空白处画。</li>
+<li>在<strong>画：</strong>旁边选择一种规则。</li>
+<li>画区域时，沿地面点击各个角，3 到 20 个，然后点<strong>完成</strong>。画线时，点击起点和终点。</li>
+<li>给它起名，在画面下方的一行中设置好，然后点窗口末尾的<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/rules-empty.png"><img src="/img/pc/manual/rules-empty.png" width="568" height="436" style="max-width:min(100%,568px)" loading="lazy" alt="还没有画任何规则时的画面和六种规则。"></a><figcaption>还没有画任何规则时的画面和六种规则。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/rule-drawing.png"><img src="/img/pc/manual/rule-drawing.png" width="568" height="418" style="max-width:min(100%,568px)" loading="lazy" alt="已点了三个角。点“完成”就会闭合区域。"></a><figcaption>已点了三个角。点“完成”就会闭合区域。</figcaption></figure>
+<p>点<strong>取消</strong>或按 Esc 会停止画线。画好的形状不能移动，请点<strong>移除</strong>后重新画。</p>
+<h3 id="security-rules--settings">每条规则都有的设置</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td>名称</td><td>用于事件和通知</td><td>例如“区域”或“看守区域”</td><td>最多 60 个字符</td></tr>
+<tr><td><strong>人</strong>、<strong>车辆</strong>、<strong>动物</strong></td><td>针对哪些目标</td><td>取决于规则种类</td><td>至少一种</td></tr>
+<tr><td>何时生效</td><td><strong>任何时间</strong>或<strong>只在这些时间</strong></td><td><strong>任何时间</strong></td><td>最多 50 个时间段</td></tr>
+<tr><td><strong>移除</strong></td><td>删除这条规则</td><td></td><td></td></tr>
+</tbody></table></div>
+<p>一台摄像头最多可以有 16 条规则。</p>
+<figure class="shot"><a href="/img/pc/manual/rules-several.png"><img src="/img/pc/manual/rules-several.png" width="568" height="733" style="max-width:min(100%,360px)" loading="lazy" alt="一台摄像头上的多条规则，每条有自己的一行设置。"></a><figcaption>一台摄像头上的多条规则，每条有自己的一行设置。</figcaption></figure>
+<h3 id="security-rules--times">只在某些时间生效</h3>
+<p>选择<strong>只在这些时间</strong>。预先填好的是每天 22:00 到 06:00。更改日子和时间的方法，与<a href="#recording-schedule--rules">录像时间表</a>相同。在这些时间之外，规则不起作用。</p>
+<h3 id="security-rules--feet">怎样判断位置</h3>
+<p>判断位置时看的是脚或车轮，也就是目标方框下边的中点。所以请把区域画<strong>在地面上</strong>，不要围着头部画。如果树篱挡住了脚，判断出的位置就不对。</p>
+<h3 id="security-rules--together">多条规则怎样一起起作用</h3>
+<ul>
+<li>设置了区域或警戒线后，<strong>只有它们捕捉到的</strong>才算作人或车辆。画面其他地方的人，只算单纯的移动。有多条时，满足其中一条即可。</li>
+<li>在区域或警戒线的生效时间之外，它们不会产生事件。</li>
+<li>提醒和计数线不会排除任何内容，绝不会因为它们而少录或少报告。</li>
+</ul>
+<h3 id="security-rules--still">静止的目标</h3>
+<p>平时只有在有移动时才进行识别。为了提醒，识别还会定时进行：没有人时每 30 秒一次，看守区域内有人时每 2 秒一次，有停放的车辆时每 5 到 20 秒一次。这也占用同一份处理器时间。</p>
+<h3 id="security-rules--recorded">会录下什么</h3>
+<p>使用事件录像时，提醒会保留三个时刻：来的时候、时间到的时候，以及离开的时候。中间的几个小时不会保留，除非有移动。如果需要全部内容，请选择<strong>全天录像</strong>。</p>
+<h3 id="security-rules--moved">移动摄像头后要重新画</h3>
+<p>规则是画在画面上的。摄像头被转动或移动后，规则就对不上了。发生这种情况时，ProSight 可以<a href="#covered-or-moved-camera">通知你</a>。</p>
+<p>订阅结束后，画好的规则会保留，但不再起作用。它们已经捕捉到的内容也会保留。</p>
+</section>
+<section id="zone" class="ch"><p class="crumb">安防规则和计数</p><h2>区域</h2><p class="lede">只有在你画出的区域里发生的才算数。可以用它把街道或邻居的车道排除在事件之外。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<figure class="shot"><a href="/img/pc/manual/rule-zone.png"><img src="/img/pc/manual/rule-zone.png" width="568" height="535" style="max-width:min(100%,568px)" loading="lazy" alt="人行道上的区域，进入的人都算数。"></a><figcaption>人行道上的区域，进入的人都算数。</figcaption></figure>
+<h3 id="zone--set">设置</h3>
+<p>按<a href="#security-rules--draw">安防规则</a>中的方法画好，然后选择：</p>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">选项</th><th scope="col">默认值</th></tr></thead><tbody>
+<tr><td>什么算数</td><td><strong>在里面</strong>、<strong>进入</strong>、<strong>离开</strong></td><td><strong>在里面</strong></td></tr>
+<tr><td>针对什么</td><td><strong>人</strong>、<strong>车辆</strong>、<strong>动物</strong></td><td>人和车辆</td></tr>
+<tr><td>时间</td><td><strong>任何时间</strong>、<strong>只在这些时间</strong></td><td><strong>任何时间</strong></td></tr>
+</tbody></table></div>
+<h3 id="zone--choice">选哪一个？</h3>
+<div class="tw"><table><thead><tr><th scope="col">选项</th><th scope="col">什么算数</th><th scope="col">适合</th></tr></thead><tbody>
+<tr><td><strong>在里面</strong></td><td>有移动时在区域内的所有人</td><td>花园、车道</td></tr>
+<tr><td><strong>进入</strong></td><td>先在外面、后在里面被看到的人</td><td>大门、通往门口的小路</td></tr>
+<tr><td><strong>离开</strong></td><td>先在里面、后在外面被看到的人</td><td>不希望有东西离开的院子</td></tr>
+</tbody></table></div>
+<p>“进入”和“离开”需要在边界的两侧都看到这个人。如果有人从区域中间的一扇门里走出来，不算进入。请在区域周围留出一些空间；在人走来的那一侧，不要把区域一直画到画面边缘。</p>
+<h3 id="zone--result">会得到什么</h3>
+<p>事件会使用区域的名称，通知的内容类似：人进入了“草坪”。在<strong>事件</strong>中可以按<strong>区域</strong>筛选。</p>
+<p>区域外的移动仍会被发现，但只显示为“移动”。如果只想录下区域捕捉到的内容，请同时选择<a href="#recording-modes--what-counts">只在看到人或车辆时</a>。</p>
+<h3 id="zone--tips">如果不起作用</h3>
+<ul>
+<li>没有捕捉到人：看看脚在画面的什么位置，把区域朝摄像头方向扩大一些。</li>
+<li>仍然捕捉到街道：大型车辆的下边会伸进区域。请把边界往远离街道的方向移。</li>
+<li>使用<strong>进入</strong>时漏掉了人：对方走得太快，或者没有在外面被看到。请试试<strong>在里面</strong>。</li>
+</ul>
+</section>
+<section id="line" class="ch"><p class="crumb">安防规则和计数</p><h2>警戒线</h2><p class="lede">有人越过你画的线时产生事件，可选单向或双向。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<figure class="shot"><a href="/img/pc/manual/rule-line.png"><img src="/img/pc/manual/rule-line.png" width="568" height="535" style="max-width:min(100%,568px)" loading="lazy" alt="横跨道路的警戒线，只有朝 B 方向越过才算数。"></a><figcaption>横跨道路的警戒线，只有朝 B 方向越过才算数。</figcaption></figure>
+<h3 id="line--set">设置</h3>
+<ol>
+<li>在<strong>画：</strong>旁边选择<strong>警戒线</strong>。</li>
+<li>点击起点和终点。点第二下就画好了。</li>
+<li>选择方向和针对什么，然后点<strong>保存</strong>。</li>
+</ol>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">选项</th><th scope="col">默认值</th></tr></thead><tbody>
+<tr><td>方向</td><td><strong>双向</strong>、<strong>朝 A 方向</strong>、<strong>朝 B 方向</strong></td><td><strong>双向</strong></td></tr>
+<tr><td>针对什么</td><td><strong>人</strong>、<strong>车辆</strong>、<strong>动物</strong></td><td>人和车辆</td></tr>
+<tr><td>时间</td><td><strong>任何时间</strong>、<strong>只在这些时间</strong></td><td><strong>任何时间</strong></td></tr>
+</tbody></table></div>
+<p>画面上的字母 A 和 B 表示是哪一侧。如果只有一个方向算数，就只显示那个方向的字母。</p>
+<h3 id="line--where">画在哪里</h3>
+<ul>
+<li>画在地面上，横跨整条路，让人无法从线的一端绕过去。</li>
+<li>画在线的<strong>两</strong>侧都能看到人一小会儿的地方。紧贴画面边缘或画在门口的线，捕捉到的会少一些。</li>
+<li>不要顺着人走的方向画。人应该越过线，而不是沿着线走。</li>
+</ul>
+<h3 id="line--result">会得到什么</h3>
+<p>事件会使用警戒线的名称，通知的内容类似：车辆越过了“道路”。在<strong>事件</strong>中可以按<strong>警戒线</strong>筛选。</p>
+<p>程序每秒查看两次摄像头画面。如果目标移动得很快，只在一侧被看到，就不算越过。要统计进出的数量，请使用<a href="#counting-line">计数线</a>，它查看得更频繁。</p>
+</section>
+<section id="staying-too-long" class="ch"><p class="crumb">安防规则和计数</p><h2>滞留过久</h2><p class="lede">同一个人在区域内停留超过设定的时间，就会提醒。在里面走动也算停留。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<figure class="shot"><a href="/img/pc/manual/rule-staying.png"><img src="/img/pc/manual/rule-staying.png" width="568" height="626" style="max-width:min(100%,360px)" loading="lazy" alt="门前的区域，只在夜间看守。"></a><figcaption>门前的区域，只在夜间看守。</figcaption></figure>
+<h3 id="staying-too-long--set">设置</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>超过…秒</strong></td><td>多长时间后开始提醒</td><td>60</td><td>1 到 86400（24 小时）</td></tr>
+<tr><td>针对什么</td><td><strong>人</strong>、<strong>车辆</strong>、<strong>动物</strong></td><td>人</td><td>至少一种</td></tr>
+<tr><td>时间</td><td><strong>任何时间</strong>、<strong>只在这些时间</strong></td><td><strong>任何时间</strong></td><td></td></tr>
+</tbody></table></div>
+<p>设定的时间应该比一般来访的时间长。按门铃等人开门，通常会在门口站一两分钟。</p>
+<h3 id="staying-too-long--alert">一次停留，一条提醒</h3>
+<p>时间一到就开始提醒。提醒会说明对方从何时起就在那里，对方离开后结束。</p>
+<figure class="shot"><a href="/img/pc/manual/event-staying.png"><img src="/img/pc/manual/event-staying.png" width="251" height="228" style="max-width:min(100%,251px)" loading="lazy" alt="“事件”中的提醒。"></a><figcaption>“事件”中的提醒。</figcaption></figure>
+<ul>
+<li>有人从前面走过，不会打断计时。</li>
+<li>超过 5 秒没有看到这个人，停留就算结束。车辆为 10 秒。</li>
+<li>如果电脑来不及查看，或摄像头短暂断开，这段时间不计入。连续 60 秒没有查看，停留就算结束，因为无法知道那里是不是还是同一个人。</li>
+<li>重新启动 ProSight 后，按同样的规则继续计时。</li>
+</ul>
+<h3 id="staying-too-long--limits">需要知道的</h3>
+<p>它分不清是谁。两个人在很近的地方交换位置，可能会被当成一个人一直停留。被遮挡一会儿的人会重新开始计时。</p>
+<p>提醒总会记录在<strong>事件</strong>中。如果想收到 Windows 通知，请开启<a href="#notifications--movement">移动通知</a>。</p>
+</section>
+<section id="no-parking-zone" class="ch"><p class="crumb">安防规则和计数</p><h2>禁停区</h2><p class="lede">车辆在区域内停放超过你允许的分钟数，就会提醒。适合车道、大门口和掉头处。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<figure class="shot"><a href="/img/pc/manual/rule-parking.png"><img src="/img/pc/manual/rule-parking.png" width="568" height="535" style="max-width:min(100%,568px)" loading="lazy" alt="一处掉头的地方，车辆最多可以停五分钟。"></a><figcaption>一处掉头的地方，车辆最多可以停五分钟。</figcaption></figure>
+<h3 id="no-parking-zone--set">设置</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>超过…分钟</strong></td><td>多长时间后开始提醒</td><td>5</td><td>1 到 1440（24 小时）</td></tr>
+<tr><td>针对什么</td><td><strong>人</strong>、<strong>车辆</strong>、<strong>动物</strong></td><td>车辆</td><td>至少一种</td></tr>
+<tr><td>时间</td><td><strong>任何时间</strong>、<strong>只在这些时间</strong></td><td><strong>任何时间</strong></td><td></td></tr>
+</tbody></table></div>
+<p>规则不知道谁可以在那里停车，你自己的车也会引起提醒。请把规则限制在不该有车停放的时间，或者画区域时避开自己的车位。</p>
+<h3 id="no-parking-zone--alert">一辆车，一条提醒</h3>
+<figure class="shot"><a href="/img/pc/manual/event-parking.png"><img src="/img/pc/manual/event-parking.png" width="251" height="247" style="max-width:min(100%,251px)" loading="lazy" alt="“事件”中的提醒，显示车辆从何时起就在那里。"></a><figcaption>“事件”中的提醒，显示车辆从何时起就在那里。</figcaption></figure>
+<ul>
+<li>车辆必须停在同一个位置。慢慢开过区域不算停放。</li>
+<li>如果有更大的东西挡在前面，会继续计时。</li>
+<li>一辆车离开，另一辆停到它的位置，算作新的停放。</li>
+<li>如果摄像头断开或 ProSight 被关闭，15 分钟以内没有查看也会接着计时，因为停着的车还在原来的位置。</li>
+</ul>
+<h3 id="no-parking-zone--recorded">会录下什么</h3>
+<p>使用事件录像时会录下：车辆到达、时间到的那一刻，以及车辆离开。中间的几个小时不会保留，除非有移动。</p>
+<h3 id="no-parking-zone--limits">需要知道的</h3>
+<p>停得很近的车会互相遮挡。夜间可能只看得到车灯。垂直向下的摄像头，识别车辆的效果较差。</p>
+</section>
+<section id="too-many-people" class="ch"><p class="crumb">安防规则和计数</p><h2>人数过多</h2><p class="lede">区域内同时出现的人超过你允许的数量，就会提醒。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<figure class="shot"><a href="/img/pc/manual/rule-crowd.png"><img src="/img/pc/manual/rule-crowd.png" width="568" height="535" style="max-width:min(100%,568px)" loading="lazy" alt="花园里的一个区域，上限为五人。"></a><figcaption>花园里的一个区域，上限为五人。</figcaption></figure>
+<h3 id="too-many-people--set">设置</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>多于…</strong></td><td>最多可以有多少人而不提醒</td><td>5</td><td>1 到 100</td></tr>
+<tr><td><strong>持续…秒</strong></td><td>这种情况要持续多久</td><td>10</td><td>1 到 86400（24 小时）</td></tr>
+<tr><td>针对什么</td><td><strong>人</strong>、<strong>车辆</strong>、<strong>动物</strong></td><td>人</td><td>至少一种</td></tr>
+<tr><td>时间</td><td><strong>任何时间</strong>、<strong>只在这些时间</strong></td><td><strong>任何时间</strong></td><td></td></tr>
+</tbody></table></div>
+<p>“多于 5”从第六个人开始算。设定秒数，可以避免短暂的相遇引起提醒。</p>
+<h3 id="too-many-people--alert">会得到什么</h3>
+<p>一个单独的事件，可以在<strong>事件</strong>的<strong>人数过多</strong>中找到。通知的内容类似：6 人聚集在“草坪”内。</p>
+<h3 id="too-many-people--limits">在哪里适用</h3>
+<p>它只统计看得到的人。互相遮挡的人不会全部被看到，所以人群密集时数字会偏低。从高处斜着向下看的摄像头能看到更多的人。它适合开阔地方的少量人数，不能用来测量大规模人群，也不能用来确保访客人数不超过限制。</p>
+<p>想知道建筑物里有多少人，请在每个出入口使用<a href="#counting-line">计数线</a>。</p>
+</section>
+<section id="counting-line" class="ch"><p class="crumb">安防规则和计数</p><h2>计数线</h2><p class="lede">横跨门口的一条线，统计谁进、谁出。数字显示在“计数”页。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<p class="notice">这些数字是估计值。并排走或互相遮挡的人不会全部计入。需要准确数字的场合，例如涉及安全时，请不要使用它。</p>
+<h3 id="counting-line--camera">摄像头装在哪里</h3>
+<ul>
+<li>装在门旁边或门上方的高处，<strong>斜着</strong>向下看，让人的全身都在画面里。</li>
+<li>不要垂直对着头顶。模型是用普通角度的图片训练的。</li>
+<li>线的两侧都要有足够的空间看到人。</li>
+<li>避免背后有强光，例如朝着阳光敞开的门。</li>
+</ul>
+<h3 id="counting-line--draw">画线</h3>
+<ol>
+<li>在摄像头的<strong>设置</strong>中，在<strong>画：</strong>旁边选择<strong>计数线</strong>。</li>
+<li>先点门口的一侧，再点另一侧。线必须横跨整个门口。画在门内一步远的地方，比画在门上更好。</li>
+<li>查看画面上的<strong>进</strong>和<strong>出</strong>。如果反了，请点<strong>对调进和出</strong>。</li>
+<li>填写名称和<strong>地点</strong>，然后点<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/rule-counting-line.png"><img src="/img/pc/manual/rule-counting-line.png" width="568" height="615" style="max-width:min(100%,360px)" loading="lazy" alt="前门的一条计数线。"></a><figcaption>前门的一条计数线。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th></tr></thead><tbody>
+<tr><td>名称</td><td>这条线的名称</td><td>出入口</td></tr>
+<tr><td><strong>对调进和出</strong></td><td>把方向反过来</td><td></td></tr>
+<tr><td><strong>地点</strong></td><td>地点相同的线会合并计数，包括其他摄像头的线</td><td>这条线的名称</td></tr>
+<tr><td>针对什么</td><td>人；停车场可以选车辆</td><td>人</td></tr>
+<tr><td>时间</td><td><strong>任何时间</strong>、<strong>只在这些时间</strong></td><td><strong>任何时间</strong></td></tr>
+</tbody></table></div>
+<h3 id="counting-line--several">有多扇门</h3>
+<p>给这些线填写相同的<strong>地点</strong>，例如“店铺”。这样，从一扇门进、从另一扇门出的人也能正确计数。每个出入口都需要一条线。只要有一扇门没有线，里面的人数就不对。</p>
+<h3 id="counting-line--how">怎样计数</h3>
+<ul>
+<li>人明显越过线之后才计数。站在线上、来回走动或转身返回都不计。</li>
+<li>进去之后又出来的人，算一次进、一次出。</li>
+<li>有移动时，有计数线的摄像头每秒最多查看六次，比平时负担更重。如果电脑跟不上，这个小时会标为没有全程观看。</li>
+<li>即使这台摄像头关闭了录像，也会计数。</li>
+</ul>
+<h3 id="counting-line--test">测试</h3>
+<p>一个人以正常速度走过去十次，然后查看<a href="#counting-page">“计数”页</a>。如果少了好几次，请把线往里移，或调整摄像头，让人在画面里停留得更久。</p>
+<h3 id="counting-line--stored">会保存什么</h3>
+<p>只保存数字：哪条线、哪一刻钟、方向，以及是人还是车辆。不保存图片，也不保存任何能再次认出某个人的信息。即便如此，如果当地法律要求，请告诉大家这里有摄像头。</p>
+</section>
+<section id="counting-page" class="ch"><p class="crumb">安防规则和计数</p><h2>“计数”页</h2><p class="lede">查看进出了多少人、里面大约有多少人，以及今天与前一天相比怎样。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<figure class="shot"><a href="/img/pc/manual/counting.png"><img src="/img/pc/manual/counting.png" width="1256" height="1004" style="max-width:min(100%,1256px)" loading="lazy" alt="某个地点的“计数”页。所有数字都是虚构的。"></a><figcaption>某个地点的“计数”页。所有数字都是虚构的。</figcaption></figure>
+<p>如果还没有计数，页面会提示你先画一条<a href="#counting-line">计数线</a>。</p>
+<figure class="shot"><a href="/img/pc/manual/counting-empty.png"><img src="/img/pc/manual/counting-empty.png" width="1252" height="188" style="max-width:min(100%,1252px)" loading="lazy" alt="画第一条线之前的页面。"></a><figcaption>画第一条线之前的页面。</figcaption></figure>
+<p>有多个地点时，请在顶部选择。</p>
+<h3 id="counting-page--today">今天</h3>
+<figure class="shot"><a href="/img/pc/manual/counting-today.png"><img src="/img/pc/manual/counting-today.png" width="1252" height="138" style="max-width:min(100%,1252px)" loading="lazy" alt="进、出，以及里面人数的估计值。"></a><figcaption>进、出，以及里面人数的估计值。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">数字</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td><strong>今天进入</strong>、<strong>今天离开</strong></td><td>从午夜算起</td></tr>
+<tr><td><strong>现在里面（估计）</strong></td><td>从清零时间算起，进入减去离开。不会低于 0</td></tr>
+</tbody></table></div>
+<p>里面的人数一天下来会逐渐偏离，因为漏掉的人会一直影响这个数字。</p>
+<h3 id="counting-page--correct">更正里面的人数</h3>
+<ol>
+<li>数一数有多少人，然后点<strong>更正</strong>。</li>
+<li>输入人数（0 到 100000），然后点<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/counting-correct.png"><img src="/img/pc/manual/counting-correct.png" width="419" height="152" style="max-width:min(100%,419px)" loading="lazy" alt="手动设定人数。"></a><figcaption>手动设定人数。</figcaption></figure>
+<p>此后会从你输入的数字开始计算。页面会显示更正的时间。</p>
+<h3 id="counting-page--chart">日、周和月</h3>
+<figure class="shot"><a href="/img/pc/manual/counting-day.png"><img src="/img/pc/manual/counting-day.png" width="980" height="384" style="max-width:min(100%,980px)" loading="lazy" alt="按小时显示的一天。带条纹的那个小时没有全程观看。"></a><figcaption>按小时显示的一天。带条纹的那个小时没有全程观看。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/counting-week.png"><img src="/img/pc/manual/counting-week.png" width="980" height="384" style="max-width:min(100%,980px)" loading="lazy" alt="一周，从周一开始。"></a><figcaption>一周，从周一开始。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/counting-month.png"><img src="/img/pc/manual/counting-month.png" width="980" height="407" style="max-width:min(100%,980px)" loading="lazy" alt="按天显示的一个月。"></a><figcaption>按天显示的一个月。</figcaption></figure>
+<p>绿色是进，蓝色是出。点 <strong>‹</strong> 和 <strong>›</strong> 可以查看前一段或后一段时间。下方的一行会与前一段时间比较。如果这段时间还没有结束，只比较到同一时刻为止。</p>
+<p><strong>条纹</strong>表示这段时间里，摄像头曾经断开、电脑太忙，或 ProSight 没有运行。这时数字会偏低。</p>
+<h3 id="counting-page--numbers">用表格查看数字</h3>
+<figure class="shot"><a href="/img/pc/manual/counting-numbers.png"><img src="/img/pc/manual/counting-numbers.png" width="958" height="953" style="max-width:min(100%,958px)" loading="lazy" alt="点“数字”会用表格显示同样的数值。"></a><figcaption>点“数字”会用表格显示同样的数值。</figcaption></figure>
+<h3 id="counting-page--settings">地点的设置</h3>
+<figure class="shot"><a href="/img/pc/manual/counting-settings.png"><img src="/img/pc/manual/counting-settings.png" width="980" height="312" style="max-width:min(100%,980px)" loading="lazy" alt="页面末尾的设置和导出。"></a><figcaption>页面末尾的设置和导出。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>清零时间</strong></td><td>每天到这个时间，里面的人数归零。请选择里面没有人的时间</td><td>4:00</td><td>任何时间</td></tr>
+<tr><td><strong>通知我：超过…在里面时</strong></td><td>显示<a href="#notifications">通知</a>，最多每 10 分钟一次。不需要开启移动通知</td><td>关闭</td><td>从 1 开始</td></tr>
+</tbody></table></div>
+<h3 id="counting-page--csv">保存为 CSV</h3>
+<p>选择第一天和最后一天，然后点<strong>保存为 CSV</strong>。预先填好的是最近 30 天，最长约两年。文件中每小时一行，可以用 Excel 和其他程序打开。文件的列标题是英文。</p>
+<div class="tw"><table><thead><tr><th scope="col">列</th><th scope="col">内容</th></tr></thead><tbody>
+<tr><td>Place、Date、Hour</td><td>地点、日期、小时</td></tr>
+<tr><td>Counted</td><td>计数对象：人或车辆</td></tr>
+<tr><td>In、Out</td><td>进和出的数量</td></tr>
+<tr><td>Watched %</td><td>这个小时有多少时间在观看</td></tr>
+<tr><td>State</td><td>这个小时是否完整</td></tr>
+</tbody></table></div>
+<p>一个小时至少观看了 98%，就算完整。做比较时，请不要使用不完整的小时。</p>
+<h3 id="counting-page--delete">删除数字</h3>
+<p><strong>删除这些数字</strong>会彻底删除这个地点的所有数字。这些数字不会自动消失，也与录像保留多久无关。</p>
+<h3 id="counting-page--ended">订阅结束后</h3>
+<p>计数会停止，已有的数字仍然可以查看。</p>
+</section>
+<section id="network-viewing" class="ch"><p class="crumb">在家里的其他设备上观看</p><h2>在家里的其他设备上观看</h2><p class="lede">家庭网络中的手机、平板或另一台电脑，都可以在浏览器中打开 ProSight，不需要安装任何东西。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<p class="notice">仅限家庭网络使用。不要在路由器上为它开放端口，也不要放到互联网上。ProSight 会拒绝不是来自家庭网络的地址，但这不能代替把它留在家里。</p>
+<h3 id="network-viewing--on">开启</h3>
+<p>请在负责录像的电脑上操作。</p>
+<ol>
+<li>在<strong>设置</strong>页找到<strong>家庭网络内观看</strong>。</li>
+<li>点<strong>先添加一位管理员</strong>。输入用户名和至少 10 个字符的密码（密码输入两次），然后点<strong>保存</strong>。详细说明请看<a href="#network-users">用户名和密码</a>。</li>
+<li>勾选<strong>允许家里的其他设备观看</strong>。阅读提示框，然后点<strong>开启</strong>。</li>
+<li>如果 Windows 询问 <strong>Node.js</strong> 和 <strong>mediamtx</strong>，请在<strong>专用</strong>网络上允许这两个程序，不要在公用网络上允许。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/network-off.png"><img src="/img/pc/manual/network-off.png" width="980" height="205" style="max-width:min(100%,980px)" loading="lazy" alt="添加第一位管理员之前。"></a><figcaption>添加第一位管理员之前。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/network-switch-on.png"><img src="/img/pc/manual/network-switch-on.png" width="962" height="225" style="max-width:min(100%,962px)" loading="lazy" alt="开启之前应该知道的事。"></a><figcaption>开启之前应该知道的事。</figcaption></figure>
+<h3 id="network-viewing--address">在另一台设备上打开</h3>
+<figure class="shot"><a href="/img/pc/manual/network-on.png"><img src="/img/pc/manual/network-on.png" width="980" height="624" style="max-width:min(100%,980px)" loading="lazy" alt="供另一台设备使用的地址，以及证书的指纹。"></a><figcaption>供另一台设备使用的地址，以及证书的指纹。</figcaption></figure>
+<ol>
+<li>把手机连到与电脑相同的网络。访客网络通常会把设备隔开。</li>
+<li>完全按显示的内容输入地址，包括开头的 <code>https://</code> 和末尾的数字，例如 <code>https://192.168.1.20:47827</code>。</li>
+<li>浏览器第一次会发出警告。请先按下文的方法核对指纹。</li>
+<li>用列表中的用户名和密码登录。接着请看<a href="#view-on-a-phone">在手机或平板上</a>。</li>
+</ol>
+<p>请在路由器中为电脑保留一个固定地址，否则地址以后可能会变。</p>
+<h3 id="network-viewing--fingerprint">浏览器为什么警告</h3>
+<p>连接使用你的电脑生成的证书加密。证书没有经过外部机构签署，浏览器警告的就是这一点。要确认连接的真是你的电脑：</p>
+<ol>
+<li>在警告页面上打开证书的详细信息，找到 SHA-256 指纹。</li>
+<li>与 ProSight <strong>设置</strong>页上的指纹对比。</li>
+<li>完全一致才继续。在多数浏览器中，继续访问的选项在<strong>高级</strong>里。</li>
+</ol>
+<p>证书有效期为 820 天，在最后一个月会更新。更新后，每台设备会再警告一次。</p>
+<h3 id="network-viewing--firewall">Windows 防火墙</h3>
+<p>ProSight 不会更改防火墙。需要在专用网络上放行两个程序：</p>
+<div class="tw"><table><thead><tr><th scope="col">程序</th><th scope="col">端口</th><th scope="col">用途</th></tr></thead><tbody>
+<tr><td>Node.js</td><td>TCP 47827</td><td>页面、图片和录像</td></tr>
+<tr><td>mediamtx</td><td>UDP 47826</td><td>实时视频。没有放行时仍有实时视频，只是晚一两秒</td></tr>
+</tbody></table></div>
+<p>如果 Windows 询问时选错了，请在“开始”菜单中搜索“允许应用通过 Windows 防火墙”，在<strong>专用</strong>一列中勾选这两个程序。还要在“设置 &gt; 网络和 Internet”中确认，Windows 把你的家庭网络视为专用网络。</p>
+<p>不要关闭防火墙。</p>
+<h3 id="network-viewing--messages">消息</h3>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">怎么办</th></tr></thead><tbody>
+<tr><td>请先添加一位有密码的管理员。</td><td>从第 2 步开始</td></tr>
+<tr><td>端口 47827 已被其他程序占用。</td><td>关闭那个程序，或重启电脑</td></tr>
+<tr><td>这台电脑目前没有连接网络。</td><td>连接网络</td></tr>
+<tr><td>订阅已结束，因此已关闭。用户名和密码会保留。</td><td>重新订阅后会再次开放</td></tr>
+</tbody></table></div>
+<p>更多内容请看<a href="#network-and-account-problems">网络和账号问题</a>。</p>
+<h3 id="network-viewing--off">关闭</h3>
+<p>取消勾选即可。正在观看的人会立即断开。用户名和密码会保留。</p>
+</section>
+<section id="network-users" class="ch"><p class="crumb">在家里的其他设备上观看</p><h2>用户名、密码和权限</h2><p class="lede">每个在其他设备上观看的人，都用自己的用户名和密码登录。能看哪些摄像头由你决定。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<p>这些用户名只属于这台电脑。它们不是 ProSight 账号，也不需要邮箱地址。在电脑本机上不需要登录。</p>
+<h3 id="network-users--add">添加用户</h3>
+<ol>
+<li>在电脑上打开<strong>设置</strong>，找到<strong>家庭网络内观看</strong>。</li>
+<li>点<strong>添加用户</strong>。第一位一定是管理员，按钮显示为<strong>先添加一位管理员</strong>。</li>
+<li>填写各项，然后点<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/network-add-admin.png"><img src="/img/pc/manual/network-add-admin.png" width="980" height="560" style="max-width:min(100%,980px)" loading="lazy" alt="第一位管理员。"></a><figcaption>第一位管理员。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/network-add-viewer.png"><img src="/img/pc/manual/network-add-viewer.png" width="958" height="600" style="max-width:min(100%,958px)" loading="lazy" alt="只能观看的用户，而且只能看三台摄像头。"></a><figcaption>只能观看的用户，而且只能看三台摄像头。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">项目</th><th scope="col">说明</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>用户名</strong></td><td>用于登录</td><td>最多 40 个字符：字母、数字、空格和 . _ @ -</td></tr>
+<tr><td><strong>权限</strong></td><td><strong>只能观看</strong>，或<strong>可以观看，并更改摄像头和设置</strong></td><td></td></tr>
+<tr><td><strong>摄像头</strong></td><td><strong>全部，包括以后添加的</strong>，或其中几台。只适用于只能观看的人</td><td></td></tr>
+<tr><td><strong>密码</strong>、<strong>再输入一次</strong></td><td>同一个密码输入两次</td><td>10 到 200 个字符</td></tr>
+</tbody></table></div>
+<p>几个词连在一起，就是不错的密码。ProSight 会拒绝容易猜到的密码。不要使用摄像头、邮箱或 Windows 账户的密码。</p>
+<h3 id="network-users--rights">谁可以做什么</h3>
+<div class="tw"><table><thead><tr><th scope="col"></th><th scope="col">只能观看</th><th scope="col">观看并更改</th><th scope="col">在电脑本机上</th></tr></thead><tbody>
+<tr><td>实时画面、录像、事件</td><td>自己可看的摄像头</td><td>可以</td><td>可以</td></tr>
+<tr><td>保存图片</td><td>可以</td><td>可以</td><td>可以</td></tr>
+<tr><td><a href="#counting-page">“计数”</a>页</td><td>能看所有摄像头时可以</td><td>可以</td><td>可以</td></tr>
+<tr><td>转动摄像头</td><td>不可以</td><td>可以</td><td>可以</td></tr>
+<tr><td>导出、保护和删除录像</td><td>不可以</td><td>可以</td><td>可以</td></tr>
+<tr><td>添加摄像头和更改设置</td><td>不可以</td><td>可以</td><td>可以</td></tr>
+<tr><td>查看<a href="#problems">问题</a>和硬盘空间</td><td>不可以</td><td>可以</td><td>可以</td></tr>
+<tr><td>选择文件夹、设置第二份备份</td><td>不可以</td><td>不可以</td><td>可以</td></tr>
+<tr><td>用户名和密码、这个开关、ProSight 账号</td><td>不可以</td><td>不可以</td><td>可以</td></tr>
+</tbody></table></div>
+<p>只有可以删除你的录像的人，才应该给予<strong>可以观看，并更改摄像头和设置</strong>权限。</p>
+<p class="notice">能观看的人，也能把看到的内容留下来，例如录屏。</p>
+<h3 id="network-users--change">更改或移除</h3>
+<p>点用户名旁的<strong>更改</strong>，可以设置新密码、其他权限或其他摄像头；点<strong>移除</strong>可以移除此人。此人会立即在所有设备上退出登录。必须始终保留一位管理员。</p>
+<p>密码无法显示。如果有人忘记了密码，请用<strong>更改</strong>设置新密码。</p>
+<h3 id="network-users--stay">登录状态保持多久</h3>
+<p>30 天；如果连续 7 天没有观看，则为 7 天。在设备上点<strong>退出登录</strong>会立即结束。</p>
+<h3 id="network-users--wrong">输错密码之后</h3>
+<div class="tw"><table><thead><tr><th scope="col">情况</th><th scope="col">等待时间</th></tr></thead><tbody>
+<tr><td>同一台设备对同一个用户名输错 5 次</td><td>30 秒，之后每再错一次就加倍，最长 15 分钟</td></tr>
+<tr><td>同一台设备在 15 分钟内输错 20 次</td><td>15 分钟</td></tr>
+<tr><td>同一个用户名在 15 分钟内输错 30 次</td><td>15 分钟</td></tr>
+</tbody></table></div>
+<h3 id="network-users--messages">消息</h3>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">怎么办</th></tr></thead><tbody>
+<tr><td>两次输入不一致。</td><td>在两个输入框中重新输入密码</td></tr>
+<tr><td>这个密码太容易猜到，请换一个。</td><td>换一个更长的密码，或使用几个词</td></tr>
+<tr><td>这个用户名已经有人使用。</td><td>换一个用户名</td></tr>
+<tr><td>第一位必须是管理员。</td><td>选择<strong>可以观看，并更改摄像头和设置</strong></td></tr>
+<tr><td>必须有一位管理员…</td><td>先把另一个人设为管理员</td></tr>
+</tbody></table></div>
+</section>
+<section id="view-on-a-phone" class="ch"><p class="crumb">在家里的其他设备上观看</p><h2>在手机或平板上</h2><p class="lede">页面与电脑上相同，只是按小屏幕排列。手机连在家庭网络中时才能使用。</p><p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<p>请先在电脑上<a href="#network-viewing--on">开启这项功能</a>。</p>
+<h3 id="view-on-a-phone--sign-in">登录</h3>
+<figure class="shot"><a href="/img/pc/manual/phone-sign-in.png"><img src="/img/pc/manual/phone-sign-in.png" width="375" height="800" style="max-width:min(100%,360px)" loading="lazy" alt="用在电脑上设置的用户名和密码登录。"></a><figcaption>用在电脑上设置的用户名和密码登录。</figcaption></figure>
+<p>这里要填电脑上列表中的用户名，不是 ProSight 账号的邮箱地址。</p>
+<figure class="shot"><a href="/img/pc/manual/phone-wrong.png"><img src="/img/pc/manual/phone-wrong.png" width="375" height="800" style="max-width:min(100%,360px)" loading="lazy" alt="用户名和密码不匹配。"></a><figcaption>用户名和密码不匹配。</figcaption></figure>
+<h3 id="view-on-a-phone--live">实时画面</h3>
+<figure class="shot"><a href="/img/pc/manual/phone-live.png"><img src="/img/pc/manual/phone-live.png" width="375" height="800" style="max-width:min(100%,360px)" loading="lazy" alt="摄像头从上到下排列。"></a><figcaption>摄像头从上到下排列。</figcaption></figure>
+<p>点一下画面会显示按钮。<strong>低画质</strong>更省力，在小屏幕上也够用。如果浏览器允许，<strong>全屏</strong>会放大显示一台摄像头。有些手机不支持。</p>
+<h3 id="view-on-a-phone--events">事件和回放</h3>
+<figure class="shot"><a href="/img/pc/manual/phone-events.png"><img src="/img/pc/manual/phone-events.png" width="375" height="800" style="max-width:min(100%,360px)" loading="lazy" alt="事件排成两列。"></a><figcaption>事件排成两列。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/phone-playback.png"><img src="/img/pc/manual/phone-playback.png" width="375" height="800" style="max-width:min(100%,360px)" loading="lazy" alt="回放，时间轴在下方。"></a><figcaption>回放，时间轴在下方。</figcaption></figure>
+<p>点一张卡片就能播放那一刻。在时间轴上点想看的位置。左侧的 <strong>+</strong> 和 <strong>−</strong> 可以改变时间轴显示的时间长度。</p>
+<h3 id="view-on-a-phone--may">能看到什么取决于权限</h3>
+<p>只能观看的人没有<strong>设置</strong>和<strong>添加摄像头</strong>，也只能看到自己可看的摄像头。<strong>账号</strong>页只在电脑上才有。请看<a href="#network-users--rights">谁可以做什么</a>。</p>
+<h3 id="view-on-a-phone--icon">放到主屏幕上</h3>
+<p>在浏览器菜单中选择“添加到主屏幕”或类似的选项。以后点一下就能打开。它仍然是浏览器中的网页，不是应用。</p>
+<h3 id="view-on-a-phone--not">哪些情况下不能用</h3>
+<ul>
+<li>不在家的时候。用移动数据无法连接到电脑。</li>
+<li>页面关闭时，手机上不会有通知。</li>
+<li>电脑睡眠或关机时不能观看。</li>
+</ul>
+<p>另外还有一款应用：安卓版 ProSight。它自己连接摄像头，不显示这台电脑上的录像。</p>
+</section>
+<section id="account" class="ch"><p class="crumb">账号和订阅</p><h2>账号</h2><p class="lede">观看和录像不需要账号。登录只用于订阅。</p><p>它与安卓版 ProSight、WhataBaby 和 Canada Residency Tracker 使用同一个账号。<strong>账号</strong>页只在电脑上才有，其他设备上没有。</p>
+<h3 id="account--sign-in">登录</h3>
+<figure class="shot"><a href="/img/pc/manual/account-sign-in.png"><img src="/img/pc/manual/account-sign-in.png" width="640" height="347" style="max-width:min(100%,640px)" loading="lazy" alt="在“账号”页登录。"></a><figcaption>在“账号”页登录。</figcaption></figure>
+<p>输入邮箱地址和密码，然后点<strong>登录</strong>。ProSight 会查询一次这个账号有没有<a href="#subscription">订阅</a>。在你点<strong>退出登录</strong>之前，会一直保持登录。</p>
+<h3 id="account--create">注册账号</h3>
+<ol>
+<li>点<strong>注册账号</strong>。</li>
+<li>输入名字、邮箱地址和密码，然后点<strong>注册</strong>。</li>
+<li>验证码会发送到你的邮箱。输入验证码，然后点<strong>确认</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/account-create.png"><img src="/img/pc/manual/account-create.png" width="640" height="437" style="max-width:min(100%,640px)" loading="lazy" alt="注册账号。"></a><figcaption>注册账号。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/account-confirm.png"><img src="/img/pc/manual/account-confirm.png" width="640" height="410" style="max-width:min(100%,640px)" loading="lazy" alt="用邮件中的验证码确认邮箱地址。"></a><figcaption>用邮件中的验证码确认邮箱地址。</figcaption></figure>
+<p>密码至少 8 个字符，包含大写字母、小写字母和数字。如果没有收到邮件，请先看看垃圾邮件文件夹，再点<strong>重新发送验证码</strong>。</p>
+<h3 id="account--forgotten">忘记密码</h3>
+<ol>
+<li>点<strong>忘记密码</strong>，输入邮箱地址，然后点<strong>发送验证码</strong>。</li>
+<li>输入验证码和新密码，然后点<strong>设置密码</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/account-reset.png"><img src="/img/pc/manual/account-reset.png" width="640" height="500" style="max-width:min(100%,640px)" loading="lazy" alt="用邮件中的验证码设置新密码。"></a><figcaption>用邮件中的验证码设置新密码。</figcaption></figure>
+<p>ProSight 不会说明某个邮箱有没有账号。如果没有收到验证码，可能注册时用的是另一个邮箱。</p>
+<h3 id="account--out">退出登录</h3>
+<p><strong>退出登录</strong>会结束这台电脑上的登录。录像照常进行，但订阅包含的功能会停止。</p>
+<h3 id="account--messages">消息</h3>
+<figure class="shot"><a href="/img/pc/manual/account-wrong.png"><img src="/img/pc/manual/account-wrong.png" width="640" height="410" style="max-width:min(100%,640px)" loading="lazy" alt="密码错误时的提示。"></a><figcaption>密码错误时的提示。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">怎么办</th></tr></thead><tbody>
+<tr><td>邮箱和密码不匹配。</td><td>检查两者。需要时使用<strong>忘记密码</strong></td></tr>
+<tr><td>这个邮箱已经有账号了，请直接登录。</td><td>登录，或设置新密码</td></tr>
+<tr><td>验证码不正确。请查看最新的一封邮件后重试。</td><td>使用最新一封邮件中的验证码</td></tr>
+<tr><td>验证码已过期，请重新获取。</td><td>点<strong>重新发送验证码</strong></td></tr>
+<tr><td>这个邮箱还没有确认。</td><td>输入邮件中的验证码</td></tr>
+<tr><td>尝试次数过多，请过一会儿再试。</td><td>等一会儿</td></tr>
+<tr><td>无法连接登录服务，请检查互联网连接。</td><td>不登录也可以继续观看和录像</td></tr>
+<tr><td>登录已失效。请重新登录，以保持订阅信息最新。</td><td>重新登录</td></tr>
+<tr><td>Windows 无法在硬盘上安全保存登录信息…</td><td>每次启动 ProSight 后都需要登录</td></tr>
+</tbody></table></div>
+<h3 id="account--sent">哪些信息会离开电脑</h3>
+<p>不登录时，ProSight 不会向我们发送任何信息。登录后，它会向我们的服务查询你的账号和订阅。画面、录像和摄像头名称都不会发送。</p>
+</section>
+<section id="subscription" class="ch"><p class="crumb">账号和订阅</p><h2>订阅</h2><p class="lede">一份订阅，这台电脑和安卓上的 ProSight 都能用。本章介绍电脑怎样识别订阅，以及订阅结束后会怎样。</p><p>本说明书中，需要订阅的功能都标有 <span class="plus">Plus</span>。</p>
+<figure class="shot"><a href="/img/pc/manual/needs-subscription.png"><img src="/img/pc/manual/needs-subscription.png" width="1248" height="78" style="max-width:min(100%,1248px)" loading="lazy" alt="在程序中，这样的一行表示这项功能包含在订阅中。"></a><figcaption>在程序中，这样的一行表示这项功能包含在订阅中。</figcaption></figure>
+<h3 id="subscription--use">使用安卓上的订阅</h3>
+<p>目前还不能在电脑上购买订阅。如果你在安卓版 ProSight 中已有订阅：</p>
+<ol>
+<li>在电脑上打开<strong>账号</strong>。</li>
+<li>用与安卓应用中<strong>相同的账号</strong>登录。</li>
+<li>如果稍等片刻后页面没有显示<strong>有效</strong>，请点<strong>重新检查</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/subscription-active.png"><img src="/img/pc/manual/subscription-active.png" width="979" height="329" style="max-width:min(100%,979px)" loading="lazy" alt="在 Google Play 购买的有效订阅。"></a><figcaption>在 Google Play 购买的有效订阅。</figcaption></figure>
+<p>点<strong>在 Google Play 管理或取消</strong>，会在浏览器中打开 Google 的页面。更改和取消订阅都在那里进行，不在 ProSight 中。</p>
+<h3 id="subscription--table">订阅包含什么</h3>
+<figure class="shot"><a href="/img/pc/manual/account-plans.png"><img src="/img/pc/manual/account-plans.png" width="980" height="1239" style="max-width:min(100%,360px)" loading="lazy" alt="“账号”页上的表格。"></a><figcaption>“账号”页上的表格。</figcaption></figure>
+<h3 id="subscription--states">页面可能显示的内容</h3>
+<div class="tw"><table><thead><tr><th scope="col">显示内容</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td><strong>有效。</strong></td><td>所有功能都已开启</td></tr>
+<tr><td>将于…续订。</td><td>到这个日期会自动续订</td></tr>
+<tr><td>已取消：有效期至…</td><td>到这个日期之前仍可使用，之后结束</td></tr>
+<tr><td>正在离线工作。互联网恢复后会重新确认订阅。</td><td>在显示的日期之前，一切仍可使用</td></tr>
+<tr><td>订阅已结束。你的录像还在，仍可播放和下载。</td><td>见<a href="#subscription--ended">下文</a></td></tr>
+<tr><td>订阅已有一段时间没有确认。</td><td>连接互联网，然后点<strong>重新检查</strong></td></tr>
+<tr><td>我们赠送给你的，有效期至…</td><td>我们赠送的天数。不收费，也不会续订</td></tr>
+<tr><td>订阅有效。/ 这个账号没有有效的订阅。</td><td>点<strong>重新检查</strong>后的结果</td></tr>
+<tr><td>这台电脑的时钟慢了。</td><td>在 Windows 中设置正确的日期，或连接互联网</td></tr>
+<tr><td>无法验证保存的订阅信息。</td><td>点<strong>重新检查</strong></td></tr>
+</tbody></table></div>
+<h3 id="subscription--offline">没有互联网时</h3>
+<p>ProSight 每 12 小时检查一次订阅。没有互联网时，上一次的结果可以使用 <strong>14 天</strong>，但绝不会超过已付费的期限。所以请至少每 14 天让电脑连一次互联网。</p>
+<figure class="shot"><a href="/img/pc/manual/subscription-offline.png"><img src="/img/pc/manual/subscription-offline.png" width="979" height="380" style="max-width:min(100%,979px)" loading="lazy" alt="电脑处于离线状态。页面会显示可以用到什么时候。"></a><figcaption>电脑处于离线状态。页面会显示可以用到什么时候。</figcaption></figure>
+<h3 id="subscription--ended">订阅结束后</h3>
+<figure class="shot"><a href="/img/pc/manual/subscription-ended.png"><img src="/img/pc/manual/subscription-ended.png" width="979" height="306" style="max-width:min(100%,979px)" loading="lazy" alt="订阅结束之后。"></a><figcaption>订阅结束之后。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">项目</th><th scope="col">会怎样</th></tr></thead><tbody>
+<tr><td>订阅期间的录像</td><td>保留，直到按你自己设定的限制清除。可以播放和下载</td></tr>
+<tr><td>新的录像</td><td>保留 3 天</td></tr>
+<tr><td>摄像头</td><td>继续录最先添加的 4 台，设为<strong>不录像</strong>的不计在内。其他的显示“未录像：当前方案可录 4 台摄像头”</td></tr>
+<tr><td>时间表</td><td>保留，但不起作用。摄像头会全天录像</td></tr>
+<tr><td>安防规则、计数</td><td>停止。画好的规则、提醒和数字会保留</td></tr>
+<tr><td>识别</td><td>继续使用标准模型，由处理器完成</td></tr>
+<tr><td>在其他设备上观看</td><td>关闭。用户名和密码会保留</td></tr>
+<tr><td>第二份备份</td><td>停止。已有的备份会保留</td></tr>
+<tr><td>导出的片段、受保护的录像</td><td>保留</td></tr>
+</tbody></table></div>
+<p>重新订阅后，一切都会恢复成你原来的设置。</p>
+</section>
+<section id="update" class="ch"><p class="crumb">维护 ProSight</p><h2>更新</h2><p class="lede">没有自动更新。请把新版本直接安装在旧版本之上。摄像头、设置和录像都会保留。</p><h3 id="update--version">我用的是哪个版本？</h3>
+<p>版本号在顶栏的最右边，例如 <strong>v0.4.0</strong>。最新版本请看 <a href="https://prosight.dimitec.ca/windows/">ProSight Windows 版</a>页面。</p>
+<h3 id="update--steps">更新步骤</h3>
+<ol>
+<li>从这个页面下载新的安装程序，不要从其他地方下载。</li>
+<li>打开安装程序。<a href="#install--warning">Windows 的警告</a>可能会再次出现。</li>
+<li>如果 ProSight 正在运行，它会先完成录像再关闭，你不需要先退出。</li>
+<li>保留相同的文件夹，等待安装完成。</li>
+<li>启动 ProSight，查看<strong>实时</strong>页：所有摄像头都显示<strong>正在录像</strong>或<strong>等待移动</strong>吗？</li>
+</ol>
+<p>从旧版本关闭到新版本启动，这期间不会录像。请选一个没什么事的时候更新。</p>
+<h3 id="update--stays">哪些内容会保留</h3>
+<div class="tw"><table><thead><tr><th scope="col">项目</th><th scope="col">更新之后</th></tr></thead><tbody>
+<tr><td>摄像头、设置、规则</td><td>保留</td></tr>
+<tr><td>录像、事件、数字</td><td>保留</td></tr>
+<tr><td>登录状态</td><td>保留</td></tr>
+<tr><td>随 Windows 启动</td><td>请在<strong>设置</strong>的<strong>本程序</strong>中检查</td></tr>
+<tr><td>Windows 防火墙</td><td>Windows 可能会再询问一次</td></tr>
+</tbody></table></div>
+<h3 id="update--back">回到旧版本</h3>
+<p>程序不支持回到旧版本。新版本可能会改变数据，使旧版本无法读取。如果想稳妥一些，请在更新前退出 ProSight，并复制<a href="#files-and-log--folder">数据文件夹</a>。</p>
+</section>
+<section id="move-to-another-pc" class="ch"><p class="crumb">维护 ProSight</p><h2>换到另一台电脑或硬盘</h2><p class="lede">没有专门的按钮。需要在 ProSight 关闭时复制两个文件夹。</p><h3 id="move-to-another-pc--easy">简单的办法：重新开始</h3>
+<p>如果摄像头不多，在新电脑上安装 ProSight 再重新添加摄像头，往往更快。旧录像留在原来的硬盘上即可，它们是普通的 MP4 文件，任何播放器都能打开。</p>
+<h3 id="move-to-another-pc--all">全部带走</h3>
+<p>前提是录像在新电脑上能放在<strong>相同的路径</strong>下，例如把带有 <code>D:\Recordings</code> 的硬盘直接换过去。</p>
+<ol>
+<li>在旧电脑上，右键点时钟旁的图标，选<strong>退出并停止录像</strong>。</li>
+<li>把整个数据文件夹 <code>%LOCALAPPDATA%\EagleVision ProSight</code> 复制到 USB 盘。</li>
+<li>在新电脑上安装 ProSight，启动一次，然后退出。</li>
+<li>用复制来的文件夹替换新电脑上的数据文件夹。</li>
+<li>把录像放到与原来相同的盘符和路径下。</li>
+<li>启动 ProSight，检查<strong>实时</strong>、<strong>回放</strong>和<strong>设置</strong>。</li>
+</ol>
+<p class="notice">数据文件夹中有摄像头的名称、地址和密码。完成后请删除 USB 盘上的副本。</p>
+<p>不要让两台电脑同时录制相同的摄像头，除非确有必要，并且时间尽量短。许多摄像头只允许少量连接。</p>
+<h3 id="move-to-another-pc--again">需要重新做的事</h3>
+<div class="tw"><table><thead><tr><th scope="col">项目</th><th scope="col">原因</th></tr></thead><tbody>
+<tr><td>在<strong>账号</strong>中登录</td><td>登录信息只在原来的电脑和原来的 Windows 用户下有效</td></tr>
+<tr><td><strong>随 Windows 启动</strong></td><td>这是 Windows 的设置</td></tr>
+<tr><td>Windows 防火墙</td><td>新电脑会重新询问</td></tr>
+<tr><td>手机上使用的地址</td><td>新电脑的地址不同</td></tr>
+<tr><td>显卡</td><td>会重新测试</td></tr>
+<tr><td>不让电脑睡眠</td><td>需要在新电脑上设置。请看<a href="#first-start--sleep">第一次启动</a></td></tr>
+</tbody></table></div>
+<h3 id="move-to-another-pc--folder">只换硬盘</h3>
+<p>如果想从现在起录到另一块硬盘，请在<strong>录像保存位置</strong>中更改<strong>文件夹</strong>，然后点<strong>保存</strong>。旧录像留在原处，只要旧硬盘还接着，就仍可在<strong>回放</strong>中观看，并会在到期后清除。不需要移动它们。</p>
+</section>
+<section id="uninstall" class="ch"><p class="crumb">维护 ProSight</p><h2>卸载</h2><p class="lede">卸载只移除程序。录像和设置会保留，直到你自己删除。</p><h3 id="uninstall--steps">卸载程序</h3>
+<ol>
+<li>在 ProSight 的<strong>设置</strong>中，取消勾选<strong>随 Windows 启动并在后台录像</strong>；如果开启了<strong>允许家里的其他设备观看</strong>，也取消勾选。</li>
+<li>如果已登录，请在<strong>账号</strong>中点<strong>退出登录</strong>。</li>
+<li>在 Windows 中打开“设置 &gt; 应用 &gt; 安装的应用”。</li>
+<li>找到 <strong>EagleVision ProSight</strong>，点<strong>卸载</strong>。如果程序正在运行，会先完成录像。</li>
+</ol>
+<h3 id="uninstall--data">同时删除数据</h3>
+<div class="tw"><table><thead><tr><th scope="col">内容</th><th scope="col">位置</th></tr></thead><tbody>
+<tr><td>录像和导出的片段</td><td><code>Videos\ProSight</code>，或你选择的文件夹</td></tr>
+<tr><td>第二份备份</td><td>你选择的文件夹中的 <code>ProSight copies</code></td></tr>
+<tr><td>摄像头、设置、事件、日志</td><td><code>%LOCALAPPDATA%\EagleVision ProSight</code></td></tr>
+</tbody></table></div>
+<p>要打开最后一个文件夹，请按 Windows 键加 R，照原样输入路径，然后按回车键。确定不再需要时，才删除这些文件夹。录像可能太大，回收站放不下，这时 Windows 会直接彻底删除。</p>
+<p>如果没有删除数据，以后重新安装 ProSight，一切都会和以前一样。</p>
+<h3 id="uninstall--subscription">卸载不会取消订阅</h3>
+<p>卸载程序不会结束订阅。请在 Google Play 中取消。</p>
+</section>
+<section id="files-and-log" class="ch"><p class="crumb">维护 ProSight</p><h2>文件、日志和网络端口</h2><p class="lede">各种文件都在哪里。供备份、联系客服和管理网络时参考。</p><h3 id="files-and-log--folder">数据文件夹</h3>
+<p>按 Windows 键加 R，然后输入 <code>%LOCALAPPDATA%\EagleVision ProSight</code>。</p>
+<div class="tw"><table><thead><tr><th scope="col">名称</th><th scope="col">内容</th></tr></thead><tbody>
+<tr><td><code>eaglevision.db</code> 和名称开头相同的文件</td><td>摄像头、设置、规则，以及录像、事件、问题和计数数字的列表</td></tr>
+<tr><td><code>events</code></td><td>事件的图片</td></tr>
+<tr><td><code>prosight.log</code>、<code>prosight.log.old</code></td><td><a href="#files-and-log--log">日志</a></td></tr>
+<tr><td><code>secret.key</code></td><td>与数据库配套。没有它，就无法读取数据库中的摄像头密码</td></tr>
+<tr><td><code>account.key</code>、<code>account.bin</code></td><td>登录信息。只在这台电脑和这个 Windows 用户下有效</td></tr>
+<tr><td><code>runtime</code>、<code>window</code></td><td>程序的工作文件</td></tr>
+</tbody></table></div>
+<p>ProSight 运行时，不要更改其中的任何内容。要备份，请先退出 ProSight，再复制整个文件夹。里面有访问摄像头所需的信息，请妥善保管副本。</p>
+<p>录像不在这个文件夹中。请看<a href="#recording-files">录像文件</a>。</p>
+<h3 id="files-and-log--log">日志</h3>
+<p>ProSight 把自己做了什么写入 <code>prosight.log</code>。达到 5 MB 时会开始一个新文件，并把上一个保留为 <code>prosight.log.old</code>。可以用记事本打开，最新的内容在末尾。</p>
+<p>写入之前，摄像头地址中的密码会被替换掉。<strong>日志中可能有摄像头的名称和地址。</strong>交给别人之前，请先通读一遍。</p>
+<h3 id="files-and-log--support">联系客服</h3>
+<p>请发送到 <a href="mailto:support@dimitec.ca">support@dimitec.ca</a>，并附上：</p>
+<ul>
+<li>版本号，在顶栏中可以看到</li>
+<li>摄像头的型号，如果问题与摄像头有关</li>
+<li>你做了什么、看到了什么，以及消息的原文</li>
+<li>日志的最后一部分，请先自己看过</li>
+</ul>
+<p>绝不要发送密码。</p>
+<h3 id="files-and-log--ports">网络端口</h3>
+<div class="tw"><table><thead><tr><th scope="col">端口</th><th scope="col">用途</th><th scope="col">可从哪里访问</th></tr></thead><tbody>
+<tr><td>TCP 47821，或其他空闲端口</td><td>程序窗口</td><td>仅限这台电脑</td></tr>
+<tr><td>TCP 47827</td><td><a href="#network-viewing">家里的其他设备</a></td><td>家庭网络，仅在开启时</td></tr>
+<tr><td>UDP 47826</td><td>这些设备的实时视频</td><td>同上</td></tr>
+<tr><td>摄像头的 TCP 554</td><td>通过 RTSP 传输视频。摄像头也可能使用其他端口</td><td>从电脑到摄像头</td></tr>
+<tr><td>摄像头的 ONVIF 端口，通常是 80、8000 或 2020</td><td>视频流、转动、事件</td><td>从电脑到摄像头</td></tr>
+<tr><td>UDP 3702</td><td>在网络中查找摄像头</td><td>家庭网络内部</td></tr>
+</tbody></table></div>
+<h3 id="files-and-log--encryption">有没有加密？</h3>
+<p>录像、导出的片段和第二份备份都是普通文件，没有加密。如果电脑或硬盘有被盗的可能，请在 Windows 中开启 BitLocker 或设备加密。</p>
+</section>
+<section id="camera-problems" class="ch"><p class="crumb">帮助</p><h2>摄像头问题</h2><p class="lede">请找到与你的情况相符的标题，从下面的第一条开始检查。</p><h3 id="camera-problems--scan">查找不到我的摄像头</h3>
+<ul>
+<li>在摄像头中开启 ONVIF，然后重启摄像头。<a href="#prepare-a-camera">准备摄像头</a></li>
+<li>电脑和摄像头必须在同一个网络中。访客网络会把设备隔开。有些路由器不会在 Wi-Fi 和网线之间转发查找。</li>
+<li>电脑上的 VPN 可能会让家庭网络不可见。请暂停 VPN，再查找一次。</li>
+<li>多试一次。摄像头不一定第一次就应答。</li>
+<li>使用<strong>用 IP 连接</strong>或<strong>输入 RTSP 地址</strong>。<a href="#add-a-camera-by-address">按地址添加摄像头</a></li>
+</ul>
+<h3 id="camera-problems--password">摄像头拒绝密码</h3>
+<p>会显示“摄像头拒绝了用户名或密码（401）”或“摄像头拒绝了用户名或密码”。</p>
+<ul>
+<li>要用摄像头自己的用户名和密码，它们往往与厂家应用的不同。</li>
+<li>有些摄像头在输错几次后会锁定。请等十分钟，然后只试一次。</li>
+<li>摄像头的 ONVIF 可能要用单独的用户。</li>
+<li>如果在摄像头里改了密码，请<a href="#rename-or-remove-a-camera--new">移除摄像头再重新添加</a>。</li>
+</ul>
+<h3 id="camera-problems--offline">摄像头离线</h3>
+<p>会显示红点、“摄像头没有应答”或“正在重新连接…”。</p>
+<ul>
+<li>有电吗？厂家的应用能连上它吗？</li>
+<li>地址变了吗？ProSight 会查找通过 ONVIF 认识的摄像头，其他的需要重新添加。请在路由器中为它保留固定地址。</li>
+<li>那里的 Wi-Fi 信号弱吗？试试网线，或移动无线接入点。</li>
+<li>许多摄像头同时只允许少量连接。请关闭使用它的其他程序和录像机。</li>
+<li>把摄像头断电十秒钟。</li>
+</ul>
+<p>在<a href="#problems">问题</a>中可以看到离线有多频繁。</p>
+<h3 id="camera-problems--no-picture">有应答，但没有画面</h3>
+<ul>
+<li>在摄像头中检查视频流是否开启，并设为 H.264 或 H.265。MJPEG 等其他格式不适合在这里录像。</li>
+<li>显示“摄像头没有提供这路视频流”或“没有这个 RTSP 路径”：地址变了，例如在摄像头升级之后。请重新添加。</li>
+<li>重启摄像头。</li>
+</ul>
+<h3 id="camera-problems--stutter">画面卡顿或一直是黑的</h3>
+<ul>
+<li>在画面上选择<strong>低画质</strong>。</li>
+<li>如果摄像头传来的是 H.265，请把它的子码流设为 H.264。<a href="#main-and-sub-stream--h265">主码流和子码流</a></li>
+<li>减少同时显示的摄像头。</li>
+<li>看看顶栏。如果编码器是琥珀色，说明由处理器转码 H.265；摄像头较多时，这个负担很重。</li>
+<li>如果只有用 Wi-Fi 的摄像头卡顿，原因在网络。请调低它的码率。</li>
+</ul>
+<h3 id="camera-problems--late">画面有延迟</h3>
+<p>两秒以内是正常的。如果顶栏显示<strong>视频（简易）</strong>，把鼠标停在上面可以看到原因。功能都正常，只是晚一些。如果 Windows 或杀毒软件阻止了 mediamtx，不要关闭保护，实时画面会继续使用简易方式。</p>
+<h3 id="camera-problems--first-late">要等很久才出现第一个画面</h3>
+<p>摄像头传来完整画面的次数太少。请把它的关键帧间隔设为一到两秒。</p>
+<h3 id="camera-problems--sound">没有声音</h3>
+<ul>
+<li>在摄像头中开启麦克风，然后重新添加摄像头。</li>
+<li>点画面上的<strong>声音关</strong>，让它显示<strong>声音开</strong>。</li>
+<li>要让录像有声音，必须勾选<strong>录制声音</strong>，而且录像时就已经勾选。</li>
+</ul>
+<h3 id="camera-problems--ptz">摄像头不转动</h3>
+<ul>
+<li>没有<strong>转动</strong>按钮？请填写 ONVIF 端口，然后点<strong>再次询问摄像头</strong>。<a href="#camera-settings--connection">连接</a></li>
+<li>摄像头的 ONVIF 用户需要有转动权限。</li>
+<li>如果出现消息，请看<a href="#turn-a-camera--messages">转动摄像头</a>。</li>
+</ul>
+<h3 id="camera-problems--time">画面里的时间不对</h3>
+<p>那是摄像头的时钟。请在摄像头中校准，最好使用时间服务器。ProSight 的时间轴使用电脑的时钟。</p>
+</section>
+<section id="recording-problems" class="ch"><p class="crumb">帮助</p><h2>录像问题</h2><p class="lede">请找到与你的情况相符的标题。“问题”列表和摄像头画面下方的状态通常会说明原因。</p><h3 id="recording-problems--missing">缺少录像</h3>
+<ol>
+<li>打开<strong>事件</strong>中的<a href="#problems">问题</a>，查看那段时间。</li>
+<li>显示“ProSight 当时没有运行”：电脑关机、睡眠，或没有人登录 Windows。请把<a href="#first-start--sleep">睡眠设为“从不”</a>，并勾选<a href="#first-start--autostart">随 Windows 启动</a>。</li>
+<li>显示“…已离线”或“…没有在录像”：请看<a href="#camera-problems--offline">摄像头问题</a>。</li>
+<li>没有列出问题：摄像头只录事件，而当时没有发现移动。请调高<a href="#movement--sensitivity">灵敏度</a>，或选择<strong>全天录像</strong>。</li>
+<li>选择了<strong>只在看到人或车辆时</strong>：可能是识别漏掉了。请选择<strong>任何移动</strong>。</li>
+<li>缺少较早的日子：已达到空间或天数的限制。<a href="#keep-recordings">录像保留多久</a></li>
+</ol>
+<h3 id="recording-problems--folder">“录像文件夹不可用”</h3>
+<p>硬盘没有接好，或盘符与以前不同。请重新接好。在 Windows 的“磁盘管理”中可以改回原来的盘符。之后会自动继续录像。</p>
+<h3 id="recording-problems--full">录像已停止：没有空间</h3>
+<ul>
+<li>查看<a href="#storage-space--bar">录像保存位置</a>中的空间条。硬盘是被其他文件占满的吗？</li>
+<li>如果硬盘还有空间，请调高<strong>录像空间</strong>。</li>
+<li>选择<strong>删除最旧的录像</strong>，不要选<strong>停止录像</strong>。</li>
+<li>取消旧录像的保护，并删除 <code>Exports</code> 文件夹中不再需要的片段。</li>
+</ul>
+<h3 id="recording-problems--many">事件太多</h3>
+<ul>
+<li>调低<strong>移动灵敏度</strong>，每次 10。</li>
+<li>在<strong>事件</strong>中不要开启<strong>显示所有移动</strong>。</li>
+<li>在重要的地方画一个<a href="#zone">区域</a>。 <span class="plus">Plus</span></li>
+<li>清洁镜头，并避免树枝进入画面。<a href="#movement--fewer">减少误报</a></li>
+</ul>
+<h3 id="recording-problems--few">有东西移动，却没有事件</h3>
+<ul>
+<li><strong>事件</strong>一开始只显示人和车辆。请点<strong>显示所有移动</strong>。</li>
+<li>调高灵敏度。</li>
+<li>必须勾选<strong>在时间轴上标出移动</strong>。</li>
+<li>远处很小或很慢的目标，变化往往太小。请把摄像头移近一些。</li>
+</ul>
+<h3 id="recording-problems--detection">识别不到人或车辆</h3>
+<ul>
+<li>必须在摄像头的<strong>设置</strong>中勾选<strong>有移动时进行识别</strong>，并选中<strong>人</strong>或<strong>车辆</strong>。</li>
+<li>调低<strong>需要的把握程度</strong>。</li>
+<li>设置了区域或警戒线后，只有它们捕捉到的才算数。脚在区域里面吗？<a href="#security-rules--feet">安防规则</a></li>
+<li>距离远、在夜间或从正上方看时，会漏掉很多。<a href="#detection-model">更准确的模型</a>漏得少一些。 <span class="plus">Plus</span></li>
+<li>查看<strong>设置</strong>页中<strong>人、车辆和动物</strong>末尾的一行。如果显示错误，请重新启动 ProSight。</li>
+</ul>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">怎么办</th></tr></thead><tbody>
+<tr><td>识别模型已损坏，请重新安装 ProSight。</td><td>把相同的版本直接<a href="#update">安装</a>在现有版本之上</td></tr>
+<tr><td>这份 ProSight 还没有包含识别模型…</td><td>从我们的页面下载安装程序并安装</td></tr>
+<tr><td>识别没有工作</td><td>重启电脑。如果仍然如此，请联系客服，并附上<a href="#files-and-log--log">日志</a>的末尾部分</td></tr>
+</tbody></table></div>
+<h3 id="recording-problems--slow">电脑很慢或噪音大</h3>
+<ul>
+<li>关闭窗口。录像照常进行，也不再需要显示实时视频。</li>
+<li>为每台摄像头设置 H.264 的<a href="#main-and-sub-stream">子码流</a>。</li>
+<li>调低<strong>可占用的处理器时间</strong>。这样会跳过更多图片。</li>
+<li>改回<strong>标准</strong>模型，或让<a href="#graphics-chip">显卡</a>进行识别。 <span class="plus">Plus</span></li>
+<li>在不需要识别的摄像头上，取消勾选<strong>有移动时进行识别</strong>。</li>
+</ul>
+<h3 id="recording-problems--play">录像无法播放</h3>
+<ul>
+<li>显示“这段录像无法在这里播放”：请下载后用其他播放器打开。H.265 需要解码器。</li>
+<li>录像最新的几秒，要过几秒才能播放。</li>
+<li>在文件资源管理器中重命名或移动过的文件，程序找不到。<a href="#recording-files--touch">录像文件</a></li>
+</ul>
+<h3 id="recording-problems--clip">片段开头太早，或中间有跳跃</h3>
+<p>片段从你所选起点之前的关键帧开始。跳跃的地方是没有录像的时间。<a href="#export-a-clip--know">导出片段</a></p>
+</section>
+<section id="network-and-account-problems" class="ch"><p class="crumb">帮助</p><h2>网络和账号问题</h2><p class="lede">关于在其他设备上观看、登录、安装和启动的问题。</p><h3 id="network-and-account-problems--phone">手机打不开页面</h3>
+<p>请按顺序检查：</p>
+<ol>
+<li>电脑开着并且没有睡眠吗？ProSight 在运行吗？</li>
+<li>在<strong>设置</strong>页勾选了<strong>允许家里的其他设备观看</strong>吗？有没有红色的消息？</li>
+<li>手机连的是你的 Wi-Fi 吗？不能是访客网络，也不能用移动数据。请关闭手机上的 VPN。</li>
+<li>输入的地址包含 <code>https://</code> 和 <code>:47827</code> 吗？</li>
+<li>电脑的地址变了吗？请与<strong>设置</strong>页上的对比。</li>
+<li><a href="#network-viewing--firewall">防火墙</a>在专用网络上允许 Node.js 吗？</li>
+<li>Windows 把你的网络视为专用网络吗？</li>
+</ol>
+<h3 id="network-and-account-problems--warning">浏览器警告证书有问题</h3>
+<p>第一次出现是正常的。请<a href="#network-viewing--fingerprint">核对指纹</a>，一致才继续。如果很久之后又出现警告，说明证书已更新，请再核对一次。</p>
+<h3 id="network-and-account-problems--video">页面能打开，但实时视频卡顿或延迟</h3>
+<p>请在防火墙中允许 mediamtx（UDP 47826）。选择<strong>低画质</strong>。离无线接入点近一些。</p>
+<h3 id="network-and-account-problems--locked">“密码错误次数过多”</h3>
+<p>请等待显示的时间，最长 15 分钟。如果忘记了密码，请<a href="#network-users--change">在电脑上</a>设置新密码。</p>
+<h3 id="network-and-account-problems--nothing">“没有你可以观看的摄像头”</h3>
+<p>这个人没有分配到摄像头，或原有的摄像头已被移除。请在电脑上点用户名旁的<strong>更改</strong>。</p>
+<h3 id="network-and-account-problems--answer">“ProSight 没有应答”</h3>
+<p>电脑已关机或睡眠，或者 ProSight 被关闭了。</p>
+<h3 id="network-and-account-problems--subscription">订阅没有被识别</h3>
+<ol>
+<li>与手机上用的是<strong>相同的账号</strong>吗？请对比两边<strong>账号</strong>中的邮箱地址。</li>
+<li>点<strong>重新检查</strong>。</li>
+<li>电脑连上互联网了吗？日期和时间正确吗？</li>
+<li>在安卓应用中，订阅有效吗？应用登录账号了吗？</li>
+<li>还是不行：请联系客服，写明账号的邮箱地址，但不要写密码。</li>
+</ol>
+<h3 id="network-and-account-problems--code">收不到验证码</h3>
+<p>请查看垃圾邮件文件夹，等几分钟，然后点<strong>重新发送验证码</strong>。只有最新一封邮件中的验证码有效。请检查邮箱地址有没有写错。</p>
+<h3 id="network-and-account-problems--install">Windows 阻止安装程序或程序本身</h3>
+<p>请看 <a href="#install--warning">Windows 的警告</a>。如果是智能应用控制阻止的，请让它保持开启，并等待微软商店的版本。</p>
+<h3 id="network-and-account-problems--start">ProSight 打不开</h3>
+<ul>
+<li>找一找时钟旁的图标，也看看小箭头里面。它可能已经在运行。</li>
+<li>从图标退出，等 20 秒，再重新启动。</li>
+<li>显示“ProSight 没有在录像”：录像程序无法启动。<a href="#files-and-log--log">日志</a>的末尾会说明原因。系统盘已满是常见的原因。</li>
+<li>把相同的版本直接安装在现有版本之上。你的数据会保留。</li>
+</ul>
+<h3 id="network-and-account-problems--support">还是不行</h3>
+<p>请写信给 <a href="mailto:support@dimitec.ca">support@dimitec.ca</a>。<a href="#files-and-log--support">需要附上什么</a></p>
+</section>
+<section id="settings-reference" class="ch"><p class="crumb">帮助</p><h2>所有设置、默认值和范围</h2><p class="lede">供查阅使用。点链接可以查看说明。</p><h3 id="settings-reference--storage">“设置”页：录像保存位置</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><a href="#storage-space--folder">文件夹</a></td><td><code>Videos\ProSight</code></td><td>你有写入权限的文件夹</td></tr>
+<tr><td><a href="#storage-space--folder">录像空间</a></td><td>扣除留出的空间后，剩余可用空间的一半</td><td>1 GB 以上</td></tr>
+<tr><td><a href="#several-disks">添加另一块硬盘上的文件夹</a> <span class="plus">Plus</span></td><td>无。新文件夹的初始值为 50 GB</td><td>最多再加 8 个</td></tr>
+<tr><td><a href="#storage-space--full">空间用满时</a></td><td><strong>删除最旧的录像</strong></td><td>或<strong>停止录像</strong></td></tr>
+<tr><td><a href="#storage-space--folder">硬盘始终留出</a></td><td>10 GB</td><td>1 GB 以上</td></tr>
+<tr><td><a href="#keep-recordings--days">录像保留</a></td><td>3 天。订阅后为空间够用就保留</td><td>1 到 365 天，或空间够用就保留 <span class="plus">Plus</span></td></tr>
+<tr><td><a href="#keep-recordings--length">每个文件的长度</a></td><td>10 分钟</td><td>5、10、15、30、60</td></tr>
+</tbody></table></div>
+<h3 id="settings-reference--movement">“设置”页：移动</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><a href="#movement--before-after">保留移动之前</a></td><td>5 秒</td><td>0 到 60</td></tr>
+<tr><td><a href="#movement--before-after">保留移动之后</a></td><td>10 秒</td><td>0 到 300</td></tr>
+<tr><td><a href="#notifications--movement">摄像头看到移动时通知我</a> <span class="plus">Plus</span></td><td>关闭</td><td>开启、关闭</td></tr>
+<tr><td><a href="#notifications--movement">只通知识别到的目标</a></td><td>开启</td><td>开启、关闭</td></tr>
+</tbody></table></div>
+<h3 id="settings-reference--detection">“设置”页：人、车辆和动物</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><a href="#detection-model">模型</a></td><td><strong>标准</strong></td><td><strong>更准确</strong> <span class="plus">Plus</span></td></tr>
+<tr><td><a href="#graphics-chip">使用显卡</a> <span class="plus">Plus</span></td><td>关闭</td><td>开启、关闭，以及使用哪块显卡</td></tr>
+<tr><td><a href="#detection--processor">可占用的处理器时间</a></td><td>30%</td><td>5% 到 80%</td></tr>
+</tbody></table></div>
+<h3 id="settings-reference--copy">“设置”页：第二份备份 <span class="plus">Plus</span></h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><a href="#second-copy">保存第二份备份</a></td><td>关闭</td><td>开启、关闭</td></tr>
+<tr><td>文件夹</td><td>无</td><td>另一块硬盘，或网络文件夹</td></tr>
+<tr><td>最多占用</td><td>100 GB</td><td>1 GB 以上</td></tr>
+<tr><td>复制哪些内容</td><td><strong>人、车辆和动物，以及规则捕捉到的内容</strong></td><td>或<strong>任何移动</strong></td></tr>
+</tbody></table></div>
+<h3 id="settings-reference--network">“设置”页：家庭网络内观看 <span class="plus">Plus</span></h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><a href="#network-viewing">允许家里的其他设备观看</a></td><td>关闭</td><td>开启、关闭</td></tr>
+<tr><td><a href="#network-users">用户名</a></td><td>无</td><td>最多 40 个字符</td></tr>
+<tr><td>密码</td><td>无</td><td>10 到 200 个字符</td></tr>
+<tr><td>权限</td><td><strong>只能观看</strong>。第一位是管理员</td><td>两个选项</td></tr>
+<tr><td>摄像头</td><td><strong>全部，包括以后添加的</strong></td><td>全部，或其中几台</td></tr>
+</tbody></table></div>
+<h3 id="settings-reference--language">“设置”页：语言</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><a href="#first-start--language">语言</a></td><td>Windows 或浏览器的语言，否则为英文</td><td>English、简体中文、فارسی</td></tr>
+</tbody></table></div>
+<h3 id="settings-reference--program">“设置”页：本程序</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><a href="#first-start--autostart">随 Windows 启动并在后台录像</a></td><td>关闭</td><td>开启、关闭</td></tr>
+</tbody></table></div>
+<h3 id="settings-reference--camera">摄像头的设置</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><a href="#recording-modes">录像</a></td><td><strong>事件录像</strong></td><td>事件、全天、时间表 <span class="plus">Plus</span>、不录像</td></tr>
+<tr><td><a href="#recording-schedule">时间</a> <span class="plus">Plus</span></td><td>周一到周五 18:00 到 08:00</td><td>最多 50 个时间段</td></tr>
+<tr><td><a href="#recording-modes--what-counts">什么算作事件</a></td><td><strong>任何移动</strong></td><td>两个选项</td></tr>
+<tr><td><a href="#recording-modes--sound">录制声音</a></td><td>开启</td><td>开启、关闭</td></tr>
+<tr><td><a href="#movement--mark">在时间轴上标出移动</a></td><td>开启</td><td>开启、关闭</td></tr>
+<tr><td><a href="#covered-or-moved-camera">摄像头被遮挡…时通知我</a></td><td>开启</td><td>开启、关闭</td></tr>
+<tr><td><a href="#camera-events">同时记录摄像头自己发现的情况</a></td><td>关闭</td><td>开启、关闭</td></tr>
+<tr><td><a href="#movement--sensitivity">移动灵敏度</a></td><td>50</td><td>1 到 100</td></tr>
+<tr><td><a href="#detection--camera">识别什么</a></td><td>人、车辆</td><td>人、车辆、动物</td></tr>
+<tr><td><a href="#detection--sure">需要的把握程度</a></td><td>50%</td><td>20% 到 95%</td></tr>
+<tr><td><a href="#keep-recordings--one-camera">录像保存到</a> <span class="plus">Plus</span></td><td>第一个文件夹</td><td>你添加的文件夹</td></tr>
+<tr><td><a href="#keep-recordings--one-camera">最多占用</a> <span class="plus">Plus</span></td><td>按文件夹的上限</td><td>以 GB 为单位的数值</td></tr>
+<tr><td><a href="#keep-recordings--one-camera">保留</a> <span class="plus">Plus</span></td><td>与所有摄像头相同</td><td>1 到 3650 天</td></tr>
+<tr><td><a href="#camera-settings--connection">ONVIF 端口</a></td><td>查找到的值</td><td>1 到 65535</td></tr>
+</tbody></table></div>
+<h3 id="settings-reference--rules">安防规则 <span class="plus">Plus</span></h3>
+<div class="tw"><table><thead><tr><th scope="col">规则</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><a href="#zone">区域</a></td><td>在里面，人和车辆</td><td>在里面、进入、离开</td></tr>
+<tr><td><a href="#line">警戒线</a></td><td>双向，人和车辆</td><td>双向、朝 A 方向、朝 B 方向</td></tr>
+<tr><td><a href="#staying-too-long">滞留过久</a></td><td>60 秒，人</td><td>1 到 86400 秒</td></tr>
+<tr><td><a href="#no-parking-zone">禁停区</a></td><td>5 分钟，车辆</td><td>1 到 1440 分钟</td></tr>
+<tr><td><a href="#too-many-people">人数过多</a></td><td>多于 5 人，持续 10 秒</td><td>1 到 100 人，1 到 86400 秒</td></tr>
+<tr><td><a href="#counting-line">计数线</a></td><td>人</td><td>进和出可以对调</td></tr>
+<tr><td>区域的角</td><td></td><td>3 到 20 个</td></tr>
+<tr><td>生效时间</td><td>任何时间</td><td>最多 50 个时间段</td></tr>
+</tbody></table></div>
+<h3 id="settings-reference--live">“实时”页和“计数”页</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><a href="#layouts">布局</a></td><td><strong>自动</strong></td><td>2 × 2、3 × 3、4 × 4、一大多小 <span class="plus">Plus</span></td></tr>
+<tr><td><a href="#layouts--move-on">自动翻页</a> <span class="plus">Plus</span></td><td><strong>从不</strong></td><td>5、10、20、30、60 秒</td></tr>
+<tr><td><a href="#counting-page--settings">清零时间</a> <span class="plus">Plus</span></td><td>4:00</td><td>任何时间</td></tr>
+<tr><td><a href="#counting-page--settings">通知我：超过…在里面时</a> <span class="plus">Plus</span></td><td>关闭</td><td>从 1 开始</td></tr>
+</tbody></table></div>
+<h3 id="settings-reference--limits">上限</h3>
+<div class="tw"><table><thead><tr><th scope="col">项目</th><th scope="col">上限</th></tr></thead><tbody>
+<tr><td>摄像头</td><td>4 台，订阅后 32 台 <span class="plus">Plus</span></td></tr>
+<tr><td>同时回放的摄像头</td><td>1 台，订阅后 4 台 <span class="plus">Plus</span></td></tr>
+<tr><td>一台摄像头上的规则</td><td>16 条 <span class="plus">Plus</span></td></tr>
+<tr><td>放大</td><td>8 倍</td></tr>
+<tr><td>片段</td><td>10 秒到 24 小时 <span class="plus">Plus</span></td></tr>
+<tr><td>从不录像的摄像头的事件</td><td>保留 30 天</td></tr>
+<tr><td>问题</td><td>保留 90 天</td></tr>
+<tr><td>有订阅时不连互联网</td><td>14 天</td></tr>
+</tbody></table></div>
+</section>
+<section id="keyboard-and-mouse" class="ch"><p class="crumb">帮助</p><h2>键盘和鼠标</h2><p class="lede">只用鼠标就能使用 ProSight。下面这些操作更快捷。</p><h3 id="keyboard-and-mouse--picture">在摄像头画面上</h3>
+<div class="tw"><table><thead><tr><th scope="col">操作</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td>按住 Ctrl 滚动滚轮</td><td>放大或缩小画面</td></tr>
+<tr><td>滚轮</td><td>同上，适用于已放大或全屏时</td></tr>
+<tr><td>拖动</td><td>移动看到的部分</td></tr>
+<tr><td>点带数字的按钮，例如 <strong>2.0×</strong></td><td>显示整个画面</td></tr>
+<tr><td>在<strong>一大多小</strong>布局中双击 <span class="plus">Plus</span></td><td>把这台摄像头变成大画面</td></tr>
+<tr><td>Esc</td><td>退出全屏</td></tr>
+</tbody></table></div>
+<h3 id="keyboard-and-mouse--timeline">在时间轴上</h3>
+<div class="tw"><table><thead><tr><th scope="col">操作</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td>点击</td><td>跳到这一刻</td></tr>
+<tr><td>拖动</td><td>选择一段时间</td></tr>
+<tr><td>滚轮</td><td>放大或缩小</td></tr>
+<tr><td>按住 Shift 滚动滚轮</td><td>移到更早或更晚</td></tr>
+<tr><td>← →</td><td>后退或前进 10 秒</td></tr>
+<tr><td>Page Down、Page Up</td><td>后退或前进 10 分钟</td></tr>
+</tbody></table></div>
+<h3 id="keyboard-and-mouse--ptz">转动摄像头</h3>
+<div class="tw"><table><thead><tr><th scope="col">操作</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td>按住箭头、<strong>+</strong> 或 <strong>−</strong></td><td>转动或变焦，松开就停</td></tr>
+<tr><td>选中按钮后按住空格键或回车键</td><td>用键盘进行同样的操作</td></tr>
+</tbody></table></div>
+<p>按 Tab 键可以在按钮之间移动。</p>
+<h3 id="keyboard-and-mouse--rules">画规则</h3>
+<div class="tw"><table><thead><tr><th scope="col">操作</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td>点击</td><td>确定一个角，或线的一端</td></tr>
+<tr><td><strong>完成</strong></td><td>闭合至少有三个角的区域</td></tr>
+<tr><td>Esc</td><td>停止画线</td></tr>
+</tbody></table></div>
+<h3 id="keyboard-and-mouse--general">任何地方</h3>
+<div class="tw"><table><thead><tr><th scope="col">按键</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td>Tab、Shift 加 Tab</td><td>下一个或上一个按钮或输入框</td></tr>
+<tr><td>空格键</td><td>勾选或取消勾选，按下按钮</td></tr>
+<tr><td>回车键</td><td>按下按钮，打开链接</td></tr>
+</tbody></table></div>
+<p>在触摸屏上，用点按代替点击。在时间轴上，用 <strong>+</strong> 和 <strong>−</strong> 缩放。</p>
+</section>
+<section id="glossary" class="ch"><p class="crumb">帮助</p><h2>术语表</h2><p class="lede">本说明书和摄像头菜单中使用的术语。</p><div class="tw"><table><thead><tr><th scope="col">术语</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>管理员</td><td>在家里的其他设备上：还可以更改摄像头和设置的人</td></tr>
+<tr><td>提醒</td><td>由<a href="#security-rules">规则</a>产生的单独事件，例如有人滞留过久</td></tr>
+<tr><td>码率</td><td>摄像头每秒传送多少数据。码率越高，画面越好，占用的硬盘空间也越多</td></tr>
+<tr><td>证书、指纹</td><td>用来证明设备连接的是正确的电脑。<a href="#network-viewing--fingerprint">指纹</a>是证书的简短编号</td></tr>
+<tr><td>片段</td><td>保存为一个<a href="#export-a-clip">文件</a>的一段时间</td></tr>
+<tr><td>编解码格式</td><td>视频的压缩方式，这里是 H.264 或 H.265</td></tr>
+<tr><td>识别</td><td>在画面中认出<a href="#detection">人、车辆和动物</a></td></tr>
+<tr><td>DHCP 保留</td><td>路由器中的一项设置，让设备始终使用同一个地址</td></tr>
+<tr><td>DirectML</td><td>Windows 的一个组件，程序通过它使用<a href="#graphics-chip">显卡</a></td></tr>
+<tr><td>事件</td><td>一次移动，有开始、结束和一张图片</td></tr>
+<tr><td>防火墙</td><td>Windows 的一部分，决定从网络上可以访问哪些程序</td></tr>
+<tr><td>固定摄像头</td><td>没有电机的摄像头</td></tr>
+<tr><td>H.264</td><td>常见的视频压缩方式，几乎所有设备都能播放</td></tr>
+<tr><td>H.265、HEVC</td><td>较新的压缩方式，占用空间更少，但不是每台设备都能播放</td></tr>
+<tr><td>IP 地址</td><td>设备在网络中的编号，例如 192.168.1.50</td></tr>
+<tr><td>关键帧、I 帧</td><td>视频中的完整画面。录像和片段都从关键帧开始</td></tr>
+<tr><td>标准模型</td><td>两个<a href="#detection-model">识别模型</a>中较小、较快的一个</td></tr>
+<tr><td>主码流</td><td>摄像头的大画面，<a href="#main-and-sub-stream">录像</a>用的就是它</td></tr>
+<tr><td>mediamtx</td><td>随 ProSight 提供的程序，把实时视频传到窗口</td></tr>
+<tr><td>MP4</td><td>保存录像所用的文件格式</td></tr>
+<tr><td>NAS</td><td>家中在网络里提供硬盘空间的设备，可以存放<a href="#second-copy">第二份备份</a></td></tr>
+<tr><td>Node.js</td><td>运行 ProSight 录像程序的软件，在防火墙中显示为这个名称</td></tr>
+<tr><td>NVR</td><td>网络录像机。有了 ProSight，你的电脑就是一台</td></tr>
+<tr><td>ONVIF</td><td>一种标准，用来查找摄像头、获取视频流和转动摄像头</td></tr>
+<tr><td>地点</td><td>一个名称，多条<a href="#counting-line">计数线</a>可以用它合并计数</td></tr>
+<tr><td>端口</td><td>一个数字，表示要使用设备的哪项服务，例如 RTSP 是 554</td></tr>
+<tr><td>预置位、已保存的位置</td><td>保存在可转动摄像头中的一个朝向</td></tr>
+<tr><td>受保护</td><td><a href="#protect-and-delete">绝不会</a>为了腾空间而清除的录像</td></tr>
+<tr><td>云台（PTZ）</td><td>左右转动、上下转动和变焦：可以<a href="#turn-a-camera">转动</a>的摄像头</td></tr>
+<tr><td>RTSP</td><td>摄像头在网络中传送视频的方式</td></tr>
+<tr><td>智能应用控制</td><td>Windows 11 的一项保护，会阻止没有已知签名的程序。请保持开启</td></tr>
+<tr><td>子码流</td><td>摄像头的小画面，用于移动侦测和更轻松地显示实时画面</td></tr>
+<tr><td>时间轴</td><td>“回放”中的长条，显示什么时候有<a href="#timeline">录像</a></td></tr>
+<tr><td>转码</td><td>转换成另一种格式，这里指为实时画面把 H.265 转成 H.264</td></tr>
+<tr><td>托盘</td><td>Windows 时钟旁放置小图标的地方</td></tr>
+<tr><td>观看者</td><td>在家里的其他设备上：只能观看的人</td></tr>
+<tr><td>WebRTC</td><td>把实时视频快速传到窗口的方式</td></tr>
+<tr><td>区域</td><td>画在画面上的范围，决定<a href="#zone">什么算数</a></td></tr>
+</tbody></table></div>
+</section></div></main>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

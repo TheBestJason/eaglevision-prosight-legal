@@ -5,6 +5,7 @@
 <meta name="description" content="Fix network and account problems in ProSight for Windows: the phone cannot open the page, certificate warning, firewall, sign-in, codes and Check again.">
 <link rel="canonical" href="https://prosight.dimitec.ca/windows/manual/network-and-account-problems/">
 <link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/network-and-account-problems/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/network-and-account-problems/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/network-and-account-problems/">
 <meta property="og:title" content="Phone cannot connect, no subscription: ProSight for Windows"><meta property="og:description" content="Fix network and account problems in ProSight for Windows: the phone cannot open the page, certificate warning, firewall, sign-in, codes and Check again."><meta property="og:url" content="https://prosight.dimitec.ca/windows/manual/network-and-account-problems/">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Network and account problems","description":"Fix network and account problems in ProSight for Windows: the phone cannot open the page, certificate warning, firewall, sign-in, codes and Check again.","url":"https://prosight.dimitec.ca/windows/manual/network-and-account-problems/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"ProSight for Windows: user manual","item":"https://prosight.dimitec.ca/windows/manual/"},{"@type":"ListItem","position":3,"name":"Network and account problems","item":"https://prosight.dimitec.ca/windows/manual/network-and-account-problems/"}]}]</script>
@@ -14,7 +15,7 @@
 <div class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="/windows/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
-    
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="/windows/manual/network-and-account-problems/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh/windows/manual/network-and-account-problems/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul></details>
   </nav>
 </div></div>
 <div class="book wrap">
@@ -37,33 +38,33 @@
 <p>Check in this order:</p>
 <ol>
 <li>Is the PC on and awake, and does ProSight run?</li>
-<li>Is <strong lang="en">Let other devices at home look</strong> ticked on the <strong lang="en">Settings</strong> page, without a message in red?</li>
+<li>Is <strong>Let other devices at home look</strong> ticked on the <strong>Settings</strong> page, without a message in red?</li>
 <li>Is the phone in your Wi-Fi, not in the guest network and not on mobile data? Switch off a VPN on the phone.</li>
 <li>Did you type the address with <code>https://</code> and <code>:47827</code>?</li>
-<li>Has the address of the PC changed? Compare it with the <strong lang="en">Settings</strong> page.</li>
+<li>Has the address of the PC changed? Compare it with the <strong>Settings</strong> page.</li>
 <li>Does the <a href="/windows/manual/network-viewing/#firewall">firewall</a> allow Node.js on private networks?</li>
 <li>Does Windows treat your network as private?</li>
 </ol>
 <h2 id="warning">The browser warns about the certificate</h2>
 <p>This is expected the first time. <a href="/windows/manual/network-viewing/#fingerprint">Compare the fingerprint</a>, and go on only if it is the same. If the warning comes back after a long time, the certificate was renewed. Compare again.</p>
 <h2 id="video">Pages open, but live video is slow or late</h2>
-<p>Allow mediamtx in the firewall (UDP 47826). Choose <strong lang="en">Low quality</strong>. Go closer to the access point.</p>
+<p>Allow mediamtx in the firewall (UDP 47826). Choose <strong>Low quality</strong>. Go closer to the access point.</p>
 <h2 id="locked">&quot;Too many wrong passwords&quot;</h2>
 <p>Wait for the time shown, up to 15 minutes. If the password is lost, set a new one <a href="/windows/manual/network-users/#change">on the PC</a>.</p>
 <h2 id="nothing">&quot;There is no camera for you to look at&quot;</h2>
-<p>This person was given no camera, or theirs were removed. Choose <strong lang="en">Change</strong> beside the name on the PC.</p>
+<p>This person was given no camera, or theirs were removed. Choose <strong>Change</strong> beside the name on the PC.</p>
 <h2 id="answer">&quot;ProSight does not answer&quot;</h2>
 <p>The PC is off, asleep, or ProSight was closed.</p>
 <h2 id="subscription">The subscription is not recognised</h2>
 <ol>
-<li>Is it the <strong lang="en">same account</strong> as on the phone? Compare the e-mail address under <strong lang="en">Account</strong> in both.</li>
-<li>Choose <strong lang="en">Check again</strong>.</li>
+<li>Is it the <strong>same account</strong> as on the phone? Compare the e-mail address under <strong>Account</strong> in both.</li>
+<li>Choose <strong>Check again</strong>.</li>
 <li>Is the PC online, and are its date and time right?</li>
 <li>In the Android app, is the subscription active, and is the app signed in to an account?</li>
 <li>Still nothing: write to support, with the e-mail address of your account, but without your password.</li>
 </ol>
 <h2 id="code">No code arrives</h2>
-<p>Look in the junk folder, wait some minutes, and choose <strong lang="en">Send another code</strong>. Only the code of the newest e-mail is valid. Check the address for mistakes.</p>
+<p>Look in the junk folder, wait some minutes, and choose <strong>Send another code</strong>. Only the code of the newest e-mail is valid. Check the address for mistakes.</p>
 <h2 id="install">Windows blocks the installer or the program</h2>
 <p>See <a href="/windows/manual/install/#warning">The warning by Windows</a>. If Smart App Control blocks it, leave it on and wait for the version for the Microsoft Store.</p>
 <h2 id="start">ProSight does not open</h2>

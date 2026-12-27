@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把摄像头录像备份到 NAS：ProSight Windows 版</title>
+<meta name="description" content="用 ProSight Windows 版把有事件的录像复制到第二块硬盘或网络文件夹：复制哪些内容、占用多少空间、网络密码怎么处理，以及各种消息。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/windows/manual/second-copy/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/second-copy/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/second-copy/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/second-copy/">
+<meta property="og:title" content="把摄像头录像备份到 NAS：ProSight Windows 版"><meta property="og:description" content="用 ProSight Windows 版把有事件的录像复制到第二块硬盘或网络文件夹：复制哪些内容、占用多少空间、网络密码怎么处理，以及各种消息。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/windows/manual/second-copy/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"第二份备份","description":"用 ProSight Windows 版把有事件的录像复制到第二块硬盘或网络文件夹：复制哪些内容、占用多少空间、网络密码怎么处理，以及各种消息。","url":"https://prosight.dimitec.ca/zh/windows/manual/second-copy/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"ProSight Windows 版使用说明书","item":"https://prosight.dimitec.ca/zh/windows/manual/"},{"@type":"ListItem","position":3,"name":"第二份备份","item":"https://prosight.dimitec.ca/zh/windows/manual/second-copy/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/windows/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/windows/manual/second-copy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/windows/manual/second-copy/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/windows/manual/requirements/">需要准备什么</a></li><li><a href="/zh/windows/manual/install/">安装</a></li><li><a href="/zh/windows/manual/first-start/">第一次启动</a></li><li><a href="/zh/windows/manual/window-and-tray-icon/">窗口和时钟旁的图标</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/windows/manual/prepare-a-camera/">准备摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera/">添加摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera-by-address/">按地址添加摄像头</a></li><li><a href="/zh/windows/manual/main-and-sub-stream/">主码流和子码流</a></li><li><a href="/zh/windows/manual/camera-settings/">摄像头的设置</a></li><li><a href="/zh/windows/manual/rename-or-remove-a-camera/">重命名、移除或更换摄像头</a></li><li><a href="/zh/windows/manual/camera-events/">摄像头自己发现的情况</a></li><li><a href="/zh/windows/manual/covered-or-moved-camera/">摄像头被遮挡、移动或失焦时</a></li></ul>
+<p class="pt">观看实时画面</p><ul><li><a href="/zh/windows/manual/live-view/">实时画面</a></li><li><a href="/zh/windows/manual/layouts/">布局、分页和自动翻页</a></li><li><a href="/zh/windows/manual/zoom-sound-and-pictures/">缩放、声音和保存图片</a></li><li><a href="/zh/windows/manual/turn-a-camera/">转动摄像头（云台）</a></li></ul>
+<p class="pt">录像</p><ul><li><a href="/zh/windows/manual/recording-modes/">摄像头什么时候录像</a></li><li><a href="/zh/windows/manual/recording-schedule/">按时间表录像</a></li><li><a href="/zh/windows/manual/movement/">移动：灵敏度和秒数</a></li><li><a href="/zh/windows/manual/storage-space/">硬盘空间</a></li><li><a href="/zh/windows/manual/keep-recordings/">录像保留多久</a></li><li><a href="/zh/windows/manual/several-disks/">使用多块硬盘</a></li><li><a href="/zh/windows/manual/second-copy/" aria-current="page">第二份备份</a></li><li><a href="/zh/windows/manual/recording-files/">录像文件</a></li></ul>
+<p class="pt">查找录像</p><ul><li><a href="/zh/windows/manual/playback/">回放</a></li><li><a href="/zh/windows/manual/timeline/">时间轴</a></li><li><a href="/zh/windows/manual/export-a-clip/">导出片段</a></li><li><a href="/zh/windows/manual/protect-and-delete/">保护和删除录像</a></li><li><a href="/zh/windows/manual/events/">事件</a></li><li><a href="/zh/windows/manual/problems/">问题</a></li><li><a href="/zh/windows/manual/notifications/">通知</a></li></ul>
+<p class="pt">人、车辆和动物</p><ul><li><a href="/zh/windows/manual/detection/">人、车辆和动物</a></li><li><a href="/zh/windows/manual/detection-model/">标准还是更准确</a></li><li><a href="/zh/windows/manual/graphics-chip/">使用显卡</a></li></ul>
+<p class="pt">安防规则和计数</p><ul><li><a href="/zh/windows/manual/security-rules/">安防规则</a></li><li><a href="/zh/windows/manual/zone/">区域</a></li><li><a href="/zh/windows/manual/line/">警戒线</a></li><li><a href="/zh/windows/manual/staying-too-long/">滞留过久</a></li><li><a href="/zh/windows/manual/no-parking-zone/">禁停区</a></li><li><a href="/zh/windows/manual/too-many-people/">人数过多</a></li><li><a href="/zh/windows/manual/counting-line/">计数线</a></li><li><a href="/zh/windows/manual/counting-page/">“计数”页</a></li></ul>
+<p class="pt">在家里的其他设备上观看</p><ul><li><a href="/zh/windows/manual/network-viewing/">在家里的其他设备上观看</a></li><li><a href="/zh/windows/manual/network-users/">用户名、密码和权限</a></li><li><a href="/zh/windows/manual/view-on-a-phone/">在手机或平板上</a></li></ul>
+<p class="pt">账号和订阅</p><ul><li><a href="/zh/windows/manual/account/">账号</a></li><li><a href="/zh/windows/manual/subscription/">订阅</a></li></ul>
+<p class="pt">维护 ProSight</p><ul><li><a href="/zh/windows/manual/update/">更新</a></li><li><a href="/zh/windows/manual/move-to-another-pc/">换到另一台电脑或硬盘</a></li><li><a href="/zh/windows/manual/uninstall/">卸载</a></li><li><a href="/zh/windows/manual/files-and-log/">文件、日志和网络端口</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/windows/manual/camera-problems/">摄像头问题</a></li><li><a href="/zh/windows/manual/recording-problems/">录像问题</a></li><li><a href="/zh/windows/manual/network-and-account-problems/">网络和账号问题</a></li><li><a href="/zh/windows/manual/settings-reference/">所有设置、默认值和范围</a></li><li><a href="/zh/windows/manual/keyboard-and-mouse/">键盘和鼠标</a></li><li><a href="/zh/windows/manual/glossary/">术语表</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/windows/manual/">ProSight Windows 版使用说明书</a></p>
+<h1>第二份备份</h1>
+<p class="lede">重要的录像会再复制到另一块硬盘，或家里其他设备上的文件夹，以防电脑被盗或硬盘损坏。</p>
+<nav class="here" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#on">开启</a></li><li><a href="#what">复制哪些内容</a></li><li><a href="#network">网络文件夹</a></li><li><a href="#state">都复制好了吗？</a></li><li><a href="#delete">删除</a></li><li><a href="#limits">它不能做什么</a></li></ul></nav>
+<p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<h2 id="on">开启</h2>
+<ol>
+<li>在<strong>设置</strong>页找到<strong>第二份备份</strong>，勾选<strong>保存第二份备份</strong>。</li>
+<li>选择文件夹。它必须在另一块硬盘上，或者是 <code>\\server\share</code> 这样的网络文件夹。</li>
+<li>设定最多可以占用多少空间，以及复制哪些内容。</li>
+<li>点<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/second-copy.png"><img src="/img/pc/manual/second-copy.png" width="980" height="543" style="max-width:min(100%,980px)" loading="lazy" alt="第二份备份的设置。"></a><figcaption>第二份备份的设置。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>文件夹</strong></td><td>备份存到哪里。ProSight 会在其中创建文件夹 <code>ProSight copies</code></td><td>无</td><td>另一块硬盘或网络文件夹</td></tr>
+<tr><td><strong>最多占用</strong></td><td>备份可以占用的空间。超过之后，最旧的备份会腾出空间</td><td>100 GB</td><td>1 GB 以上</td></tr>
+<tr><td><strong>复制哪些内容</strong></td><td>见下文</td><td><strong>人、车辆和动物，以及规则捕捉到的内容</strong></td><td>两个选项</td></tr>
+</tbody></table></div>
+<p>这项功能只能在电脑本机上设置，不能在其他设备上设置。</p>
+<h2 id="what">复制哪些内容</h2>
+<div class="tw"><table><thead><tr><th scope="col">选项</th><th scope="col">复制的内容</th></tr></thead><tbody>
+<tr><td><strong>人、车辆和动物，以及规则捕捉到的内容</strong></td><td>识别到目标或被规则捕捉到的录像，也包括来不及识别的移动</td></tr>
+<tr><td><strong>任何移动</strong></td><td>所有包含事件的录像</td></tr>
+</tbody></table></div>
+<p><a href="/zh/windows/manual/protect-and-delete/#protect">受保护的录像</a>不论新旧都会复制，其他内容从开启时起开始复制。复制的是整个文件，最新的先复制。没有任何事件的录像不会复制。</p>
+<h2 id="network">网络文件夹</h2>
+<p>请先在文件资源管理器中打开一次这个文件夹。如果 Windows 要求输入用户名和密码，请让 Windows 记住。ProSight 不会询问，也不会保存这些信息。</p>
+<h2 id="state">都复制好了吗？</h2>
+<figure class="shot"><a href="/img/pc/manual/second-copy-state.png"><img src="/img/pc/manual/second-copy-state.png" width="966" height="134" style="max-width:min(100%,966px)" loading="lazy" alt="已全部复制。"></a><figcaption>已全部复制。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/second-copy-missing.png"><img src="/img/pc/manual/second-copy-missing.png" width="966" height="205" style="max-width:min(100%,966px)" loading="lazy" alt="无法访问文件夹。录像会等待，稍后再复制。"></a><figcaption>无法访问文件夹。录像会等待，稍后再复制。</figcaption></figure>
+<p>出问题时，ProSight 每 5 分钟重试一次，录像照常进行。<a href="/zh/windows/manual/problems/">问题</a>中会出现“第二份备份不是最新的”。</p>
+<div class="tw"><table><thead><tr><th scope="col">消息</th><th scope="col">怎么办</th></tr></thead><tbody>
+<tr><td>找不到第二份备份的文件夹</td><td>接好硬盘，或打开另一台设备</td></tr>
+<tr><td>Windows 不允许写入文件夹</td><td>检查权限，或在文件资源管理器中打开一次文件夹并登录</td></tr>
+<tr><td>第二份备份没有空间了，而现有的都是受保护的</td><td>提高<strong>最多占用</strong>，或取消旧录像的保护</td></tr>
+<tr><td>有一个文件放不进第二份备份的可用空间</td><td>提高<strong>最多占用</strong>，或选择较短的<a href="/zh/windows/manual/keep-recordings/#length">文件长度</a></td></tr>
+<tr><td>第二份备份不能放在录像文件夹里</td><td>选择另一个文件夹</td></tr>
+<tr><td>这个文件夹和录像在同一块硬盘上</td><td>这块硬盘损坏时，备份就没有用了。请选择另一块硬盘</td></tr>
+</tbody></table></div>
+<p>备份所在的硬盘始终会留出至少 1 GB 可用空间。</p>
+<h2 id="delete">删除</h2>
+<ul>
+<li>在 ProSight 中删除录像，<strong>不会</strong>删除它的备份。要彻底删除，还需要删除 <code>ProSight copies</code> 中的文件。</li>
+<li>清除其他备份时，受保护录像的备份会保留。</li>
+<li>备份是普通的 MP4 文件，没有加密。能打开这个文件夹的人都能观看。</li>
+</ul>
+<h2 id="limits">它不能做什么</h2>
+<p>第二份备份不会自动出现在<strong>回放</strong>中，请用任意视频播放器打开这些文件。它备份的是录像，不包括摄像头和设置。订阅结束后不再复制，已有的备份会保留。</p>
+
+<nav class="pn"><a class="prev" href="/zh/windows/manual/several-disks/"><span>上一页</span>使用多块硬盘</a><a class="next" href="/zh/windows/manual/recording-files/"><span>下一页</span>录像文件</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

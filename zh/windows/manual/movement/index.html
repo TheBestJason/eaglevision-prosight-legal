@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>移动侦测灵敏度设置：ProSight Windows 版</title>
+<meta name="description" content="在 ProSight Windows 版中设置移动侦测：灵敏度、移动前后保留的秒数、通知，以及怎样减少树叶、雨水和影子引起的误报事件。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/windows/manual/movement/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/movement/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/movement/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/movement/">
+<meta property="og:title" content="移动侦测灵敏度设置：ProSight Windows 版"><meta property="og:description" content="在 ProSight Windows 版中设置移动侦测：灵敏度、移动前后保留的秒数、通知，以及怎样减少树叶、雨水和影子引起的误报事件。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/windows/manual/movement/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"移动：灵敏度和秒数","description":"在 ProSight Windows 版中设置移动侦测：灵敏度、移动前后保留的秒数、通知，以及怎样减少树叶、雨水和影子引起的误报事件。","url":"https://prosight.dimitec.ca/zh/windows/manual/movement/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"ProSight Windows 版使用说明书","item":"https://prosight.dimitec.ca/zh/windows/manual/"},{"@type":"ListItem","position":3,"name":"移动：灵敏度和秒数","item":"https://prosight.dimitec.ca/zh/windows/manual/movement/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/windows/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/windows/manual/movement/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/windows/manual/movement/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/windows/manual/requirements/">需要准备什么</a></li><li><a href="/zh/windows/manual/install/">安装</a></li><li><a href="/zh/windows/manual/first-start/">第一次启动</a></li><li><a href="/zh/windows/manual/window-and-tray-icon/">窗口和时钟旁的图标</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/windows/manual/prepare-a-camera/">准备摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera/">添加摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera-by-address/">按地址添加摄像头</a></li><li><a href="/zh/windows/manual/main-and-sub-stream/">主码流和子码流</a></li><li><a href="/zh/windows/manual/camera-settings/">摄像头的设置</a></li><li><a href="/zh/windows/manual/rename-or-remove-a-camera/">重命名、移除或更换摄像头</a></li><li><a href="/zh/windows/manual/camera-events/">摄像头自己发现的情况</a></li><li><a href="/zh/windows/manual/covered-or-moved-camera/">摄像头被遮挡、移动或失焦时</a></li></ul>
+<p class="pt">观看实时画面</p><ul><li><a href="/zh/windows/manual/live-view/">实时画面</a></li><li><a href="/zh/windows/manual/layouts/">布局、分页和自动翻页</a></li><li><a href="/zh/windows/manual/zoom-sound-and-pictures/">缩放、声音和保存图片</a></li><li><a href="/zh/windows/manual/turn-a-camera/">转动摄像头（云台）</a></li></ul>
+<p class="pt">录像</p><ul><li><a href="/zh/windows/manual/recording-modes/">摄像头什么时候录像</a></li><li><a href="/zh/windows/manual/recording-schedule/">按时间表录像</a></li><li><a href="/zh/windows/manual/movement/" aria-current="page">移动：灵敏度和秒数</a></li><li><a href="/zh/windows/manual/storage-space/">硬盘空间</a></li><li><a href="/zh/windows/manual/keep-recordings/">录像保留多久</a></li><li><a href="/zh/windows/manual/several-disks/">使用多块硬盘</a></li><li><a href="/zh/windows/manual/second-copy/">第二份备份</a></li><li><a href="/zh/windows/manual/recording-files/">录像文件</a></li></ul>
+<p class="pt">查找录像</p><ul><li><a href="/zh/windows/manual/playback/">回放</a></li><li><a href="/zh/windows/manual/timeline/">时间轴</a></li><li><a href="/zh/windows/manual/export-a-clip/">导出片段</a></li><li><a href="/zh/windows/manual/protect-and-delete/">保护和删除录像</a></li><li><a href="/zh/windows/manual/events/">事件</a></li><li><a href="/zh/windows/manual/problems/">问题</a></li><li><a href="/zh/windows/manual/notifications/">通知</a></li></ul>
+<p class="pt">人、车辆和动物</p><ul><li><a href="/zh/windows/manual/detection/">人、车辆和动物</a></li><li><a href="/zh/windows/manual/detection-model/">标准还是更准确</a></li><li><a href="/zh/windows/manual/graphics-chip/">使用显卡</a></li></ul>
+<p class="pt">安防规则和计数</p><ul><li><a href="/zh/windows/manual/security-rules/">安防规则</a></li><li><a href="/zh/windows/manual/zone/">区域</a></li><li><a href="/zh/windows/manual/line/">警戒线</a></li><li><a href="/zh/windows/manual/staying-too-long/">滞留过久</a></li><li><a href="/zh/windows/manual/no-parking-zone/">禁停区</a></li><li><a href="/zh/windows/manual/too-many-people/">人数过多</a></li><li><a href="/zh/windows/manual/counting-line/">计数线</a></li><li><a href="/zh/windows/manual/counting-page/">“计数”页</a></li></ul>
+<p class="pt">在家里的其他设备上观看</p><ul><li><a href="/zh/windows/manual/network-viewing/">在家里的其他设备上观看</a></li><li><a href="/zh/windows/manual/network-users/">用户名、密码和权限</a></li><li><a href="/zh/windows/manual/view-on-a-phone/">在手机或平板上</a></li></ul>
+<p class="pt">账号和订阅</p><ul><li><a href="/zh/windows/manual/account/">账号</a></li><li><a href="/zh/windows/manual/subscription/">订阅</a></li></ul>
+<p class="pt">维护 ProSight</p><ul><li><a href="/zh/windows/manual/update/">更新</a></li><li><a href="/zh/windows/manual/move-to-another-pc/">换到另一台电脑或硬盘</a></li><li><a href="/zh/windows/manual/uninstall/">卸载</a></li><li><a href="/zh/windows/manual/files-and-log/">文件、日志和网络端口</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/windows/manual/camera-problems/">摄像头问题</a></li><li><a href="/zh/windows/manual/recording-problems/">录像问题</a></li><li><a href="/zh/windows/manual/network-and-account-problems/">网络和账号问题</a></li><li><a href="/zh/windows/manual/settings-reference/">所有设置、默认值和范围</a></li><li><a href="/zh/windows/manual/keyboard-and-mouse/">键盘和鼠标</a></li><li><a href="/zh/windows/manual/glossary/">术语表</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/windows/manual/">ProSight Windows 版使用说明书</a></p>
+<h1>移动：灵敏度和秒数</h1>
+<p class="lede">ProSight 每秒查看每台摄像头的两张小图片，并进行对比。有变化就是有移动。</p>
+<nav class="here" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#sensitivity">移动灵敏度</a></li><li><a href="#how">怎样判断</a></li><li><a href="#before-after">之前和之后的秒数</a></li><li><a href="#mark">在时间轴上标出移动</a></li><li><a href="#fewer">减少误报</a></li></ul></nav>
+<h2 id="sensitivity">移动灵敏度</h2>
+<p>在每台摄像头的<strong>设置</strong>中分别设定。范围是 1 到 100，默认 50。数字越大，越小的变化也会算作移动。</p>
+<div class="tw"><table><thead><tr><th scope="col">遇到的情况</th><th scope="col">试试</th></tr></thead><tbody>
+<tr><td>树叶、雨水或影子引起事件</td><td>调低，每次 10</td></tr>
+<tr><td>远处的人没有被发现</td><td>调高，每次 10</td></tr>
+<tr><td>两种情况都有</td><td>用<a href="/zh/windows/manual/zone/">区域</a> <span class="plus">Plus</span>只看画面的一部分，或调整摄像头的朝向</td></tr>
+</tbody></table></div>
+<p>改完后等一天，再打开<strong>事件</strong>，点<strong>显示所有移动</strong>查看效果。每次只改一项，最容易看出区别。</p>
+<h2 id="how">怎样判断</h2>
+<ul>
+<li>变化必须在连续两张图片中都出现。一闪而过的不算。</li>
+<li>整个画面同时变化时不算，例如开灯或摄像头切换到夜视。</li>
+<li>5 秒没有移动，事件就结束。如果持续超过 5 分钟，会开始一个新的事件。</li>
+<li>摄像头有<a href="/zh/windows/manual/main-and-sub-stream/">子码流</a>时使用子码流。</li>
+</ul>
+<h2 id="before-after">之前和之后的秒数</h2>
+<p>这些设置对所有摄像头统一有效，在<strong>设置</strong>页的<strong>移动</strong>中。</p>
+<figure class="shot"><a href="/img/pc/manual/settings-movement.png"><img src="/img/pc/manual/settings-movement.png" width="966" height="262" style="max-width:min(100%,966px)" loading="lazy" alt="对所有摄像头有效的移动设置。"></a><figcaption>对所有摄像头有效的移动设置。</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td><strong>保留移动之前</strong></td><td>事件开始之前保留多长时间</td><td>5 秒</td><td>0 到 60</td></tr>
+<tr><td><strong>保留移动之后</strong></td><td>移动结束后继续录多长时间</td><td>10 秒</td><td>0 到 300</td></tr>
+<tr><td><strong>摄像头看到移动时通知我</strong> <span class="plus">Plus</span></td><td>有事件时显示<a href="/zh/windows/manual/notifications/#movement">通知</a></td><td>关闭</td><td>开启、关闭</td></tr>
+<tr><td><strong>只通知识别到的目标</strong></td><td>只在识别到人、车辆或动物时通知</td><td>开启</td><td>开启、关闭</td></tr>
+</tbody></table></div>
+<p>之前的秒数多一些，就能看到人是从哪里来的。这只对事件录像有意义；全天录像的摄像头本来就有这些内容。</p>
+<h2 id="mark">在时间轴上标出移动</h2>
+<p>摄像头设置中的这个开关默认开启。关闭后，全天录像的摄像头就没有事件，时间轴上也没有标记，识别也没有可看的内容。设为<strong>事件录像</strong>的摄像头始终会侦测移动，否则就无法录像。</p>
+<h2 id="fewer">减少误报</h2>
+<ul>
+<li>清洁镜头。夜视灯前的蜘蛛网是最常见的原因。</li>
+<li>避免让晃动的树枝和繁忙的街道进入画面。</li>
+<li>关闭印在画面里的大号时钟。</li>
+<li>只识别<a href="/zh/windows/manual/detection/">人和车辆</a>，并且不要开启<strong>显示所有移动</strong>。</li>
+</ul>
+
+<nav class="pn"><a class="prev" href="/zh/windows/manual/recording-schedule/"><span>上一页</span>按时间表录像</a><a class="next" href="/zh/windows/manual/storage-space/"><span>下一页</span>硬盘空间</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

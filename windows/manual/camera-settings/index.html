@@ -5,6 +5,7 @@
 <meta name="description" content="Every option in a camera's settings in ProSight for Windows: recording mode, events, sound, sensitivity, detection, rules, space, days, and the ONVIF port.">
 <link rel="canonical" href="https://prosight.dimitec.ca/windows/manual/camera-settings/">
 <link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/camera-settings/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/camera-settings/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/camera-settings/">
 <meta property="og:title" content="All camera settings explained: ProSight for Windows"><meta property="og:description" content="Every option in a camera's settings in ProSight for Windows: recording mode, events, sound, sensitivity, detection, rules, space, days, and the ONVIF port."><meta property="og:url" content="https://prosight.dimitec.ca/windows/manual/camera-settings/">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"The settings of a camera","description":"Every option in a camera's settings in ProSight for Windows: recording mode, events, sound, sensitivity, detection, rules, space, days, and the ONVIF port.","url":"https://prosight.dimitec.ca/windows/manual/camera-settings/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"ProSight for Windows: user manual","item":"https://prosight.dimitec.ca/windows/manual/"},{"@type":"ListItem","position":3,"name":"The settings of a camera","item":"https://prosight.dimitec.ca/windows/manual/camera-settings/"}]}]</script>
@@ -14,7 +15,7 @@
 <div class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="/windows/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
-    
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="/windows/manual/camera-settings/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh/windows/manual/camera-settings/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul></details>
   </nav>
 </div></div>
 <div class="book wrap">
@@ -34,34 +35,34 @@
 <p class="lede">One window per camera. What you set here is for this camera only. Settings for all cameras are on the Settings page.</p>
 <nav class="here" aria-label="On this page"><p>On this page</p><ul><li><a href="#open">Open the window</a></li><li><a href="#all">Every setting in this window</a></li><li><a href="#connection">Connection</a></li><li><a href="#not-here">What cannot be changed here</a></li></ul></nav>
 <h2 id="open">Open the window</h2>
-<p>Choose <strong lang="en">Settings</strong> below a camera on the <strong lang="en">Live</strong> page, or beside its name in the list at the top of the <strong lang="en">Settings</strong> page. Changes apply when you choose <strong lang="en">Save</strong>. <strong lang="en">Close</strong> leaves everything as it was.</p>
+<p>Choose <strong>Settings</strong> below a camera on the <strong>Live</strong> page, or beside its name in the list at the top of the <strong>Settings</strong> page. Changes apply when you choose <strong>Save</strong>. <strong>Close</strong> leaves everything as it was.</p>
 <figure class="shot"><a href="/img/pc/manual/camera-settings.png"><img src="/img/pc/manual/camera-settings.png" width="610" height="428" style="max-width:min(100%,610px)" loading="lazy" alt="The upper part of a camera's settings."></a><figcaption>The upper part of a camera's settings.</figcaption></figure>
 <figure class="shot"><a href="/img/pc/manual/settings-cameras.png"><img src="/img/pc/manual/settings-cameras.png" width="980" height="255" style="max-width:min(100%,980px)" loading="lazy" alt="The list of cameras on the Settings page, with what each is doing."></a><figcaption>The list of cameras on the Settings page, with what each is doing.</figcaption></figure>
 <h2 id="all">Every setting in this window</h2>
 <div class="tw"><table><thead><tr><th scope="col">Setting</th><th scope="col">What it does</th><th scope="col">Default</th><th scope="col">Range</th></tr></thead><tbody>
-<tr><td><strong lang="en">Name</strong></td><td>Shown on the tile, in events and notices, and in the names of new folders</td><td>As given when adding</td><td>Text</td></tr>
-<tr><td><strong lang="en">Record</strong></td><td><a href="/windows/manual/recording-modes/">When it records</a></td><td><strong lang="en">Record events</strong></td><td>Events, all the time, <a href="/windows/manual/recording-schedule/">schedule</a> <span class="plus">Plus</span>, not at all</td></tr>
-<tr><td><strong lang="en">What counts as an event</strong></td><td><a href="/windows/manual/recording-modes/#what-counts">What is kept in event mode</a></td><td><strong lang="en">Any movement</strong></td><td>Any movement, or only people and vehicles</td></tr>
-<tr><td><strong lang="en">Record sound</strong></td><td>Keeps the camera's sound in the recording</td><td>On</td><td>On, off</td></tr>
-<tr><td><strong lang="en">Mark movement on the timeline</strong></td><td>Looks for movement and writes it down as events</td><td>On</td><td>On, off</td></tr>
-<tr><td><strong lang="en">Tell me when this camera is covered, turned away or badly out of focus</strong></td><td><a href="/windows/manual/covered-or-moved-camera/">Watches the view</a></td><td>On</td><td>On, off</td></tr>
-<tr><td><strong lang="en">Also note what the camera notices itself</strong></td><td><a href="/windows/manual/camera-events/">Events from the camera</a>. Shown only if the camera offers them</td><td>Off</td><td>On, off</td></tr>
-<tr><td><strong lang="en">Sensitivity to movement</strong></td><td><a href="/windows/manual/movement/#sensitivity">How little is enough</a></td><td>50</td><td>1 to 100</td></tr>
-<tr><td><strong lang="en">Look for them when something moves</strong></td><td><a href="/windows/manual/detection/">Detection</a> of people, vehicles and animals</td><td>On, for people and vehicles</td><td>At least one kind</td></tr>
-<tr><td><strong lang="en">How sure it has to be</strong></td><td><a href="/windows/manual/detection/#sure">What detection has to reach</a></td><td>50%</td><td>20 to 95%, in steps of 5</td></tr>
-<tr><td><strong lang="en">Security rules</strong> <span class="plus">Plus</span></td><td><a href="/windows/manual/security-rules/">Zones, lines and alerts</a> on the picture</td><td>None</td><td>Up to 16</td></tr>
-<tr><td><strong lang="en">Record to</strong> <span class="plus">Plus</span></td><td><a href="/windows/manual/several-disks/">Which folder</a>. Shown only when there are several</td><td>The first folder</td><td>Your folders</td></tr>
-<tr><td><strong lang="en">At most</strong> <span class="plus">Plus</span></td><td><a href="/windows/manual/keep-recordings/#one-camera">Space for this camera</a></td><td><strong lang="en">The limit of the folder</strong></td><td>A number of GB</td></tr>
-<tr><td><strong lang="en">Keep for</strong> <span class="plus">Plus</span></td><td><a href="/windows/manual/keep-recordings/#one-camera">Days for this camera</a></td><td><strong lang="en">As for all cameras</strong></td><td>1 to 3650 days</td></tr>
-<tr><td><strong lang="en">ONVIF port</strong></td><td>See <a href="/windows/manual/camera-settings/#connection">below</a></td><td>As found</td><td>1 to 65535</td></tr>
+<tr><td><strong>Name</strong></td><td>Shown on the tile, in events and notices, and in the names of new folders</td><td>As given when adding</td><td>Text</td></tr>
+<tr><td><strong>Record</strong></td><td><a href="/windows/manual/recording-modes/">When it records</a></td><td><strong>Record events</strong></td><td>Events, all the time, <a href="/windows/manual/recording-schedule/">schedule</a> <span class="plus">Plus</span>, not at all</td></tr>
+<tr><td><strong>What counts as an event</strong></td><td><a href="/windows/manual/recording-modes/#what-counts">What is kept in event mode</a></td><td><strong>Any movement</strong></td><td>Any movement, or only people and vehicles</td></tr>
+<tr><td><strong>Record sound</strong></td><td>Keeps the camera's sound in the recording</td><td>On</td><td>On, off</td></tr>
+<tr><td><strong>Mark movement on the timeline</strong></td><td>Looks for movement and writes it down as events</td><td>On</td><td>On, off</td></tr>
+<tr><td><strong>Tell me when this camera is covered, turned away or badly out of focus</strong></td><td><a href="/windows/manual/covered-or-moved-camera/">Watches the view</a></td><td>On</td><td>On, off</td></tr>
+<tr><td><strong>Also note what the camera notices itself</strong></td><td><a href="/windows/manual/camera-events/">Events from the camera</a>. Shown only if the camera offers them</td><td>Off</td><td>On, off</td></tr>
+<tr><td><strong>Sensitivity to movement</strong></td><td><a href="/windows/manual/movement/#sensitivity">How little is enough</a></td><td>50</td><td>1 to 100</td></tr>
+<tr><td><strong>Look for them when something moves</strong></td><td><a href="/windows/manual/detection/">Detection</a> of people, vehicles and animals</td><td>On, for people and vehicles</td><td>At least one kind</td></tr>
+<tr><td><strong>How sure it has to be</strong></td><td><a href="/windows/manual/detection/#sure">What detection has to reach</a></td><td>50%</td><td>20 to 95%, in steps of 5</td></tr>
+<tr><td><strong>Security rules</strong> <span class="plus">Plus</span></td><td><a href="/windows/manual/security-rules/">Zones, lines and alerts</a> on the picture</td><td>None</td><td>Up to 16</td></tr>
+<tr><td><strong>Record to</strong> <span class="plus">Plus</span></td><td><a href="/windows/manual/several-disks/">Which folder</a>. Shown only when there are several</td><td>The first folder</td><td>Your folders</td></tr>
+<tr><td><strong>At most</strong> <span class="plus">Plus</span></td><td><a href="/windows/manual/keep-recordings/#one-camera">Space for this camera</a></td><td><strong>The limit of the folder</strong></td><td>A number of GB</td></tr>
+<tr><td><strong>Keep for</strong> <span class="plus">Plus</span></td><td><a href="/windows/manual/keep-recordings/#one-camera">Days for this camera</a></td><td><strong>As for all cameras</strong></td><td>1 to 3650 days</td></tr>
+<tr><td><strong>ONVIF port</strong></td><td>See <a href="/windows/manual/camera-settings/#connection">below</a></td><td>As found</td><td>1 to 65535</td></tr>
 </tbody></table></div>
 <figure class="shot"><a href="/img/pc/manual/camera-switches.png"><img src="/img/pc/manual/camera-switches.png" width="598" height="188" style="max-width:min(100%,598px)" loading="lazy" alt="Sound, movement, the watched view, sensitivity and detection, in the middle of the window."></a><figcaption>Sound, movement, the watched view, sensitivity and detection, in the middle of the window.</figcaption></figure>
 <h2 id="connection">Connection</h2>
-<p>Open <strong lang="en">Connection</strong> at the end of the window.</p>
+<p>Open <strong>Connection</strong> at the end of the window.</p>
 <figure class="shot"><a href="/img/pc/manual/camera-connection.png"><img src="/img/pc/manual/camera-connection.png" width="598" height="223" style="max-width:min(100%,598px)" loading="lazy" alt="The ONVIF port, and what the camera says it can do."></a><figcaption>The ONVIF port, and what the camera says it can do.</figcaption></figure>
 <ul>
-<li><strong lang="en">ONVIF port</strong> is needed for turning the camera and for the events it reports itself. The scan fills it in. If you added the camera by its RTSP address, enter it yourself. Often it is 80, 8000 or 2020. Leave it empty if the camera has no ONVIF.</li>
-<li><strong lang="en">Ask the camera again</strong> asks what the camera can do, for example after an update of the camera or after you switched on ONVIF.</li>
+<li><strong>ONVIF port</strong> is needed for turning the camera and for the events it reports itself. The scan fills it in. If you added the camera by its RTSP address, enter it yourself. Often it is 80, 8000 or 2020. Leave it empty if the camera has no ONVIF.</li>
+<li><strong>Ask the camera again</strong> asks what the camera can do, for example after an update of the camera or after you switched on ONVIF.</li>
 </ul>
 <div class="tw"><table><thead><tr><th scope="col">Answer</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td>It can turn and zoom: use Move in Live view</td><td><a href="/windows/manual/turn-a-camera/">Turning</a> works</td></tr>

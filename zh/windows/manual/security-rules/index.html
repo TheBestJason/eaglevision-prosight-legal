@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>监控区域、警戒线和提醒：ProSight Windows 版</title>
+<meta name="description" content="在 ProSight Windows 版的摄像头画面上画安防规则：六种规则、怎样画和保存、设定日期和时间，以及多条规则怎样一起起作用。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/windows/manual/security-rules/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/security-rules/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/security-rules/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/security-rules/">
+<meta property="og:title" content="监控区域、警戒线和提醒：ProSight Windows 版"><meta property="og:description" content="在 ProSight Windows 版的摄像头画面上画安防规则：六种规则、怎样画和保存、设定日期和时间，以及多条规则怎样一起起作用。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/windows/manual/security-rules/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"安防规则","description":"在 ProSight Windows 版的摄像头画面上画安防规则：六种规则、怎样画和保存、设定日期和时间，以及多条规则怎样一起起作用。","url":"https://prosight.dimitec.ca/zh/windows/manual/security-rules/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"ProSight Windows 版使用说明书","item":"https://prosight.dimitec.ca/zh/windows/manual/"},{"@type":"ListItem","position":3,"name":"安防规则","item":"https://prosight.dimitec.ca/zh/windows/manual/security-rules/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/windows/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/windows/manual/security-rules/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/windows/manual/security-rules/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/windows/manual/requirements/">需要准备什么</a></li><li><a href="/zh/windows/manual/install/">安装</a></li><li><a href="/zh/windows/manual/first-start/">第一次启动</a></li><li><a href="/zh/windows/manual/window-and-tray-icon/">窗口和时钟旁的图标</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/windows/manual/prepare-a-camera/">准备摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera/">添加摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera-by-address/">按地址添加摄像头</a></li><li><a href="/zh/windows/manual/main-and-sub-stream/">主码流和子码流</a></li><li><a href="/zh/windows/manual/camera-settings/">摄像头的设置</a></li><li><a href="/zh/windows/manual/rename-or-remove-a-camera/">重命名、移除或更换摄像头</a></li><li><a href="/zh/windows/manual/camera-events/">摄像头自己发现的情况</a></li><li><a href="/zh/windows/manual/covered-or-moved-camera/">摄像头被遮挡、移动或失焦时</a></li></ul>
+<p class="pt">观看实时画面</p><ul><li><a href="/zh/windows/manual/live-view/">实时画面</a></li><li><a href="/zh/windows/manual/layouts/">布局、分页和自动翻页</a></li><li><a href="/zh/windows/manual/zoom-sound-and-pictures/">缩放、声音和保存图片</a></li><li><a href="/zh/windows/manual/turn-a-camera/">转动摄像头（云台）</a></li></ul>
+<p class="pt">录像</p><ul><li><a href="/zh/windows/manual/recording-modes/">摄像头什么时候录像</a></li><li><a href="/zh/windows/manual/recording-schedule/">按时间表录像</a></li><li><a href="/zh/windows/manual/movement/">移动：灵敏度和秒数</a></li><li><a href="/zh/windows/manual/storage-space/">硬盘空间</a></li><li><a href="/zh/windows/manual/keep-recordings/">录像保留多久</a></li><li><a href="/zh/windows/manual/several-disks/">使用多块硬盘</a></li><li><a href="/zh/windows/manual/second-copy/">第二份备份</a></li><li><a href="/zh/windows/manual/recording-files/">录像文件</a></li></ul>
+<p class="pt">查找录像</p><ul><li><a href="/zh/windows/manual/playback/">回放</a></li><li><a href="/zh/windows/manual/timeline/">时间轴</a></li><li><a href="/zh/windows/manual/export-a-clip/">导出片段</a></li><li><a href="/zh/windows/manual/protect-and-delete/">保护和删除录像</a></li><li><a href="/zh/windows/manual/events/">事件</a></li><li><a href="/zh/windows/manual/problems/">问题</a></li><li><a href="/zh/windows/manual/notifications/">通知</a></li></ul>
+<p class="pt">人、车辆和动物</p><ul><li><a href="/zh/windows/manual/detection/">人、车辆和动物</a></li><li><a href="/zh/windows/manual/detection-model/">标准还是更准确</a></li><li><a href="/zh/windows/manual/graphics-chip/">使用显卡</a></li></ul>
+<p class="pt">安防规则和计数</p><ul><li><a href="/zh/windows/manual/security-rules/" aria-current="page">安防规则</a></li><li><a href="/zh/windows/manual/zone/">区域</a></li><li><a href="/zh/windows/manual/line/">警戒线</a></li><li><a href="/zh/windows/manual/staying-too-long/">滞留过久</a></li><li><a href="/zh/windows/manual/no-parking-zone/">禁停区</a></li><li><a href="/zh/windows/manual/too-many-people/">人数过多</a></li><li><a href="/zh/windows/manual/counting-line/">计数线</a></li><li><a href="/zh/windows/manual/counting-page/">“计数”页</a></li></ul>
+<p class="pt">在家里的其他设备上观看</p><ul><li><a href="/zh/windows/manual/network-viewing/">在家里的其他设备上观看</a></li><li><a href="/zh/windows/manual/network-users/">用户名、密码和权限</a></li><li><a href="/zh/windows/manual/view-on-a-phone/">在手机或平板上</a></li></ul>
+<p class="pt">账号和订阅</p><ul><li><a href="/zh/windows/manual/account/">账号</a></li><li><a href="/zh/windows/manual/subscription/">订阅</a></li></ul>
+<p class="pt">维护 ProSight</p><ul><li><a href="/zh/windows/manual/update/">更新</a></li><li><a href="/zh/windows/manual/move-to-another-pc/">换到另一台电脑或硬盘</a></li><li><a href="/zh/windows/manual/uninstall/">卸载</a></li><li><a href="/zh/windows/manual/files-and-log/">文件、日志和网络端口</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/windows/manual/camera-problems/">摄像头问题</a></li><li><a href="/zh/windows/manual/recording-problems/">录像问题</a></li><li><a href="/zh/windows/manual/network-and-account-problems/">网络和账号问题</a></li><li><a href="/zh/windows/manual/settings-reference/">所有设置、默认值和范围</a></li><li><a href="/zh/windows/manual/keyboard-and-mouse/">键盘和鼠标</a></li><li><a href="/zh/windows/manual/glossary/">术语表</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/windows/manual/">ProSight Windows 版使用说明书</a></p>
+<h1>安防规则</h1>
+<p class="lede">在摄像头画面上画出区域和线，并设定在那里谁算数、什么时候算数。</p>
+<nav class="here" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#kinds">六种规则</a></li><li><a href="#draw">画一条规则</a></li><li><a href="#settings">每条规则都有的设置</a></li><li><a href="#times">只在某些时间生效</a></li><li><a href="#feet">怎样判断位置</a></li><li><a href="#together">多条规则怎样一起起作用</a></li><li><a href="#still">静止的目标</a></li><li><a href="#recorded">会录下什么</a></li><li><a href="#moved">移动摄像头后要重新画</a></li></ul></nav>
+<p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
+<p class="notice">规则告诉你摄像头看到了什么。它不是报警系统，也不知道什么是允许的。它会犯与<a href="/zh/windows/manual/detection/">识别</a>相同的错误。</p>
+<h2 id="kinds">六种规则</h2>
+<div class="tw"><table><thead><tr><th scope="col">规则</th><th scope="col">何时触发</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td><a href="/zh/windows/manual/zone/">区域</a></td><td>有人在里面、进入或离开</td><td>决定什么算作事件</td></tr>
+<tr><td><a href="/zh/windows/manual/line/">警戒线</a></td><td>有人越过</td><td>同上</td></tr>
+<tr><td><a href="/zh/windows/manual/staying-too-long/">滞留过久</a></td><td>有人停留超过若干秒</td><td>单独的提醒</td></tr>
+<tr><td><a href="/zh/windows/manual/no-parking-zone/">禁停区</a></td><td>车辆停放超过若干分钟</td><td>单独的提醒</td></tr>
+<tr><td><a href="/zh/windows/manual/too-many-people/">人数过多</a></td><td>人数超过你允许的数量</td><td>单独的提醒</td></tr>
+<tr><td><a href="/zh/windows/manual/counting-line/">计数线</a></td><td>有人进出</td><td>在“计数”页显示数字，不产生事件</td></tr>
+</tbody></table></div>
+<h2 id="draw">画一条规则</h2>
+<ol>
+<li>打开摄像头的<strong>设置</strong>，找到<strong>安防规则</strong>。必须先勾选<strong>有移动时进行识别</strong>。</li>
+<li>等待画面出现。如果摄像头没有应答，也可以在空白处画。</li>
+<li>在<strong>画：</strong>旁边选择一种规则。</li>
+<li>画区域时，沿地面点击各个角，3 到 20 个，然后点<strong>完成</strong>。画线时，点击起点和终点。</li>
+<li>给它起名，在画面下方的一行中设置好，然后点窗口末尾的<strong>保存</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/rules-empty.png"><img src="/img/pc/manual/rules-empty.png" width="568" height="436" style="max-width:min(100%,568px)" loading="lazy" alt="还没有画任何规则时的画面和六种规则。"></a><figcaption>还没有画任何规则时的画面和六种规则。</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/rule-drawing.png"><img src="/img/pc/manual/rule-drawing.png" width="568" height="418" style="max-width:min(100%,568px)" loading="lazy" alt="已点了三个角。点“完成”就会闭合区域。"></a><figcaption>已点了三个角。点“完成”就会闭合区域。</figcaption></figure>
+<p>点<strong>取消</strong>或按 Esc 会停止画线。画好的形状不能移动，请点<strong>移除</strong>后重新画。</p>
+<h2 id="settings">每条规则都有的设置</h2>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">作用</th><th scope="col">默认值</th><th scope="col">范围</th></tr></thead><tbody>
+<tr><td>名称</td><td>用于事件和通知</td><td>例如“区域”或“看守区域”</td><td>最多 60 个字符</td></tr>
+<tr><td><strong>人</strong>、<strong>车辆</strong>、<strong>动物</strong></td><td>针对哪些目标</td><td>取决于规则种类</td><td>至少一种</td></tr>
+<tr><td>何时生效</td><td><strong>任何时间</strong>或<strong>只在这些时间</strong></td><td><strong>任何时间</strong></td><td>最多 50 个时间段</td></tr>
+<tr><td><strong>移除</strong></td><td>删除这条规则</td><td></td><td></td></tr>
+</tbody></table></div>
+<p>一台摄像头最多可以有 16 条规则。</p>
+<figure class="shot"><a href="/img/pc/manual/rules-several.png"><img src="/img/pc/manual/rules-several.png" width="568" height="733" style="max-width:min(100%,360px)" loading="lazy" alt="一台摄像头上的多条规则，每条有自己的一行设置。"></a><figcaption>一台摄像头上的多条规则，每条有自己的一行设置。</figcaption></figure>
+<h2 id="times">只在某些时间生效</h2>
+<p>选择<strong>只在这些时间</strong>。预先填好的是每天 22:00 到 06:00。更改日子和时间的方法，与<a href="/zh/windows/manual/recording-schedule/#rules">录像时间表</a>相同。在这些时间之外，规则不起作用。</p>
+<h2 id="feet">怎样判断位置</h2>
+<p>判断位置时看的是脚或车轮，也就是目标方框下边的中点。所以请把区域画<strong>在地面上</strong>，不要围着头部画。如果树篱挡住了脚，判断出的位置就不对。</p>
+<h2 id="together">多条规则怎样一起起作用</h2>
+<ul>
+<li>设置了区域或警戒线后，<strong>只有它们捕捉到的</strong>才算作人或车辆。画面其他地方的人，只算单纯的移动。有多条时，满足其中一条即可。</li>
+<li>在区域或警戒线的生效时间之外，它们不会产生事件。</li>
+<li>提醒和计数线不会排除任何内容，绝不会因为它们而少录或少报告。</li>
+</ul>
+<h2 id="still">静止的目标</h2>
+<p>平时只有在有移动时才进行识别。为了提醒，识别还会定时进行：没有人时每 30 秒一次，看守区域内有人时每 2 秒一次，有停放的车辆时每 5 到 20 秒一次。这也占用同一份处理器时间。</p>
+<h2 id="recorded">会录下什么</h2>
+<p>使用事件录像时，提醒会保留三个时刻：来的时候、时间到的时候，以及离开的时候。中间的几个小时不会保留，除非有移动。如果需要全部内容，请选择<strong>全天录像</strong>。</p>
+<h2 id="moved">移动摄像头后要重新画</h2>
+<p>规则是画在画面上的。摄像头被转动或移动后，规则就对不上了。发生这种情况时，ProSight 可以<a href="/zh/windows/manual/covered-or-moved-camera/">通知你</a>。</p>
+<p>订阅结束后，画好的规则会保留，但不再起作用。它们已经捕捉到的内容也会保留。</p>
+
+<nav class="pn"><a class="prev" href="/zh/windows/manual/graphics-chip/"><span>上一页</span>使用显卡</a><a class="next" href="/zh/windows/manual/zone/"><span>下一页</span>区域</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

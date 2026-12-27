@@ -5,6 +5,7 @@
 <meta name="description" content="Add an RTSP camera to a PC by IP address or RTSP URL: connect by IP, let ProSight find the stream URL, test the connection, and read every error message.">
 <link rel="canonical" href="https://prosight.dimitec.ca/windows/manual/add-a-camera-by-address/">
 <link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/add-a-camera-by-address/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/add-a-camera-by-address/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/add-a-camera-by-address/">
 <meta property="og:title" content="Add a camera by IP or RTSP URL: ProSight for Windows"><meta property="og:description" content="Add an RTSP camera to a PC by IP address or RTSP URL: connect by IP, let ProSight find the stream URL, test the connection, and read every error message."><meta property="og:url" content="https://prosight.dimitec.ca/windows/manual/add-a-camera-by-address/">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Add a camera by its address","description":"Add an RTSP camera to a PC by IP address or RTSP URL: connect by IP, let ProSight find the stream URL, test the connection, and read every error message.","url":"https://prosight.dimitec.ca/windows/manual/add-a-camera-by-address/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"ProSight for Windows: user manual","item":"https://prosight.dimitec.ca/windows/manual/"},{"@type":"ListItem","position":3,"name":"Add a camera by its address","item":"https://prosight.dimitec.ca/windows/manual/add-a-camera-by-address/"}]}]</script>
@@ -14,7 +15,7 @@
 <div class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="/windows/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
-    
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="/windows/manual/add-a-camera-by-address/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh/windows/manual/add-a-camera-by-address/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul></details>
   </nav>
 </div></div>
 <div class="book wrap">
@@ -37,20 +38,20 @@
 <p>Look into the list of connected devices in your router, or into the device information in the maker's app. It looks like <code>192.168.1.57</code>.</p>
 <h2 id="ip">Connect by IP over ONVIF</h2>
 <ol>
-<li>In <strong lang="en">Add camera</strong>, tab <strong lang="en">Discover on network</strong>, find the line <strong lang="en">Camera not listed?</strong></li>
+<li>In <strong>Add camera</strong>, tab <strong>Discover on network</strong>, find the line <strong>Camera not listed?</strong></li>
 <li>Type the address. The port is 80 unless the camera's settings show another. 8000, 8080 and 2020 are common.</li>
-<li>Choose <strong lang="en">Connect by IP</strong>, enter user name and password, and go on with <strong lang="en">Fetch streams</strong> as in <a href="/windows/manual/add-a-camera/#sign-in">Add a camera</a>.</li>
+<li>Choose <strong>Connect by IP</strong>, enter user name and password, and go on with <strong>Fetch streams</strong> as in <a href="/windows/manual/add-a-camera/#sign-in">Add a camera</a>.</li>
 </ol>
 <h2 id="find-url">Let ProSight find the RTSP address</h2>
 <ol>
-<li>Open the tab <strong lang="en">Enter RTSP URL</strong>.</li>
+<li>Open the tab <strong>Enter RTSP URL</strong>.</li>
 <li>Enter a name, and the camera's user name and password.</li>
-<li>Type the camera's address beside <strong lang="en">Don't know the URL?</strong> and choose <strong lang="en">Find stream URL</strong>.</li>
+<li>Type the camera's address beside <strong>Don't know the URL?</strong> and choose <strong>Find stream URL</strong>.</li>
 </ol>
 <figure class="shot"><a href="/img/pc/manual/add-by-address.png"><img src="/img/pc/manual/add-by-address.png" width="620" height="849" style="max-width:min(100%,360px)" loading="lazy" alt="The tab for adding a camera without ONVIF."></a><figcaption>The tab for adding a camera without ONVIF.</figcaption></figure>
 <p>ProSight tries up to 24 usual addresses on port 554, those of the likely maker first. This takes up to about 45 seconds. If one works, the fields for main and sub stream are filled in.</p>
 <figure class="shot"><a href="/img/pc/manual/find-stream.png"><img src="/img/pc/manual/find-stream.png" width="620" height="1035" style="max-width:min(100%,360px)" loading="lazy" alt="The address was found, with the setup steps that belong to this kind of camera."></a><figcaption>The address was found, with the setup steps that belong to this kind of camera.</figcaption></figure>
-<p>A panel above the tabs may show what the camera probably is: <strong lang="en">confident</strong>, <strong lang="en">likely</strong> or <strong lang="en">tentative</strong>. <strong lang="en">Why we think so</strong> lists the reasons, and <strong lang="en">setup steps</strong> says how to switch on RTSP or ONVIF for this maker. Treat it as a hint. It can be wrong.</p>
+<p>A panel above the tabs may show what the camera probably is: <strong>confident</strong>, <strong>likely</strong> or <strong>tentative</strong>. <strong>Why we think so</strong> lists the reasons, and <strong>setup steps</strong> says how to switch on RTSP or ONVIF for this maker. Treat it as a hint. It can be wrong.</p>
 <div class="tw"><table><thead><tr><th scope="col">Message</th><th scope="col">What it means</th></tr></thead><tbody>
 <tr><td>Found … style stream</td><td>It worked. The size and the sub stream are given</td></tr>
 <tr><td>Every path rejected the credentials</td><td>The camera answers, but user name or password is wrong</td></tr>
@@ -58,14 +59,14 @@
 <tr><td>No known RTSP path worked</td><td>RTSP may be off, or the address is unusual. Look in the camera's manual</td></tr>
 </tbody></table></div>
 <h2 id="url">Type the RTSP address yourself</h2>
-<p>Type it into <strong lang="en">Main stream RTSP URL</strong>. It begins with <code>rtsp://</code> and looks like <code>rtsp://192.168.1.50:554/Streaming/Channels/101</code>. The part after the port differs from maker to maker. The <a href="https://guides.dimitec.ca/">camera guides</a> list it for many brands. Addresses that begin with <code>rtsps://</code> are accepted too.</p>
-<p><strong lang="en">Sub stream RTSP URL</strong> is optional. Fill it in if the camera has one: it is used for detecting movement and makes the work of the PC much smaller.</p>
+<p>Type it into <strong>Main stream RTSP URL</strong>. It begins with <code>rtsp://</code> and looks like <code>rtsp://192.168.1.50:554/Streaming/Channels/101</code>. The part after the port differs from maker to maker. The <a href="https://guides.dimitec.ca/">camera guides</a> list it for many brands. Addresses that begin with <code>rtsps://</code> are accepted too.</p>
+<p><strong>Sub stream RTSP URL</strong> is optional. Fill it in if the camera has one: it is used for detecting movement and makes the work of the PC much smaller.</p>
 <p>You can type user name and password into the two fields, or into the address as <code>rtsp://user:password@192.168.1.50/…</code>. In the second case ProSight takes them out of the address and stores them apart.</p>
 <h2 id="test">Test the connection</h2>
-<p><strong lang="en">Test connection</strong> opens the main stream and waits up to 12 seconds.</p>
+<p><strong>Test connection</strong> opens the main stream and waits up to 12 seconds.</p>
 <figure class="shot"><a href="/img/pc/manual/password-refused.png"><img src="/img/pc/manual/password-refused.png" width="598" height="143" style="max-width:min(100%,598px)" loading="lazy" alt="The camera answers, but does not accept the password."></a><figcaption>The camera answers, but does not accept the password.</figcaption></figure>
 <div class="tw"><table><thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead><tbody>
-<tr><td>Connected</td><td>Everything is right. Choose <strong lang="en">Add camera</strong></td></tr>
+<tr><td>Connected</td><td>Everything is right. Choose <strong>Add camera</strong></td></tr>
 <tr><td>Camera rejected the credentials (401 Unauthorized)</td><td>Check user name and password. Wait some minutes if you tried several times</td></tr>
 <tr><td>Camera refused access for this user (403 Forbidden)</td><td>The user exists but may not watch. Give it the right in the camera, or use another user</td></tr>
 <tr><td>Camera did not respond in time</td><td>Wrong address, camera off, or too many programs connected to it</td></tr>
@@ -74,7 +75,7 @@
 <tr><td>No video stream found</td><td>The address works but carries no picture</td></tr>
 <tr><td>The address of a camera begins with rtsp://</td><td>Something else was typed, such as a web address</td></tr>
 </tbody></table></div>
-<p><strong lang="en">Add camera</strong> can be used without a successful test. ProSight then keeps trying to connect. This is useful when the camera is switched off at the moment.</p>
+<p><strong>Add camera</strong> can be used without a successful test. ProSight then keeps trying to connect. This is useful when the camera is switched off at the moment.</p>
 <h2 id="recorder">Cameras behind another recorder</h2>
 <p>Many recorders offer each of their cameras as an RTSP address with a channel number. Add each channel as a camera of its own, with the address and the password of the recorder.</p>
 

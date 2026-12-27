@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>摄像头找不到、离线、没画面：ProSight Windows 版</title>
+<meta name="description" content="解决 ProSight Windows 版中的摄像头问题：查找不到、密码被拒绝、没有画面、H.265 卡顿、画面延迟、云台不转动、没有声音。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/windows/manual/camera-problems/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/camera-problems/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/camera-problems/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/camera-problems/">
+<meta property="og:title" content="摄像头找不到、离线、没画面：ProSight Windows 版"><meta property="og:description" content="解决 ProSight Windows 版中的摄像头问题：查找不到、密码被拒绝、没有画面、H.265 卡顿、画面延迟、云台不转动、没有声音。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/windows/manual/camera-problems/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"摄像头问题","description":"解决 ProSight Windows 版中的摄像头问题：查找不到、密码被拒绝、没有画面、H.265 卡顿、画面延迟、云台不转动、没有声音。","url":"https://prosight.dimitec.ca/zh/windows/manual/camera-problems/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"ProSight Windows 版使用说明书","item":"https://prosight.dimitec.ca/zh/windows/manual/"},{"@type":"ListItem","position":3,"name":"摄像头问题","item":"https://prosight.dimitec.ca/zh/windows/manual/camera-problems/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/windows/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/windows/manual/camera-problems/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/windows/manual/camera-problems/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/windows/manual/requirements/">需要准备什么</a></li><li><a href="/zh/windows/manual/install/">安装</a></li><li><a href="/zh/windows/manual/first-start/">第一次启动</a></li><li><a href="/zh/windows/manual/window-and-tray-icon/">窗口和时钟旁的图标</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/windows/manual/prepare-a-camera/">准备摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera/">添加摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera-by-address/">按地址添加摄像头</a></li><li><a href="/zh/windows/manual/main-and-sub-stream/">主码流和子码流</a></li><li><a href="/zh/windows/manual/camera-settings/">摄像头的设置</a></li><li><a href="/zh/windows/manual/rename-or-remove-a-camera/">重命名、移除或更换摄像头</a></li><li><a href="/zh/windows/manual/camera-events/">摄像头自己发现的情况</a></li><li><a href="/zh/windows/manual/covered-or-moved-camera/">摄像头被遮挡、移动或失焦时</a></li></ul>
+<p class="pt">观看实时画面</p><ul><li><a href="/zh/windows/manual/live-view/">实时画面</a></li><li><a href="/zh/windows/manual/layouts/">布局、分页和自动翻页</a></li><li><a href="/zh/windows/manual/zoom-sound-and-pictures/">缩放、声音和保存图片</a></li><li><a href="/zh/windows/manual/turn-a-camera/">转动摄像头（云台）</a></li></ul>
+<p class="pt">录像</p><ul><li><a href="/zh/windows/manual/recording-modes/">摄像头什么时候录像</a></li><li><a href="/zh/windows/manual/recording-schedule/">按时间表录像</a></li><li><a href="/zh/windows/manual/movement/">移动：灵敏度和秒数</a></li><li><a href="/zh/windows/manual/storage-space/">硬盘空间</a></li><li><a href="/zh/windows/manual/keep-recordings/">录像保留多久</a></li><li><a href="/zh/windows/manual/several-disks/">使用多块硬盘</a></li><li><a href="/zh/windows/manual/second-copy/">第二份备份</a></li><li><a href="/zh/windows/manual/recording-files/">录像文件</a></li></ul>
+<p class="pt">查找录像</p><ul><li><a href="/zh/windows/manual/playback/">回放</a></li><li><a href="/zh/windows/manual/timeline/">时间轴</a></li><li><a href="/zh/windows/manual/export-a-clip/">导出片段</a></li><li><a href="/zh/windows/manual/protect-and-delete/">保护和删除录像</a></li><li><a href="/zh/windows/manual/events/">事件</a></li><li><a href="/zh/windows/manual/problems/">问题</a></li><li><a href="/zh/windows/manual/notifications/">通知</a></li></ul>
+<p class="pt">人、车辆和动物</p><ul><li><a href="/zh/windows/manual/detection/">人、车辆和动物</a></li><li><a href="/zh/windows/manual/detection-model/">标准还是更准确</a></li><li><a href="/zh/windows/manual/graphics-chip/">使用显卡</a></li></ul>
+<p class="pt">安防规则和计数</p><ul><li><a href="/zh/windows/manual/security-rules/">安防规则</a></li><li><a href="/zh/windows/manual/zone/">区域</a></li><li><a href="/zh/windows/manual/line/">警戒线</a></li><li><a href="/zh/windows/manual/staying-too-long/">滞留过久</a></li><li><a href="/zh/windows/manual/no-parking-zone/">禁停区</a></li><li><a href="/zh/windows/manual/too-many-people/">人数过多</a></li><li><a href="/zh/windows/manual/counting-line/">计数线</a></li><li><a href="/zh/windows/manual/counting-page/">“计数”页</a></li></ul>
+<p class="pt">在家里的其他设备上观看</p><ul><li><a href="/zh/windows/manual/network-viewing/">在家里的其他设备上观看</a></li><li><a href="/zh/windows/manual/network-users/">用户名、密码和权限</a></li><li><a href="/zh/windows/manual/view-on-a-phone/">在手机或平板上</a></li></ul>
+<p class="pt">账号和订阅</p><ul><li><a href="/zh/windows/manual/account/">账号</a></li><li><a href="/zh/windows/manual/subscription/">订阅</a></li></ul>
+<p class="pt">维护 ProSight</p><ul><li><a href="/zh/windows/manual/update/">更新</a></li><li><a href="/zh/windows/manual/move-to-another-pc/">换到另一台电脑或硬盘</a></li><li><a href="/zh/windows/manual/uninstall/">卸载</a></li><li><a href="/zh/windows/manual/files-and-log/">文件、日志和网络端口</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/windows/manual/camera-problems/" aria-current="page">摄像头问题</a></li><li><a href="/zh/windows/manual/recording-problems/">录像问题</a></li><li><a href="/zh/windows/manual/network-and-account-problems/">网络和账号问题</a></li><li><a href="/zh/windows/manual/settings-reference/">所有设置、默认值和范围</a></li><li><a href="/zh/windows/manual/keyboard-and-mouse/">键盘和鼠标</a></li><li><a href="/zh/windows/manual/glossary/">术语表</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/windows/manual/">ProSight Windows 版使用说明书</a></p>
+<h1>摄像头问题</h1>
+<p class="lede">请找到与你的情况相符的标题，从下面的第一条开始检查。</p>
+<nav class="here" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#scan">查找不到我的摄像头</a></li><li><a href="#password">摄像头拒绝密码</a></li><li><a href="#offline">摄像头离线</a></li><li><a href="#no-picture">有应答，但没有画面</a></li><li><a href="#stutter">画面卡顿或一直是黑的</a></li><li><a href="#late">画面有延迟</a></li><li><a href="#first-late">要等很久才出现第一个画面</a></li><li><a href="#sound">没有声音</a></li><li><a href="#ptz">摄像头不转动</a></li><li><a href="#time">画面里的时间不对</a></li></ul></nav>
+<h2 id="scan">查找不到我的摄像头</h2>
+<ul>
+<li>在摄像头中开启 ONVIF，然后重启摄像头。<a href="/zh/windows/manual/prepare-a-camera/">准备摄像头</a></li>
+<li>电脑和摄像头必须在同一个网络中。访客网络会把设备隔开。有些路由器不会在 Wi-Fi 和网线之间转发查找。</li>
+<li>电脑上的 VPN 可能会让家庭网络不可见。请暂停 VPN，再查找一次。</li>
+<li>多试一次。摄像头不一定第一次就应答。</li>
+<li>使用<strong>用 IP 连接</strong>或<strong>输入 RTSP 地址</strong>。<a href="/zh/windows/manual/add-a-camera-by-address/">按地址添加摄像头</a></li>
+</ul>
+<h2 id="password">摄像头拒绝密码</h2>
+<p>会显示“摄像头拒绝了用户名或密码（401）”或“摄像头拒绝了用户名或密码”。</p>
+<ul>
+<li>要用摄像头自己的用户名和密码，它们往往与厂家应用的不同。</li>
+<li>有些摄像头在输错几次后会锁定。请等十分钟，然后只试一次。</li>
+<li>摄像头的 ONVIF 可能要用单独的用户。</li>
+<li>如果在摄像头里改了密码，请<a href="/zh/windows/manual/rename-or-remove-a-camera/#new">移除摄像头再重新添加</a>。</li>
+</ul>
+<h2 id="offline">摄像头离线</h2>
+<p>会显示红点、“摄像头没有应答”或“正在重新连接…”。</p>
+<ul>
+<li>有电吗？厂家的应用能连上它吗？</li>
+<li>地址变了吗？ProSight 会查找通过 ONVIF 认识的摄像头，其他的需要重新添加。请在路由器中为它保留固定地址。</li>
+<li>那里的 Wi-Fi 信号弱吗？试试网线，或移动无线接入点。</li>
+<li>许多摄像头同时只允许少量连接。请关闭使用它的其他程序和录像机。</li>
+<li>把摄像头断电十秒钟。</li>
+</ul>
+<p>在<a href="/zh/windows/manual/problems/">问题</a>中可以看到离线有多频繁。</p>
+<h2 id="no-picture">有应答，但没有画面</h2>
+<ul>
+<li>在摄像头中检查视频流是否开启，并设为 H.264 或 H.265。MJPEG 等其他格式不适合在这里录像。</li>
+<li>显示“摄像头没有提供这路视频流”或“没有这个 RTSP 路径”：地址变了，例如在摄像头升级之后。请重新添加。</li>
+<li>重启摄像头。</li>
+</ul>
+<h2 id="stutter">画面卡顿或一直是黑的</h2>
+<ul>
+<li>在画面上选择<strong>低画质</strong>。</li>
+<li>如果摄像头传来的是 H.265，请把它的子码流设为 H.264。<a href="/zh/windows/manual/main-and-sub-stream/#h265">主码流和子码流</a></li>
+<li>减少同时显示的摄像头。</li>
+<li>看看顶栏。如果编码器是琥珀色，说明由处理器转码 H.265；摄像头较多时，这个负担很重。</li>
+<li>如果只有用 Wi-Fi 的摄像头卡顿，原因在网络。请调低它的码率。</li>
+</ul>
+<h2 id="late">画面有延迟</h2>
+<p>两秒以内是正常的。如果顶栏显示<strong>视频（简易）</strong>，把鼠标停在上面可以看到原因。功能都正常，只是晚一些。如果 Windows 或杀毒软件阻止了 mediamtx，不要关闭保护，实时画面会继续使用简易方式。</p>
+<h2 id="first-late">要等很久才出现第一个画面</h2>
+<p>摄像头传来完整画面的次数太少。请把它的关键帧间隔设为一到两秒。</p>
+<h2 id="sound">没有声音</h2>
+<ul>
+<li>在摄像头中开启麦克风，然后重新添加摄像头。</li>
+<li>点画面上的<strong>声音关</strong>，让它显示<strong>声音开</strong>。</li>
+<li>要让录像有声音，必须勾选<strong>录制声音</strong>，而且录像时就已经勾选。</li>
+</ul>
+<h2 id="ptz">摄像头不转动</h2>
+<ul>
+<li>没有<strong>转动</strong>按钮？请填写 ONVIF 端口，然后点<strong>再次询问摄像头</strong>。<a href="/zh/windows/manual/camera-settings/#connection">连接</a></li>
+<li>摄像头的 ONVIF 用户需要有转动权限。</li>
+<li>如果出现消息，请看<a href="/zh/windows/manual/turn-a-camera/#messages">转动摄像头</a>。</li>
+</ul>
+<h2 id="time">画面里的时间不对</h2>
+<p>那是摄像头的时钟。请在摄像头中校准，最好使用时间服务器。ProSight 的时间轴使用电脑的时钟。</p>
+
+<nav class="pn"><a class="prev" href="/zh/windows/manual/files-and-log/"><span>上一页</span>文件、日志和网络端口</a><a class="next" href="/zh/windows/manual/recording-problems/"><span>下一页</span>录像问题</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

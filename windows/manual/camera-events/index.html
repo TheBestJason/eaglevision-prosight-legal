@@ -5,6 +5,7 @@
 <meta name="description" content="Let ProSight for Windows note what an ONVIF camera notices itself: movement, people, vehicles, a doorbell. How to switch it on, what is read, what is not.">
 <link rel="canonical" href="https://prosight.dimitec.ca/windows/manual/camera-events/">
 <link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/camera-events/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/camera-events/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/camera-events/">
 <meta property="og:title" content="Use a camera's own ONVIF events: ProSight for Windows"><meta property="og:description" content="Let ProSight for Windows note what an ONVIF camera notices itself: movement, people, vehicles, a doorbell. How to switch it on, what is read, what is not."><meta property="og:url" content="https://prosight.dimitec.ca/windows/manual/camera-events/">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"What the camera notices itself","description":"Let ProSight for Windows note what an ONVIF camera notices itself: movement, people, vehicles, a doorbell. How to switch it on, what is read, what is not.","url":"https://prosight.dimitec.ca/windows/manual/camera-events/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"ProSight for Windows: user manual","item":"https://prosight.dimitec.ca/windows/manual/"},{"@type":"ListItem","position":3,"name":"What the camera notices itself","item":"https://prosight.dimitec.ca/windows/manual/camera-events/"}]}]</script>
@@ -14,7 +15,7 @@
 <div class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="/windows/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
-    
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="/windows/manual/camera-events/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh/windows/manual/camera-events/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul></details>
   </nav>
 </div></div>
 <div class="book wrap">
@@ -36,11 +37,11 @@
 <h2 id="on">Switch it on</h2>
 <ol>
 <li>Set up the detection inside the camera, in the maker's app or on the camera's page.</li>
-<li>In ProSight, open the camera's <strong lang="en">Settings</strong>.</li>
-<li>Tick <strong lang="en">Also note what the camera notices itself</strong> and choose <strong lang="en">Save</strong>.</li>
+<li>In ProSight, open the camera's <strong>Settings</strong>.</li>
+<li>Tick <strong>Also note what the camera notices itself</strong> and choose <strong>Save</strong>.</li>
 </ol>
 <figure class="shot"><a href="/img/pc/manual/own-events.png"><img src="/img/pc/manual/own-events.png" width="598" height="54" style="max-width:min(100%,598px)" loading="lazy" alt="The switch appears only if the camera offers events over ONVIF."></a><figcaption>The switch appears only if the camera offers events over ONVIF.</figcaption></figure>
-<p>If the switch is missing, enter the <a href="/windows/manual/camera-settings/#connection">ONVIF port</a>, choose <strong lang="en">Ask the camera again</strong>, and open the window once more.</p>
+<p>If the switch is missing, enter the <a href="/windows/manual/camera-settings/#connection">ONVIF port</a>, choose <strong>Ask the camera again</strong>, and open the window once more.</p>
 <h2 id="read">What is read</h2>
 <div class="tw"><table><thead><tr><th scope="col">From the camera</th><th scope="col">Shown in Events</th></tr></thead><tbody>
 <tr><td>Movement</td><td>&quot;Movement, noticed by the camera&quot;</td></tr>
@@ -55,9 +56,9 @@
 <li>The camera decides what it reports. ProSight does not check it, so the sensitivity and &quot;how sure&quot; settings of ProSight have no effect on it.</li>
 <li>Interruptions of less than 5 seconds are joined into one event. An event is ended after 10 minutes at the latest.</li>
 <li>If the connection breaks, ProSight tries again after 5 seconds, then with longer pauses of up to 5 minutes. After a refused password it waits 30 minutes, so that the camera does not lock.</li>
-<li>In <strong lang="en">Events</strong>, choose <strong lang="en">Noticed by the camera itself</strong> to see only these.</li>
+<li>In <strong>Events</strong>, choose <strong>Noticed by the camera itself</strong> to see only these.</li>
 </ul>
-<p class="notice">This depends on how well the camera follows the ONVIF standard. Some cameras offer events and never send any. Walk past the camera and look into <strong lang="en">Events</strong> before you rely on it.</p>
+<p class="notice">This depends on how well the camera follows the ONVIF standard. Some cameras offer events and never send any. Walk past the camera and look into <strong>Events</strong> before you rely on it.</p>
 
 <nav class="pn"><a class="prev" href="/windows/manual/rename-or-remove-a-camera/"><span>Previous</span>Rename, remove or replace a camera</a><a class="next" href="/windows/manual/covered-or-moved-camera/"><span>Next</span>When a camera is covered, moved or out of focus</a></nav></main></div>
 <script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
