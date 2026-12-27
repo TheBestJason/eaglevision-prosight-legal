@@ -20,7 +20,7 @@ Choose **Do not record**, and take the tick off **Mark movement on the timeline*
 | The camera itself | Is not changed |
 To get rid of the recordings too, [delete them in Playback](protect-and-delete#delete).
 ## new | New password, new address or a new device
-In version 0.3.0 the address and the password of a camera are set when it is added.
+In version 0.4.0 the address and the password of a camera are set when it is added.
 1. Write down the settings and rules you want to keep.
 2. Remove the camera.
 3. [Add it again](add-a-camera) with the new details, and set it up as before.

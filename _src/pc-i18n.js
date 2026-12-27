@@ -10,7 +10,7 @@ en: {
   eye: 'EagleVision ProSight · for Windows · beta',
   h1: 'Your Windows PC as a recorder for your IP cameras.',
   lede: 'ProSight for Windows records RTSP and ONVIF cameras to your own disk, finds the moments with people and vehicles in them, and tells you when a rule you drew is met. The recordings and the detection stay on your PC.',
-  btn: 'Download the beta', meta: 'Beta {V} · {SIZE} · Windows 10 or 11, 64-bit · the program is in English',
+  btn: 'Download the beta', meta: 'Beta {V} · {SIZE} · Windows 10 or 11, 64-bit · in English, Chinese (Simplified) and Persian',
   betaH: 'Before you install the beta',
   beta: [
     'This is a test version. So far it has mostly been tested with simulated cameras, so expect rough edges with real ones. If your camera does not work, write to {M} with its model.',
@@ -54,7 +54,7 @@ de: {
   eye: 'EagleVision ProSight · für Windows · Beta',
   h1: 'Dein Windows-PC als Rekorder für deine IP-Kameras.',
   lede: 'ProSight für Windows zeichnet RTSP- und ONVIF-Kameras auf deine eigene Festplatte auf, findet die Momente mit Personen und Fahrzeugen und meldet sich, wenn eine von dir gezeichnete Regel zutrifft. Aufnahmen und Erkennung bleiben auf deinem PC.',
-  btn: 'Beta herunterladen', meta: 'Beta {V} · {SIZE} · Windows 10 oder 11, 64 Bit · Programm auf Englisch',
+  btn: 'Beta herunterladen', meta: 'Beta {V} · {SIZE} · Windows 10 oder 11, 64 Bit · auf Englisch, Chinesisch (vereinfacht) und Persisch',
   betaH: 'Bevor du die Beta installierst',
   beta: [
     'Dies ist eine Testversion. Bisher wurde sie vor allem mit simulierten Kameras getestet; mit echten kann es noch haken. Wenn deine Kamera nicht funktioniert, schreib an {M} und nenne das Modell.',
@@ -98,7 +98,7 @@ fr: {
   eye: 'EagleVision ProSight · pour Windows · bêta',
   h1: 'Votre PC Windows devient l’enregistreur de vos caméras IP.',
   lede: 'ProSight pour Windows enregistre vos caméras RTSP et ONVIF sur votre propre disque, retrouve les moments où passent des personnes et des véhicules, et vous prévient quand une règle que vous avez dessinée est remplie. Les enregistrements et la détection restent sur votre PC.',
-  btn: 'Télécharger la bêta', meta: 'Bêta {V} · {SIZE} · Windows 10 ou 11, 64 bits · logiciel en anglais',
+  btn: 'Télécharger la bêta', meta: 'Bêta {V} · {SIZE} · Windows 10 ou 11, 64 bits · en anglais, chinois simplifié et persan',
   betaH: 'Avant d’installer la bêta',
   beta: [
     'C’est une version de test. Jusqu’ici, elle a surtout été essayée avec des caméras simulées : il peut rester des défauts avec les vraies. Si votre caméra ne fonctionne pas, écrivez à {M} en indiquant son modèle.',
@@ -142,7 +142,7 @@ es: {
   eye: 'EagleVision ProSight · para Windows · beta',
   h1: 'Tu PC con Windows, un grabador para tus cámaras IP.',
   lede: 'ProSight para Windows graba cámaras RTSP y ONVIF en tu propio disco, encuentra los momentos con personas y vehículos, y te avisa cuando se cumple una regla que dibujaste. Las grabaciones y la detección se quedan en tu PC.',
-  btn: 'Descargar la beta', meta: 'Beta {V} · {SIZE} · Windows 10 u 11, 64 bits · programa en inglés',
+  btn: 'Descargar la beta', meta: 'Beta {V} · {SIZE} · Windows 10 u 11, 64 bits · en inglés, chino simplificado y persa',
   betaH: 'Antes de instalar la beta',
   beta: [
     'Es una versión de prueba. Hasta ahora se ha probado sobre todo con cámaras simuladas, así que puede haber fallos con las reales. Si tu cámara no funciona, escribe a {M} con el modelo.',
@@ -186,7 +186,7 @@ it: {
   eye: 'EagleVision ProSight · per Windows · beta',
   h1: 'Il tuo PC Windows come registratore per le tue telecamere IP.',
   lede: 'ProSight per Windows registra telecamere RTSP e ONVIF sul tuo disco, trova i momenti con persone e veicoli e ti avvisa quando si verifica una regola che hai disegnato. Le registrazioni e il riconoscimento restano sul tuo PC.',
-  btn: 'Scarica la beta', meta: 'Beta {V} · {SIZE} · Windows 10 o 11, 64 bit · programma in inglese',
+  btn: 'Scarica la beta', meta: 'Beta {V} · {SIZE} · Windows 10 o 11, 64 bit · in inglese, cinese semplificato e persiano',
   betaH: 'Prima di installare la beta',
   beta: [
     'È una versione di prova. Finora è stata provata soprattutto con telecamere simulate, quindi con quelle vere può avere difetti. Se la tua telecamera non funziona, scrivi a {M} indicando il modello.',
@@ -230,7 +230,7 @@ nl: {
   eye: 'EagleVision ProSight · voor Windows · bèta',
   h1: 'Je Windows-pc als recorder voor je IP-camera’s.',
   lede: 'ProSight voor Windows neemt RTSP- en ONVIF-camera’s op je eigen schijf op, vindt de momenten met personen en voertuigen, en meldt het wanneer aan een regel is voldaan die je hebt getekend. De opnamen en de herkenning blijven op je pc.',
-  btn: 'Bèta downloaden', meta: 'Bèta {V} · {SIZE} · Windows 10 of 11, 64-bits · programma in het Engels',
+  btn: 'Bèta downloaden', meta: 'Bèta {V} · {SIZE} · Windows 10 of 11, 64-bits · in het Engels, vereenvoudigd Chinees en Perzisch',
   betaH: 'Voordat je de bèta installeert',
   beta: [
     'Dit is een testversie. Tot nu toe is die vooral getest met gesimuleerde camera’s, dus met echte kan er nog iets haperen. Werkt je camera niet, mail dan het model naar {M}.',
@@ -274,7 +274,7 @@ pl: {
   eye: 'EagleVision ProSight · dla Windows · beta',
   h1: 'Twój komputer z Windows jako rejestrator kamer IP.',
   lede: 'ProSight dla Windows nagrywa kamery RTSP i ONVIF na Twój własny dysk, znajduje chwile z osobami i pojazdami i powiadamia, gdy spełni się narysowana przez Ciebie reguła. Nagrania i rozpoznawanie pozostają na Twoim komputerze.',
-  btn: 'Pobierz wersję beta', meta: 'Beta {V} · {SIZE} · Windows 10 lub 11, 64-bitowy · program po angielsku',
+  btn: 'Pobierz wersję beta', meta: 'Beta {V} · {SIZE} · Windows 10 lub 11, 64-bitowy · po angielsku, chińsku (uproszczony) i persku',
   betaH: 'Zanim zainstalujesz wersję beta',
   beta: [
     'To wersja testowa. Dotąd sprawdzano ją głównie z kamerami symulowanymi, więc z prawdziwymi mogą się pojawić usterki. Jeśli Twoja kamera nie działa, napisz na {M} i podaj model.',
@@ -318,7 +318,7 @@ tr: {
   eye: 'EagleVision ProSight · Windows için · beta',
   h1: 'Windows bilgisayarınız, IP kameralarınızın kayıt cihazı olsun.',
   lede: 'Windows için ProSight, RTSP ve ONVIF kameraları kendi diskinize kaydeder, kişi ve araç görülen anları bulur ve çizdiğiniz bir kural gerçekleştiğinde size bildirir. Kayıtlar ve tanıma bilgisayarınızda kalır.',
-  btn: 'Betayı indir', meta: 'Beta {V} · {SIZE} · Windows 10 veya 11, 64 bit · program İngilizcedir',
+  btn: 'Betayı indir', meta: 'Beta {V} · {SIZE} · Windows 10 veya 11, 64 bit · program İngilizce, Basitleştirilmiş Çince ve Farsça',
   betaH: 'Betayı kurmadan önce',
   beta: [
     'Bu bir deneme sürümüdür. Şimdiye kadar daha çok simüle edilmiş kameralarla denendi; gerçek kameralarla pürüzler çıkabilir. Kameranız çalışmazsa modelini {M} adresine yazın.',
@@ -362,7 +362,7 @@ ja: {
   eye: 'EagleVision ProSight · Windows版 · ベータ',
   h1: 'お使いのWindows PCを、IPカメラのレコーダーに。',
   lede: 'Windows版 ProSightは、RTSP・ONVIFカメラの映像をご自身のディスクに録画し、人や車両が映った場面を見つけ、描いたルールの条件を満たすとお知らせします。録画も検出も、PCの中で完結します。',
-  btn: 'ベータ版をダウンロード', meta: 'ベータ {V} · {SIZE} · Windows 10 / 11（64ビット） · 画面表示は英語',
+  btn: 'ベータ版をダウンロード', meta: 'ベータ {V} · {SIZE} · Windows 10 / 11（64ビット） · 画面表示は英語・簡体字中国語・ペルシア語',
   betaH: 'ベータ版をインストールする前に',
   beta: [
     'これはテスト版です。これまでは主に模擬カメラで試験しており、実際のカメラでは不具合が出ることがあります。カメラが動作しない場合は、機種名を {M} までお知らせください。',
@@ -406,7 +406,7 @@ ko: {
   eye: 'EagleVision ProSight · Windows용 · 베타',
   h1: '사용 중인 Windows PC를 IP 카메라 녹화기로.',
   lede: 'Windows용 ProSight는 RTSP·ONVIF 카메라를 내 디스크에 녹화하고, 사람과 차량이 나온 순간을 찾아 주며, 직접 그린 규칙의 조건이 맞으면 알려 줍니다. 녹화와 감지는 모두 내 PC 안에서 이루어집니다.',
-  btn: '베타 다운로드', meta: '베타 {V} · {SIZE} · Windows 10 또는 11, 64비트 · 프로그램 언어는 영어',
+  btn: '베타 다운로드', meta: '베타 {V} · {SIZE} · Windows 10 또는 11, 64비트 · 프로그램 언어: 영어, 중국어 간체, 페르시아어',
   betaH: '베타를 설치하기 전에',
   beta: [
     '시험 버전입니다. 지금까지는 주로 가상 카메라로 시험했기 때문에 실제 카메라에서는 문제가 있을 수 있습니다. 카메라가 작동하지 않으면 모델명을 {M}(으)로 보내 주세요.',
@@ -450,7 +450,7 @@ id: {
   eye: 'EagleVision ProSight · untuk Windows · beta',
   h1: 'PC Windows Anda sebagai perekam kamera IP.',
   lede: 'ProSight untuk Windows merekam kamera RTSP dan ONVIF ke disk Anda sendiri, menemukan momen yang memuat orang dan kendaraan, dan memberi tahu saat aturan yang Anda gambar terpenuhi. Rekaman dan pengenalan tetap berada di PC Anda.',
-  btn: 'Unduh versi beta', meta: 'Beta {V} · {SIZE} · Windows 10 atau 11, 64-bit · program berbahasa Inggris',
+  btn: 'Unduh versi beta', meta: 'Beta {V} · {SIZE} · Windows 10 atau 11, 64-bit · tersedia dalam bahasa Inggris, Tionghoa Sederhana, dan Persia',
   betaH: 'Sebelum memasang versi beta',
   beta: [
     'Ini versi uji coba. Sejauh ini sebagian besar diuji dengan kamera simulasi, jadi mungkin masih ada kendala dengan kamera sungguhan. Jika kamera Anda tidak berfungsi, kirim modelnya ke {M}.',
@@ -494,7 +494,7 @@ id: {
   eye: 'EagleVision ProSight · para Windows · beta',
   h1: 'Seu PC com Windows como gravador das suas câmeras IP.',
   lede: 'O ProSight para Windows grava câmeras RTSP e ONVIF no seu próprio disco, encontra os momentos com pessoas e veículos e avisa quando uma regra que você desenhou é atendida. As gravações e a detecção ficam no seu PC.',
-  btn: 'Baixar a versão beta', meta: 'Beta {V} · {SIZE} · Windows 10 ou 11, 64 bits · programa em inglês',
+  btn: 'Baixar a versão beta', meta: 'Beta {V} · {SIZE} · Windows 10 ou 11, 64 bits · em inglês, chinês simplificado e persa',
   betaH: 'Antes de instalar a versão beta',
   beta: [
     'Esta é uma versão de teste. Até agora ela foi testada principalmente com câmeras simuladas, então pode haver falhas com câmeras reais. Se a sua não funcionar, escreva para {M} informando o modelo.',
@@ -538,7 +538,7 @@ zh: {
   eye: 'EagleVision ProSight · Windows版 · 测试版',
   h1: '让Windows电脑成为IP摄像头的录像机。',
   lede: 'ProSight Windows版把RTSP和ONVIF摄像头的画面录到您自己的硬盘上，找出有人和车辆出现的时刻，并在您画出的规则被触发时通知您。录像和识别都留在您的电脑上。',
-  btn: '下载测试版', meta: '测试版{V} · {SIZE} · Windows 10或11，64位 · 程序界面为英文',
+  btn: '下载测试版', meta: '测试版{V} · {SIZE} · Windows 10或11，64位 · 支持英文、简体中文、波斯文',
   betaH: '安装测试版之前',
   beta: [
     '这是测试版本。目前主要用模拟摄像头测试过，接真实摄像头时可能会遇到问题。如果您的摄像头用不了，请把型号发到{M}。',
@@ -590,7 +590,7 @@ fa: {
   eye: 'EagleVision ProSight · برای ویندوز · بتا',
   h1: 'کامپیوتر ویندوزی شما، دستگاه ضبط دوربین‌های IP.',
   lede: 'ProSight برای ویندوز دوربین‌های RTSP و ONVIF را روی دیسک خودتان ضبط می‌کند، لحظه‌هایی را که انسان یا خودرو در آن‌هاست پیدا می‌کند و وقتی قانونی که کشیده‌اید برقرار شود خبر می‌دهد. ضبط‌ها و تشخیص روی کامپیوتر شما می‌ماند.',
-  btn: 'دانلود نسخهٔ بتا', meta: 'بتا {V} · {SIZE} · ویندوز 10 یا 11، 64 بیتی · زبان برنامه انگلیسی است',
+  btn: 'دانلود نسخهٔ بتا', meta: 'بتا {V} · {SIZE} · ویندوز 10 یا 11، 64 بیتی · به زبان‌های انگلیسی، چینی ساده و فارسی',
   betaH: 'پیش از نصب نسخهٔ بتا',
   beta: [
     'این یک نسخهٔ آزمایشی است. تا امروز بیشتر با دوربین‌های شبیه‌سازی‌شده آزمایش شده، پس با دوربین‌های واقعی انتظار ایراد داشته باشید. اگر دوربین شما کار نکرد، مدل آن را به {M} بفرستید.',

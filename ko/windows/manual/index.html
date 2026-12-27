@@ -6,7 +6,6 @@
 <link rel="icon" href="../../../img/icon.png">
 <link rel="stylesheet" href="../../../site.css">
 <link rel="canonical" href="https://prosight.dimitec.ca/ko/windows/manual/">
-<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/">
 <link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/windows/manual/">
 <link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/windows/manual/">
 <link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/windows/manual/">
@@ -28,10 +27,10 @@ d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(
 if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
 var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
 var s=null;try{s=localStorage.getItem(K)}catch(x){}
-function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+function go(t){if(t.slice(0,2)==="zh")t="zh-hans";if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
 if(s){if(s!=="en")go(s);return}
 var L=navigator.languages||[navigator.language||""];
-for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(b==="zh")b="zh-hans";if(alt[b]){go(b);return}}
 }catch(e){}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Windows용 ProSight: 사용 설명서","description":"PC에 ProSight 설치, RTSP·ONVIF 카메라 추가, 녹화, 이벤트 찾기, 보안 규칙과 인원 계수 설정, 집에서 휴대폰으로 보는 방법.","url":"https://prosight.dimitec.ca/ko/windows/manual/","inLanguage":"ko","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
 <style>.manual h2{margin-top:2.75rem;scroll-margin-top:1rem}.manual h3{margin:1.5rem 0 .25rem}.manual li{margin:.4rem 0}.manual ol,.manual ul{padding-left:1.4rem}.manual .shot{margin:1.25rem 0}.manual .shot img{max-width:100%;height:auto}.plus{font-size:.72rem;font-weight:600;border:1px solid var(--line);border-radius:1rem;padding:.05rem .5rem;color:var(--muted);white-space:nowrap;vertical-align:middle}.toc{columns:2 16rem;list-style:none;padding:0!important}@media print{.top,footer{display:none}}</style>
@@ -39,13 +38,13 @@ for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(
 <div class="top"><div class="wrap">
   <a class="brand" href="../../../ko/"><img src="../../../img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="../../../ko/">Android</a><a href="../">Windows</a><a href="../../../ko/faq/">자주 묻는 질문</a><a href="https://guides.dimitec.ca/ko/">카메라 설정 가이드</a>
-    <details class="lang-menu"><summary aria-label="Language">🌐 한국어</summary><ul><li><a href="../../../windows/manual/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../../de/windows/manual/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../../fr/windows/manual/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../../es/windows/manual/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../../it/windows/manual/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../../nl/windows/manual/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../../pl/windows/manual/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../../tr/windows/manual/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../../ja/windows/manual/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../../ko/windows/manual/" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li><li><a href="../../../id/windows/manual/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../../pt-br/windows/manual/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+    <details class="lang-menu"><summary aria-label="Language">🌐 한국어</summary><ul><li><a href="../../../de/windows/manual/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../../fr/windows/manual/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../../es/windows/manual/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../../it/windows/manual/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../../nl/windows/manual/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../../pl/windows/manual/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../../tr/windows/manual/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../../ja/windows/manual/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../../ko/windows/manual/" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li><li><a href="../../../id/windows/manual/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../../pt-br/windows/manual/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
   </nav>
 </div></div>
 <main><section><div class="wrap narrow manual">
 <h1>Windows용 ProSight: 사용 설명서</h1>
-<p class="lede">설치부터 인원 계수까지 단계별로 설명합니다. 버전 0.3.0(베타)용입니다.</p>
-<p class="notice">프로그램이 영어로 되어 있어 버튼과 설정 이름은 화면에 보이는 그대로 굵게 적었습니다. <span class="plus">Plus</span> 표시가 있는 부분은 ProSight Plus 구독이 필요합니다.</p>
+<p class="lede">설치부터 인원 계수까지 단계별로 설명합니다. 버전 0.4.0(베타)용입니다.</p>
+<p class="notice">프로그램은 영어, 중국어 간체, 페르시아어로 쓸 수 있으며 <strong lang="en">Settings</strong>에서 고릅니다. 버튼과 설정 이름은 여기에 영어 이름으로 굵게 적었습니다. <span class="plus">Plus</span> 표시가 있는 부분은 ProSight Plus 구독이 필요합니다.</p>
 <p><strong>목차</strong></p>
 <ul class="toc"><li><a href="#install">설치와 시작</a></li><li><a href="#add">카메라 추가</a></li><li><a href="#live">실시간으로 보기</a></li><li><a href="#record">녹화할 내용 고르기</a></li><li><a href="#space">디스크 공간</a></li><li><a href="#playback">녹화 찾기와 저장</a></li><li><a href="#events">이벤트와 문제</a></li><li><a href="#detect">사람, 차량, 동물</a></li><li><a href="#rules">보안 규칙</a></li><li><a href="#count">인원 세기</a></li><li><a href="#network">집에서 휴대폰으로 보기</a></li><li><a href="#copy">두 번째 사본</a></li><li><a href="#account">계정과 구독</a></li><li><a href="#update">업데이트와 제거</a></li><li><a href="#help">문제가 있을 때</a></li></ul>
 <h2 id="install">설치와 시작</h2>

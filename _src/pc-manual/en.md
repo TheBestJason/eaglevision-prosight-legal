@@ -1,10 +1,10 @@
 t: ProSight for Windows: user manual
 d: How to install ProSight on a PC, add RTSP and ONVIF cameras, record, find events, set up security rules and people counting, and look from your phone at home.
 h1: ProSight for Windows: user manual
-lede: From installing to counting people, step by step. For version 0.3.0 (beta).
+lede: From installing to counting people, step by step. For version 0.4.0 (beta).
 toc: Contents
 plus: Plus
-intro: The program is in English, so buttons and settings are given here in bold as they appear on the screen. Parts marked {P} need the ProSight Plus subscription.
+intro: The program speaks English, Simplified Chinese and Persian; you choose in **Settings**. Buttons and settings are given here in bold, with their English names. Parts marked {P} need the ProSight Plus subscription.
 back: About ProSight for Windows
 
 ## install | Install and start

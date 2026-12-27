@@ -6,7 +6,6 @@
 <link rel="icon" href="../../../img/icon.png">
 <link rel="stylesheet" href="../../../site.css">
 <link rel="canonical" href="https://prosight.dimitec.ca/it/windows/manual/">
-<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/">
 <link rel="alternate" hreflang="de" href="https://prosight.dimitec.ca/de/windows/manual/">
 <link rel="alternate" hreflang="fr" href="https://prosight.dimitec.ca/fr/windows/manual/">
 <link rel="alternate" hreflang="es" href="https://prosight.dimitec.ca/es/windows/manual/">
@@ -28,10 +27,10 @@ d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(
 if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
 var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
 var s=null;try{s=localStorage.getItem(K)}catch(x){}
-function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+function go(t){if(t.slice(0,2)==="zh")t="zh-hans";if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
 if(s){if(s!=="en")go(s);return}
 var L=navigator.languages||[navigator.language||""];
-for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(b==="zh")b="zh-hans";if(alt[b]){go(b);return}}
 }catch(e){}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"ProSight per Windows: manuale d’uso","description":"Come installare ProSight sul PC, aggiungere telecamere RTSP e ONVIF, registrare, trovare gli eventi, impostare regole di sicurezza e conteggio, e guardare dal telefono in casa.","url":"https://prosight.dimitec.ca/it/windows/manual/","inLanguage":"it","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
 <style>.manual h2{margin-top:2.75rem;scroll-margin-top:1rem}.manual h3{margin:1.5rem 0 .25rem}.manual li{margin:.4rem 0}.manual ol,.manual ul{padding-left:1.4rem}.manual .shot{margin:1.25rem 0}.manual .shot img{max-width:100%;height:auto}.plus{font-size:.72rem;font-weight:600;border:1px solid var(--line);border-radius:1rem;padding:.05rem .5rem;color:var(--muted);white-space:nowrap;vertical-align:middle}.toc{columns:2 16rem;list-style:none;padding:0!important}@media print{.top,footer{display:none}}</style>
@@ -39,13 +38,13 @@ for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(
 <div class="top"><div class="wrap">
   <a class="brand" href="../../../it/"><img src="../../../img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="../../../it/">Android</a><a href="../">Windows</a><a href="../../../it/faq/">FAQ</a><a href="https://guides.dimitec.ca/it/">Guide telecamere</a>
-    <details class="lang-menu"><summary aria-label="Language">🌐 Italiano</summary><ul><li><a href="../../../windows/manual/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../../de/windows/manual/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../../fr/windows/manual/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../../es/windows/manual/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../../it/windows/manual/" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li><li><a href="../../../nl/windows/manual/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../../pl/windows/manual/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../../tr/windows/manual/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../../ja/windows/manual/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../../ko/windows/manual/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../../id/windows/manual/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../../pt-br/windows/manual/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+    <details class="lang-menu"><summary aria-label="Language">🌐 Italiano</summary><ul><li><a href="../../../de/windows/manual/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../../fr/windows/manual/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../../es/windows/manual/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../../it/windows/manual/" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li><li><a href="../../../nl/windows/manual/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../../pl/windows/manual/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../../tr/windows/manual/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../../ja/windows/manual/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../../ko/windows/manual/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../../id/windows/manual/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../../pt-br/windows/manual/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
   </nav>
 </div></div>
 <main><section><div class="wrap narrow manual">
 <h1>ProSight per Windows: manuale d’uso</h1>
-<p class="lede">Dall’installazione al conteggio delle persone, passo dopo passo. Per la versione 0.3.0 (beta).</p>
-<p class="notice">Il programma è in inglese, quindi pulsanti e impostazioni sono riportati qui in grassetto, come appaiono sullo schermo. Ciò che è segnato con <span class="plus">Plus</span> richiede l’abbonamento ProSight Plus.</p>
+<p class="lede">Dall’installazione al conteggio delle persone, passo dopo passo. Per la versione 0.4.0 (beta).</p>
+<p class="notice">Il programma è in inglese, cinese semplificato e persiano; la lingua si sceglie in <strong lang="en">Settings</strong>. Pulsanti e impostazioni sono riportati qui in grassetto, con il nome inglese. Ciò che è segnato con <span class="plus">Plus</span> richiede l’abbonamento ProSight Plus.</p>
 <p><strong>Indice</strong></p>
 <ul class="toc"><li><a href="#install">Installare e avviare</a></li><li><a href="#add">Aggiungere una telecamera</a></li><li><a href="#live">Guardare in diretta</a></li><li><a href="#record">Scegliere che cosa registrare</a></li><li><a href="#space">Spazio sul disco</a></li><li><a href="#playback">Trovare e salvare una registrazione</a></li><li><a href="#events">Eventi e problemi</a></li><li><a href="#detect">Persone, veicoli e animali</a></li><li><a href="#rules">Regole di sicurezza</a></li><li><a href="#count">Contare le persone</a></li><li><a href="#network">Guardare dal telefono in casa</a></li><li><a href="#copy">Una seconda copia</a></li><li><a href="#account">Account e abbonamento</a></li><li><a href="#update">Aggiornare e disinstallare</a></li><li><a href="#help">Quando qualcosa non funziona</a></li></ul>
 <h2 id="install">Installare e avviare</h2>

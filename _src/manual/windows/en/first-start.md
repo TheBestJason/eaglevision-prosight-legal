@@ -4,6 +4,11 @@ h1: The first start
 lede: Five steps, about ten minutes: a camera, starting with Windows, no sleeping, enough space, and a test.
 When ProSight opens for the first time it shows the **Live** page with "No cameras yet".
 ![first-start.png] The Live page before the first camera is added.
+## language | The language
+ProSight starts in the language of Windows if that is Chinese or Persian, and otherwise in English. To change it, open **Settings** and find **Language**, just above **This program**. The page starts again in the new language. Notifications and the menu beside the clock follow.
+
+The choice belongs to the device. Somebody who [looks from a phone](view-on-a-phone) chooses on the sign-in page. The installer, the steps for identifying a camera, and messages that come word for word from Windows stay in English.
+
 ## camera | 1. Add a camera
 Choose **Add camera** and follow [Add a camera](add-a-camera). A new camera starts recording at once, around movement.
 ## autostart | 2. Start with Windows

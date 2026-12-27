@@ -4,6 +4,6 @@
  "guides": "https://guides.dimitec.ca/",
  "manuals": [
   { "id": "android", "path": "manual/", "img": "img/manual/", "app": "EagleVision ProSight", "os": "Android 8.0 or later", "date": "2026-12-26" },
-  { "id": "windows", "path": "windows/manual/", "img": "img/pc/manual/", "app": "EagleVision ProSight for Windows", "os": "Windows 10, Windows 11", "date": "2026-12-26", "old": {"install": "install/", "add": "add-a-camera/", "live": "live-view/", "record": "recording-modes/", "space": "storage-space/", "playback": "playback/", "events": "events/", "detect": "detection/", "rules": "security-rules/", "count": "counting-line/", "network": "network-viewing/", "copy": "second-copy/", "account": "account/", "update": "update/", "help": "camera-problems/"} }
+  { "id": "windows", "own": ["zh", "fa"], "path": "windows/manual/", "img": "img/pc/manual/", "app": "EagleVision ProSight for Windows", "os": "Windows 10, Windows 11", "date": "2026-12-26", "old": {"install": "install/", "add": "add-a-camera/", "live": "live-view/", "record": "recording-modes/", "space": "storage-space/", "playback": "playback/", "events": "events/", "detect": "detection/", "rules": "security-rules/", "count": "counting-line/", "network": "network-viewing/", "copy": "second-copy/", "account": "account/", "update": "update/", "help": "camera-problems/"} }
  ]
 }

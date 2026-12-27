@@ -1,10 +1,10 @@
 t: ProSight voor Windows: handleiding
 d: ProSight op een pc installeren, RTSP- en ONVIF-camera’s toevoegen, opnemen, gebeurtenissen vinden, beveiligingsregels en personen tellen instellen, en thuis op je telefoon kijken.
 h1: ProSight voor Windows: handleiding
-lede: Van installeren tot personen tellen, stap voor stap. Voor versie 0.3.0 (bèta).
+lede: Van installeren tot personen tellen, stap voor stap. Voor versie 0.4.0 (bèta).
 toc: Inhoud
 plus: Plus
-intro: Het programma is in het Engels. Knoppen en instellingen staan hier daarom vet, zoals je ze op het scherm ziet. Wat met {P} is gemarkeerd, hoort bij het ProSight Plus-abonnement.
+intro: Het programma is er in het Engels, vereenvoudigd Chinees en Perzisch; je kiest de taal onder **Settings**. Knoppen en instellingen staan hier vet, met hun Engelse naam. Wat met {P} is gemarkeerd, hoort bij het ProSight Plus-abonnement.
 back: Over ProSight voor Windows
 
 ## install | Installeren en starten

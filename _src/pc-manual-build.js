@@ -1,10 +1,12 @@
 // Builds windows/manual/index.html and <lang>/windows/manual/index.html from _src/pc-manual/<lang>.md.
 // Refuses a language whose structure or English button names differ from en.md.
-// Run: node _src/pc-manual-build.js [lang...]
+// The short manual. Languages that have the full one (_src/manual/windows/<lang>) are left to manual-build.js.
+// Run: node _src/pc-manual-build.js [lang...], then node _src/manual-build.js
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), SITE = 'https://prosight.dimitec.ca';
 const F = require('./faq-i18n.js'), R = require('./pc-release.json');
-const LANGS = Object.keys(F), only = process.argv.slice(2);
+const FULL = l => fs.existsSync(path.join(__dirname, 'manual/windows', l, '_index.md'));
+const LANGS = Object.keys(F).filter(l => !FULL(l) && fs.existsSync(path.join(__dirname, 'pc-manual', `${l}.md`))), only = process.argv.slice(2);
 const tag = l => (l === 'pt-br' ? 'pt-BR' : l);
 const dir = l => (l === 'en' ? 'windows/manual/' : `${l}/windows/manual/`);
 const url = l => `${SITE}/${dir(l)}`;

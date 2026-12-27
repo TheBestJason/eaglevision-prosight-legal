@@ -35,6 +35,11 @@ lede: For looking things up. The links lead to the explanations.
 | Password | None | 10 to 200 characters |
 | Rights | **Look only**. The first is an admin | Two choices |
 | Cameras | **All, also those added later** | All, or single ones |
+## language | Settings page: Language
+
+| Setting | Default | Range |
+| [Language](first-start#language) | The language of Windows or of the browser, otherwise English | English, 简体中文, فارسی |
+
 ## program | Settings page: This program
 | Setting | Default | Range |
 | [Start with Windows and record in the background](first-start#autostart) | Off | On, off |

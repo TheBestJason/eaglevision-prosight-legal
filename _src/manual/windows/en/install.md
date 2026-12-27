@@ -3,7 +3,7 @@ d: How to download and install ProSight on Windows 10 or 11, what the unknown pu
 h1: Installing
 lede: One installer, no administrator needed. Windows warns about an unknown publisher, because the beta is not signed yet.
 ## download | Download
-Get the installer only from the [ProSight for Windows](https://prosight.dimitec.ca/windows/) page. The file is called `ProSight-Setup-0.3.0.exe`. The page also shows its SHA-256 number. To compare it, open PowerShell in the folder with the file and type `Get-FileHash ProSight-Setup-0.3.0.exe`. If the two numbers differ, do not open the file. Download it again.
+Get the installer only from the [ProSight for Windows](https://prosight.dimitec.ca/windows/) page. The file is called `ProSight-Setup-0.4.0.exe`. The page also shows its SHA-256 number. To compare it, open PowerShell in the folder with the file and type `Get-FileHash ProSight-Setup-0.4.0.exe`. If the two numbers differ, do not open the file. Download it again.
 ## warning | The warning by Windows
 Windows shows a warning about an unknown publisher. It appears because this beta version has no publisher's signature yet. If you downloaded the file from the page above, choose **More info** and then **Run anyway**.
 > If Smart App Control is switched on, expect Windows to block the installer or parts of the program. Leave your protection switched on. Do not turn off Smart App Control, your virus scanner or any other protection for ProSight. Wait for the version that is being prepared for the Microsoft Store.

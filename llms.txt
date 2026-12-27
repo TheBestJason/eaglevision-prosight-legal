@@ -9,14 +9,15 @@ Key facts:
 - Old devices: an old Android phone or tablet (Android 8.0 or later) can be a camera monitoring screen. Plugged in with the app open, the screen stays on. The phone or tablet is the screen, not the camera.
 - Privacy: video and sound go from the camera to the phone over the user's own network, not through Dimitec's servers. Person and sound detection run on the phone.
 - Limits: the phone and cameras must be on the same network (no remote viewing); the Android app is a viewer, not a 24/7 recorder or NVR; the app interface is in English.
-- ProSight for Windows (beta): a separate program that turns a Windows 10/11 PC into a recorder (NVR) for RTSP and ONVIF cameras. Records all the time or around movement, recognises people, vehicles and animals on the PC, with zones, lines and other security rules, people counting, and viewing from a browser in the home network. Not signed yet; interface in English; no viewing from outside the home network. https://prosight.dimitec.ca/windows/
+- ProSight for Windows (beta): a separate program that turns a Windows 10/11 PC into a recorder (NVR) for RTSP and ONVIF cameras. Records all the time or around movement, recognises people, vehicles and animals on the PC, with zones, lines and other security rules, people counting, and viewing from a browser in the home network. Not signed yet; interface in English, Simplified Chinese and Persian; no viewing from outside the home network. https://prosight.dimitec.ca/windows/
 - Get it: https://play.google.com/store/apps/details?id=com.dimitec.prosight
 - Support: support@dimitec.ca
 
 ## Pages
 
 - [ProSight for Windows, beta](https://prosight.dimitec.ca/windows/): recording program for the PC, what it does and does not do, download (also at /<lang>/windows/)
-- [ProSight for Windows, user manual](https://prosight.dimitec.ca/windows/manual/): installing, adding cameras, recording, finding events, security rules, people counting, viewing at home, troubleshooting (also at /<lang>/windows/manual/)
+- [ProSight for Windows, user manual](https://prosight.dimitec.ca/windows/manual/): 57 chapters with pictures on installing, adding cameras, recording, finding events, security rules, people counting, viewing at home, every setting with default and range, troubleshooting. On one page: https://prosight.dimitec.ca/windows/manual/print/
+- [ProSight for Android, user manual](https://prosight.dimitec.ca/manual/): 33 chapters with pictures on every screen, button and setting. On one page: https://prosight.dimitec.ca/manual/print/
 - [Home](https://prosight.dimitec.ca/): the Android app, features, supported brands, privacy and limits
 - [FAQ](https://prosight.dimitec.ca/faq/): short answers to common questions (also in German, French, Spanish, Italian, Dutch, Polish, Turkish, Japanese, Korean, Indonesian, Brazilian Portuguese, Simplified Chinese and Persian at /<lang>/faq/)
 - [ProSight vs tinyCam, IP Cam Viewer and Onvier](https://prosight.dimitec.ca/alternatives/)

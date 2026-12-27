@@ -1,4 +1,5 @@
 {
- "en": { "name": "English", "manual": "User manual", "guides": "Camera guides", "contents": "Contents", "here": "On this page", "prev": "Previous", "next": "Next", "print": "The whole manual on one page, for printing or saving as PDF", "plus": "Plus", "privacy": "Privacy", "terms": "Terms" },
- "zh": { "name": "简体中文", "manual": "使用说明书", "guides": "摄像头设置指南", "contents": "目录", "here": "本页内容", "prev": "上一页", "next": "下一页", "print": "整本说明书放在一页，可打印或存为 PDF", "plus": "Plus", "privacy": "隐私政策", "terms": "服务条款" }
+ "en": {"name":"English","manual":"User manual","guides":"Camera guides","contents":"Contents","here":"On this page","prev":"Previous","next":"Next","print":"The whole manual on one page, for printing or saving as PDF","plus":"Plus","privacy":"Privacy","terms":"Terms"},
+ "zh": {"name":"简体中文","manual":"使用说明书","guides":"摄像头设置指南","contents":"目录","here":"本页内容","prev":"上一页","next":"下一页","print":"整本说明书放在一页，可打印或存为 PDF","plus":"Plus","privacy":"隐私政策","terms":"服务条款"},
+ "fa": {"name":"فارسی","manual":"راهنمای کاربر","guides":"راهنمای دوربین‌ها","contents":"فهرست","here":"در این صفحه","prev":"قبلی","next":"بعدی","print":"کل راهنما در یک صفحه، برای چاپ یا ذخیره به‌صورت PDF","plus":"Plus","privacy":"حریم خصوصی","terms":"شرایط استفاده"}
 }

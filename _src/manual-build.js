@@ -40,7 +40,8 @@ function read(file) {
   return { meta, body: lines.slice(i) };
 }
 const kind = x => /^## /.test(x) ? 'h2 ' + x.slice(3).split(' | ')[0] : /^### /.test(x) ? 'h3' : /^\d+\. /.test(x) ? 'ol' : /^- /.test(x) ? 'ul' : /^> /.test(x) ? 'note' : /^!\[/.test(x) ? x.match(/^!\[[^\]]+\]/)[0] : /^\|/.test(x) ? 'row' + x.split('|').length : 'p';
-const signs = x => JSON.stringify([[...x.matchAll(/\*\*(.+?)\*\*/g)].map(m => m[1]).sort(), [...x.matchAll(/`(.+?)`/g)].map(m => m[1]).sort(), [...x.matchAll(/\]\((.+?)\)/g)].map(m => m[1]).sort(), (x.match(/\{P\}/g) || []).length]);
+// own: the program itself speaks that language, so its button names differ and only their number is compared
+const signs = (x, own) => JSON.stringify([own ? [...x.matchAll(/\*\*(.+?)\*\*/g)].length : [...x.matchAll(/\*\*(.+?)\*\*/g)].map(m => m[1]).sort(), [...x.matchAll(/`(.+?)`/g)].map(m => m[1]).sort(), [...x.matchAll(/\]\((.+?)\)/g)].map(m => m[1]).sort(), (x.match(/\{P\}/g) || []).length]);
 
 const urls = [];
 for (const man of manuals) {
@@ -55,7 +56,7 @@ for (const man of manuals) {
     const e = docs.en[s], d = docs[l][s], at = `${man.id}/${l}/${s}`;
     for (const k of ['t', 'd', 'h1', 'lede']) if (!d.meta[k]) fail(`${at}: no ${k}`);
     if (l !== 'en') { if (d.body.length !== e.body.length) fail(`${at}: ${d.body.length} blocks, English has ${e.body.length}`);
-      e.body.forEach((x, i) => { const y = d.body[i] || ''; if (kind(x) !== kind(y)) fail(`${at} block ${i}: ${kind(y)}, not ${kind(x)}: ${y.slice(0, 50)}`); else if (signs(x) !== signs(y)) fail(`${at} block ${i}: names or links differ: ${y.slice(0, 60)}`); }); }
+      e.body.forEach((x, i) => { const y = d.body[i] || ''; if (kind(x) !== kind(y)) fail(`${at} block ${i}: ${kind(y)}, not ${kind(x)}: ${y.slice(0, 50)}`); else if (signs(x, (man.own || []).includes(l)) !== signs(y, (man.own || []).includes(l))) fail(`${at} block ${i}: names or links differ: ${y.slice(0, 60)}`); }); }
     for (const x of d.body) { const im = x.match(/^!\[([^\]]+)\]/); if (im && !fs.existsSync(path.join(ROOT, man.img, im[1]))) fail(`${at}: no picture ${im[1]}`);
       for (const m of x.matchAll(/\]\((.+?)\)/g)) { if (/^(https?:|mailto:|\.\.?\/)/.test(m[1])) continue; const [p, a] = m[1].split('#'), t = p || s; if (!all.includes(t)) fail(`${at}: no page ${m[1]}`); else if (a && !ids(t).has(a)) fail(`${at}: no heading ${m[1]}`); } }
   }
