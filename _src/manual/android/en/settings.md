@@ -7,7 +7,7 @@ lede: Every entry of the Settings screen, with its choices and what is set when 
 
 ![settings-right.jpg] Further down on both sides: the slider of Sound detection, how long alerts are kept, temperature and legal texts
 
-![settings-bottom.jpg] The end of the page: About, Sign Out and Factory Reset
+![settings-bottom.jpg] The end of the page: About, Sign Out and Reset to factory defaults
 
 ## left | Left half
 
@@ -16,7 +16,7 @@ lede: Every entry of the Settings screen, with its choices and what is set when 
 | Alert History | Opens the list of alerts | | [Alert history](alert-history) |
 | Motion detection | On, off | On | [Motion alerts](motion-alerts) |
 | Sound detection {P} | On, off, two sliders | On, 18 dB, 1.5 s | [Sound detection](sound-detection) |
-| Person detection {P} | On, off | On | [Person detection(person-detection) |
+| Person detection {P} | On, off | On | [Person detection](person-detection) |
 | Watch every camera {P} | On, off | Off | [Watch every camera](watch-every-camera) |
 | Eight-camera grid {P} | On, off | Off | [Several cameras at once](several-cameras#eight) |
 | Jump to the camera that detects | On, off | On | [Jump](watch-every-camera#jump) |

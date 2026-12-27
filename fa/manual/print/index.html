@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EagleVision ProSight برای اندروید: راهنمای کاربر</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/fa/"><img src="/img/icon.png" alt=""><bdi dir="ltr">ProSight</bdi></a>
+  <nav aria-label="Site"><a href="/fa/manual/">راهنمای کاربر</a><a href="https://guides.dimitec.ca/fa/">راهنمای دوربین‌ها</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 فارسی</summary><ul><li><a href="/manual/" hreflang="en" lang="en" data-lang="en"><bdi dir="ltr">English</bdi></a></li><li><a href="/zh/manual/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/fa/manual/" hreflang="fa" lang="fa" data-lang="fa" aria-current="true">فارسی</a></li></ul></details>
+  </nav>
+</div></div>
+<main class="manual book-print"><div class="wrap narrow"><h1><bdi dir="ltr">EagleVision ProSight</bdi> برای اندروید: راهنمای کاربر</h1><p class="lede">همهٔ صفحه‌ها، دکمه‌ها و تنظیمات برنامهٔ اندروید، همراه با تصویر. از اولین دوربین شروع کنید یا یک‌راست به فصلی بروید که لازم دارید.</p><p>این راهنما دربارهٔ نسخهٔ 0.2.15 است. صفحه‌های خود برنامه به زبان انگلیسی هستند. به همین دلیل نام دکمه‌ها در این راهنما به انگلیسی و درست همان‌طور آمده است که روی صفحه می‌بینید.</p>
+<p>امکاناتی که علامت <span class="plus"><bdi dir="ltr">Plus</bdi></span> دارند بخشی از <bdi dir="ltr">ProSight Plus</bdi> هستند. بقیه بدون آن هم کار می‌کنند.</p>
+<p class="notice"><bdi dir="ltr">ProSight</bdi> ابزاری کمکی برای پایش است، نه سیستم دزدگیر. تصویر را نشان می‌دهد، ضبط می‌کند و هشدار می‌دهد؛ با هیچ‌کس تماس نمی‌گیرد.</p>
+<p>تصویرها خود برنامهٔ واقعی را نشان می‌دهند. تصویر دوربین‌ها در آن‌ها نمایشی است.</p>
+
+<ol class="ptoc"><li><a href="#what-you-need">چه لازم دارید</a></li><li><a href="#install-and-create-account">نصب برنامه و ساختن حساب</a></li><li><a href="#first-camera">اولین دوربین شما</a></li><li><a href="#find-your-way">آشنایی با صفحه‌ها</a></li><li><a href="#pair-a-camera">جفت کردن دوربین</a></li><li><a href="#camera-passwords">رمز عبور دوربین</a></li><li><a href="#add-by-rtsp-url">افزودن دوربین با نشانی <bdi dir="ltr">RTSP</bdi></a></li><li><a href="#manual-setup">تنظیم دستی (پیشرفته)</a></li><li><a href="#edit-or-remove-a-camera">تغییر یا حذف دوربین</a></li><li><a href="#supported-brands">برندهایی که برنامه می‌شناسد</a></li><li><a href="#live-view">نمای زنده</a></li><li><a href="#several-cameras">چند دوربین هم‌زمان</a></li><li><a href="#sequence"><bdi dir="ltr">Sequence</bdi>: نمایش نوبتی دوربین‌ها</a></li><li><a href="#hd-and-sd"><bdi dir="ltr">HD</bdi> و <bdi dir="ltr">SD</bdi></a></li><li><a href="#zoom">زوم روی تصویر</a></li><li><a href="#move-a-camera">حرکت دادن دوربین</a></li><li><a href="#talk">صحبت از راه دوربین</a></li><li><a href="#snapshots">عکس گرفتن</a></li><li><a href="#recording">ضبط ویدئو</a></li><li><a href="#motion-alerts">هشدار حرکت</a></li><li><a href="#person-detection">تشخیص انسان</a></li><li><a href="#sound-detection">تشخیص صدا <bdi dir="ltr">(Sound detection)</bdi></a></li><li><a href="#watch-every-camera">پایش همهٔ دوربین‌ها</a></li><li><a href="#alert-type">چطور خبردار می‌شوید</a></li><li><a href="#alert-history">تاریخچهٔ هشدارها</a></li><li><a href="#background">هشدارها هنگام کار برنامه در پس‌زمینه</a></li><li><a href="#account">حساب شما</a></li><li><a href="#settings">همهٔ تنظیمات در یک نگاه</a></li><li><a href="#image"><bdi dir="ltr">Image</bdi>: روشنایی و روانی تصویر</a></li><li><a href="#old-phone-as-screen">گوشی یا تبلت قدیمی به‌عنوان صفحه‌نمایش</a></li><li><a href="#troubleshooting">رفع اشکال</a></li><li><a href="#privacy">داده‌های شما کجاست</a></li><li><a href="#glossary">واژه‌نامه</a></li></ol>
+<section id="what-you-need" class="ch"><p class="crumb">شروع کار</p><h2>چه لازم دارید</h2><p class="lede">یک گوشی یا تبلت اندرویدی، یک دوربین <bdi dir="ltr">IP</bdi> که <bdi dir="ltr">RTSP</bdi> یا <bdi dir="ltr">ONVIF</bdi> داشته باشد، و یک شبکهٔ وای‌فای مشترک برای هر دو.</p><h3 id="what-you-need--phone">گوشی یا تبلت</h3>
+<div class="tw"><table><thead><tr><th scope="col">مورد</th><th scope="col">آنچه لازم است</th></tr></thead><tbody>
+<tr><td>نسخهٔ اندروید</td><td>اندروید 8.0 یا بالاتر. <strong lang="en"><bdi dir="ltr">Watch every camera</bdi></strong> (پایش همهٔ دوربین‌ها) به اندروید 10 یا بالاتر نیاز دارد.</td></tr>
+<tr><td>صفحه‌نمایش</td><td>هر گوشی یا تبلتی. در گوشی، صفحهٔ ورود عمودی است و همهٔ صفحه‌های بعدی افقی. تبلت را هر طور بخواهید می‌توانید بگیرید.</td></tr>
+<tr><td>اینترنت</td><td>برای ساختن حساب و ورود به آن لازم است. خود تصویر دوربین از راه وای‌فای خودتان می‌آید.</td></tr>
+<tr><td>میکروفون</td><td>فقط برای صحبت از راه دوربین.</td></tr>
+<tr><td>حسگر اثر انگشت</td><td>فقط برای ورود با اثر انگشت.</td></tr>
+</tbody></table></div>
+<p>دستگاه قدیمی‌تری که هنوز با اندروید 8 کار می‌کند می‌تواند صفحه‌نمایش دائمی شما شود. <a href="#old-phone-as-screen">استفاده از گوشی یا تبلت قدیمی به‌عنوان صفحه‌نمایش</a> را ببینید.</p>
+<h3 id="what-you-need--camera">دوربین</h3>
+<p>دوربین باید استریم ویدئوی <bdi dir="ltr">RTSP</bdi> داشته باشد. بیشتر دوربین‌هایی که نام <bdi dir="ltr">ONVIF</bdi> را دارند این‌طورند. برنامه با <bdi dir="ltr">ONVIF</bdi> دوربین را پیدا می‌کند، وارد آن می‌شود و می‌فهمد چه امکاناتی دارد؛ تصویر و صدا با <bdi dir="ltr">RTSP</bdi> می‌آید.</p>
+<div class="tw"><table><thead><tr><th scope="col">امکان</th><th scope="col">آنچه دوربین باید داشته باشد</th></tr></thead><tbody>
+<tr><td>تصویر زنده</td><td><bdi dir="ltr">RTSP</bdi></td></tr>
+<tr><td>جست‌وجوی خودکار</td><td><bdi dir="ltr">ONVIF</bdi> روشن، یا پورت <bdi dir="ltr">RTSP</bdi> که پاسخ بدهد</td></tr>
+<tr><td>صدا</td><td>میکروفون، که در تنظیمات دوربین روشن باشد</td></tr>
+<tr><td>صحبت از راه دوربین</td><td>بلندگویی که از راه <bdi dir="ltr">ONVIF</bdi> یا <bdi dir="ltr">RTSP</bdi> صدا بپذیرد</td></tr>
+<tr><td>حرکت دادن دوربین</td><td>موتور، و کنترل آن با <bdi dir="ltr">ONVIF</bdi></td></tr>
+<tr><td><bdi dir="ltr">HD</bdi> و <bdi dir="ltr">SD</bdi></td><td>استریم دوم و کوچک‌تر</td></tr>
+</tbody></table></div>
+<p>دوربین‌هایی که فقط با فضای ابری سازنده کار می‌کنند، و دوربین‌های باتری‌داری که بین رویدادها به خواب می‌روند، معمولاً استریم <bdi dir="ltr">RTSP</bdi> ندارند و نمی‌شود از آن‌ها استفاده کرد. <a href="https://guides.dimitec.ca/fa/">راهنمای دوربین‌ها</a> برای هر برند می‌گوید چه چیزی را باید روشن کنید.</p>
+<h3 id="what-you-need--network">شبکه</h3>
+<p>گوشی و دوربین باید در یک شبکهٔ محلی باشند. اگر دوربین با کابل و گوشی با وای‌فای به یک روتر (مودم) وصل باشند، مشکلی نیست. این‌ها مانع کار می‌شوند:</p>
+<ul>
+<li>شبکهٔ مهمان، که دستگاه‌ها را از هم جدا نگه می‌دارد</li>
+<li>تنظیمی در روتر با نام <bdi dir="ltr">client isolation</bdi> یا <bdi dir="ltr">AP isolation</bdi> یا <bdi dir="ltr">wireless isolation</bdi></li>
+<li><bdi dir="ltr">VPN</bdi> روی گوشی</li>
+<li>روتر دومی پشت روتر اول، که دو شبکهٔ جدا می‌سازد</li>
+</ul>
+<p>وقتی بیرون از خانه هستید، برنامه دوربین‌های شما را نشان نمی‌دهد.</p>
+</section>
+<section id="install-and-create-account" class="ch"><p class="crumb">شروع کار</p><h2>نصب برنامه و ساختن حساب</h2><p class="lede">برنامه را از <bdi dir="ltr">Google Play</bdi> نصب کنید، نام، ایمیل و رمز عبور را وارد کنید و کدی را که با ایمیل می‌رسد بنویسید.</p><h3 id="install-and-create-account--install">نصب برنامه</h3>
+<ol>
+<li>در گوشی یا تبلتی که قرار است صفحه‌نمایش باشد، <a href="https://play.google.com/store/apps/details?id=com.dimitec.prosight"><bdi dir="ltr">ProSight</bdi> را در <bdi dir="ltr">Google Play</bdi></a> باز کنید.</li>
+<li>روی <bdi dir="ltr">Install</bdi> (نصب) بزنید و بعد برنامه را باز کنید.</li>
+<li>حساب بسازید، یا اگر حساب دارید وارد شوید. در گوشی، بعد از این مرحله صفحه افقی می‌شود.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/welcome.jpg"><img src="/img/manual/welcome.jpg" width="640" height="1422" style="max-width:min(100%,360px)" loading="lazy" alt="نخستین صفحه"></a><figcaption>نخستین صفحه</figcaption></figure>
+<p>اندروید برای فرستادن اعلان اجازه می‌خواهد. اجازه بدهید، وگرنه وقتی برنامهٔ دیگری باز است هشدارها دیده نمی‌شوند. بعداً می‌توانید این اجازه را در تنظیمات خود اندروید برای این برنامه تغییر دهید.</p>
+<h3 id="install-and-create-account--create">ساختن حساب</h3>
+<ol>
+<li>روی <strong lang="en"><bdi dir="ltr">Create Account</bdi></strong> (ساختن حساب) بزنید.</li>
+<li>نام، ایمیل و رمز عبوری با دست‌کم 8 نویسه وارد کنید و رمز را یک بار دیگر بنویسید.</li>
+<li>شرایط استفاده و سیاست حریم خصوصی را بخوانید و کادر را علامت بزنید.</li>
+<li>روی <strong lang="en"><bdi dir="ltr">Create Account</bdi></strong> بزنید.</li>
+<li>ایمیلی را که از برنامه رسیده باز کنید و کد داخل آن را وارد کنید.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/sign-up.jpg"><img src="/img/manual/sign-up.jpg" width="640" height="1422" style="max-width:min(100%,360px)" loading="lazy" alt="ساختن حساب"></a><figcaption>ساختن حساب</figcaption></figure>
+<p class="notice">کد اول بعد از یک روز از کار می‌افتد. اگر قدیمی شده است، در همان صفحه کد تازه بخواهید. اگر چیزی نرسید، پوشهٔ هرزنامه را هم نگاه کنید.</p>
+<h3 id="install-and-create-account--sign-in">ورود</h3>
+<p>دفعهٔ بعد که برنامه را باز کنید، شما را به یاد دارد. اگر از حساب خارج شده‌اید، روی <strong lang="en"><bdi dir="ltr">Sign In</bdi></strong> (ورود) بزنید و ایمیل و رمز عبور را وارد کنید.</p>
+<figure class="shot"><a href="/img/manual/sign-in.jpg"><img src="/img/manual/sign-in.jpg" width="640" height="1422" style="max-width:min(100%,360px)" loading="lazy" alt="ورود به حساب"></a><figcaption>ورود به حساب</figcaption></figure>
+<p>با اثر انگشت هم می‌توانید وارد شوید. <a href="#account--fingerprint">ورود با اثر انگشت</a> را ببینید.</p>
+<h3 id="install-and-create-account--forgot">فراموش کردن رمز عبور</h3>
+<ol>
+<li>در صفحهٔ ورود، ایمیل خود را بنویسید و روی <strong lang="en"><bdi dir="ltr">Forgot password?</bdi></strong> (رمز را فراموش کرده‌اید؟) بزنید.</li>
+<li>ایمیل را باز کنید و کد را کپی کنید.</li>
+<li>کد و رمز عبور تازه را وارد کنید.</li>
+</ol>
+<h3 id="install-and-create-account--several">بیش از یک گوشی</h3>
+<p>در گوشی یا تبلت دیگر با همان حساب وارد شوید تا تنظیمات و دوربین‌های شما به آن برسد. <a href="#account--backup">تنظیمات و دوربین‌ها در حساب شما</a> را ببینید.</p>
+</section>
+<section id="first-camera" class="ch"><p class="crumb">شروع کار</p><h2>اولین دوربین شما</h2><p class="lede">کوتاه‌ترین راه از برنامهٔ نصب‌شده تا تصویر زنده.</p><h3 id="first-camera--steps">مرحله به مرحله</h3>
+<ol>
+<li>دوربین را یک بار در برنامه یا صفحهٔ وب سازنده‌اش راه‌اندازی کنید تا به وای‌فای شما وصل باشد و رمز عبور داشته باشد.</li>
+<li>همان‌جا دنبال تنظیمی به نام <bdi dir="ltr">ONVIF</bdi> یا <bdi dir="ltr">RTSP</bdi> بگردید و آن را روشن کنید. در بسیاری از دوربین‌ها این تنظیم از اول خاموش است. <a href="https://guides.dimitec.ca/fa/">راهنمای دوربین‌ها</a> جای آن را نشان می‌دهد.</li>
+<li>در <bdi dir="ltr">ProSight</bdi> زبانهٔ <strong lang="en"><bdi dir="ltr">Devices</bdi></strong> (دستگاه‌ها) را باز کنید. جست‌وجو خودبه‌خود شروع می‌شود.</li>
+<li>دوربین را در فهرست پیدا کنید و روی <strong lang="en"><bdi dir="ltr">Pair</bdi></strong> (جفت کردن) بزنید.</li>
+<li>نام کاربری و رمز عبور خود دوربین را وارد کنید، نه حساب <bdi dir="ltr">ProSight</bdi> را، و روی <strong lang="en"><bdi dir="ltr">Pair</bdi></strong> بزنید.</li>
+<li>صبر کنید تا برنامه استریم را بررسی کند. پیام <strong lang="en"><bdi dir="ltr">Pairing Success</bdi>!</strong> (جفت شد) می‌گوید دوربین در کدام جایگاه قرار گرفته است.</li>
+<li><strong lang="en"><bdi dir="ltr">Live</bdi></strong> (زنده) را باز کنید.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/search-found.jpg"><img src="/img/manual/search-found.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="دوربین‌هایی که در شبکه پیدا شده‌اند"></a><figcaption>دوربین‌هایی که در شبکه پیدا شده‌اند</figcaption></figure>
+<figure class="shot"><a href="/img/manual/live-single.jpg"><img src="/img/manual/live-single.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="تصویر زنده"></a><figcaption>تصویر زنده</figcaption></figure>
+<h3 id="first-camera--not-found">اگر دوربین در فهرست نیست</h3>
+<p>یک بار روی <strong lang="en"><bdi dir="ltr">Search again</bdi></strong> (جست‌وجوی دوباره) بزنید. اگر باز هم پیدا نشد، به بخش <a href="#troubleshooting--not-found">دوربین پیدا نمی‌شود</a> بروید یا آن را با نشانی‌اش اضافه کنید: <a href="#add-by-rtsp-url">افزودن دوربین با نشانی <bdi dir="ltr">RTSP</bdi></a>.</p>
+<h3 id="first-camera--next">بعد چه کنید</h3>
+<ul>
+<li>بقیهٔ دوربین‌ها را هم جفت کنید؛ در مجموع تا هشت دوربین.</li>
+<li>جلوی دوربین راه بروید تا مطمئن شوید <a href="#motion-alerts">هشدار حرکت</a> به شما می‌رسد.</li>
+<li>اگر دستگاه باید تمام روز کار کند، آن را به شارژر وصل کنید.</li>
+</ul>
+</section>
+<section id="find-your-way" class="ch"><p class="crumb">شروع کار</p><h2>آشنایی با صفحه‌ها</h2><p class="lede">نواری در سمت چپ شما را به همه‌جا می‌رساند. تصویر زنده همیشه فقط یک لمس فاصله دارد.</p><h3 id="find-your-way--tabs">زبانه‌ها</h3>
+<figure class="shot"><a href="/img/manual/live-quad.jpg"><img src="/img/manual/live-quad.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="نوار سمت چپ، و چهار دوربین در کنار آن"></a><figcaption>نوار سمت چپ، و چهار دوربین در کنار آن</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">زبانه</th><th scope="col">چه چیزی را باز می‌کند</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Live</bdi> (زنده)</td><td><a href="#live-view">نمای زندهٔ</a> دوربین‌های شما</td></tr>
+<tr><td><bdi dir="ltr">Alerts</bdi> (هشدارها)</td><td><a href="#alert-history">تاریخچهٔ هشدارها</a>. نقطهٔ کهربایی یعنی هشدارهایی هست که هنوز ندیده‌اید.</td></tr>
+<tr><td><bdi dir="ltr">Devices</bdi> (دستگاه‌ها)</td><td><a href="#pair-a-camera">جفت کردن، تغییر و حذف دوربین‌ها</a></td></tr>
+<tr><td><bdi dir="ltr">Settings</bdi> (تنظیمات)</td><td><a href="#settings">همهٔ تنظیمات</a></td></tr>
+<tr><td><bdi dir="ltr">Account</bdi> (حساب)</td><td><a href="#account">حساب شما</a>، اثر انگشت و پشتیبان</td></tr>
+<tr><td><bdi dir="ltr">More</bdi> (بیشتر)</td><td><bdi dir="ltr">Image</bdi> (تصویر)، <bdi dir="ltr">Support</bdi> (پشتیبانی) و نسخهٔ برنامه</td></tr>
+</tbody></table></div>
+<h3 id="find-your-way--more">زبانهٔ <bdi dir="ltr">More</bdi></h3>
+<figure class="shot"><a href="/img/manual/more.jpg"><img src="/img/manual/more.jpg" width="1600" height="374" style="max-width:min(100%,1600px)" loading="lazy" alt="زبانهٔ More"></a><figcaption>زبانهٔ <bdi dir="ltr">More</bdi></figcaption></figure>
+<p><strong lang="en"><bdi dir="ltr">Image</bdi></strong> (تصویر) تنظیم <a href="#image">روشنایی و روانی ویدئو</a> را باز می‌کند. <strong lang="en"><bdi dir="ltr">Support</bdi></strong> (پشتیبانی) پاسخ‌های کوتاه به پرسش‌های رایج و نشانی پشتیبانی را نشان می‌دهد. خط آخر نسخهٔ نصب‌شده است؛ پشتیبانی آن را از شما می‌پرسد.</p>
+<h3 id="find-your-way--back">برگشتن</h3>
+<p>در گوشی، پیکان بالا سمت چپ صفحه یک مرحله به عقب برمی‌گردد. زدن روی زبانه هم همین کار را می‌کند. در نمای زنده، زدن روی پیکان تصویر را می‌بندد؛ هشدارها همچنان کار می‌کنند، همان‌طور که در <a href="#background">هشدارها هنگام کار برنامه در پس‌زمینه</a> آمده است.</p>
+</section>
+<section id="pair-a-camera" class="ch"><p class="crumb">دوربین‌ها</p><h2>جفت کردن دوربین</h2><p class="lede">برنامه شبکهٔ خودتان را جست‌وجو می‌کند، هر چه پیدا کند فهرست می‌کند و رمز عبور دوربین را می‌پرسد.</p><h3 id="pair-a-camera--open">باز کردن صفحهٔ جفت‌سازی</h3>
+<p>زبانهٔ <strong lang="en"><bdi dir="ltr">Devices</bdi></strong> (دستگاه‌ها) را باز کنید. نیمهٔ چپ دوربین‌های پیداشده را نشان می‌دهد و نیمهٔ راست دوربین‌هایی را که از قبل دارید.</p>
+<figure class="shot"><a href="/img/manual/search-found.jpg"><img src="/img/manual/search-found.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="دوربین‌های پیداشده در سمت چپ، دوربین‌های جفت‌شده در سمت راست"></a><figcaption>دوربین‌های پیداشده در سمت چپ، دوربین‌های جفت‌شده در سمت راست</figcaption></figure>
+<h3 id="pair-a-camera--search">جست‌وجو چطور کار می‌کند</h3>
+<p>جست‌وجو با باز شدن صفحه شروع می‌شود و هم‌زمان از دو راه پیش می‌رود:</p>
+<ul>
+<li>از همهٔ دستگاه‌های شبکه می‌خواهد خود را با <bdi dir="ltr">ONVIF</bdi> معرفی کنند. این کار معمولاً حدود یک ثانیه طول می‌کشد.</li>
+<li>همهٔ نشانی‌های شبکهٔ شما را هم امتحان می‌کند و آن‌هایی را نگه می‌دارد که واقعاً مثل دوربین پاسخ می‌دهند. کنار این موردها عبارت <bdi dir="ltr">&quot;found by scan&quot;</bdi> (پیداشده با پیمایش) نوشته شده است.</li>
+</ul>
+<p>جست‌وجو هرگز رمزی را امتحان نمی‌کند. اگر چیزی را در دوربین یا روتر تغییر دادید، روی <strong lang="en"><bdi dir="ltr">Search again</bdi></strong> (جست‌وجوی دوباره) بزنید.</p>
+<div class="tw"><table><thead><tr><th scope="col">در فهرست</th><th scope="col">معنی</th></tr></thead><tbody>
+<tr><td>خط اول</td><td>نام یا مدلی که دوربین گزارش می‌کند، و اگر گزارش نکند، نشانی آن</td></tr>
+<tr><td>نشانی، مانند 192.168.1.101</td><td>جای دوربین در شبکهٔ شما</td></tr>
+<tr><td>نام برند</td><td>سازنده‌ای که برنامه شناخته است. برنامه از روی آن مسیر و اطلاعات ورود مناسب را پیشنهاد می‌کند.</td></tr>
+<tr><td><bdi dir="ltr">found by scan</bdi></td><td>دوربین خودش را معرفی نکرده؛ برنامه با امتحان کردن نشانی‌ها آن را پیدا کرده است</td></tr>
+<tr><td><bdi dir="ltr">two-way audio</bdi> (صدای دوطرفه)</td><td>دوربین می‌گوید بلندگو دارد</td></tr>
+</tbody></table></div>
+<h3 id="pair-a-camera--sign-in">ورود به دوربین</h3>
+<ol>
+<li>کنار دوربین روی <strong lang="en"><bdi dir="ltr">Pair</bdi></strong> (جفت کردن) بزنید.</li>
+<li>نام کاربری و رمز عبور خود دوربین را وارد کنید. برای بعضی برندها اطلاعات ورود کارخانه از قبل پر شده است.</li>
+<li>روی <strong lang="en"><bdi dir="ltr">Pair</bdi></strong> بزنید.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/camera-login.jpg"><img src="/img/manual/camera-login.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="ورود به دوربین"></a><figcaption>ورود به دوربین</figcaption></figure>
+<p>اگر سازنده رمز پیش‌فرضی منتشر کرده باشد، خط کوچکی زیر دوربین گزینهٔ <strong lang="en"><bdi dir="ltr">Try</bdi> … <bdi dir="ltr">default password</bdi></strong> (امتحان رمز پیش‌فرض) را نشان می‌دهد. این گزینه فقط همان چند ورود منتشرشدهٔ سازنده را امتحان می‌کند، و فقط وقتی روی آن بزنید.</p>
+<p class="notice">بیشتر دوربین‌ها بعد از حدود پنج رمز اشتباه، حساب خود را چند دقیقه یا تا راه‌اندازی دوباره قفل می‌کنند. به‌جای حدس زدن، رمز را پیدا کنید. <a href="#camera-passwords">رمز عبور دوربین</a> را ببینید.</p>
+<p>اگر دوربین <bdi dir="ltr">ONVIF</bdi> نداشته باشد، <strong lang="en"><bdi dir="ltr">Pair</bdi></strong> فرم نشانی <bdi dir="ltr">RTSP</bdi> را باز می‌کند و مسیر معمول آن برند از قبل در آن نوشته شده است. <a href="#add-by-rtsp-url">افزودن دوربین با نشانی <bdi dir="ltr">RTSP</bdi></a> را ببینید.</p>
+<h3 id="pair-a-camera--result">نتیجه</h3>
+<p>برنامه استریم‌های دوربین را می‌خواند، بررسی می‌کند که تصویر واقعاً می‌رسد و فقط بعد از آن دوربین را ذخیره می‌کند.</p>
+<figure class="shot"><a href="/img/manual/paired.jpg"><img src="/img/manual/paired.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="دوربین آماده است"></a><figcaption>دوربین آماده است</figcaption></figure>
+<p>پیام <strong lang="en"><bdi dir="ltr">Pairing Failed</bdi>!</strong> (جفت نشد) دلیل را هم می‌گوید. رایج‌ترین دلیل‌ها در بخش <a href="#troubleshooting--pairing-fails">جفت‌سازی انجام نمی‌شود</a> توضیح داده شده‌اند.</p>
+<h3 id="pair-a-camera--places">جایگاه‌ها و نام‌ها</h3>
+<p>تا هشت دوربین می‌توانید جفت کنید. هر دوربین کوچک‌ترین کانال خالی را از <bdi dir="ltr">CH1</bdi> تا <bdi dir="ltr">CH8</bdi> می‌گیرد و آن را نگه می‌دارد. برای دوربین نامی بگذارید که در هشدار فوراً بشناسید، مثل «در ورودی» یا «پارکینگ»: <a href="#edit-or-remove-a-camera">تغییر یا حذف دوربین</a>.</p>
+<h3 id="pair-a-camera--lookup"><bdi dir="ltr">Look up my camera</bdi> (جست‌وجوی مدل دوربین)</h3>
+<p><strong lang="en"><bdi dir="ltr">Look up my camera</bdi></strong> یک صفحهٔ وب در مرورگر باز می‌کند. آنجا می‌توانید مدل خود را جست‌وجو کنید و بخوانید به چه تنظیماتی نیاز دارد. وقتی جست‌وجو چیزی پیدا نمی‌کند از آن استفاده کنید: بسیاری از دوربین‌ها با <bdi dir="ltr">ONVIF</bdi> یا <bdi dir="ltr">RTSP</bdi> خاموش عرضه می‌شوند.</p>
+</section>
+<section id="camera-passwords" class="ch"><p class="crumb">دوربین‌ها</p><h2>رمز عبور دوربین</h2><p class="lede">سه ورود مختلف راحت با هم اشتباه می‌شوند: حساب <bdi dir="ltr">ProSight</bdi>، حساب برنامهٔ سازندهٔ دوربین، و ورود خود دوربین.</p><h3 id="camera-passwords--which">کدام‌یک لازم است</h3>
+<p>برای جفت کردن، نام کاربری و رمز خود دوربین لازم است. نام کاربری معمولاً <code>admin</code> است و رمز همانی است که هنگام راه‌اندازی دوربین انتخاب کرده‌اید. در بعضی دوربین‌ها باید در تنظیمات دوربین کاربر جداگانه‌ای برای <bdi dir="ltr">ONVIF</bdi> یا <bdi dir="ltr">RTSP</bdi> بسازید.</p>
+<h3 id="camera-passwords--brands">برندهایی با قاعدهٔ خاص</h3>
+<div class="tw"><table><thead><tr><th scope="col">برند</th><th scope="col">آنچه برنامه به شما می‌گوید</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Hikvision</bdi></td><td>دوربین‌های جدیدتر را باید اول با رمز دلخواه خودتان فعال کنید.</td></tr>
+<tr><td><bdi dir="ltr">Dahua</bdi>، <bdi dir="ltr">Amcrest</bdi></td><td>رمز را در اولین راه‌اندازی خودتان تعیین می‌کنید.</td></tr>
+<tr><td><bdi dir="ltr">Reolink</bdi></td><td>مدل‌های قدیمی‌تر کاربر <bdi dir="ltr">admin</bdi> دارند و رمز ندارند؛ مدل‌های جدیدتر شما را وادار به تعیین رمز می‌کنند.</td></tr>
+<tr><td><bdi dir="ltr">Tapo</bdi></td><td>در برنامهٔ <bdi dir="ltr">Tapo</bdi> یک حساب جداگانه برای دوربین بسازید. ورود با حساب <bdi dir="ltr">Tapo</bdi> خودتان کار نمی‌کند.</td></tr>
+<tr><td><bdi dir="ltr">EZVIZ</bdi></td><td><bdi dir="ltr">RTSP</bdi> را در برنامهٔ <bdi dir="ltr">EZVIZ</bdi> روشن کنید. رمز همان کد شش‌نویسه‌ای روی برچسب است.</td></tr>
+<tr><td><bdi dir="ltr">Imou</bdi></td><td>رمز همان کد ایمنی چاپ‌شده روی دوربین است.</td></tr>
+<tr><td><bdi dir="ltr">Ubiquiti UniFi</bdi></td><td>نشانی استریم را از کنسول <bdi dir="ltr">Protect</bdi> بردارید.</td></tr>
+<tr><td><bdi dir="ltr">eufy</bdi></td><td><bdi dir="ltr">RTSP</bdi> را در برنامهٔ <bdi dir="ltr">eufy Security</bdi> روشن کنید؛ بعد همان برنامه نشانی و اطلاعات ورود را می‌سازد.</td></tr>
+</tbody></table></div>
+<p><a href="https://guides.dimitec.ca/fa/">راهنمای دوربین‌ها</a> هر برند را مرحله به مرحله توضیح می‌دهد.</p>
+<h3 id="camera-passwords--lockout">قفل شدن بعد از رمز اشتباه</h3>
+<p>بیشتر دوربین‌ها بعد از حدود پنج تلاش اشتباه، مدتی هیچ ورودی را نمی‌پذیرند، حتی با رمز درست. نیم ساعت صبر کنید یا دوربین را خاموش و روشن کنید، و بعد رمز درست را یک بار وارد کنید.</p>
+<h3 id="camera-passwords--changed">رمز دوربین را عوض کرده‌اید</h3>
+<p>تصویر قطع می‌شود و برنامه می‌گوید نام کاربری یا رمز عبور اشتباه است. <strong lang="en"><bdi dir="ltr">Devices</bdi></strong> (دستگاه‌ها) را باز کنید، کنار دوربین روی <strong lang="en"><bdi dir="ltr">Edit</bdi></strong> (ویرایش) بزنید، رمز تازه را وارد کنید و روی <strong lang="en"><bdi dir="ltr">Save</bdi></strong> (ذخیره) بزنید.</p>
+</section>
+<section id="add-by-rtsp-url" class="ch"><p class="crumb">دوربین‌ها</p><h2>افزودن دوربین با نشانی <bdi dir="ltr">RTSP</bdi></h2><p class="lede">این راه برای وقتی است که نشانی استریم ویدئو را می‌دانید، یا دوربین <bdi dir="ltr">RTSP</bdi> دارد ولی <bdi dir="ltr">ONVIF</bdi> ندارد.</p><h3 id="add-by-rtsp-url--steps">مرحله به مرحله</h3>
+<ol>
+<li>در صفحهٔ جفت‌سازی روی <strong lang="en"><bdi dir="ltr">Add by RTSP URL</bdi></strong> (افزودن با نشانی <bdi dir="ltr">RTSP</bdi>) بزنید.</li>
+<li>نشانی را در <strong lang="en"><bdi dir="ltr">RTSP URL</bdi></strong> بنویسید.</li>
+<li>در <strong lang="en"><bdi dir="ltr">Name</bdi></strong> نامی برای دوربین بنویسید.</li>
+<li>نام کاربری و رمز دوربین را در کادرهای خودشان، <strong lang="en"><bdi dir="ltr">Username</bdi></strong> و <strong lang="en"><bdi dir="ltr">Password</bdi></strong>، وارد کنید، نه داخل نشانی.</li>
+<li>روی <strong lang="en"><bdi dir="ltr">Add</bdi></strong> (افزودن) بزنید. برنامه پیش از ذخیرهٔ هر چیزی با دوربین تماس می‌گیرد.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/rtsp-url.jpg"><img src="/img/manual/rtsp-url.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="افزودن دوربین با نشانی آن"></a><figcaption>افزودن دوربین با نشانی آن</figcaption></figure>
+<h3 id="add-by-rtsp-url--parts">بخش‌های نشانی</h3>
+<p><code>rtsp://192.168.1.64:554/stream1</code></p>
+<div class="tw"><table><thead><tr><th scope="col">بخش</th><th scope="col">نمونه</th><th scope="col">معنی</th></tr></thead><tbody>
+<tr><td>آغاز</td><td><code>rtsp://</code></td><td>همیشه همین است</td></tr>
+<tr><td>نشانی</td><td><code>192.168.1.64</code></td><td>نشانی دوربین در شبکهٔ شما. روتر آن را در فهرست دستگاه‌ها نشان می‌دهد.</td></tr>
+<tr><td>پورت</td><td><code>:554</code></td><td>پورت معمول 554 است و می‌شود آن را ننوشت. چند برند پورت دیگری دارند، مثلاً 8554.</td></tr>
+<tr><td>مسیر</td><td><code>/stream1</code></td><td>در هر برند فرق دارد و تعیین می‌کند استریم بزرگ بیاید یا کوچک</td></tr>
+</tbody></table></div>
+<p>اگر فرم را از روی دوربینی در فهرست باز کرده باشید، مسیرهای معمول آن برند بالای کادرها دیده می‌شوند. برای استفاده روی یکی بزنید.</p>
+<h3 id="add-by-rtsp-url--limits">بدون <bdi dir="ltr">ONVIF</bdi> چه فرقی می‌کند</h3>
+<ul>
+<li><strong lang="en"><bdi dir="ltr">Talk</bdi></strong> (صحبت) در دسترس نیست.</li>
+<li>دکمه‌های حرکت دادن دوربین دیده نمی‌شوند.</li>
+<li>نمی‌توانید بین <bdi dir="ltr">HD</bdi> و <bdi dir="ltr">SD</bdi> جابه‌جا شوید.</li>
+</ul>
+<p>اگر یکی از این‌ها را لازم دارید، <bdi dir="ltr">ONVIF</bdi> را در دوربین روشن کنید، دوربین را از برنامه حذف کنید و دوباره از فهرست جفتش کنید.</p>
+</section>
+<section id="manual-setup" class="ch"><p class="crumb">دوربین‌ها</p><h2>تنظیم دستی (پیشرفته)</h2><p class="lede">هر بخش از نشانی دوربین کادر خودش را دارد و نشانی کامل هم‌زمان با نوشتن شما نشان داده می‌شود.</p><h3 id="manual-setup--open">باز کردن صفحه</h3>
+<p>در صفحهٔ جفت‌سازی روی <strong lang="en"><bdi dir="ltr">Manual setup (advanced)</bdi></strong> (تنظیم دستی) بزنید.</p>
+<figure class="shot"><a href="/img/manual/manual-setup.jpg"><img src="/img/manual/manual-setup.jpg" width="1600" height="620" style="max-width:min(100%,1600px)" loading="lazy" alt="تنظیم دستی"></a><figcaption>تنظیم دستی</figcaption></figure>
+<h3 id="manual-setup--fields">کادرها</h3>
+<div class="tw"><table><thead><tr><th scope="col">کادر</th><th scope="col">چه بنویسید</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Fill from a brand preset (optional)</bdi></td><td>سازنده را انتخاب کنید. پورت و مسیر معمول آن پر می‌شود. بعد می‌توانید هر دو را تغییر دهید. این کادر اختیاری است.</td></tr>
+<tr><td><bdi dir="ltr">Name</bdi> (نام)</td><td>نامی که در نمای زنده و هشدارها دیده می‌شود</td></tr>
+<tr><td><bdi dir="ltr">IP address</bdi> (نشانی <bdi dir="ltr">IP</bdi>)</td><td>نشانی دوربین، برای نمونه <code>192.168.1.64</code></td></tr>
+<tr><td><bdi dir="ltr">Port</bdi> (پورت)</td><td>554، مگر آنکه دوربین پورت دیگری داشته باشد</td></tr>
+<tr><td><bdi dir="ltr">Stream path</bdi> (مسیر استریم)</td><td>بخش بعد از نشانی، برای نمونه <code>/stream1</code>. بعد از انتخاب برند، دکمهٔ سه‌نقطه مسیرهای دیگر آن برند را فهرست می‌کند.</td></tr>
+<tr><td><bdi dir="ltr">Username</bdi>، <bdi dir="ltr">Password</bdi></td><td>نام کاربری و رمز دوربین. <strong lang="en"><bdi dir="ltr">SHOW</bdi></strong> رمز را نشان می‌دهد و <strong lang="en"><bdi dir="ltr">HIDE</bdi></strong> دوباره آن را پنهان می‌کند.</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/manual/brand-preset.jpg"><img src="/img/manual/brand-preset.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="انتخاب تنظیم آمادهٔ برند"></a><figcaption>انتخاب تنظیم آمادهٔ برند</figcaption></figure>
+<h3 id="manual-setup--switches">کلیدها</h3>
+<div class="tw"><table><thead><tr><th scope="col">کلید</th><th scope="col">کی روشنش کنید</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Credentials in the path</bdi> (اطلاعات ورود در مسیر)</td><td>برای <bdi dir="ltr">Hiseeu</bdi>، <bdi dir="ltr">Escam</bdi> و دوربین‌های دیگر <bdi dir="ltr">Xiongmai</bdi> که نام کاربری و رمز را داخل مسیر می‌خواهند.</td></tr>
+<tr><td><bdi dir="ltr">Camera has a microphone</bdi> (دوربین میکروفون دارد)</td><td>دوربین صدا می‌فرستد. برای تشخیص صدا <bdi dir="ltr">(Sound detection)</bdi> لازم است.</td></tr>
+<tr><td><bdi dir="ltr">Camera has a speaker</bdi> (دوربین بلندگو دارد)</td><td>دوربین می‌تواند صدا پخش کند. <strong lang="en"><bdi dir="ltr">Talk</bdi></strong> (صحبت) را فعال می‌کند.</td></tr>
+</tbody></table></div>
+<h3 id="manual-setup--test">آزمایش و افزودن</h3>
+<p><strong lang="en"><bdi dir="ltr">Stream address</bdi></strong> (نشانی استریم) نشانی کاملی را که استفاده خواهد شد نشان می‌دهد. رمز عبور هم در آن خوانا نوشته شده است، پس مراقب باشید چه کسی کنار شماست. روی <strong lang="en"><bdi dir="ltr">Test and add</bdi></strong> (آزمایش و افزودن) بزنید: برنامه با دوربین تماس می‌گیرد و فقط اگر پاسخ بگیرد آن را ذخیره می‌کند. اگر پاسخ نگیرد، پیام دلیل را می‌گوید و کادرها دست‌نخورده می‌مانند تا یک چیز را درست کنید و دوباره امتحان کنید.</p>
+</section>
+<section id="edit-or-remove-a-camera" class="ch"><p class="crumb">دوربین‌ها</p><h2>تغییر یا حذف دوربین</h2><p class="lede">هر دو کار در نیمهٔ راست صفحهٔ جفت‌سازی، کنار هر دوربین انجام می‌شود.</p><figure class="shot"><a href="/img/manual/search-found.jpg"><img src="/img/manual/search-found.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="دکمه‌های Edit و Un-Pair کنار هر دوربین جفت‌شده هستند"></a><figcaption>دکمه‌های <bdi dir="ltr">Edit</bdi> و <bdi dir="ltr">Un-Pair</bdi> کنار هر دوربین جفت‌شده هستند</figcaption></figure>
+<h3 id="edit-or-remove-a-camera--edit">تغییر دوربین</h3>
+<ol>
+<li>کنار دوربین روی <strong lang="en"><bdi dir="ltr">Edit</bdi></strong> (ویرایش) بزنید.</li>
+<li>آنچه لازم است تغییر دهید.</li>
+<li>روی <strong lang="en"><bdi dir="ltr">Save</bdi></strong> (ذخیره) بزنید.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/edit-camera.jpg"><img src="/img/manual/edit-camera.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="تغییر دوربین"></a><figcaption>تغییر دوربین</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">کادر</th><th scope="col">کی لازم می‌شود</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">RTSP URL</bdi> (نشانی <bdi dir="ltr">RTSP</bdi>)</td><td>تصویر شروع نمی‌شود یا نشانی دوربین عوض شده است. مسیرهای شناخته‌شدهٔ برند بالای کادر آمده‌اند و می‌توانید روی آن‌ها بزنید.</td></tr>
+<tr><td><bdi dir="ltr">Name</bdi> (نام)</td><td>نام روشن‌تری در نمای زنده و هشدارها می‌خواهید</td></tr>
+<tr><td><bdi dir="ltr">Username</bdi>، <bdi dir="ltr">Password</bdi></td><td>نام کاربری یا رمز را در دوربین عوض کرده‌اید</td></tr>
+</tbody></table></div>
+<h3 id="edit-or-remove-a-camera--address">نشانی دوربین عوض شده است</h3>
+<p>ممکن است روتر بعد از راه‌اندازی دوباره، نشانی دیگری به دوربین بدهد. برنامه دوربینی را که با <bdi dir="ltr">ONVIF</bdi> پیدا شده است خودش دوباره در شبکه جست‌وجو می‌کند. اگر تصویر برنگشت، نشانی را در <strong lang="en"><bdi dir="ltr">RTSP URL</bdi></strong> عوض کنید. برای اینکه دیگر پیش نیاید، در روتر نشانی ثابتی برای دوربین رزرو کنید.</p>
+<h3 id="edit-or-remove-a-camera--remove">حذف دوربین</h3>
+<ol>
+<li>کنار دوربین روی <strong lang="en"><bdi dir="ltr">Un-Pair</bdi></strong> (لغو جفت‌سازی) بزنید.</li>
+<li>با <strong lang="en"><bdi dir="ltr">YES</bdi></strong> (بله) تأیید کنید.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/unpair.jpg"><img src="/img/manual/unpair.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="حذف دوربین"></a><figcaption>حذف دوربین</figcaption></figure>
+<p>جایگاه آن برای دوربین دیگری خالی می‌شود. در خود دوربین چیزی تغییر نمی‌کند. عکس‌ها و ویدئوهای ضبط‌شده در گالری شما می‌مانند.</p>
+</section>
+<section id="supported-brands" class="ch"><p class="crumb">دوربین‌ها</p><h2>برندهایی که برنامه می‌شناسد</h2><p class="lede">برنامه برای 41 برند تنظیم آماده دارد. هر دوربین دیگری را هم که <bdi dir="ltr">RTSP</bdi> یا <bdi dir="ltr">ONVIF</bdi> داشته باشد می‌توانید اضافه کنید.</p><h3 id="supported-brands--list">برندها</h3>
+<p><bdi dir="ltr">Hikvision</bdi>، <bdi dir="ltr">Dahua</bdi>، <bdi dir="ltr">Amcrest</bdi>، <bdi dir="ltr">Reolink</bdi>، <bdi dir="ltr">Foscam</bdi>، <bdi dir="ltr">Axis</bdi>، <bdi dir="ltr">Vivotek</bdi>، <bdi dir="ltr">Hanwha / Samsung</bdi>، <bdi dir="ltr">Uniview</bdi>، <bdi dir="ltr">Bosch</bdi>، <bdi dir="ltr">Ubiquiti UniFi</bdi>، <bdi dir="ltr">Ubiquiti UniFi Protect</bdi>، <bdi dir="ltr">TP-Link / Tapo</bdi>، <bdi dir="ltr">TP-Link Tapo</bdi>، <bdi dir="ltr">TP-Link VIGI</bdi>، <bdi dir="ltr">Annke</bdi>، <bdi dir="ltr">Lorex</bdi>، <bdi dir="ltr">Swann</bdi>، <bdi dir="ltr">Wyze</bdi>، <bdi dir="ltr">Defender</bdi>، <bdi dir="ltr">Imou</bdi>، <bdi dir="ltr">HiLook / HiWatch</bdi>، <bdi dir="ltr">Anpviz</bdi>، <bdi dir="ltr">EZVIZ</bdi>، <bdi dir="ltr">Hiseeu / Escam / Xiongmai</bdi>، <bdi dir="ltr">Zosi</bdi>، <bdi dir="ltr">VStarcam / Sricam</bdi>، <bdi dir="ltr">Revotech</bdi>، <bdi dir="ltr">Speco</bdi>، <bdi dir="ltr">GeoVision</bdi>، <bdi dir="ltr">ACTi</bdi>، <bdi dir="ltr">Aqara</bdi>، <bdi dir="ltr">Milesight</bdi>، <bdi dir="ltr">Pelco</bdi>، <bdi dir="ltr">Wansview</bdi>، <bdi dir="ltr">Digital Watchdog</bdi>، <bdi dir="ltr">Grandstream</bdi>، <bdi dir="ltr">TRENDnet</bdi>، <bdi dir="ltr">D-Link</bdi>، <bdi dir="ltr">Sunell</bdi>، <bdi dir="ltr">eufy</bdi>.</p>
+<h3 id="supported-brands--means">تنظیم آماده چه می‌کند</h3>
+<p>تنظیم آماده پورت و مسیر استریم معمول را پر می‌کند و نکته‌ای دربارهٔ ورود به دوربین نشان می‌دهد. معنایش این نیست که همهٔ مدل‌های آن برند <bdi dir="ltr">RTSP</bdi> دارند: بسیاری از سازنده‌ها آن را در مدل‌های باتری‌دار و مدل‌هایی که فقط با برنامهٔ خودشان کار می‌کنند نمی‌گذارند. این نام‌ها متعلق به صاحبانشان است و آن‌ها هیچ ارتباطی با این برنامه ندارند.</p>
+<h3 id="supported-brands--other">برند دیگر</h3>
+<p>اگر دوربین پیدا شد، از فهرست جفتش کنید؛ در این صورت بدون نام برند دیده می‌شود. اگر پیدا نشد، نشانی <bdi dir="ltr">RTSP</bdi> را در دفترچهٔ دوربین پیدا کنید و از <a href="#add-by-rtsp-url">افزودن دوربین با نشانی <bdi dir="ltr">RTSP</bdi></a> کمک بگیرید.</p>
+</section>
+<section id="live-view" class="ch"><p class="crumb">نمای زنده</p><h2>نمای زنده</h2><p class="lede">تصویر تمام صفحه را پر می‌کند. همهٔ دکمه‌ها روی تصویر و همیشه در همان گوشه‌ها هستند.</p><figure class="shot"><a href="/img/manual/live-single.jpg"><img src="/img/manual/live-single.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="نمای زنده با یک دوربین"></a><figcaption>نمای زنده با یک دوربین</figcaption></figure>
+<h3 id="live-view--buttons">هر چیز کجاست</h3>
+<div class="tw"><table><thead><tr><th scope="col">جا</th><th scope="col">دکمه</th><th scope="col">چه می‌کند</th></tr></thead><tbody>
+<tr><td>بالا سمت چپ</td><td>پیکان</td><td>از نمای زنده بیرون می‌رود</td></tr>
+<tr><td>بالا سمت راست</td><td><bdi dir="ltr">HD</bdi> یا <bdi dir="ltr">SD</bdi></td><td>نشان می‌دهد کدام استریم را می‌بینید. برای تغییر روی آن بزنید. <a href="#hd-and-sd"><bdi dir="ltr">HD</bdi> و <bdi dir="ltr">SD</bdi></a> را ببینید.</td></tr>
+<tr><td>بالا سمت راست</td><td>چیدمان</td><td>هر بار زدن، چیدمان بعدی را می‌آورد. <a href="#several-cameras">چند دوربین هم‌زمان</a> را ببینید.</td></tr>
+<tr><td>بالا سمت راست</td><td>دوربین عکاسی</td><td>یک <a href="#snapshots">عکس</a> ذخیره می‌کند</td></tr>
+<tr><td>بالا سمت راست</td><td>دوربین فیلم‌برداری</td><td><a href="#recording">ضبط</a> را شروع و متوقف می‌کند</td></tr>
+<tr><td>پایین سمت چپ</td><td><bdi dir="ltr">CH1</bdi> تا <bdi dir="ltr">CH8</bdi></td><td>دوربین را انتخاب می‌کند. دوربین انتخاب‌شده آبی است؛ جایگاه‌های بدون دوربین کم‌رنگ‌اند و کاری نمی‌کنند.</td></tr>
+<tr><td>پایین سمت راست</td><td>میکروفون</td><td><a href="#talk">صحبت از راه دوربین</a>، اگر دوربین این امکان را داشته باشد</td></tr>
+<tr><td>سمت راست</td><td>پیکان‌ها، مثبت و منفی</td><td><a href="#move-a-camera">حرکت دادن دوربین</a>، اگر موتور داشته باشد</td></tr>
+</tbody></table></div>
+<h3 id="live-view--sound">صدا</h3>
+<p>صدای دوربین انتخاب‌شده را می‌شنوید. در چیدمان چنددوربینی، روی تصویر دیگری بزنید تا صدای آن را بشنوید. با دکمه‌های صدای گوشی آن را بلندتر یا آرام‌تر کنید.</p>
+<p>اگر چیزی نمی‌شنوید، بخش <a href="#troubleshooting--no-sound">صدا نمی‌آید</a> را ببینید.</p>
+<h3 id="live-view--lost">وقتی تصویر قطع می‌شود</h3>
+<p>برنامه خودش دوباره تلاش می‌کند و اگر دوربین پاسخ ندهد <strong lang="en"><bdi dir="ltr">Camera Out-of-Range</bdi>!</strong> (دوربین در دسترس نیست) را نشان می‌دهد. بعد می‌گوید چه فهمیده است، مثلاً اینکه نام کاربری یا رمز عبور اشتباه است. برای تلاش دوبارهٔ فوری روی <strong lang="en"><bdi dir="ltr">Retry</bdi></strong> (تلاش دوباره) بزنید.</p>
+<figure class="shot"><a href="/img/manual/out-of-range.jpg"><img src="/img/manual/out-of-range.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="دوربین پاسخ نمی‌دهد"></a><figcaption>دوربین پاسخ نمی‌دهد</figcaption></figure>
+<p>علت‌های معمول را در بخش <a href="#troubleshooting--stops">تصویر قطع می‌شود یا گیر می‌کند</a> ببینید.</p>
+<h3 id="live-view--screen">صفحه روشن می‌ماند</h3>
+<p>تا وقتی نمای زنده باز است صفحه خاموش نمی‌شود. اگر ساعت‌ها از دستگاه استفاده می‌کنید، آن را به شارژر وصل نگه دارید.</p>
+</section>
+<section id="several-cameras" class="ch"><p class="crumb">نمای زنده</p><h2>چند دوربین هم‌زمان</h2><p class="lede">یک دکمه همهٔ چیدمان‌ها را یکی‌یکی می‌آورد.</p><h3 id="several-cameras--layouts">چیدمان‌ها</h3>
+<p>روی دکمهٔ چیدمان در بالا سمت راست بزنید. هر بار یک قدم جلو می‌روید: <bdi dir="ltr">Single</bdi> (تکی)، <bdi dir="ltr">Split</bdi> (دوتایی)، <bdi dir="ltr">Quad</bdi> (چهارتایی)، نمای هشت‌تایی اگر روشن باشد، <bdi dir="ltr">Sequence</bdi> (نوبتی) و دوباره <bdi dir="ltr">Single</bdi>.</p>
+<div class="tw"><table><thead><tr><th scope="col">چیدمان</th><th scope="col">چه می‌بینید</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Single</bdi></td><td>یک دوربین در تمام صفحه</td></tr>
+<tr><td><bdi dir="ltr">Split</bdi> <span class="plus"><bdi dir="ltr">Plus</bdi></span></td><td>دو دوربین کنار هم</td></tr>
+<tr><td><bdi dir="ltr">Quad</bdi> <span class="plus"><bdi dir="ltr">Plus</bdi></span></td><td>چهار دوربین در دو ردیف</td></tr>
+<tr><td>نمای هشت‌تایی <bdi dir="ltr">(Eight-camera grid)</bdi> <span class="plus"><bdi dir="ltr">Plus</bdi></span></td><td>هشت دوربین در دو ردیف چهارتایی</td></tr>
+<tr><td><bdi dir="ltr">Sequence</bdi></td><td>دوربین‌ها یکی پس از دیگری، هر کدام پنج ثانیه</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/manual/live-split.jpg"><img src="/img/manual/live-split.jpg" width="1200" height="600" style="max-width:min(100%,1200px)" loading="lazy" alt="نمای دوتایی (Split)"></a><figcaption>نمای دوتایی <bdi dir="ltr">(Split)</bdi></figcaption></figure>
+<figure class="shot"><a href="/img/manual/live-quad.jpg"><img src="/img/manual/live-quad.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="نمای چهارتایی (Quad)"></a><figcaption>نمای چهارتایی <bdi dir="ltr">(Quad)</bdi></figcaption></figure>
+<figure class="shot"><a href="/img/manual/live-octo.jpg"><img src="/img/manual/live-octo.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="نمای هشت‌تایی"></a><figcaption>نمای هشت‌تایی</figcaption></figure>
+<h3 id="several-cameras--eight">روشن کردن نمای هشت‌تایی <span class="plus"><bdi dir="ltr">Plus</bdi></span></h3>
+<ol>
+<li><strong lang="en"><bdi dir="ltr">Settings</bdi></strong> (تنظیمات) را باز کنید.</li>
+<li><strong lang="en"><bdi dir="ltr">Eight-camera grid</bdi></strong> (نمای هشت‌تایی) را روشن کنید.</li>
+<li>در نمای زنده آن‌قدر روی دکمهٔ چیدمان بزنید تا هشت تصویر دیده شود.</li>
+</ol>
+<p class="notice">هشت استریم هم‌زمان برای گوشی کار سنگینی است. در گوشی‌های ساده انتظار پرش تصویر و گرم شدن دستگاه را داشته باشید. بیشتر گوشی‌ها با چهار تصویر خوب کار می‌کنند.</p>
+<h3 id="several-cameras--focus">انتخاب دوربین و شنیدن صدای آن</h3>
+<p>روی یک تصویر بزنید. دور آن قاب آبی می‌افتد و صدایش را می‌شنوید. نوار دوربین‌ها در پایین سمت چپ هم همین کار را می‌کند.</p>
+<p>در <bdi dir="ltr">Split</bdi>، دوربینی که آنجا انتخاب می‌کنید یکی از دو جا را می‌گیرد؛ پس خودتان تعیین می‌کنید کدام دو دوربین کنار هم باشند.</p>
+<h3 id="several-cameras--empty">جاهای خالی</h3>
+<p><strong lang="en"><bdi dir="ltr">Camera 3 not paired</bdi></strong> (دوربین 3 جفت نشده) و <strong lang="en"><bdi dir="ltr">Please pair an additional camera</bdi></strong> (لطفاً دوربین دیگری جفت کنید) فقط یعنی هنوز دوربینی برای این جایگاه نیست.</p>
+<h3 id="several-cameras--smooth">چرا چند تصویر هم‌زمان با <bdi dir="ltr">SD</bdi> شروع می‌شوند</h3>
+<p>وقتی بیش از یک تصویر دیده می‌شود، برنامه استریم کوچک هر دوربین را می‌گیرد. این کیفیت برای تصویر کوچک کافی است و به گوشی و وای‌فای فشار زیادی نمی‌آورد. هر کدام را می‌توانید به <bdi dir="ltr">HD</bdi> ببرید: <a href="#hd-and-sd"><bdi dir="ltr">HD</bdi> و <bdi dir="ltr">SD</bdi></a>.</p>
+</section>
+<section id="sequence" class="ch"><p class="crumb">نمای زنده</p><h2><bdi dir="ltr">Sequence</bdi>: نمایش نوبتی دوربین‌ها</h2><p class="lede">هر دوربین پنج ثانیه تمام صفحه را می‌گیرد، بعد نوبت دوربین بعدی است.</p><h3 id="sequence--start">شروع و پایان</h3>
+<p>آن‌قدر روی دکمهٔ چیدمان در بالا سمت راست بزنید تا به نشانهٔ پیکان گرد برسید. یک بار دیگر بزنید تا نمایش نوبتی تمام شود و تصویر تکی برگردد.</p>
+<figure class="shot"><a href="/img/manual/sequence.jpg"><img src="/img/manual/sequence.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="نمایش نوبتی در حال اجرا"></a><figcaption>نمایش نوبتی در حال اجرا</figcaption></figure>
+<h3 id="sequence--good-for">کجا به کار می‌آید</h3>
+<p>برای تبلت یا گوشی قدیمی روی دیوار مناسب است، وقتی می‌خواهید هر تصویر را بزرگ ببینید، یا وقتی دستگاه برای چند استریم هم‌زمان کند است. در هر لحظه فقط یک استریم باز است.</p>
+<p>ممکن است بین دو دوربین مکث کوتاهی ببینید تا استریم بعدی باز شود.</p>
+<h3 id="sequence--alert">وقتی چیزی تشخیص داده می‌شود</h3>
+<p>اگر <strong lang="en"><bdi dir="ltr">Jump to the camera that detects</bdi></strong> (پرش به دوربینی که تشخیص داده) روشن باشد، با هر تشخیص نمایش نوبتی قطع می‌شود و همان دوربین پنج ثانیه دیده می‌شود. <a href="#watch-every-camera--jump">پرش به دوربینی که تشخیص داده</a> را ببینید.</p>
+</section>
+<section id="hd-and-sd" class="ch"><p class="crumb">نمای زنده</p><h2><bdi dir="ltr">HD</bdi> و <bdi dir="ltr">SD</bdi></h2><p class="lede">بیشتر دوربین‌ها هم‌زمان دو استریم می‌فرستند: یکی پرجزئیات و یکی سبک. شما انتخاب می‌کنید کدام را ببینید.</p><h3 id="hd-and-sd--switch">تغییر استریم</h3>
+<p>روی نشان <strong lang="en"><bdi dir="ltr">HD</bdi></strong> یا <strong lang="en"><bdi dir="ltr">SD</bdi></strong> بزنید. تصویر لحظه‌ای می‌ایستد و با کیفیت دیگر برمی‌گردد. در <bdi dir="ltr">Split</bdi> و <bdi dir="ltr">Quad</bdi> هر تصویر نشان خودش را دارد.</p>
+<figure class="shot"><a href="/img/manual/hd-badge.jpg"><img src="/img/manual/hd-badge.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="نشان کیفیت در بالا سمت راست"></a><figcaption>نشان کیفیت در بالا سمت راست</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">نشان</th><th scope="col">استریم</th><th scope="col">مناسب برای</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">HD</bdi></td><td>استریم اصلی</td><td>یک دوربین در تمام صفحه، و بزرگ‌نمایی</td></tr>
+<tr><td><bdi dir="ltr">SD</bdi></td><td>استریم فرعی</td><td>چند دوربین هم‌زمان، وای‌فای ضعیف، گوشی قدیمی، مصرف کمتر باتری</td></tr>
+</tbody></table></div>
+<h3 id="hd-and-sd--missing">نشان دیده نمی‌شود</h3>
+<p>این نشان فقط وقتی هست که برنامه استریم دوم را بشناسد. دوربینی که با نشانی <bdi dir="ltr">RTSP</bdi> اضافه شده فقط یک نشانی دارد، پس چیزی برای جابه‌جایی نیست. دوربین را با <bdi dir="ltr">ONVIF</bdi> جفت کنید، یا نشانی استریم دیگر را در <strong lang="en"><bdi dir="ltr">Edit</bdi></strong> (ویرایش) بنویسید.</p>
+<h3 id="hd-and-sd--quality">کیفیت بهتر در خود دوربین</h3>
+<p>اینکه <bdi dir="ltr">HD</bdi> و <bdi dir="ltr">SD</bdi> واقعاً چقدر واضح باشند در دوربین تنظیم می‌شود، نه در <bdi dir="ltr">ProSight</bdi>. برای گوشی، <bdi dir="ltr">1080p</bdi> با <bdi dir="ltr">H.264</bdi> انتخاب خوبی برای استریم اصلی است. اگر برنامه هم استریم <bdi dir="ltr">H.264</bdi> پیدا کند و هم <bdi dir="ltr">H.265</bdi>، سراغ <bdi dir="ltr">H.264</bdi> می‌رود، چون همهٔ دستگاه‌های اندرویدی می‌توانند آن را نشان دهند.</p>
+</section>
+<section id="zoom" class="ch"><p class="crumb">نمای زنده</p><h2>زوم روی تصویر</h2><p class="lede">با هر دوربینی کار می‌کند، چون گوشی تصویر را بزرگ می‌کند و دوربین حرکتی نمی‌کند.</p><h3 id="zoom--how">روش کار</h3>
+<ol>
+<li>یک دوربین را در تمام صفحه نشان دهید.</li>
+<li>دو انگشت را روی تصویر از هم باز کنید. تصویر تا شش برابر بزرگ می‌شود.</li>
+<li>برای دیدن بخش دیگر، با یک انگشت بکشید.</li>
+<li>برای برگشتن دو ضربهٔ پشت سر هم بزنید.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/zoom.jpg"><img src="/img/manual/zoom.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="نوشتهٔ بالای صفحه نشان می‌دهد تصویر چقدر بزرگ شده است"></a><figcaption>نوشتهٔ بالای صفحه نشان می‌دهد تصویر چقدر بزرگ شده است</figcaption></figure>
+<p>هنگام زوم، نوشته‌ای مانند <bdi dir="ltr">&quot;2.0x · double-tap to reset&quot;</bdi> (دو ضربه برای برگشت) بالای صفحه دیده می‌شود.</p>
+<h3 id="zoom--detail">چه انتظاری داشته باشید</h3>
+<p>بزرگ کردن، جزئیاتی را که در استریم نیست نشان نمی‌دهد. اول به <strong lang="en"><bdi dir="ltr">HD</bdi></strong> بروید. دوربینی که لنز زوم دارد می‌تواند واقعاً نزدیک‌تر شود: <a href="#move-a-camera">حرکت دادن دوربین</a>.</p>
+</section>
+<section id="move-a-camera" class="ch"><p class="crumb">نمای زنده</p><h2>حرکت دادن دوربین</h2><p class="lede">برای دوربین‌های موتوردار. دکمه‌های چرخش و زوم روی تصویر قرار دارند.</p><figure class="shot"><a href="/img/manual/ptz.jpg"><img src="/img/manual/ptz.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="پیکان‌ها و دکمه‌های زوم روی تصویر"></a><figcaption>پیکان‌ها و دکمه‌های زوم روی تصویر</figcaption></figure>
+<h3 id="move-a-camera--use">روش استفاده</h3>
+<p>برای چرخاندن دوربین، پیکان را نگه دارید و برای توقف رها کنید. برای زوم با لنز، مثبت یا منفی را نگه دارید. دوربین فقط تا وقتی حرکت می‌کند که دکمه را نگه داشته‌اید.</p>
+<h3 id="move-a-camera--visible">دکمه‌ها کی دیده می‌شوند</h3>
+<ul>
+<li>فقط وقتی یک دوربین روی صفحه است، نه در <bdi dir="ltr">Split</bdi> یا <bdi dir="ltr">Quad</bdi></li>
+<li>فقط اگر دوربین با <bdi dir="ltr">ONVIF</bdi> به برنامه گفته باشد که می‌تواند حرکت کند. دوربینی که می‌چرخد ولی زوم ندارد فقط پیکان‌ها را نشان می‌دهد.</li>
+</ul>
+<p>برنامه این را یک بار، هنگام جفت کردن دوربین می‌خواند. اگر بعداً این امکان را در دوربین روشن کردید، دوربین را حذف و دوباره جفت کنید.</p>
+<h3 id="move-a-camera--not-moving">دوربین حرکت نمی‌کند</h3>
+<p>بررسی کنید کاربری که با آن جفت کرده‌اید اجازهٔ کنترل دوربین را داشته باشد؛ بعضی دوربین‌ها این اجازه را جداگانه می‌دهند. بعضی مدل‌ها فقط با برنامهٔ سازندهٔ خود حرکت می‌کنند.</p>
+</section>
+<section id="talk" class="ch"><p class="crumb">نمای زنده</p><h2>صحبت از راه دوربین</h2><p class="lede">دکمه را نگه دارید، حرف بزنید، رها کنید. صدای شما از بلندگوی دوربین پخش می‌شود.</p><h3 id="talk--use">روش استفاده</h3>
+<ol>
+<li>دوربین را در نمای زنده نشان دهید.</li>
+<li>دکمهٔ میکروفون را در پایین سمت راست نگه دارید.</li>
+<li>حرف بزنید و وقتی تمام شد رها کنید.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/talk.jpg"><img src="/img/manual/talk.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="دکمهٔ میکروفون در پایین سمت راست. این پیام وقتی دیده می‌شود که دوربین صدای برنامه را نپذیرد"></a><figcaption>دکمهٔ میکروفون در پایین سمت راست. این پیام وقتی دیده می‌شود که دوربین صدای برنامه را نپذیرد</figcaption></figure>
+<p>بار اول اندروید می‌پرسد که آیا برنامه اجازهٔ استفاده از میکروفون را دارد. اجازه بدهید و دوباره دکمه را نگه دارید.</p>
+<h3 id="talk--available">دکمه کی کار می‌کند</h3>
+<div class="tw"><table><thead><tr><th scope="col">شرط</th><th scope="col">چرا</th></tr></thead><tbody>
+<tr><td>دوربین بلندگو دارد و صدا می‌پذیرد</td><td>برنامه این را هنگام جفت‌سازی آزمایش می‌کند</td></tr>
+<tr><td>دستگاهی که در دست دارید میکروفون دارد</td><td>بعضی تبلت‌ها و تی‌وی‌باکس‌ها میکروفون ندارند</td></tr>
+</tbody></table></div>
+<p>اگر یکی از این‌ها نباشد، دکمه در دسترس نیست. دوربینی که فقط با نشانی <bdi dir="ltr">RTSP</bdi> اضافه شده برای این کار قابل استفاده نیست، مگر آنکه <strong lang="en"><bdi dir="ltr">Camera has a speaker</bdi></strong> (دوربین بلندگو دارد) را در <a href="#manual-setup">تنظیم دستی</a> روشن کرده باشید.</p>
+<h3 id="talk--echo">سوت و پژواک</h3>
+<p>اگر گوشی و دوربین در یک اتاق باشند، بلندگوی گوشی و میکروفون دوربین صدای هم را می‌گیرند. صدای گوشی را کم کنید یا به اتاق دیگری بروید.</p>
+</section>
+<section id="snapshots" class="ch"><p class="crumb">نمای زنده</p><h2>عکس گرفتن <span class="plus"><bdi dir="ltr">Plus</bdi></span></h2><p class="lede">با یک لمس، تصویری که می‌بینید در گالری گوشی شما ذخیره می‌شود.</p><h3 id="snapshots--take">گرفتن عکس</h3>
+<ol>
+<li>دوربین مورد نظر را نشان دهید. اگر چند دوربین روی صفحه است، روی همان یکی بزنید.</li>
+<li>روی نشانهٔ دوربین عکاسی در بالا سمت راست بزنید.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/snapshot.jpg"><img src="/img/manual/snapshot.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="پیام نشان می‌دهد عکس کجا ذخیره شده است"></a><figcaption>پیام نشان می‌دهد عکس کجا ذخیره شده است</figcaption></figure>
+<p>پیام <strong lang="en"><bdi dir="ltr">Saved to</bdi></strong> (ذخیره شد در) همراه با محل ذخیره، سه ثانیه دیده می‌شود.</p>
+<h3 id="snapshots--find">پیدا کردن عکس</h3>
+<p>گالری یا برنامهٔ <bdi dir="ltr">Photos</bdi> گوشی را باز کنید. نام فایل‌ها با <bdi dir="ltr">ProSight</bdi> شروع می‌شود. از آنجا می‌توانید عکس را مثل هر عکس دیگری بفرستید، چاپ کنید یا پاک کنید.</p>
+<p>در اندروید 9 و پایین‌تر، برنامه بار اول برای ذخیرهٔ فایل اجازه می‌خواهد.</p>
+<h3 id="snapshots--quality">کیفیت</h3>
+<p>عکس از همان استریمی گرفته می‌شود که می‌بینید. برای بیشترین جزئیات، اول به <strong lang="en"><bdi dir="ltr">HD</bdi></strong> بروید.</p>
+</section>
+<section id="recording" class="ch"><p class="crumb">نمای زنده</p><h2>ضبط ویدئو <span class="plus"><bdi dir="ltr">Plus</bdi></span></h2><p class="lede">آنچه دوربین انتخاب‌شده نشان می‌دهد مستقیم روی گوشی شما ضبط می‌شود.</p><h3 id="recording--record">شروع و پایان</h3>
+<ol>
+<li>دوربینی را که می‌خواهید ضبط کنید نشان دهید.</li>
+<li>روی نشانهٔ دوربین فیلم‌برداری در بالا سمت راست بزنید. نقطهٔ چشمک‌زن و زمان‌شمار نشان می‌دهند ضبط در جریان است.</li>
+<li>برای پایان، روی همان جا بزنید.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/recording.jpg"><img src="/img/manual/recording.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="زمان‌شمار نشان می‌دهد چه مدت از ضبط گذشته است"></a><figcaption>زمان‌شمار نشان می‌دهد چه مدت از ضبط گذشته است</figcaption></figure>
+<p>بعد ویدئو در گالری گوشی شماست و نامش با <bdi dir="ltr">ProSight</bdi> شروع می‌شود.</p>
+<h3 id="recording--know">خوب است بدانید</h3>
+<ul>
+<li>ویدئوی ضبط‌شده صدا ندارد.</li>
+<li>ضبط تا وقتی ادامه دارد که نمای زنده آن دوربین را نشان می‌دهد. برای نگه داشتن یک لحظه است، نه برای ضبط تمام روز.</li>
+<li>ویدئو جا می‌گیرد. پیش از ضبط طولانی، فضای خالی گوشی را ببینید.</li>
+</ul>
+<h3 id="recording--all-day">ضبط شبانه‌روزی</h3>
+<p>برنامهٔ اندروید در پس‌زمینه ضبط نمی‌کند. برای ضبط شبانه‌روزی چند دوربین از <a href="https://prosight.dimitec.ca/windows/"><bdi dir="ltr">ProSight</bdi> برای <bdi dir="ltr">Windows</bdi></a> استفاده کنید که رایانه را به دستگاه ضبط با خط زمان تبدیل می‌کند.</p>
+</section>
+<section id="motion-alerts" class="ch"><p class="crumb">هشدارها</p><h2>هشدار حرکت</h2><p class="lede">گوشی تصویرهای دوربین را با هم مقایسه می‌کند و وقتی بخش به‌قدر کافی بزرگی تغییر کند به شما خبر می‌دهد.</p><h3 id="motion-alerts--on">روشن کردن</h3>
+<ol>
+<li><strong lang="en"><bdi dir="ltr">Settings</bdi></strong> (تنظیمات) را باز کنید.</li>
+<li><strong lang="en"><bdi dir="ltr">Motion detection</bdi></strong> (تشخیص حرکت) را روشن کنید. هنگام نصب برنامه روشن است.</li>
+<li>زیر <strong lang="en"><bdi dir="ltr">Motion &amp; Person Sensitivity</bdi></strong> (حساسیت حرکت و انسان) یکی از <strong lang="en"><bdi dir="ltr">Low</bdi></strong> (کم)، <strong lang="en"><bdi dir="ltr">Med</bdi></strong> (متوسط) یا <strong lang="en"><bdi dir="ltr">Hi</bdi></strong> (زیاد) را انتخاب کنید.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/settings-alerts.jpg"><img src="/img/manual/settings-alerts.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="تنظیمات هشدار"></a><figcaption>تنظیمات هشدار</figcaption></figure>
+<p>تشخیص روی گوشی شما انجام می‌شود. پس دوربین لازم نیست خودش چنین امکانی داشته باشد و هیچ تصویری جایی فرستاده نمی‌شود.</p>
+<h3 id="motion-alerts--which">کدام دوربین پایش می‌شود</h3>
+<p>دوربینی که انتخاب کرده‌اید. برای پایش همهٔ آن‌ها <a href="#watch-every-camera">پایش همهٔ دوربین‌ها</a> را ببینید.</p>
+<h3 id="motion-alerts--sensitivity">حساسیت</h3>
+<div class="tw"><table><thead><tr><th scope="col">سطح</th><th scope="col">چه چیزی هشدار می‌دهد</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Low</bdi> (کم)</td><td>تغییر بزرگ‌تر در یک جا. مناسب وقتی که درخت، رفت‌وآمد خودرو یا سایه در تصویر هست.</td></tr>
+<tr><td><bdi dir="ltr">Med</bdi> (متوسط)</td><td>حالت پیش‌فرض</td></tr>
+<tr><td><bdi dir="ltr">Hi</bdi> (زیاد)</td><td>حرکت کوچک هم کافی است. هشدار اشتباه بیشتری انتظار داشته باشید.</td></tr>
+</tbody></table></div>
+<p>برنامه دنبال یک ناحیهٔ به‌هم‌پیوسته می‌گردد که حرکت می‌کند، تا نویز ریز تصویر تاریک حرکت به حساب نیاید.</p>
+<h3 id="motion-alerts--often">هر چند وقت یک بار خبر می‌دهد</h3>
+<p>برای هر دوربین، هشدار هم‌نوع حداکثر هر 30 ثانیه یک بار می‌آید. پس چیزی که پیوسته حرکت می‌کند گوشی شما را پر از اعلان نمی‌کند.</p>
+<h3 id="motion-alerts--false">کم کردن هشدارهای اشتباه</h3>
+<ul>
+<li>دوربین را طوری بچرخانید که خیابان، درخت یا تلویزیون در تصویر نباشد.</li>
+<li>حساسیت را یک سطح کم کنید.</li>
+<li><a href="#person-detection">تشخیص انسان</a> را همراه با تشخیص حرکت یا به‌جای آن به کار ببرید.</li>
+<li>به یاد داشته باشید که وقتی دوربین به دید در شب می‌رود کل تصویر عوض می‌شود و ممکن است هنگام غروب و سپیده‌دم یک هشدار بدهد.</li>
+</ul>
+</section>
+<section id="person-detection" class="ch"><p class="crumb">هشدارها</p><h2>تشخیص انسان <span class="plus"><bdi dir="ltr">Plus</bdi></span></h2><p class="lede">برنامه روی خود گوشی در تصویر دنبال چهره یا بدن می‌گردد.</p><h3 id="person-detection--on">روشن کردن</h3>
+<ol>
+<li><strong lang="en"><bdi dir="ltr">Settings</bdi></strong> (تنظیمات) را باز کنید.</li>
+<li><strong lang="en"><bdi dir="ltr">Person detection</bdi></strong> (تشخیص انسان) را روشن کنید.</li>
+<li>سطح را زیر <strong lang="en"><bdi dir="ltr">Motion &amp; Person Sensitivity</bdi></strong> (حساسیت حرکت و انسان) انتخاب کنید. اینجا هم به کار می‌رود.</li>
+</ol>
+<h3 id="person-detection--alerts">چه خبری می‌گیرید</h3>
+<div class="tw"><table><thead><tr><th scope="col">پیام</th><th scope="col">معنی</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Person detected</bdi> (انسان دیده شد)</td><td>چهره یا بدنی در تصویر پیدا شد</td></tr>
+<tr><td><bdi dir="ltr">Area clear</bdi> (محل خالی است)</td><td>برنامه دیگر چهره یا بدنی نمی‌بیند</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/manual/alert-person.jpg"><img src="/img/manual/alert-person.jpg" width="1200" height="1080" style="max-width:min(100%,1200px)" loading="lazy" alt="هشدار همراه با تصویر؛ قاب نشان می‌دهد چه چیزی تشخیص داده شده است"></a><figcaption>هشدار همراه با تصویر؛ قاب نشان می‌دهد چه چیزی تشخیص داده شده است</figcaption></figure>
+<h3 id="person-detection--limits">چه چیزی ممکن است از قلم بیفتد</h3>
+<p>برنامه ممکن است کسی را نبیند یا جسمی را به‌جای انسان بگیرد. این‌ها کار را سخت‌تر می‌کنند:</p>
+<ul>
+<li>تاریکی و نور شدید از پشت سر</li>
+<li>کسی که دور است و در تصویر کوچک دیده می‌شود</li>
+<li>چهره یا بدنی که بیشترش پوشیده است</li>
+<li>دید کاملاً عمودی از بالا</li>
+</ul>
+<p>برنامه تشخیص می‌دهد که کسی آنجاست، نه اینکه چه کسی است.</p>
+<h3 id="person-detection--mount">دوربین را کجا بگذارید</h3>
+<p>آن را در ارتفاع دو تا سه متری و کمی رو به پایین نصب کنید، طوری که افراد از عرض تصویر رد شوند، نه اینکه مستقیم به سمت دوربین بیایند. مطمئن شوید که شب‌ها محل روشن است.</p>
+</section>
+<section id="sound-detection" class="ch"><p class="crumb">هشدارها</p><h2>تشخیص صدا <bdi dir="ltr">(Sound detection)</bdi> <span class="plus"><bdi dir="ltr">Plus</bdi></span></h2><p class="lede">برنامه از میکروفون دوربین گوش می‌دهد و صدایی را خبر می‌دهد که آشکارا بلندتر از معمول باشد و به‌قدر کافی طول بکشد.</p><h3 id="sound-detection--on">روشن کردن</h3>
+<ol>
+<li><strong lang="en"><bdi dir="ltr">Settings</bdi></strong> (تنظیمات) را باز کنید.</li>
+<li><strong lang="en"><bdi dir="ltr">Sound detection</bdi></strong> را روشن کنید.</li>
+<li>دو نوار لغزندهٔ زیر آن را تنظیم کنید.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/settings-sound.jpg"><img src="/img/manual/settings-sound.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="دو نوار لغزنده"></a><figcaption>دو نوار لغزنده</figcaption></figure>
+<p>دوربین باید میکروفون داشته باشد و میکروفون روشن باشد. بعضی دوربین‌ها برای صدای استریم تنظیم جداگانه‌ای دارند.</p>
+<h3 id="sound-detection--sliders">دو نوار لغزنده</h3>
+<div class="tw"><table><thead><tr><th scope="col">نوار لغزنده</th><th scope="col">بازه</th><th scope="col">پیش‌فرض</th><th scope="col">چه می‌کند</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Alert when sound rises above the room by</bdi> (هشدار وقتی صدا این‌قدر از صدای محیط بالاتر برود)</td><td>6 تا <bdi dir="ltr">30 dB</bdi></td><td><bdi dir="ltr">18 dB</bdi></td><td>صدا باید چقدر بلندتر از صدای معمول محیط باشد</td></tr>
+<tr><td><bdi dir="ltr">and it lasts at least</bdi> (و دست‌کم این مدت طول بکشد)</td><td>0.2 تا 5.0 ثانیه</td><td>1.5 ثانیه</td><td>صدا باید چه مدت ادامه داشته باشد</td></tr>
+</tbody></table></div>
+<p>مقدار اول از سطح معمول صدای محیط حساب می‌شود، نه از سکوت. برای همین یک تنظیم واحد هم در پارکینگ ساکت کار می‌کند و هم کنار خیابان شلوغ.</p>
+<div class="tw"><table><thead><tr><th scope="col">دسی‌بل</th><th scope="col">نتیجه</th></tr></thead><tbody>
+<tr><td>6 تا 10</td><td>بسیار حساس. صداهای کوچک هم خبر داده می‌شوند.</td></tr>
+<tr><td>11 تا 20</td><td>صدای واضح</td></tr>
+<tr><td>21 تا 30</td><td>فقط صدای واقعاً بلند</td></tr>
+</tbody></table></div>
+<h3 id="sound-detection--tune">پیدا کردن مقدار مناسب</h3>
+<ol>
+<li>با مقدارهای پیش‌فرض شروع کنید.</li>
+<li>کنار دوربین صدایی آزمایشی دربیاورید، به همان بلندی و طولی که می‌خواهید از آن خبردار شوید.</li>
+<li>اگر هشدار نیامد، دسی‌بل را کم کنید. اگر هشدار زیاد است، اول ثانیه را بیشتر کنید و بعد دسی‌بل را.</li>
+</ol>
+<h3 id="sound-detection--limits">محدودیت‌ها</h3>
+<p>برنامه خبر می‌دهد که صدا بلند است، نه اینکه چه چیزی صدا کرده. وزش باد به میکروفون بیرون از خانه و بارش باران روی سقف فلزی ممکن است هشدار بدهد.</p>
+</section>
+<section id="watch-every-camera" class="ch"><p class="crumb">هشدارها</p><h2>پایش همهٔ دوربین‌ها</h2><p class="lede">برنامه معمولاً روی دوربین انتخاب‌شده تشخیص می‌دهد. این دو تنظیم دامنهٔ آن را گسترده‌تر می‌کنند.</p><h3 id="watch-every-camera--all"><bdi dir="ltr">Watch every camera</bdi> (پایش همهٔ دوربین‌ها) <span class="plus"><bdi dir="ltr">Plus</bdi></span></h3>
+<ol>
+<li><strong lang="en"><bdi dir="ltr">Settings</bdi></strong> (تنظیمات) را باز کنید.</li>
+<li><strong lang="en"><bdi dir="ltr">Watch every camera</bdi></strong> را روشن کنید.</li>
+</ol>
+<p>برنامه استریم کوچک هر دوربین جفت‌شده را باز می‌کند و در همهٔ آن‌ها دنبال حرکت و انسان می‌گردد. این کار به اندروید 10 یا بالاتر نیاز دارد.</p>
+<p class="notice">باتری و وای‌فای بیشتری مصرف می‌شود، چون استریم همهٔ دوربین‌ها باز می‌ماند. دستگاه را به شارژر وصل نگه دارید.</p>
+<p>تشخیص صدا <bdi dir="ltr">(Sound detection)</bdi> همچنان فقط به دوربینی گوش می‌دهد که انتخاب کرده‌اید.</p>
+<h3 id="watch-every-camera--jump">پرش به دوربینی که تشخیص داده</h3>
+<p>وقتی <strong lang="en"><bdi dir="ltr">Jump to the camera that detects</bdi></strong> روشن باشد، نمای زنده آن دوربین را پنج ثانیه در تمام صفحه نشان می‌دهد و بعد به چیزی که می‌دیدید برمی‌گردد. این گزینه هنگام نصب برنامه روشن است.</p>
+<ul>
+<li>اگر می‌خواهید همان دوربین را نگاه کنید، در این پنج ثانیه صفحه را لمس کنید؛ برنامه دیگر خودش برنمی‌گردد.</li>
+<li>برنامه بعد از هر پرش یک دقیقه صبر می‌کند و بعد دوباره می‌پرد، تا تصویر مدام جابه‌جا نشود.</li>
+</ul>
+<p>این کار فقط وقتی انجام می‌شود که نمای زنده باز باشد. در غیر این صورت اعلان می‌گیرید.</p>
+</section>
+<section id="alert-type" class="ch"><p class="crumb">هشدارها</p><h2>چطور خبردار می‌شوید</h2><p class="lede">انتخاب کنید گوشی بلرزد، اعلان نشان دهد یا هر دو.</p><h3 id="alert-type--types">سه نوع هشدار</h3>
+<p><strong lang="en"><bdi dir="ltr">Settings</bdi></strong> (تنظیمات) را باز کنید و زیر <strong lang="en"><bdi dir="ltr">Alert Type</bdi></strong> (نوع هشدار) انتخاب کنید:</p>
+<div class="tw"><table><thead><tr><th scope="col">نوع</th><th scope="col">چه می‌شود</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Audible</bdi> (لرزش)</td><td>گوشی می‌لرزد. اعلانی نمی‌آید.</td></tr>
+<tr><td><bdi dir="ltr">On Screen</bdi> (روی صفحه)</td><td>اعلانی همراه با تصویر و صدای اعلان گوشی شما</td></tr>
+<tr><td><bdi dir="ltr">Both</bdi> (هر دو)</td><td>هر دو با هم. این حالت پیش‌فرض است.</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/manual/settings-alerts.jpg"><img src="/img/manual/settings-alerts.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="گزینهٔ Alert Type در نیمهٔ راست تنظیمات است"></a><figcaption>گزینهٔ <bdi dir="ltr">Alert Type</bdi> در نیمهٔ راست تنظیمات است</figcaption></figure>
+<p class="notice">تبلتی که موتور لرزش ندارد با <strong lang="en"><bdi dir="ltr">Audible</bdi></strong> هیچ نشانه‌ای نمی‌دهد. در آن <strong lang="en"><bdi dir="ltr">On Screen</bdi></strong> یا <strong lang="en"><bdi dir="ltr">Both</bdi></strong> را انتخاب کنید.</p>
+<h3 id="alert-type--notification">اعلان</h3>
+<figure class="shot"><a href="/img/manual/notification.jpg"><img src="/img/manual/notification.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="اعلان، همراه با تصویری که باعث آن شده است"></a><figcaption>اعلان، همراه با تصویری که باعث آن شده است</figcaption></figure>
+<p>در آن <strong lang="en"><bdi dir="ltr">ALERT</bdi>!</strong> (هشدار)، شمارهٔ دوربین، آنچه تشخیص داده شده و نام دوربین نوشته شده است. اعلان را پایین بکشید تا تصویر را بزرگ‌تر ببینید. روی آن بزنید تا برنامه روی همان دوربین باز شود.</p>
+<h3 id="alert-type--tone">صدای دیگر یا بلندتر</h3>
+<p>صدای اعلان را اندروید تعیین می‌کند. تنظیمات اندروید را باز کنید و به <bdi dir="ltr">Apps</bdi> (برنامه‌ها)، <bdi dir="ltr">ProSight</bdi>، <bdi dir="ltr">Notifications</bdi> (اعلان‌ها) و بعد مورد مربوط به هشدارها بروید. آنجا صدا را انتخاب می‌کنید و تعیین می‌کنید که در حالت <bdi dir="ltr">Do Not Disturb</bdi> (مزاحم نشوید) هم اعلان بیاید یا نه.</p>
+<h3 id="alert-type--silent">صدا یا اعلانی نمی‌آید</h3>
+<ul>
+<li>حالت <bdi dir="ltr">Do Not Disturb</bdi> (مزاحم نشوید) یا بی‌صدا روشن است.</li>
+<li>در تنظیمات اندروید به اعلان‌های برنامه اجازه داده نشده است.</li>
+<li>صرفه‌جویی باتری برنامه را متوقف کرده است: <a href="#background">هشدارها هنگام کار برنامه در پس‌زمینه</a> را ببینید.</li>
+<li>از آخرین هشدار هم‌نوع همین دوربین کمتر از 30 ثانیه گذشته است.</li>
+</ul>
+</section>
+<section id="alert-history" class="ch"><p class="crumb">هشدارها</p><h2>تاریخچهٔ هشدارها</h2><p class="lede">همهٔ هشدارها همراه با تصویر، از تازه‌ترین به قدیمی‌ترین.</p><h3 id="alert-history--open">باز کردن فهرست</h3>
+<p>در سمت چپ روی <strong lang="en"><bdi dir="ltr">Alerts</bdi></strong> (هشدارها) بزنید. نقطهٔ کهربایی یعنی هشدارهایی هست که ندیده‌اید.</p>
+<figure class="shot"><a href="/img/manual/alert-history.jpg"><img src="/img/manual/alert-history.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="در سمت چپ روی یک هشدار بزنید تا تصویرش را در سمت راست ببینید"></a><figcaption>در سمت چپ روی یک هشدار بزنید تا تصویرش را در سمت راست ببینید</figcaption></figure>
+<p>هر مورد نشان می‌دهد چه چیزی، در کدام دوربین و کی تشخیص داده شده است.</p>
+<h3 id="alert-history--keep">هشدارها چه مدت می‌مانند</h3>
+<p>زیر <strong lang="en"><bdi dir="ltr">Keep Alert History For</bdi></strong> (مدت نگه‌داری تاریخچه) در <strong lang="en"><bdi dir="ltr">Settings</bdi></strong> (تنظیمات) یکی از 3، 7 یا 30 روز را انتخاب می‌کنید؛ پیش‌فرض 7 روز است. هشدارهای قدیمی‌تر خودبه‌خود همراه با تصویرشان از گوشی پاک می‌شوند.</p>
+<p>برای صرفه‌جویی در فضا، برنامه فقط تصویر 40 هشدار آخر را نگه می‌دارد. موردهای قدیمی‌تر بدون تصویر در فهرست می‌مانند.</p>
+<h3 id="alert-history--delete">پاک کردن همه</h3>
+<p>روی <strong lang="en"><bdi dir="ltr">Clear alert history</bdi></strong> (پاک کردن تاریخچه) بزنید. این کار برگشت‌پذیر نیست.</p>
+<h3 id="alert-history--where">کجا نگه داشته می‌شود</h3>
+<p>فقط روی همین گوشی. تاریخچه در حساب شما کپی نمی‌شود و در دستگاه‌های دیگرتان دیده نمی‌شود.</p>
+</section>
+<section id="background" class="ch"><p class="crumb">هشدارها</p><h2>هشدارها هنگام کار برنامه در پس‌زمینه</h2><p class="lede">وقتی صفحه خاموش است یا برنامهٔ دیگری باز است، پایش ادامه دارد. تا وقتی برنامه کار می‌کند، اندروید اعلانی بی‌صدا نشان می‌دهد.</p><h3 id="background--notification">اعلان <bdi dir="ltr">Monitoring</bdi></h3>
+<p>در آن <strong lang="en"><bdi dir="ltr">Monitoring</bdi></strong> (در حال پایش) و نام دوربین نوشته شده است. تا وقتی آن را می‌بینید، برنامه در حال پایش است. برای پایان دادن به پایش، روی <strong lang="en"><bdi dir="ltr">Stop</bdi></strong> (توقف) در همان اعلان بزنید.</p>
+<figure class="shot"><a href="/img/manual/monitoring.jpg"><img src="/img/manual/monitoring.jpg" width="1600" height="524" style="max-width:min(100%,1600px)" loading="lazy" alt="اعلانی که هنگام پایش دیده می‌شود"></a><figcaption>اعلانی که هنگام پایش دیده می‌شود</figcaption></figure>
+<h3 id="background--battery">نگذارید اندروید برنامه را ببندد</h3>
+<p>بسیاری از گوشی‌ها برای صرفه‌جویی در باتری برنامه‌ها را می‌بندند. اگر شب‌ها هشدار نمی‌آید:</p>
+<ol>
+<li>در تنظیمات اندروید به <bdi dir="ltr">Apps</bdi> (برنامه‌ها)، <bdi dir="ltr">ProSight</bdi> و بعد <bdi dir="ltr">Battery</bdi> (باتری) بروید.</li>
+<li>گزینهٔ <bdi dir="ltr">Unrestricted</bdi> یا <bdi dir="ltr">No restrictions</bdi> (بدون محدودیت) را انتخاب کنید.</li>
+<li>در گوشی‌های <bdi dir="ltr">Xiaomi</bdi>، <bdi dir="ltr">Huawei</bdi>، <bdi dir="ltr">Oppo</bdi>، <bdi dir="ltr">vivo</bdi> یا <bdi dir="ltr">Samsung</bdi> دنبال فهرست برنامه‌هایی هم بگردید که اجازهٔ خوابیدن یا اجرای خودکار دارند. <bdi dir="ltr">ProSight</bdi> را از فهرست خواب بیرون بیاورید یا اجرای خودکارش را مجاز کنید.</li>
+</ol>
+<h3 id="background--night">برای تمام شب</h3>
+<ul>
+<li>گوشی را به شارژر وصل بگذارید.</li>
+<li>اگر گوشی گرم می‌شود، از <strong lang="en"><bdi dir="ltr">SD</bdi></strong> و فقط یک دوربین استفاده کنید.</li>
+<li>پیش از آنکه به آن تکیه کنید آزمایشش کنید: گوشی را قفل کنید، ده دقیقه صبر کنید و جلوی دوربین راه بروید.</li>
+</ul>
+<p class="notice">برنامه همیشه به وای‌فای شما نیاز دارد. اگر برق یا اتصال روتر، دوربین یا گوشی قطع شود، هیچ هشداری نمی‌آید. <bdi dir="ltr">ProSight</bdi> جای سیستم دزدگیر را نمی‌گیرد.</p>
+</section>
+<section id="account" class="ch"><p class="crumb">حساب کاربری و تنظیمات</p><h2>حساب شما</h2><p class="lede">زبانهٔ <strong lang="en"><bdi dir="ltr">Account</bdi></strong> (حساب) نشان می‌دهد چه کسی وارد شده، چه چیزی ذخیره شده و چه گزینه‌هایی دارید.</p><h3 id="account--entries">صفحه چه نشان می‌دهد</h3>
+<div class="tw"><table><thead><tr><th scope="col">مورد</th><th scope="col">معنی</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Signed in with</bdi> (ورود با)</td><td>ایمیل و روش ورود شما</td></tr>
+<tr><td><bdi dir="ltr">Cameras paired</bdi> (دوربین‌های جفت‌شده)</td><td>چند دوربین دارید</td></tr>
+<tr><td><bdi dir="ltr">Fingerprint sign-in</bdi> (ورود با اثر انگشت)</td><td>برای این گوشی روشن است یا نه</td></tr>
+<tr><td><bdi dir="ltr">Backup</bdi> (پشتیبان)</td><td>تنظیمات شما آخرین بار کی ذخیره شده است</td></tr>
+<tr><td><bdi dir="ltr">Subscription</bdi> (اشتراک)</td><td><bdi dir="ltr">ProSight Plus</bdi> فعال است یا نه</td></tr>
+<tr><td><bdi dir="ltr">Refer a friend</bdi> (معرفی به دوستان)</td><td>کد شخصی شما</td></tr>
+</tbody></table></div>
+<h3 id="account--fingerprint">ورود با اثر انگشت</h3>
+<ol>
+<li>روی <strong lang="en"><bdi dir="ltr">Turn on fingerprint sign-in</bdi></strong> (روشن کردن ورود با اثر انگشت) بزنید.</li>
+<li>رمز عبور حساب خود را یک بار وارد کنید.</li>
+<li>انگشت خود را روی حسگر بگذارید.</li>
+</ol>
+<p>از این پس در صفحهٔ ورود، <strong lang="en"><bdi dir="ltr">Sign in with fingerprint</bdi></strong> (ورود با اثر انگشت) کافی است. <strong lang="en"><bdi dir="ltr">Forget the saved sign-in on this phone</bdi></strong> (فراموش کردن ورود ذخیره‌شده در این گوشی) آن را دوباره خاموش می‌کند. گوشی باید حسگر اثر انگشت داشته باشد و دست‌کم یک انگشت در تنظیمات اندروید ثبت شده باشد.</p>
+<h3 id="account--backup">تنظیمات و دوربین‌ها در حساب شما</h3>
+<p>تنظیمات و دوربین‌های جفت‌شده در حساب شما ذخیره می‌شوند تا گوشی تازه بدون جفت کردن دوباره آن‌ها را بگیرد. این کار بعد از هر تغییر خودبه‌خود انجام می‌شود؛ <strong lang="en"><bdi dir="ltr">Save to my account now</bdi></strong> (همین حالا در حسابم ذخیره کن) فوراً انجامش می‌دهد.</p>
+<p>تصویرها، ویدئوهای ضبط‌شده، عکس‌ها و تاریخچهٔ هشدارها آنجا ذخیره نمی‌شوند. آن‌ها روی گوشی می‌مانند.</p>
+<h3 id="account--new-phone">رفتن به گوشی تازه</h3>
+<ol>
+<li>در گوشی قدیمی روی <strong lang="en"><bdi dir="ltr">Save to my account now</bdi></strong> بزنید و صبر کنید تا ساعت ذخیره عوض شود.</li>
+<li><bdi dir="ltr">ProSight</bdi> را روی گوشی تازه نصب کنید و با همان حساب وارد شوید.</li>
+<li>اگر از ورود با اثر انگشت استفاده می‌کنید، دوباره آن را روشن کنید، و به اعلان‌ها اجازه بدهید.</li>
+</ol>
+<h3 id="account--plus"><bdi dir="ltr">ProSight Plus</bdi></h3>
+<p><strong lang="en"><bdi dir="ltr">See what Plus includes</bdi></strong> (ببینید <bdi dir="ltr">Plus</bdi> چه دارد) امکاناتی را فهرست می‌کند که در این راهنما علامت <span class="plus"><bdi dir="ltr">Plus</bdi></span> دارند. هزینهٔ اشتراک را <bdi dir="ltr">Google Play</bdi> دریافت می‌کند و اشتراک به حساب <bdi dir="ltr">Google</bdi> شما تعلق دارد؛ آن را همان‌جا تغییر می‌دهید یا لغو می‌کنید. اگر گوشی را عوض کرده باشید، <strong lang="en"><bdi dir="ltr">Restore purchase</bdi></strong> (بازیابی خرید) آن را برمی‌گرداند، به شرط آنکه همان حساب <bdi dir="ltr">Google</bdi> در <bdi dir="ltr">Google Play</bdi> وارد شده باشد.</p>
+<h3 id="account--refer">معرفی به دوستان</h3>
+<p>با <strong lang="en"><bdi dir="ltr">Share your code</bdi></strong> (فرستادن کد) می‌توانید کد خود را برای دوستتان بفرستید. اگر او <bdi dir="ltr">ProSight</bdi> را نصب کند، حساب بسازد، پیش از جفت کردن اولین دوربین کد را وارد کند و بعد دوربینی جفت کند، هر دو چند روز <bdi dir="ltr">ProSight Plus</bdi> می‌گیرید. این صفحه نشان می‌دهد چند روز، چند بار می‌توانید این کار را بکنید و چه کسی هنوز دوربینی جفت نکرده است.</p>
+<p>اگر کدی گرفته‌اید، پیش از جفت کردن اولین دوربین آن را زیر <strong lang="en"><bdi dir="ltr">Referral code</bdi></strong> (کد معرف) وارد کنید و روی <strong lang="en"><bdi dir="ltr">Use code</bdi></strong> (استفاده از کد) بزنید.</p>
+<h3 id="account--sign-out">خروج از حساب</h3>
+<p><strong lang="en"><bdi dir="ltr">Sign Out</bdi></strong> (خروج) پایش را در این گوشی پایان می‌دهد. وقتی دوباره وارد شوید دوربین‌هایتان سر جایشان هستند.</p>
+<h3 id="account--delete">حذف حساب</h3>
+<ol>
+<li>روی <strong lang="en"><bdi dir="ltr">Delete my account</bdi></strong> (حذف حساب من) بزنید.</li>
+<li>پیام را بخوانید و تأیید کنید.</li>
+</ol>
+<p>با این کار حساب، تنظیمات و همهٔ دوربین‌های ذخیره‌شده در آن حذف می‌شوند. این کار برگشت‌پذیر نیست. عکس‌ها و ویدئوهای گالری شما می‌مانند. اشتراک فعال با این کار لغو نمی‌شود؛ آن را در <bdi dir="ltr">Google Play</bdi> لغو کنید.</p>
+</section>
+<section id="settings" class="ch"><p class="crumb">حساب کاربری و تنظیمات</p><h2>همهٔ تنظیمات در یک نگاه</h2><p class="lede">همهٔ موردهای صفحهٔ <bdi dir="ltr">Settings</bdi> (تنظیمات)، با گزینه‌ها و مقداری که هنگام نصب برنامه دارند.</p><figure class="shot"><a href="/img/manual/settings-alerts.jpg"><img src="/img/manual/settings-alerts.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="نیمهٔ چپ: دوربین‌ها و هشدارها"></a><figcaption>نیمهٔ چپ: دوربین‌ها و هشدارها</figcaption></figure>
+<figure class="shot"><a href="/img/manual/settings-right.jpg"><img src="/img/manual/settings-right.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="پایین‌تر در هر دو نیمه: نوار لغزندهٔ تشخیص صدا (Sound detection)، مدت نگه‌داری هشدارها، دما و متن‌های حقوقی"></a><figcaption>پایین‌تر در هر دو نیمه: نوار لغزندهٔ تشخیص صدا <bdi dir="ltr">(Sound detection)</bdi>، مدت نگه‌داری هشدارها، دما و متن‌های حقوقی</figcaption></figure>
+<figure class="shot"><a href="/img/manual/settings-bottom.jpg"><img src="/img/manual/settings-bottom.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="پایان صفحه: About (درباره)، Sign Out (خروج) و Reset to factory defaults (بازگشت به تنظیمات کارخانه)"></a><figcaption>پایان صفحه: <bdi dir="ltr">About</bdi> (درباره)، <bdi dir="ltr">Sign Out</bdi> (خروج) و <bdi dir="ltr">Reset to factory defaults</bdi> (بازگشت به تنظیمات کارخانه)</figcaption></figure>
+<h3 id="settings--left">نیمهٔ چپ</h3>
+<div class="tw"><table><thead><tr><th scope="col">تنظیم</th><th scope="col">گزینه‌ها</th><th scope="col">پیش‌فرض</th><th scope="col">بیشتر</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Pair / Un-Pair Cameras</bdi> (جفت کردن یا حذف دوربین‌ها)</td><td>صفحهٔ جفت‌سازی را باز می‌کند</td><td></td><td><a href="#pair-a-camera">جفت کردن دوربین</a></td></tr>
+<tr><td><bdi dir="ltr">Alert History</bdi> (تاریخچهٔ هشدارها)</td><td>فهرست هشدارها را باز می‌کند</td><td></td><td><a href="#alert-history">تاریخچهٔ هشدارها</a></td></tr>
+<tr><td><bdi dir="ltr">Motion detection</bdi> (تشخیص حرکت)</td><td>روشن، خاموش</td><td>روشن</td><td><a href="#motion-alerts">هشدار حرکت</a></td></tr>
+<tr><td>تشخیص صدا <bdi dir="ltr">(Sound detection)</bdi> <span class="plus"><bdi dir="ltr">Plus</bdi></span></td><td>روشن، خاموش، دو نوار لغزنده</td><td>روشن، <bdi dir="ltr">18 dB</bdi>، 1.5 ثانیه</td><td><a href="#sound-detection">تشخیص صدا <bdi dir="ltr">(Sound detection)</bdi></a></td></tr>
+<tr><td><bdi dir="ltr">Person detection</bdi> (تشخیص انسان) <span class="plus"><bdi dir="ltr">Plus</bdi></span></td><td>روشن، خاموش</td><td>روشن</td><td><a href="#person-detection">تشخیص انسان</a></td></tr>
+<tr><td><bdi dir="ltr">Watch every camera</bdi> (پایش همهٔ دوربین‌ها) <span class="plus"><bdi dir="ltr">Plus</bdi></span></td><td>روشن، خاموش</td><td>خاموش</td><td><a href="#watch-every-camera">پایش همهٔ دوربین‌ها</a></td></tr>
+<tr><td><bdi dir="ltr">Eight-camera grid</bdi> (نمای هشت‌تایی) <span class="plus"><bdi dir="ltr">Plus</bdi></span></td><td>روشن، خاموش</td><td>خاموش</td><td><a href="#several-cameras--eight">چند دوربین هم‌زمان</a></td></tr>
+<tr><td><bdi dir="ltr">Jump to the camera that detects</bdi> (پرش به دوربینی که تشخیص داده)</td><td>روشن، خاموش</td><td>روشن</td><td><a href="#watch-every-camera--jump">پرش</a></td></tr>
+</tbody></table></div>
+<h3 id="settings--right">نیمهٔ راست</h3>
+<div class="tw"><table><thead><tr><th scope="col">تنظیم</th><th scope="col">گزینه‌ها</th><th scope="col">پیش‌فرض</th><th scope="col">بیشتر</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Motion &amp; Person Sensitivity</bdi> (حساسیت حرکت و انسان)</td><td><bdi dir="ltr">Low</bdi> (کم)، <bdi dir="ltr">Med</bdi> (متوسط)، <bdi dir="ltr">Hi</bdi> (زیاد)</td><td><bdi dir="ltr">Med</bdi></td><td><a href="#motion-alerts--sensitivity">حساسیت</a></td></tr>
+<tr><td><bdi dir="ltr">Alert Type</bdi> (نوع هشدار)</td><td><bdi dir="ltr">Audible</bdi> (لرزش)، <bdi dir="ltr">On Screen</bdi> (روی صفحه)، <bdi dir="ltr">Both</bdi> (هر دو)</td><td><bdi dir="ltr">Both</bdi></td><td><a href="#alert-type">چطور خبردار می‌شوید</a></td></tr>
+<tr><td><bdi dir="ltr">Keep Alert History For</bdi> (مدت نگه‌داری تاریخچه)</td><td>3، 7 یا 30 روز</td><td>7 روز</td><td><a href="#alert-history--keep">تاریخچهٔ هشدارها</a></td></tr>
+<tr><td><bdi dir="ltr">Temperature</bdi> (دما)</td><td><bdi dir="ltr">C</bdi>°، <bdi dir="ltr">F</bdi>°</td><td><bdi dir="ltr">C</bdi>°</td><td>وقتی به کار می‌رود که دوربین دما را گزارش کند</td></tr>
+<tr><td><bdi dir="ltr">Terms of Service</bdi>، <bdi dir="ltr">Privacy Policy</bdi> (شرایط استفاده، حریم خصوصی)</td><td>متن‌ها را باز می‌کنند</td><td></td><td></td></tr>
+<tr><td><bdi dir="ltr">About</bdi> (درباره)</td><td>نسخه و به‌روزرسانی</td><td></td><td><a href="#settings--update">به‌روزرسانی برنامه</a></td></tr>
+<tr><td><bdi dir="ltr">Sign Out</bdi> (خروج)</td><td></td><td></td><td><a href="#account--sign-out">خروج از حساب</a></td></tr>
+<tr><td><bdi dir="ltr">Reset to factory defaults</bdi> (بازگشت به تنظیمات کارخانه)</td><td></td><td></td><td><a href="#settings--reset">بازگشت به تنظیمات کارخانه</a></td></tr>
+</tbody></table></div>
+<h3 id="settings--update">نسخه و به‌روزرسانی</h3>
+<p>در پایین نیمهٔ راست <strong lang="en"><bdi dir="ltr">About</bdi></strong> (درباره) را باز کنید. نسخه، شمارهٔ ساخت و اینکه <bdi dir="ltr">Google Play</bdi> نسخهٔ تازه‌تری دارد یا نه آنجا دیده می‌شود. <strong lang="en"><bdi dir="ltr">Update in Play Store</bdi></strong> (به‌روزرسانی در <bdi dir="ltr">Play Store</bdi>) شما را به آنجا می‌برد.</p>
+<p>به‌روزرسانی‌ها معمولاً خودبه‌خود از <bdi dir="ltr">Google Play</bdi> می‌رسند.</p>
+<h3 id="settings--reset">بازگشت به تنظیمات کارخانه</h3>
+<p><strong lang="en"><bdi dir="ltr">Reset to factory defaults</bdi></strong> بعد از آنکه با <strong lang="en"><bdi dir="ltr">YES</bdi></strong> (بله) تأیید کنید، همهٔ دوربین‌های جفت‌شده، تاریخچهٔ هشدارها و همهٔ تنظیمات را حذف می‌کند. این کار برگشت‌پذیر نیست. حساب شما و همچنین عکس‌ها و ویدئوهای گالری می‌مانند.</p>
+<figure class="shot"><a href="/img/manual/reset.jpg"><img src="/img/manual/reset.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="پرسشی که پیش از بازگشت به تنظیمات کارخانه می‌آید"></a><figcaption>پرسشی که پیش از بازگشت به تنظیمات کارخانه می‌آید</figcaption></figure>
+</section>
+<section id="image" class="ch"><p class="crumb">حساب کاربری و تنظیمات</p><h2><bdi dir="ltr">Image</bdi>: روشنایی و روانی تصویر</h2><p class="lede">صفحه چقدر روشن باشد و تصویر چقدر روان پخش شود.</p><h3 id="image--open">باز کردن صفحه</h3>
+<p>روی <strong lang="en"><bdi dir="ltr">More</bdi></strong> (بیشتر) و بعد <strong lang="en"><bdi dir="ltr">Image</bdi></strong> (تصویر) بزنید.</p>
+<figure class="shot"><a href="/img/manual/image.jpg"><img src="/img/manual/image.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="صفحهٔ Image"></a><figcaption>صفحهٔ <bdi dir="ltr">Image</bdi></figcaption></figure>
+<h3 id="image--brightness">روشنایی</h3>
+<p>نوار لغزنده را حرکت دهید تا روشنایی صفحه هنگام باز بودن برنامه تنظیم شود. از آن پس برنامه همین مقدار را نگه می‌دارد. <strong lang="en"><bdi dir="ltr">Give brightness back to the phone</bdi></strong> (سپردن روشنایی به گوشی) روشنایی خود گوشی را برمی‌گرداند.</p>
+<p><strong lang="en"><bdi dir="ltr">Also dim the whole device</bdi></strong> (کم‌نور کردن کل دستگاه) روشنایی انتخاب‌شده را بیرون از برنامه هم نگه می‌دارد. اندروید برای این کار اجازهٔ تغییر تنظیمات سیستم را می‌خواهد.</p>
+<h3 id="image--smoothness">روانی ویدئو</h3>
+<div class="tw"><table><thead><tr><th scope="col">گزینه</th><th scope="col">تأخیر از زمان واقعی</th><th scope="col">کی استفاده کنید</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Live</bdi> (زنده)</td><td>0.3 ثانیه</td><td>وای‌فای خوب، صحبت از راه دوربین، حرکت دادن دوربین</td></tr>
+<tr><td><bdi dir="ltr">Balanced</bdi> (متعادل)</td><td>0.8 ثانیه</td><td>حالت پیش‌فرض</td></tr>
+<tr><td><bdi dir="ltr">Smooth</bdi> (روان)</td><td>1.8 ثانیه</td><td>وقتی تصویر به‌خاطر وای‌فای ضعیف گیر می‌کند</td></tr>
+</tbody></table></div>
+<p>تأخیر بیشتر به برنامه فرصت می‌دهد قطعی‌های کوتاه اتصال را جبران کند.</p>
+<h3 id="image--night">دید در شب</h3>
+<p>خود دوربین تصمیم می‌گیرد کی به مادون قرمز برود. روشن یا خاموش کردن اجباری آن در برنامه یا صفحهٔ وب خود دوربین ممکن است، نه اینجا.</p>
+</section>
+<section id="old-phone-as-screen" class="ch"><p class="crumb">حساب کاربری و تنظیمات</p><h2>گوشی یا تبلت قدیمی به‌عنوان صفحه‌نمایش</h2><p class="lede">دستگاهی که در کشو مانده می‌تواند مانیتور دائمی شود. تصویر را نشان می‌دهد؛ دوربین همچنان همان دوربین <bdi dir="ltr">IP</bdi> شماست.</p><h3 id="old-phone-as-screen--which">کدام دستگاه مناسب است</h3>
+<ul>
+<li>اندروید 8.0 یا بالاتر؛ در تنظیمات اندروید بخش <bdi dir="ltr">About phone</bdi> (دربارهٔ تلفن) را ببینید</li>
+<li>باتری‌ای که باد نکرده باشد، و شارژری که کار کند</li>
+<li>وای‌فای در جایی که قرار است بماند</li>
+</ul>
+<p>به سیم‌کارت نیازی ندارد.</p>
+<h3 id="old-phone-as-screen--set-up">آماده کردن دستگاه</h3>
+<ol>
+<li>اگر قبلاً کس دیگری از دستگاه استفاده می‌کرده، آن را به تنظیمات کارخانه برگردانید و بعد به وای‌فای خود وصل کنید.</li>
+<li><bdi dir="ltr">ProSight</bdi> را نصب کنید و با همان حسابی وارد شوید که در گوشی خود دارید. دوربین‌هایتان خودبه‌خود دیده می‌شوند.</li>
+<li>صدا و اعلان برنامه‌های دیگر را خاموش کنید.</li>
+<li>نمای زنده را باز کنید و دستگاه را به شارژر وصل کنید. صفحه روشن می‌ماند.</li>
+</ol>
+<h3 id="old-phone-as-screen--well">برای اینکه دوام بیاورد</h3>
+<ul>
+<li>بگذارید پشت دستگاه هوا بخورد. آن را روی بالش یا زیر آفتاب نگذارید.</li>
+<li>از <strong lang="en"><bdi dir="ltr">SD</bdi></strong> و فقط به تعداد لازم دوربین استفاده کنید. <a href="#sequence">نمایش نوبتی</a> چند دوربین را پشت سر هم با فشار کم نشان می‌دهد.</li>
+<li><a href="#image--brightness">روشنایی</a> را کم کنید.</li>
+<li>هر از گاهی باتری را نگاه کنید. اگر بدنه برآمده شد یا دستگاه داغ شد، دیگر از آن استفاده نکنید.</li>
+</ul>
+<h3 id="old-phone-as-screen--both">هم‌زمان با گوشی خودتان</h3>
+<p>هر دو دستگاه می‌توانند یک دوربین را نشان دهند. بیشتر دوربین‌ها هم‌زمان فقط چند اتصال را می‌پذیرند؛ پس اگر تصویر در یکی نیامد، آن را در دیگری ببندید.</p>
+</section>
+<section id="troubleshooting" class="ch"><p class="crumb">رفع اشکال و اطلاعات بیشتر</p><h2>رفع اشکال</h2><p class="lede">دنبال چیزی بگردید که می‌بینید. رایج‌ترین علت اول آمده است.</p><h3 id="troubleshooting--not-found">دوربین پیدا نمی‌شود</h3>
+<ol>
+<li>آیا دوربین روشن است و در برنامهٔ سازنده‌اش تصویر دارد؟</li>
+<li>آیا <bdi dir="ltr">ONVIF</bdi> یا <bdi dir="ltr">RTSP</bdi> در دوربین روشن است؟ در بسیاری از دوربین‌ها از اول خاموش است. <a href="https://guides.dimitec.ca/fa/">راهنمای دوربین‌ها</a> را ببینید.</li>
+<li>آیا هر دو در یک شبکه هستند؟ نه وای‌فای مهمان، نه <bdi dir="ltr">VPN</bdi>، نه اینترنت سیم‌کارت.</li>
+<li>آیا روتر دستگاه‌ها را از هم جدا می‌کند؟ <bdi dir="ltr">client isolation</bdi> یا <bdi dir="ltr">AP isolation</bdi> را خاموش کنید.</li>
+<li>بعد روی <strong lang="en"><bdi dir="ltr">Search again</bdi></strong> (جست‌وجوی دوباره) بزنید. اگر باز هم پیدا نشد، <a href="#add-by-rtsp-url">آن را با نشانی <bdi dir="ltr">RTSP</bdi> اضافه کنید</a>.</li>
+</ol>
+<h3 id="troubleshooting--pairing-fails">جفت‌سازی انجام نمی‌شود</h3>
+<div class="tw"><table><thead><tr><th scope="col">پیام یا نشانه</th><th scope="col">چه کنید</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Wrong username or password</bdi> (نام کاربری یا رمز اشتباه است)</td><td>نام کاربری و رمز خود دوربین را وارد کنید، نه حساب یک برنامه یا حساب <bdi dir="ltr">ProSight</bdi> را. <a href="#camera-passwords">رمز عبور دوربین</a> را ببینید.</td></tr>
+<tr><td>دیروز درست بود، امروز پذیرفته نمی‌شود</td><td>شاید دوربین بعد از چند رمز اشتباه قفل شده باشد. نیم ساعت صبر کنید یا آن را خاموش و روشن کنید.</td></tr>
+<tr><td><bdi dir="ltr">Camera has no video profile</bdi> (دوربین پروفایل ویدئو ندارد)</td><td>در تنظیمات دوربین پروفایل ویدئو بسازید یا بازنشانی کنید، یا دوربین را با نشانی <bdi dir="ltr">RTSP</bdi> اضافه کنید</td></tr>
+<tr><td>ورود انجام می‌شود، ولی استریم نمی‌آید</td><td>اگر دوربین کاربر جداگانه‌ای برای <bdi dir="ltr">RTSP</bdi> یا <bdi dir="ltr">ONVIF</bdi> دارد، آن را بسازید؛ پورت <bdi dir="ltr">RTSP</bdi> را بررسی کنید</td></tr>
+</tbody></table></div>
+<h3 id="troubleshooting--no-picture">جفت شده، ولی تصویر ندارد</h3>
+<ol>
+<li>برای تلاش دوباره روی پیام بزنید.</li>
+<li>بین <strong lang="en"><bdi dir="ltr">HD</bdi></strong> و <strong lang="en"><bdi dir="ltr">SD</bdi></strong> جابه‌جا شوید.</li>
+<li>برنامه‌ها و دستگاه‌های دیگری را که همین دوربین را نشان می‌دهند ببندید.</li>
+<li><strong lang="en"><bdi dir="ltr">Edit</bdi></strong> (ویرایش) را برای دوربین باز کنید و مسیر دیگری از فهرست را امتحان کنید.</li>
+<li>اگر دوربین <bdi dir="ltr">H.265</bdi> یا قالب «هوشمند» <bdi dir="ltr">(smart)</bdi> می‌فرستد، آن را روی <bdi dir="ltr">H.264</bdi> بگذارید.</li>
+</ol>
+<h3 id="troubleshooting--stops">تصویر قطع می‌شود یا گیر می‌کند</h3>
+<ul>
+<li>دوربین یا روتر را جابه‌جا کنید، یا دوربین را با کابل وصل کنید. علت معمول، وای‌فای ضعیف در محل دوربین است.</li>
+<li>به <strong lang="en"><bdi dir="ltr">SD</bdi></strong> بروید.</li>
+<li>در <a href="#image--smoothness">روانی ویدئو</a> گزینهٔ <strong lang="en"><bdi dir="ltr">Smooth</bdi></strong> (روان) را انتخاب کنید.</li>
+<li>دوربین‌های کمتری را هم‌زمان نشان دهید.</li>
+<li>وضوح یا نرخ بیت را در دوربین کم کنید.</li>
+</ul>
+<h3 id="troubleshooting--no-sound">صدا نمی‌آید</h3>
+<ol>
+<li>صدای رسانهٔ گوشی را بلند کنید.</li>
+<li>اگر چند دوربین روی صفحه است، روی دوربینی بزنید که می‌خواهید بشنوید.</li>
+<li>میکروفون را در دوربین روشن کنید، و صدا را هم در تنظیمات استریم آن.</li>
+<li>قالب صدا را در دوربین روی <bdi dir="ltr">G.711</bdi> یا <bdi dir="ltr">AAC</bdi> امتحان کنید.</li>
+</ol>
+<h3 id="troubleshooting--no-alerts">هشداری نمی‌آید</h3>
+<ol>
+<li>آیا گزینه‌های تشخیص در <strong lang="en"><bdi dir="ltr">Settings</bdi></strong> (تنظیمات) روشن هستند؟</li>
+<li>آیا اعلان‌های <bdi dir="ltr">ProSight</bdi> در تنظیمات اندروید مجاز است و حالت <bdi dir="ltr">Do Not Disturb</bdi> (مزاحم نشوید) خاموش است؟</li>
+<li>آیا دوربین مورد نظر انتخاب شده، یا <strong lang="en"><bdi dir="ltr">Watch every camera</bdi></strong> (پایش همهٔ دوربین‌ها) روشن است؟</li>
+<li>آیا اعلان <strong lang="en"><bdi dir="ltr">Monitoring</bdi></strong> (در حال پایش) دیده می‌شود؟ اگر نه، برنامه را دوباره باز کنید و <a href="#background">هشدارها هنگام کار برنامه در پس‌زمینه</a> را ببینید.</li>
+<li>حساسیت را یک سطح بیشتر کنید و جلوی دوربین راه بروید.</li>
+</ol>
+<h3 id="troubleshooting--too-many">هشدار زیاد می‌آید</h3>
+<p><a href="#motion-alerts--false">کم کردن هشدارهای اشتباه</a> را مرور کنید. برای صدا، <a href="#sound-detection--tune">پیدا کردن مقدار مناسب</a> را ببینید.</p>
+<h3 id="troubleshooting--talk">صحبت از راه دوربین <bdi dir="ltr">(Talk)</bdi> در دسترس نیست</h3>
+<p>دوربین باید بلندگو داشته باشد و از راه <bdi dir="ltr">ONVIF</bdi> یا <bdi dir="ltr">RTSP</bdi> صدا بپذیرد. آن را با <bdi dir="ltr">ONVIF</bdi> جفت کنید، نه با نشانی <bdi dir="ltr">RTSP</bdi>. بعضی دوربین‌ها بلندگویی دارند که فقط برنامهٔ سازنده می‌تواند از آن استفاده کند.</p>
+<h3 id="troubleshooting--hot">گوشی داغ می‌شود یا باتری زود تمام می‌شود</h3>
+<p>از <strong lang="en"><bdi dir="ltr">SD</bdi></strong> استفاده کنید، دوربین‌های کمتری نشان دهید، <strong lang="en"><bdi dir="ltr">Watch every camera</bdi></strong> را خاموش کنید و روشنایی را کم کنید. گوشی را به شارژر وصل کنید و دور آن جا برای هوا بگذارید.</p>
+<h3 id="troubleshooting--contact">از ما بپرسید</h3>
+<p>به <a href="mailto:support@dimitec.ca"><bdi dir="ltr">support@dimitec.ca</bdi></a> بنویسید و نسخهٔ برنامه، مدل گوشی، برند و مدل دوربین و آنچه روی صفحه می‌بینید را ذکر کنید. لطفاً رمز عبور برای ما نفرستید.</p>
+</section>
+<section id="privacy" class="ch"><p class="crumb">رفع اشکال و اطلاعات بیشتر</p><h2>داده‌های شما کجاست</h2><p class="lede">تصویر مستقیم از دوربین به گوشی شما می‌رود. این صفحه بقیه را فهرست می‌کند.</p><h3 id="privacy--where">هر چیز کجاست</h3>
+<div class="tw"><table><thead><tr><th scope="col">داده</th><th scope="col">کجاست</th></tr></thead><tbody>
+<tr><td>تصویر و صدای زنده</td><td>از دوربین به دستگاه شما، از راه شبکهٔ خودتان</td></tr>
+<tr><td>تشخیص</td><td>روی دستگاه شما انجام می‌شود</td></tr>
+<tr><td>تاریخچهٔ هشدارها و تصویرهای آن</td><td>فقط روی دستگاه شما</td></tr>
+<tr><td>عکس‌ها و ویدئوهای ضبط‌شده</td><td>در گالری دستگاه شما</td></tr>
+<tr><td>نام و ایمیل</td><td>در حساب <bdi dir="ltr">ProSight</bdi> شما</td></tr>
+<tr><td>تنظیمات و دوربین‌های جفت‌شده، با آنچه برای باز کردن دوبارهٔ آن‌ها در گوشی دیگر لازم است</td><td>روی دستگاه شما و در حساب <bdi dir="ltr">ProSight</bdi> شما</td></tr>
+<tr><td>پرداخت</td><td>نزد <bdi dir="ltr">Google Play</bdi>. ما کارت شما را نمی‌بینیم.</td></tr>
+</tbody></table></div>
+<p>اگر گوشی شما گالری را در فضای ابری مانند <bdi dir="ltr">Google Photos</bdi> کپی می‌کند، عکس‌ها و ویدئوهای ضبط‌شده هم به آنجا می‌روند. این را در تنظیمات همان برنامه تغییر می‌دهید.</p>
+<h3 id="privacy--permissions">اجازه‌ها</h3>
+<div class="tw"><table><thead><tr><th scope="col">اجازه</th><th scope="col">برای چه</th><th scope="col">بدون آن</th></tr></thead><tbody>
+<tr><td>اعلان‌ها</td><td>هشدارها و اعلان <bdi dir="ltr">Monitoring</bdi></td><td>بیرون از برنامه هشداری نمی‌بینید</td></tr>
+<tr><td>میکروفون</td><td>صحبت از راه دوربین</td><td>بقیهٔ چیزها کار می‌کند</td></tr>
+<tr><td>تغییر تنظیمات سیستم</td><td>کم کردن نور بیرون از برنامه</td><td>برنامه فقط صفحهٔ خودش را کم‌نور می‌کند</td></tr>
+<tr><td>حافظه، اندروید 9 و پایین‌تر</td><td>ذخیرهٔ عکس و ویدئوی ضبط‌شده</td><td>ذخیره کردن آن‌ها ممکن نیست</td></tr>
+</tbody></table></div>
+<p>متن کامل در <a href="https://prosight.dimitec.ca/privacy.html">سیاست حریم خصوصی</a> آمده است.</p>
+<h3 id="privacy--others">افراد دیگر در تصویر</h3>
+<p>در بسیاری از کشورها باید به افراد بگویید که از آن‌ها فیلم گرفته می‌شود، و اجازه ندارید از خیابان یا باغ و حیاط همسایه فیلم بگیرید. دوربین را رو به اتاق‌ها و ملک خودتان بگیرید و پیش از فیلم گرفتن از مهمانان یا کارکنان اجازه بگیرید.</p>
+</section>
+<section id="glossary" class="ch"><p class="crumb">رفع اشکال و اطلاعات بیشتر</p><h2>واژه‌نامه</h2><p class="lede">واژه‌های فنی این راهنما، هر کدام در یکی دو جمله.</p><h3 id="glossary--a">واژه‌ها</h3>
+<div class="tw"><table><thead><tr><th scope="col">واژه</th><th scope="col">معنی</th></tr></thead><tbody>
+<tr><td>نرخ بیت <bdi dir="ltr">(Bit rate)</bdi></td><td>مقدار داده‌ای که دوربین در هر ثانیه می‌فرستد. هر چه بیشتر باشد تصویر بهتر است و وای‌فای بهتری لازم دارد.</td></tr>
+<tr><td>جداسازی دستگاه‌ها <bdi dir="ltr">(Client isolation)</bdi></td><td>تنظیمی در روتر که نمی‌گذارد دستگاه‌های وای‌فای به هم دسترسی داشته باشند. در این حالت برنامه دوربین را نمی‌بیند.</td></tr>
+<tr><td>دسی‌بل، <bdi dir="ltr">dB</bdi></td><td>واحد بلندی صدا. <bdi dir="ltr">10 dB</bdi> بیشتر، حدود دو برابر بلندتر به گوش می‌رسد.</td></tr>
+<tr><td><bdi dir="ltr">H.264</bdi>، <bdi dir="ltr">H.265</bdi></td><td>روش‌های فشرده کردن ویدئو. <bdi dir="ltr">H.265</bdi> دادهٔ کمتری لازم دارد، <bdi dir="ltr">H.264</bdi> روی دستگاه‌های بیشتری کار می‌کند.</td></tr>
+<tr><td>نشانی <bdi dir="ltr">IP (IP address)</bdi></td><td>شمارهٔ یک دستگاه در شبکهٔ شما، مانند 192.168.1.64</td></tr>
+<tr><td>دوربین <bdi dir="ltr">IP (IP camera)</bdi></td><td>دوربینی که تصویرش را از راه شبکه می‌فرستد</td></tr>
+<tr><td>استریم اصلی، استریم فرعی <bdi dir="ltr">(Main stream, sub stream)</bdi></td><td>نسخهٔ پرجزئیات و نسخهٔ سبک یک تصویر. در برنامه: <bdi dir="ltr">HD</bdi> و <bdi dir="ltr">SD</bdi>.</td></tr>
+<tr><td><bdi dir="ltr">ONVIF</bdi></td><td>زبان مشترکی که دوربین‌های سازنده‌های بسیاری با آن حرف می‌زنند. برنامه با آن دوربین را پیدا و کنترل می‌کند.</td></tr>
+<tr><td>پورت <bdi dir="ltr">(Port)</bdi></td><td>ورودی شماره‌دار یک دستگاه. دوربین‌ها برای <bdi dir="ltr">RTSP</bdi> معمولاً از 554 استفاده می‌کنند.</td></tr>
+<tr><td><bdi dir="ltr">PTZ</bdi></td><td>مخفف <bdi dir="ltr">Pan, tilt, zoom</bdi> یعنی چرخش افقی، چرخش عمودی و زوم: دوربینی که می‌شود از دور حرکتش داد</td></tr>
+<tr><td><bdi dir="ltr">RTSP</bdi></td><td>روشی که دوربین با آن تصویر و صدای زنده را از راه شبکه می‌فرستد</td></tr>
+<tr><td>صدای دوطرفه <bdi dir="ltr">(Two-way audio)</bdi></td><td>صدای دوربین را می‌شنوید و می‌توانید از راه آن حرف بزنید</td></tr>
+</tbody></table></div>
+</section></div></main>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/"><bdi dir="ltr">Dimitec Technologies Inc.</bdi></a> · <a href="mailto:support@dimitec.ca"><bdi dir="ltr">support@dimitec.ca</bdi></a></div>
+  <div><a href="/privacy.html">حریم خصوصی</a> · <a href="/terms.html">شرایط استفاده</a></div>
+</div></footer>
+</body></html>

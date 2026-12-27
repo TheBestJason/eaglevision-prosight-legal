@@ -9,7 +9,7 @@
 <div class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
-    
+    <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="/manual/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh/manual/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/fa/manual/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
   </nav>
 </div></div>
 <main class="manual book-print"><div class="wrap narrow"><h1>EagleVision ProSight for Android: user manual</h1><p class="lede">Every screen, button and setting of the Android app, with pictures. Start with the first camera, or go straight to the chapter you need.</p><p>This manual describes version 0.2.15. The app's own texts are in English. Button names in this manual are written exactly as you see them on the screen.</p>
@@ -258,7 +258,7 @@
 <tr><td>Top right</td><td>Camera</td><td>Saves a <a href="#snapshots">snapshot</a></td></tr>
 <tr><td>Top right</td><td>Video camera</td><td>Starts and stops a <a href="#recording">recording</a></td></tr>
 <tr><td>Bottom left</td><td>CH1 to CH8</td><td>Chooses the camera. The selected one is blue; places without a camera are pale and do nothing.</td></tr>
-<tr><td>Bottom right</td><td>Microphone</td><td>[Talk(talk), if the camera can do it</td></tr>
+<tr><td>Bottom right</td><td>Microphone</td><td><a href="#talk">Talk</a>, if the camera can do it</td></tr>
 <tr><td>Right</td><td>Arrows, plus and minus</td><td><a href="#move-a-camera">Move the camera</a>, if it has a motor</td></tr>
 </tbody></table></div>
 <h3 id="live-view--sound">Sound</h3>
@@ -480,7 +480,7 @@
 <h3 id="watch-every-camera--jump">Jump to the camera that detects</h3>
 <p>With <strong lang="en">Jump to the camera that detects</strong> on, the live view shows the camera on the whole screen for five seconds and then returns to what you were watching. It is on when you install the app.</p>
 <ul>
-<li>Touch the screen to stay where you are; the app then goes back at once.</li>
+<li>Touch the screen during those five seconds if you want to stay with that camera. The app then does not go back by itself.</li>
 <li>After a jump the app waits a minute before it jumps again, so the picture does not flip back and forth.</li>
 </ul>
 <p>This works only while the live view is open. Otherwise you get the notification.</p>
@@ -578,14 +578,14 @@
 </section>
 <section id="settings" class="ch"><p class="crumb">Account and settings</p><h2>All settings at a glance</h2><p class="lede">Every entry of the Settings screen, with its choices and what is set when you install the app.</p><figure class="shot"><a href="/img/manual/settings-alerts.jpg"><img src="/img/manual/settings-alerts.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The left half: cameras and alerts"></a><figcaption>The left half: cameras and alerts</figcaption></figure>
 <figure class="shot"><a href="/img/manual/settings-right.jpg"><img src="/img/manual/settings-right.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Further down on both sides: the slider of Sound detection, how long alerts are kept, temperature and legal texts"></a><figcaption>Further down on both sides: the slider of Sound detection, how long alerts are kept, temperature and legal texts</figcaption></figure>
-<figure class="shot"><a href="/img/manual/settings-bottom.jpg"><img src="/img/manual/settings-bottom.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The end of the page: About, Sign Out and Factory Reset"></a><figcaption>The end of the page: About, Sign Out and Factory Reset</figcaption></figure>
+<figure class="shot"><a href="/img/manual/settings-bottom.jpg"><img src="/img/manual/settings-bottom.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The end of the page: About, Sign Out and Reset to factory defaults"></a><figcaption>The end of the page: About, Sign Out and Reset to factory defaults</figcaption></figure>
 <h3 id="settings--left">Left half</h3>
 <div class="tw"><table><thead><tr><th scope="col">Setting</th><th scope="col">Choices</th><th scope="col">Default</th><th scope="col">More</th></tr></thead><tbody>
 <tr><td>Pair / Un-Pair Cameras</td><td>Opens the pairing screen</td><td></td><td><a href="#pair-a-camera">Pair a camera</a></td></tr>
 <tr><td>Alert History</td><td>Opens the list of alerts</td><td></td><td><a href="#alert-history">Alert history</a></td></tr>
 <tr><td>Motion detection</td><td>On, off</td><td>On</td><td><a href="#motion-alerts">Motion alerts</a></td></tr>
 <tr><td>Sound detection <span class="plus">Plus</span></td><td>On, off, two sliders</td><td>On, 18 dB, 1.5 s</td><td><a href="#sound-detection">Sound detection</a></td></tr>
-<tr><td>Person detection <span class="plus">Plus</span></td><td>On, off</td><td>On</td><td>[Person detection(person-detection)</td></tr>
+<tr><td>Person detection <span class="plus">Plus</span></td><td>On, off</td><td>On</td><td><a href="#person-detection">Person detection</a></td></tr>
 <tr><td>Watch every camera <span class="plus">Plus</span></td><td>On, off</td><td>Off</td><td><a href="#watch-every-camera">Watch every camera</a></td></tr>
 <tr><td>Eight-camera grid <span class="plus">Plus</span></td><td>On, off</td><td>Off</td><td><a href="#several-cameras--eight">Several cameras at once</a></td></tr>
 <tr><td>Jump to the camera that detects</td><td>On, off</td><td>On</td><td><a href="#watch-every-camera--jump">Jump</a></td></tr>

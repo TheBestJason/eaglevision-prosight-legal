@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EagleVision ProSight安卓版使用说明书</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/manual/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/manual/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li><li><a href="/fa/manual/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
+  </nav>
+</div></div>
+<main class="manual book-print"><div class="wrap narrow"><h1>EagleVision ProSight安卓版使用说明书</h1><p class="lede">安卓应用的每个界面、按钮和设置，都配有图片。可以从配对第一个摄像头看起，也可以直接翻到需要的章节。</p><p>本说明书对应的版本是0.2.15。应用的界面只有英文，所以书中的按钮名称都保留英文，和屏幕上看到的完全一样，必要时在后面用括号注明中文意思。</p>
+<p>带有 <span class="plus">Plus</span>标记的功能属于ProSight Plus。其他功能不需要它也能使用。</p>
+<p class="notice">ProSight是辅助监看的工具，不是报警系统。它会显示画面、录像和发出提醒，但不会给任何人打电话。</p>
+<p>图片是应用的真实界面，其中的摄像头画面仅为示意。</p>
+
+<ol class="ptoc"><li><a href="#what-you-need">需要准备什么</a></li><li><a href="#install-and-create-account">安装应用并创建账号</a></li><li><a href="#first-camera">第一个摄像头</a></li><li><a href="#find-your-way">熟悉界面</a></li><li><a href="#pair-a-camera">配对摄像头</a></li><li><a href="#camera-passwords">摄像头密码</a></li><li><a href="#add-by-rtsp-url">用RTSP地址添加摄像头</a></li><li><a href="#manual-setup">手动设置（高级）</a></li><li><a href="#edit-or-remove-a-camera">更改或移除摄像头</a></li><li><a href="#supported-brands">应用能识别的摄像头品牌</a></li><li><a href="#live-view">实时画面</a></li><li><a href="#several-cameras">同时看多个摄像头</a></li><li><a href="#sequence">轮播：依次显示每个摄像头</a></li><li><a href="#hd-and-sd">HD和SD</a></li><li><a href="#zoom">放大画面</a></li><li><a href="#move-a-camera">转动摄像头</a></li><li><a href="#talk">通过摄像头对讲</a></li><li><a href="#snapshots">截图</a></li><li><a href="#recording">录像</a></li><li><a href="#motion-alerts">移动提醒</a></li><li><a href="#person-detection">人形检测（Person detection）</a></li><li><a href="#sound-detection">声音检测（Sound detection）</a></li><li><a href="#watch-every-camera">监看所有摄像头</a></li><li><a href="#alert-type">提醒方式</a></li><li><a href="#alert-history">提醒历史</a></li><li><a href="#background">应用在后台时的提醒</a></li><li><a href="#account">你的账号</a></li><li><a href="#settings">全部设置一览</a></li><li><a href="#image">画面：亮度和流畅度</a></li><li><a href="#old-phone-as-screen">用旧手机或平板当屏幕</a></li><li><a href="#troubleshooting">故障排除</a></li><li><a href="#privacy">你的数据在哪里</a></li><li><a href="#glossary">术语解释</a></li></ol>
+<section id="what-you-need" class="ch"><p class="crumb">开始使用</p><h2>需要准备什么</h2><p class="lede">一部安卓手机或平板，一个支持RTSP或ONVIF的IP摄像头，两者连接同一个Wi-Fi网络。</p><h3 id="what-you-need--phone">手机或平板</h3>
+<div class="tw"><table><thead><tr><th scope="col">项目</th><th scope="col">要求</th></tr></thead><tbody>
+<tr><td>安卓版本</td><td>安卓8.0或更高版本。<strong lang="en">Watch every camera</strong>（监看所有摄像头）需要安卓10或更高版本。</td></tr>
+<tr><td>屏幕</td><td>手机、平板都可以。在手机上，登录页面是竖屏，登录后全部是横屏。平板横着竖着都能用。</td></tr>
+<tr><td>互联网</td><td>创建账号和登录时需要。摄像头画面本身走你自己的Wi-Fi。</td></tr>
+<tr><td>麦克风</td><td>只有通过摄像头说话时才需要。</td></tr>
+<tr><td>指纹识别</td><td>只有用指纹登录时才需要。</td></tr>
+</tbody></table></div>
+<p>还能运行安卓8的旧设备，可以当作固定的监看屏幕。见<a href="#old-phone-as-screen">用旧手机或平板当屏幕</a>。</p>
+<h3 id="what-you-need--camera">摄像头</h3>
+<p>摄像头必须提供RTSP视频流。标有ONVIF的摄像头大多都有。应用通过ONVIF找到摄像头、登录摄像头并了解它有哪些功能；画面和声音则通过RTSP传输。</p>
+<div class="tw"><table><thead><tr><th scope="col">功能</th><th scope="col">对摄像头的要求</th></tr></thead><tbody>
+<tr><td>实时画面</td><td>RTSP</td></tr>
+<tr><td>自动搜索</td><td>已打开ONVIF，或者有能应答的RTSP端口</td></tr>
+<tr><td>声音</td><td>有麦克风，并且已在摄像头里打开</td></tr>
+<tr><td>对讲</td><td>有扬声器，并且能通过ONVIF或RTSP接收声音</td></tr>
+<tr><td>转动摄像头</td><td>有电机，并且能通过ONVIF控制</td></tr>
+<tr><td>HD和SD切换</td><td>有第二路较小的视频流</td></tr>
+</tbody></table></div>
+<p>只能通过厂商云服务使用的摄像头，以及平时休眠、有动静才启动的电池摄像头，通常没有RTSP视频流，无法使用。<a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>按品牌说明了需要打开哪些选项。</p>
+<h3 id="what-you-need--network">网络</h3>
+<p>手机和摄像头必须在同一个局域网里。摄像头插网线、手机用Wi-Fi也没问题，只要两者连的是同一台路由器。下面这些情况会造成妨碍：</p>
+<ul>
+<li>访客网络，它会把设备彼此隔开</li>
+<li>路由器里名为客户端隔离、AP隔离或无线隔离的设置</li>
+<li>手机上的VPN</li>
+<li>第一台路由器后面又接了一台，形成两个独立的网络</li>
+</ul>
+<p>离开家以后，应用不会显示你的摄像头。</p>
+</section>
+<section id="install-and-create-account" class="ch"><p class="crumb">开始使用</p><h2>安装应用并创建账号</h2><p class="lede">从Google Play安装，填写姓名、电子邮箱和密码，再输入邮件里的验证码。</p><h3 id="install-and-create-account--install">安装应用</h3>
+<ol>
+<li>在准备用作屏幕的手机或平板上，打开<a href="https://play.google.com/store/apps/details?id=com.dimitec.prosight">Google Play上的ProSight</a>。</li>
+<li>点“安装”，装好后打开应用。</li>
+<li>创建账号；已有账号的话直接登录。在手机上，登录后画面会变成横屏。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/welcome.jpg"><img src="/img/manual/welcome.jpg" width="640" height="1422" style="max-width:min(100%,360px)" loading="lazy" alt="首次打开时的界面"></a><figcaption>首次打开时的界面</figcaption></figure>
+<p>安卓会询问是否允许发送通知。请选择允许，否则在使用其他应用时看不到提醒。以后可以在安卓系统设置的应用页面里更改。</p>
+<h3 id="install-and-create-account--create">创建账号</h3>
+<ol>
+<li>点<strong lang="en">Create Account</strong>（创建账号）。</li>
+<li>输入姓名、电子邮箱和至少8个字符的密码，然后把密码再输入一次。</li>
+<li>阅读服务条款和隐私政策，并勾选方框。</li>
+<li>点<strong lang="en">Create Account</strong>。</li>
+<li>打开应用发来的邮件，输入里面的验证码。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/sign-up.jpg"><img src="/img/manual/sign-up.jpg" width="640" height="1422" style="max-width:min(100%,360px)" loading="lazy" alt="创建账号"></a><figcaption>创建账号</figcaption></figure>
+<p class="notice">第一个验证码一天后失效。如果已经过期，在同一页面重新获取一个。没收到邮件的话，请看看垃圾邮件文件夹。</p>
+<h3 id="install-and-create-account--sign-in">登录</h3>
+<p>下次打开时，应用会记住你。退出登录后，点<strong lang="en">Sign In</strong>（登录），输入电子邮箱和密码。</p>
+<figure class="shot"><a href="/img/manual/sign-in.jpg"><img src="/img/manual/sign-in.jpg" width="640" height="1422" style="max-width:min(100%,360px)" loading="lazy" alt="登录"></a><figcaption>登录</figcaption></figure>
+<p>也可以用指纹登录。见<a href="#account--fingerprint">指纹登录</a>。</p>
+<h3 id="install-and-create-account--forgot">忘记密码</h3>
+<ol>
+<li>在登录页面输入电子邮箱，点<strong lang="en">Forgot password?</strong>（忘记密码？）</li>
+<li>打开邮件，复制验证码。</li>
+<li>输入验证码和新密码。</li>
+</ol>
+<h3 id="install-and-create-account--several">使用多部手机</h3>
+<p>在另一部手机或平板上登录同一个账号，你的设置和摄像头就会同步过来。见<a href="#account--backup">账号里的设置和摄像头</a>。</p>
+</section>
+<section id="first-camera" class="ch"><p class="crumb">开始使用</p><h2>第一个摄像头</h2><p class="lede">装好应用后，用最短的步骤看到实时画面。</p><h3 id="first-camera--steps">操作步骤</h3>
+<ol>
+<li>先在厂商自己的应用或网页里设置好摄像头，让它连上你的Wi-Fi并设好密码。</li>
+<li>在那里找到名为ONVIF或RTSP的选项并打开。很多摄像头出厂时是关闭的。<a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>会告诉你它在哪里。</li>
+<li>在ProSight里打开<strong lang="en">Devices</strong>（设备）。搜索会自动开始。</li>
+<li>在列表里找到摄像头，点<strong lang="en">Pair</strong>（配对）。</li>
+<li>输入摄像头的用户名和密码，不是ProSight账号的，然后点<strong lang="en">Pair</strong>。</li>
+<li>等待应用检查视频流。出现<strong lang="en">Pairing Success!</strong>（配对成功）时，会告诉你摄像头分到了几号位置。</li>
+<li>打开<strong lang="en">Live</strong>（实时画面）。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/search-found.jpg"><img src="/img/manual/search-found.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="在网络里找到的摄像头"></a><figcaption>在网络里找到的摄像头</figcaption></figure>
+<figure class="shot"><a href="/img/manual/live-single.jpg"><img src="/img/manual/live-single.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="实时画面"></a><figcaption>实时画面</figcaption></figure>
+<h3 id="first-camera--not-found">列表里没有你的摄像头</h3>
+<p>先点一次<strong lang="en">Search again</strong>（重新搜索）。如果还是没有，请看<a href="#troubleshooting--not-found">找不到摄像头</a>，或者用地址添加：<a href="#add-by-rtsp-url">用RTSP地址添加摄像头</a>。</p>
+<h3 id="first-camera--next">接下来做什么</h3>
+<ul>
+<li>配对其他摄像头，总共最多八个。</li>
+<li>在画面里走动一下，确认能收到<a href="#motion-alerts">移动提醒</a>。</li>
+<li>如果要全天运行，请给设备接上充电器。</li>
+</ul>
+</section>
+<section id="find-your-way" class="ch"><p class="crumb">开始使用</p><h2>熟悉界面</h2><p class="lede">左侧的标签栏通向所有功能。点一下就能回到实时画面。</p><h3 id="find-your-way--tabs">标签页</h3>
+<figure class="shot"><a href="/img/manual/live-quad.jpg"><img src="/img/manual/live-quad.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="左侧是标签栏，旁边是四个摄像头的画面"></a><figcaption>左侧是标签栏，旁边是四个摄像头的画面</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">标签</th><th scope="col">打开的内容</th></tr></thead><tbody>
+<tr><td>Live（实时）</td><td>摄像头的<a href="#live-view">实时画面</a></td></tr>
+<tr><td>Alerts（提醒）</td><td><a href="#alert-history">提醒历史</a>。出现橙黄色圆点，表示有还没看过的提醒。</td></tr>
+<tr><td>Devices（设备）</td><td><a href="#pair-a-camera">配对、更改和移除摄像头</a></td></tr>
+<tr><td>Settings（设置）</td><td><a href="#settings">全部设置</a></td></tr>
+<tr><td>Account（账号）</td><td><a href="#account">你的账号</a>、指纹和备份</td></tr>
+<tr><td>More（更多）</td><td>画面、支持和应用版本</td></tr>
+</tbody></table></div>
+<h3 id="find-your-way--more">More标签页</h3>
+<figure class="shot"><a href="/img/manual/more.jpg"><img src="/img/manual/more.jpg" width="1600" height="374" style="max-width:min(100%,1600px)" loading="lazy" alt="More标签页"></a><figcaption>More标签页</figcaption></figure>
+<p><strong lang="en">Image</strong>（画面）用来调节<a href="#image">亮度和视频流畅度</a>。<strong lang="en">Support</strong>（支持）里有常见问题的简短解答和客服邮箱。最后一行是已安装的版本，联系客服时会问到。</p>
+<h3 id="find-your-way--back">返回</h3>
+<p>在手机上，点页面左上角的箭头返回上一步。点标签也一样。在实时画面里点箭头会离开画面，但提醒会继续工作，见<a href="#background">应用在后台时的提醒</a>。</p>
+</section>
+<section id="pair-a-camera" class="ch"><p class="crumb">摄像头</p><h2>配对摄像头</h2><p class="lede">应用会搜索你自己的网络，列出找到的设备，然后要求输入摄像头的密码。</p><h3 id="pair-a-camera--open">打开配对页面</h3>
+<p>打开<strong lang="en">Devices</strong>（设备）标签页。左半边是找到的摄像头，右半边是已经配对的摄像头。</p>
+<figure class="shot"><a href="/img/manual/search-found.jpg"><img src="/img/manual/search-found.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="左边是找到的摄像头，右边是已配对的摄像头"></a><figcaption>左边是找到的摄像头，右边是已配对的摄像头</figcaption></figure>
+<h3 id="pair-a-camera--search">搜索是怎样进行的</h3>
+<p>打开这个页面，搜索就会开始，并同时使用两种方法：</p>
+<ul>
+<li>通过ONVIF询问网络里的所有设备，请它们应答。通常大约需要一秒。</li>
+<li>同时逐个尝试网络里的每个地址，留下真正像摄像头那样应答的。这样找到的条目会标有“found by scan”（扫描找到）。</li>
+</ul>
+<p>搜索时绝不会尝试密码。在摄像头或路由器里改过设置后，点<strong lang="en">Search again</strong>（重新搜索）。</p>
+<div class="tw"><table><thead><tr><th scope="col">列表里的内容</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>第一行</td><td>摄像头报告的名称或型号；没有的话显示地址</td></tr>
+<tr><td>地址，例如192.168.1.101</td><td>摄像头在你网络里的位置</td></tr>
+<tr><td>品牌名称</td><td>应用识别出的厂商，用来推荐正确的路径和登录信息。</td></tr>
+<tr><td>found by scan（扫描找到）</td><td>摄像头没有主动应答，是应用逐个尝试地址找到的</td></tr>
+<tr><td>two-way audio（双向音频）</td><td>摄像头表示自己有扬声器</td></tr>
+</tbody></table></div>
+<h3 id="pair-a-camera--sign-in">登录摄像头</h3>
+<ol>
+<li>点摄像头旁边的<strong lang="en">Pair</strong>（配对）。</li>
+<li>输入摄像头自己的用户名和密码。有些品牌已经填好了出厂登录信息。</li>
+<li>点<strong lang="en">Pair</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/camera-login.jpg"><img src="/img/manual/camera-login.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="登录摄像头"></a><figcaption>登录摄像头</figcaption></figure>
+<p>如果厂商公布过默认密码，摄像头下方会有一行小字<strong lang="en">Try … default password</strong>（尝试该品牌的默认密码）。它只尝试厂商公布的那几组登录信息，而且只有你点了才会尝试。</p>
+<p class="notice">大多数摄像头在输错大约五次密码后会锁定账号，要等几分钟或重启后才能解锁。请查清密码，不要靠猜。见<a href="#camera-passwords">摄像头密码</a>。</p>
+<p>如果摄像头没有ONVIF，点<strong lang="en">Pair</strong>会打开填写RTSP地址的表单，并已填好该品牌的常用路径。见<a href="#add-by-rtsp-url">用RTSP地址添加摄像头</a>。</p>
+<h3 id="pair-a-camera--result">配对结果</h3>
+<p>应用会读取摄像头的视频流，确认画面真的能传过来，然后才保存摄像头。</p>
+<figure class="shot"><a href="/img/manual/paired.jpg"><img src="/img/manual/paired.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="摄像头可以使用了"></a><figcaption>摄像头可以使用了</figcaption></figure>
+<p><strong lang="en">Pairing Failed!</strong>（配对失败）会同时显示原因。最常见的几种见<a href="#troubleshooting--pairing-fails">配对失败</a>。</p>
+<h3 id="pair-a-camera--places">位置和名称</h3>
+<p>最多可以配对八个摄像头。每个摄像头会分到编号最小的空闲通道，从CH1到CH8，之后保持不变。请给摄像头起一个在提醒里一看就懂的名字，例如“前门”或“车库”：<a href="#edit-or-remove-a-camera">更改或移除摄像头</a>。</p>
+<h3 id="pair-a-camera--lookup">查询我的摄像头</h3>
+<p><strong lang="en">Look up my camera</strong>（查询我的摄像头）会在浏览器里打开一个网页，可以搜索你的型号，看看需要哪些设置。搜索不到摄像头时可以用它：很多摄像头出厂时ONVIF或RTSP是关闭的。</p>
+</section>
+<section id="camera-passwords" class="ch"><p class="crumb">摄像头</p><h2>摄像头密码</h2><p class="lede">有三种登录信息很容易弄混：ProSight的、摄像头厂商应用的，以及摄像头本身的。</p><h3 id="camera-passwords--which">需要哪一个</h3>
+<p>配对需要的是摄像头本身的登录信息。通常用户名是<code>admin</code>，密码是你设置摄像头时自己定的。有些摄像头需要先在它的设置里为ONVIF或RTSP另建一个用户。</p>
+<h3 id="camera-passwords--brands">有特殊规定的品牌</h3>
+<div class="tw"><table><thead><tr><th scope="col">品牌</th><th scope="col">应用给出的提示</th></tr></thead><tbody>
+<tr><td>Hikvision</td><td>较新的摄像头必须先激活，并设置自己的密码。</td></tr>
+<tr><td>Dahua、Amcrest</td><td>首次启动时由你设置密码。</td></tr>
+<tr><td>Reolink</td><td>旧型号的用户名是admin，没有密码；新型号会要求你设置密码。</td></tr>
+<tr><td>Tapo</td><td>在Tapo应用里单独创建一个摄像头账号。Tapo账号的登录信息在这里不能用。</td></tr>
+<tr><td>EZVIZ</td><td>在EZVIZ应用里打开RTSP。密码是标签上的六位验证码。</td></tr>
+<tr><td>Imou</td><td>密码是印在摄像头上的安全码。</td></tr>
+<tr><td>Ubiquiti UniFi</td><td>视频流地址要在Protect控制台里获取。</td></tr>
+<tr><td>eufy</td><td>在eufy Security应用里打开RTSP，它会生成地址和登录信息。</td></tr>
+</tbody></table></div>
+<p><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>逐步介绍了每个品牌的做法。</p>
+<h3 id="camera-passwords--lockout">输错密码后被锁定</h3>
+<p>大约输错五次后，大多数摄像头会在一段时间内拒绝所有登录，密码正确也不行。等半小时或重启摄像头，然后输入一次正确的密码。</p>
+<h3 id="camera-passwords--changed">在摄像头里改了密码</h3>
+<p>画面会停止，应用会提示用户名或密码错误。打开<strong lang="en">Devices</strong>（设备），点摄像头旁边的<strong lang="en">Edit</strong>（编辑），输入新密码，再点<strong lang="en">Save</strong>（保存）。</p>
+</section>
+<section id="add-by-rtsp-url" class="ch"><p class="crumb">摄像头</p><h2>用RTSP地址添加摄像头</h2><p class="lede">适合已经知道视频流地址，或者摄像头有RTSP但没有ONVIF的情况。</p><h3 id="add-by-rtsp-url--steps">操作步骤</h3>
+<ol>
+<li>在配对页面点<strong lang="en">Add by RTSP URL</strong>（用RTSP地址添加）。</li>
+<li>在<strong lang="en">RTSP URL</strong>（RTSP地址）里输入地址。</li>
+<li>在<strong lang="en">Name</strong>（名称）里输入名称。</li>
+<li>把摄像头的<strong lang="en">Username</strong>（用户名）和<strong lang="en">Password</strong>（密码）填在各自的输入框里，不要写进地址。</li>
+<li>点<strong lang="en">Add</strong>（添加）。应用会先连接摄像头，然后才保存。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/rtsp-url.jpg"><img src="/img/manual/rtsp-url.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="用地址添加摄像头"></a><figcaption>用地址添加摄像头</figcaption></figure>
+<h3 id="add-by-rtsp-url--parts">地址的组成</h3>
+<p><code>rtsp://192.168.1.64:554/stream1</code></p>
+<div class="tw"><table><thead><tr><th scope="col">部分</th><th scope="col">示例</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>开头</td><td><code>rtsp://</code></td><td>始终不变</td></tr>
+<tr><td>地址</td><td><code>192.168.1.64</code></td><td>摄像头在你网络里的地址，可以在路由器里查到。</td></tr>
+<tr><td>端口</td><td><code>:554</code></td><td>一般是554，可以省略。少数品牌使用其他端口，例如8554。</td></tr>
+<tr><td>路径</td><td><code>/stream1</code></td><td>每个品牌都不同，决定使用大的还是小的视频流</td></tr>
+</tbody></table></div>
+<p>如果是从列表里的摄像头打开这个表单，输入框上方会列出该品牌的常用路径。点一下就能使用。</p>
+<h3 id="add-by-rtsp-url--limits">没有ONVIF时的区别</h3>
+<ul>
+<li><strong lang="en">Talk</strong>（对讲）不可用。</li>
+<li>没有转动摄像头的按钮。</li>
+<li>不能在HD和SD之间切换。</li>
+</ul>
+<p>如果需要其中某项功能，请在摄像头里打开ONVIF，把它从应用里移除，再从列表里重新配对。</p>
+</section>
+<section id="manual-setup" class="ch"><p class="crumb">摄像头</p><h2>手动设置（高级）</h2><p class="lede">摄像头地址的每个部分都有单独的输入框，输入时会显示完整的地址。</p><h3 id="manual-setup--open">打开页面</h3>
+<p>在配对页面点<strong lang="en">Manual setup (advanced)</strong>（手动设置，高级）。</p>
+<figure class="shot"><a href="/img/manual/manual-setup.jpg"><img src="/img/manual/manual-setup.jpg" width="1600" height="620" style="max-width:min(100%,1600px)" loading="lazy" alt="手动设置"></a><figcaption>手动设置</figcaption></figure>
+<h3 id="manual-setup--fields">输入框</h3>
+<div class="tw"><table><thead><tr><th scope="col">输入框</th><th scope="col">填写内容</th></tr></thead><tbody>
+<tr><td>Fill from a brand preset (optional)（使用品牌预设，可选）</td><td>选择厂商，会自动填好端口和常用路径。之后两项都可以修改。</td></tr>
+<tr><td>Name（名称）</td><td>在实时画面和提醒里显示的名称</td></tr>
+<tr><td>IP address（IP地址）</td><td>摄像头的地址，例如<code>192.168.1.64</code></td></tr>
+<tr><td>Port（端口）</td><td>554，除非摄像头使用其他端口</td></tr>
+<tr><td>Stream path（视频流路径）</td><td>地址后面的部分，例如<code>/stream1</code>。选好品牌后，点三个点的按钮可以看到该品牌使用的其他路径。</td></tr>
+<tr><td>Username、Password（用户名、密码）</td><td>摄像头的登录信息。<strong lang="en">SHOW</strong>（显示）和<strong lang="en">HIDE</strong>（隐藏）用来显示或隐藏密码。</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/manual/brand-preset.jpg"><img src="/img/manual/brand-preset.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="选择品牌预设"></a><figcaption>选择品牌预设</figcaption></figure>
+<h3 id="manual-setup--switches">开关</h3>
+<div class="tw"><table><thead><tr><th scope="col">开关</th><th scope="col">什么时候打开</th></tr></thead><tbody>
+<tr><td>Credentials in the path（路径中包含登录信息）</td><td>用于Hiseeu、Escam和其他Xiongmai摄像头，它们要求把登录信息写在路径里。</td></tr>
+<tr><td>Camera has a microphone（摄像头有麦克风）</td><td>摄像头会传送声音。声音检测（Sound detection）需要打开它。</td></tr>
+<tr><td>Camera has a speaker（摄像头有扬声器）</td><td>摄像头可以播放声音。打开后可以使用<strong lang="en">Talk</strong>（对讲）。</td></tr>
+</tbody></table></div>
+<h3 id="manual-setup--test">测试并添加</h3>
+<p><strong lang="en">Stream address</strong>（视频流地址）显示将要使用的完整地址。里面的密码直接可见，请留意身边有没有人。点<strong lang="en">Test and add</strong>（测试并添加）：应用会连接摄像头，有应答才会保存。如果没有应答，会显示原因，已填的内容保持不变，你可以改正一处后再试。</p>
+</section>
+<section id="edit-or-remove-a-camera" class="ch"><p class="crumb">摄像头</p><h2>更改或移除摄像头</h2><p class="lede">两个按钮都在配对页面的右半边，每个摄像头旁边。</p><figure class="shot"><a href="/img/manual/search-found.jpg"><img src="/img/manual/search-found.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="每个已配对的摄像头旁边都有Edit和Un-Pair"></a><figcaption>每个已配对的摄像头旁边都有Edit和Un-Pair</figcaption></figure>
+<h3 id="edit-or-remove-a-camera--edit">更改摄像头</h3>
+<ol>
+<li>点摄像头旁边的<strong lang="en">Edit</strong>（编辑）。</li>
+<li>修改需要改的内容。</li>
+<li>点<strong lang="en">Save</strong>（保存）。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/edit-camera.jpg"><img src="/img/manual/edit-camera.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="更改摄像头"></a><figcaption>更改摄像头</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">输入框</th><th scope="col">什么时候需要</th></tr></thead><tbody>
+<tr><td>RTSP URL（RTSP地址）</td><td>画面出不来，或者摄像头换了地址。该品牌的已知路径列在上方，点一下就能使用。</td></tr>
+<tr><td>Name（名称）</td><td>想在实时画面和提醒里用更清楚的名称</td></tr>
+<tr><td>Username、Password（用户名、密码）</td><td>在摄像头里改过登录信息</td></tr>
+</tbody></table></div>
+<h3 id="edit-or-remove-a-camera--address">摄像头的地址变了</h3>
+<p>路由器重启后，可能会给摄像头分配另一个地址。对于通过ONVIF找到的摄像头，应用会自动在网络里重新查找。如果画面没有恢复，请在<strong lang="en">RTSP URL</strong>里修改地址。想彻底避免这种情况，可以在路由器里为摄像头保留一个固定地址。</p>
+<h3 id="edit-or-remove-a-camera--remove">移除摄像头</h3>
+<ol>
+<li>点摄像头旁边的<strong lang="en">Un-Pair</strong>（取消配对）。</li>
+<li>点<strong lang="en">YES</strong>（是）确认。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/unpair.jpg"><img src="/img/manual/unpair.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="移除摄像头"></a><figcaption>移除摄像头</figcaption></figure>
+<p>空出来的位置可以给另一个摄像头用。摄像头本身没有任何变化。相册里的截图和录像会保留。</p>
+</section>
+<section id="supported-brands" class="ch"><p class="crumb">摄像头</p><h2>应用能识别的摄像头品牌</h2><p class="lede">应用内置41个品牌的预设。其他支持RTSP或ONVIF的摄像头也可以添加。</p><h3 id="supported-brands--list">品牌列表</h3>
+<p>Hikvision、Dahua、Amcrest、Reolink、Foscam、Axis、Vivotek、Hanwha / Samsung、Uniview、Bosch、Ubiquiti UniFi、Ubiquiti UniFi Protect、TP-Link / Tapo、TP-Link Tapo、TP-Link VIGI、Annke、Lorex、Swann、Wyze、Defender、Imou、HiLook / HiWatch、Anpviz、EZVIZ、Hiseeu / Escam / Xiongmai、Zosi、VStarcam / Sricam、Revotech、Speco、GeoVision、ACTi、Aqara、Milesight、Pelco、Wansview、Digital Watchdog、Grandstream、TRENDnet、D-Link、Sunell、eufy。</p>
+<h3 id="supported-brands--means">预设的作用</h3>
+<p>预设会填好常用的端口和视频流路径，并显示登录提示。这并不表示该品牌的每个型号都有RTSP：很多厂商的电池型号和只能用应用操作的型号都不提供。这些品牌名称属于各自的所有者，他们与本应用没有任何关系。</p>
+<h3 id="supported-brands--other">其他品牌</h3>
+<p>如果搜索能找到摄像头，就从列表里配对，只是不会显示品牌名称。否则请在摄像头的说明书里查找RTSP地址，然后<a href="#add-by-rtsp-url">用RTSP地址添加摄像头</a>。</p>
+</section>
+<section id="live-view" class="ch"><p class="crumb">实时画面</p><h2>实时画面</h2><p class="lede">画面铺满整个屏幕。所有按钮都叠在画面上，位置固定不变。</p><figure class="shot"><a href="/img/manual/live-single.jpg"><img src="/img/manual/live-single.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="一个摄像头的实时画面"></a><figcaption>一个摄像头的实时画面</figcaption></figure>
+<h3 id="live-view--buttons">按钮的位置</h3>
+<div class="tw"><table><thead><tr><th scope="col">位置</th><th scope="col">按钮</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td>左上角</td><td>箭头</td><td>离开实时画面</td></tr>
+<tr><td>右上角</td><td>HD或SD</td><td>显示当前看的是哪一路视频流。点一下可以切换。见<a href="#hd-and-sd">HD和SD</a>。</td></tr>
+<tr><td>右上角</td><td>布局</td><td>每点一下换到下一种布局。见<a href="#several-cameras">同时看多个摄像头</a>。</td></tr>
+<tr><td>右上角</td><td>相机</td><td>保存<a href="#snapshots">截图</a></td></tr>
+<tr><td>右上角</td><td>摄像机</td><td>开始和停止<a href="#recording">录像</a></td></tr>
+<tr><td>左下角</td><td>CH1到CH8</td><td>选择摄像头。选中的是蓝色；没有摄像头的位置颜色很淡，点了没有反应。</td></tr>
+<tr><td>右下角</td><td>麦克风</td><td><a href="#talk">对讲</a>，需要摄像头支持</td></tr>
+<tr><td>右侧</td><td>箭头、加号和减号</td><td><a href="#move-a-camera">转动摄像头</a>，需要摄像头带电机</td></tr>
+</tbody></table></div>
+<h3 id="live-view--sound">声音</h3>
+<p>你听到的是选中的那个摄像头。在多画面布局里，点另一个画面就能听它的声音。用手机的音量键调节音量。</p>
+<p>如果听不到声音，请看<a href="#troubleshooting--no-sound">没有声音</a>。</p>
+<h3 id="live-view--lost">画面停止时</h3>
+<p>应用会自动重试。摄像头没有应答时会显示<strong lang="en">Camera Out-of-Range!</strong>（摄像头连接不上），然后告诉你查到的原因，例如用户名或密码错误。点<strong lang="en">Retry</strong>（重试）可以马上再试一次。</p>
+<figure class="shot"><a href="/img/manual/out-of-range.jpg"><img src="/img/manual/out-of-range.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="摄像头没有应答"></a><figcaption>摄像头没有应答</figcaption></figure>
+<p>常见原因见<a href="#troubleshooting--stops">画面停止或卡顿</a>。</p>
+<h3 id="live-view--screen">屏幕保持常亮</h3>
+<p>实时画面打开时，屏幕不会自动关闭。如果要连续使用几个小时，请给设备接上充电器。</p>
+</section>
+<section id="several-cameras" class="ch"><p class="crumb">实时画面</p><h2>同时看多个摄像头</h2><p class="lede">一个按钮就能依次切换所有布局。</p><h3 id="several-cameras--layouts">布局</h3>
+<p>点右上角的布局按钮，每点一下换一种：单画面、双画面、四画面、八画面（如果已打开）、轮播，然后回到单画面。</p>
+<div class="tw"><table><thead><tr><th scope="col">布局</th><th scope="col">看到的内容</th></tr></thead><tbody>
+<tr><td>Single（单画面）</td><td>一个摄像头，铺满屏幕</td></tr>
+<tr><td>Split（双画面） <span class="plus">Plus</span></td><td>两个摄像头并排</td></tr>
+<tr><td>Quad（四画面） <span class="plus">Plus</span></td><td>四个摄像头，排成两行</td></tr>
+<tr><td>Eight-camera grid（八画面） <span class="plus">Plus</span></td><td>八个摄像头，排成两行，每行四个</td></tr>
+<tr><td>Sequence（轮播）</td><td>摄像头一个接一个显示，每个五秒</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/manual/live-split.jpg"><img src="/img/manual/live-split.jpg" width="1200" height="600" style="max-width:min(100%,1200px)" loading="lazy" alt="双画面"></a><figcaption>双画面</figcaption></figure>
+<figure class="shot"><a href="/img/manual/live-quad.jpg"><img src="/img/manual/live-quad.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="四画面"></a><figcaption>四画面</figcaption></figure>
+<figure class="shot"><a href="/img/manual/live-octo.jpg"><img src="/img/manual/live-octo.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="八画面"></a><figcaption>八画面</figcaption></figure>
+<h3 id="several-cameras--eight">打开八画面 <span class="plus">Plus</span></h3>
+<ol>
+<li>打开<strong lang="en">Settings</strong>（设置）。</li>
+<li>打开<strong lang="en">Eight-camera grid</strong>（八画面）。</li>
+<li>在实时画面里连续点布局按钮，直到出现八个画面。</li>
+</ol>
+<p class="notice">同时播放八路视频流对手机来说负担很重。性能一般的手机可能会掉帧、发热。大多数手机能流畅显示的是四路。</p>
+<h3 id="several-cameras--focus">选择摄像头和声音</h3>
+<p>点一个画面，它会出现蓝色边框，同时播放它的声音。点左下角的摄像头切换条效果相同。</p>
+<p>在双画面里，从切换条选中的摄像头会占用两个位置中的一个，所以哪两个并排由你决定。</p>
+<h3 id="several-cameras--empty">空位置</h3>
+<p><strong lang="en">Camera 3 not paired</strong>（3号摄像头未配对）和<strong lang="en">Please pair an additional camera</strong>（请再配对一个摄像头）只表示这个位置还没有摄像头。</p>
+<h3 id="several-cameras--smooth">为什么多画面默认用SD</h3>
+<p>显示多个画面时，应用会使用每个摄像头较小的视频流。小画面用它就够了，还能避免手机和Wi-Fi负担过重。每个画面都可以单独切换到HD：<a href="#hd-and-sd">HD和SD</a>。</p>
+</section>
+<section id="sequence" class="ch"><p class="crumb">实时画面</p><h2>轮播：依次显示每个摄像头</h2><p class="lede">每个摄像头占满整个屏幕五秒，然后换下一个。</p><h3 id="sequence--start">开始和停止</h3>
+<p>连续点右上角的布局按钮，直到出现环形箭头的标志。再点一下就结束轮播，回到单画面。</p>
+<figure class="shot"><a href="/img/manual/sequence.jpg"><img src="/img/manual/sequence.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="正在轮播"></a><figcaption>正在轮播</figcaption></figure>
+<h3 id="sequence--good-for">适合什么时候用</h3>
+<p>如果平板或旧手机挂在墙上，又想把每个画面都看得大一些，或者设备性能不够、无法同时播放多路视频流，就可以用轮播。它每次只播放一路视频流。</p>
+<p>切换摄像头时可能会短暂停顿，因为下一路视频流正在打开。</p>
+<h3 id="sequence--alert">检测到动静时</h3>
+<p>如果打开了<strong lang="en">Jump to the camera that detects</strong>（跳转到有动静的摄像头），检测到动静时会中断轮播，显示那个摄像头五秒。见<a href="#watch-every-camera--jump">跳转到有动静的摄像头</a>。</p>
+</section>
+<section id="hd-and-sd" class="ch"><p class="crumb">实时画面</p><h2>HD和SD</h2><p class="lede">大多数摄像头会同时发送两路视频流：一路细节丰富，一路占用较小。看哪一路由你选择。</p><h3 id="hd-and-sd--switch">切换视频流</h3>
+<p>点<strong lang="en">HD</strong>（高清）或<strong lang="en">SD</strong>（标清）标志。画面会停顿一下，然后以另一种画质恢复。在双画面和四画面里，每个画面都有自己的标志。</p>
+<figure class="shot"><a href="/img/manual/hd-badge.jpg"><img src="/img/manual/hd-badge.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="右上角的标志"></a><figcaption>右上角的标志</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">标志</th><th scope="col">视频流</th><th scope="col">适合</th></tr></thead><tbody>
+<tr><td>HD</td><td>主码流</td><td>全屏看一个摄像头，以及放大画面</td></tr>
+<tr><td>SD</td><td>子码流</td><td>同时看多个摄像头、Wi-Fi信号弱、旧手机、想省电</td></tr>
+</tbody></table></div>
+<h3 id="hd-and-sd--missing">没有这个标志</h3>
+<p>只有应用知道第二路视频流时，才会显示这个标志。用RTSP地址添加的摄像头只有一个地址，所以没有可切换的内容。请通过ONVIF配对摄像头，或者在<strong lang="en">Edit</strong>（编辑）里填入另一路视频流的地址。</p>
+<h3 id="hd-and-sd--quality">在摄像头里提高画质</h3>
+<p>HD和SD实际有多清晰，取决于摄像头里的设置，而不是ProSight。在手机上观看，主码流用H.264、1080p就很合适。如果应用同时找到H.264和H.265两种视频流，会选用H.264，因为所有安卓设备都能播放它。</p>
+</section>
+<section id="zoom" class="ch"><p class="crumb">实时画面</p><h2>放大画面</h2><p class="lede">任何摄像头都能用，因为放大画面的是手机，摄像头本身不会动。</p><h3 id="zoom--how">操作方法</h3>
+<ol>
+<li>全屏显示一个摄像头。</li>
+<li>在画面上张开两根手指，最多放大六倍。</li>
+<li>用一根手指拖动，查看其他部分。</li>
+<li>双击恢复原样。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/zoom.jpg"><img src="/img/manual/zoom.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="顶部的标签显示放大了多少倍"></a><figcaption>顶部的标签显示放大了多少倍</figcaption></figure>
+<p>放大时，顶部会显示“2.0x · double-tap to reset”（双击恢复）这样的标签。</p>
+<h3 id="zoom--detail">能看到多少细节</h3>
+<p>放大不会显示视频流里本来没有的细节。请先切换到<strong lang="en">HD</strong>（高清）。带变焦镜头的摄像头可以真正把景物拉近：<a href="#move-a-camera">转动摄像头</a>。</p>
+</section>
+<section id="move-a-camera" class="ch"><p class="crumb">实时画面</p><h2>转动摄像头</h2><p class="lede">适用于带电机的摄像头。转动和变焦按钮叠在画面上。</p><figure class="shot"><a href="/img/manual/ptz.jpg"><img src="/img/manual/ptz.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="画面上的箭头和变焦按钮"></a><figcaption>画面上的箭头和变焦按钮</figcaption></figure>
+<h3 id="move-a-camera--use">操作方法</h3>
+<p>按住箭头转动摄像头，松开就停。按住加号或减号，用镜头变焦。只有按住时摄像头才会动。</p>
+<h3 id="move-a-camera--visible">什么时候出现这些按钮</h3>
+<ul>
+<li>只在屏幕上显示一个摄像头时出现，双画面和四画面里没有</li>
+<li>只有摄像头通过ONVIF告诉应用它可以转动时才出现。能转动但不能变焦的摄像头只显示箭头。</li>
+</ul>
+<p>应用只在配对时读取一次这项信息。如果你后来才在摄像头里打开这项功能，请移除摄像头再重新配对。</p>
+<h3 id="move-a-camera--not-moving">摄像头不转动</h3>
+<p>检查配对时使用的用户有没有控制摄像头的权限，有些摄像头需要单独授权。有些型号只能用厂商自己的应用来转动。</p>
+</section>
+<section id="talk" class="ch"><p class="crumb">实时画面</p><h2>通过摄像头对讲</h2><p class="lede">按住按钮说话，说完松开。声音会从摄像头的扬声器传出。</p><h3 id="talk--use">操作方法</h3>
+<ol>
+<li>在实时画面里显示要用的摄像头。</li>
+<li>按住右下角的麦克风按钮。</li>
+<li>说话，说完后松开。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/talk.jpg"><img src="/img/manual/talk.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="右下角是麦克风按钮。摄像头不接收应用发出的声音时，会出现图中的提示"></a><figcaption>右下角是麦克风按钮。摄像头不接收应用发出的声音时，会出现图中的提示</figcaption></figure>
+<p>第一次使用时，安卓会询问是否允许应用使用麦克风。请选择允许，然后再按住按钮。</p>
+<h3 id="talk--available">什么时候可以使用</h3>
+<div class="tw"><table><thead><tr><th scope="col">条件</th><th scope="col">原因</th></tr></thead><tbody>
+<tr><td>摄像头有扬声器并且能接收声音</td><td>应用在配对时会测试</td></tr>
+<tr><td>你手里的设备有麦克风</td><td>有些平板和电视盒子没有</td></tr>
+</tbody></table></div>
+<p>缺少其中一项，按钮就不可用。只用RTSP地址添加的摄像头不能使用这项功能，除非在<a href="#manual-setup">手动设置</a>里打开了<strong lang="en">Camera has a speaker</strong>（摄像头有扬声器）。</p>
+<h3 id="talk--echo">啸叫和回声</h3>
+<p>如果手机和摄像头在同一个房间，手机的扬声器和摄像头的麦克风会互相干扰。请调低手机音量，或者到另一个房间去。</p>
+</section>
+<section id="snapshots" class="ch"><p class="crumb">实时画面</p><h2>截图 <span class="plus">Plus</span></h2><p class="lede">点一下，就能把正在看的画面保存到手机相册。</p><h3 id="snapshots--take">截图</h3>
+<ol>
+<li>显示要截图的摄像头。屏幕上有多个画面时，先点要截的那一个。</li>
+<li>点右上角的相机标志。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/snapshot.jpg"><img src="/img/manual/snapshot.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="提示会显示图片保存的位置"></a><figcaption>提示会显示图片保存的位置</figcaption></figure>
+<p>屏幕上会显示<strong lang="en">Saved to</strong>（已保存到）和保存位置，持续三秒。</p>
+<h3 id="snapshots--find">查找截图</h3>
+<p>打开手机的相册或照片应用。文件名以ProSight开头。可以像其他图片一样分享、打印或删除。</p>
+<p>在安卓9及更早的版本上，应用第一次会请求保存文件的权限。</p>
+<h3 id="snapshots--quality">画质</h3>
+<p>截图来自你正在看的视频流。想要最多的细节，请先切换到<strong lang="en">HD</strong>（高清）。</p>
+</section>
+<section id="recording" class="ch"><p class="crumb">实时画面</p><h2>录像 <span class="plus">Plus</span></h2><p class="lede">把选中摄像头的画面直接录到手机里。</p><h3 id="recording--record">开始和停止</h3>
+<ol>
+<li>显示要录像的摄像头。</li>
+<li>点右上角的摄像机标志。出现闪烁的圆点和计时，表示正在录像。</li>
+<li>再点同一个位置就停止。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/recording.jpg"><img src="/img/manual/recording.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="计时显示已经录了多久"></a><figcaption>计时显示已经录了多久</figcaption></figure>
+<p>录好的视频在手机相册里，文件名以ProSight开头。</p>
+<h3 id="recording--know">需要知道的事</h3>
+<ul>
+<li>录像没有声音。</li>
+<li>只有实时画面显示这个摄像头时才会录像。它适合留住某个瞬间，不适合全天录像。</li>
+<li>视频会占用空间。长时间录像前，请看看手机的剩余空间。</li>
+</ul>
+<h3 id="recording--all-day">全天录像</h3>
+<p>安卓应用不会在后台录像。如果要全天候录制多个摄像头，请使用<a href="https://prosight.dimitec.ca/windows/">ProSight Windows版</a>，它能把电脑变成带时间轴的录像机。</p>
+</section>
+<section id="motion-alerts" class="ch"><p class="crumb">提醒</p><h2>移动提醒</h2><p class="lede">手机会对比摄像头的画面，变化的部分足够大时就提醒你。</p><h3 id="motion-alerts--on">打开移动检测</h3>
+<ol>
+<li>打开<strong lang="en">Settings</strong>（设置）。</li>
+<li>打开<strong lang="en">Motion detection</strong>（移动检测）。安装后默认是打开的。</li>
+<li>在<strong lang="en">Motion &amp; Person Sensitivity</strong>（移动和人形灵敏度）里选择<strong lang="en">Low</strong>（低）、<strong lang="en">Med</strong>（中）或<strong lang="en">Hi</strong>（高）。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/settings-alerts.jpg"><img src="/img/manual/settings-alerts.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="提醒设置"></a><figcaption>提醒设置</figcaption></figure>
+<p>检测在你的手机上进行，所以摄像头不需要自带这项功能，也不会把画面发送到任何地方。</p>
+<h3 id="motion-alerts--which">检测哪个摄像头</h3>
+<p>检测的是你选中的摄像头。想同时检测所有摄像头，见<a href="#watch-every-camera">监看所有摄像头</a>。</p>
+<h3 id="motion-alerts--sensitivity">灵敏度</h3>
+<div class="tw"><table><thead><tr><th scope="col">级别</th><th scope="col">触发条件</th></tr></thead><tbody>
+<tr><td>Low（低）</td><td>某一处有较大的变化。适合画面里有树、车流或影子的情况。</td></tr>
+<tr><td>Med（中）</td><td>默认级别</td></tr>
+<tr><td>Hi（高）</td><td>很小的动作就会触发，误报也会更多。</td></tr>
+</tbody></table></div>
+<p>应用寻找的是一整块连在一起的移动区域，所以昏暗画面里的细小噪点不会算作移动。</p>
+<h3 id="motion-alerts--often">提醒的频率</h3>
+<p>同一个摄像头的同类提醒，最多每30秒一次。所以即使一直有东西在动，手机也不会塞满通知。</p>
+<h3 id="motion-alerts--false">减少误报</h3>
+<ul>
+<li>调整摄像头的方向，不要让道路、树木或电视出现在画面里。</li>
+<li>把灵敏度调低一级。</li>
+<li>把<a href="#person-detection">人形检测</a>和移动检测一起使用，或者用它代替移动检测。</li>
+<li>摄像头切换到夜视时，整个画面都会变化，所以天黑和天亮时可能各出现一次提醒。</li>
+</ul>
+</section>
+<section id="person-detection" class="ch"><p class="crumb">提醒</p><h2>人形检测（Person detection） <span class="plus">Plus</span></h2><p class="lede">应用在画面里寻找脸或身体，全部在手机上完成。</p><h3 id="person-detection--on">打开检测</h3>
+<ol>
+<li>打开<strong lang="en">Settings</strong>（设置）。</li>
+<li>打开<strong lang="en">Person detection</strong>（人形检测）。</li>
+<li>在<strong lang="en">Motion &amp; Person Sensitivity</strong>（移动和人形灵敏度）里选择级别。这个设置对这里同样有效。</li>
+</ol>
+<h3 id="person-detection--alerts">你会收到什么提醒</h3>
+<div class="tw"><table><thead><tr><th scope="col">提示</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>Person detected（检测到人）</td><td>画面里出现了脸或身体</td></tr>
+<tr><td>Area clear（画面里没有人）</td><td>应用不再看到脸或身体</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/manual/alert-person.jpg"><img src="/img/manual/alert-person.jpg" width="1200" height="1080" style="max-width:min(100%,1200px)" loading="lazy" alt="带图片的提醒，方框标出识别到的部分"></a><figcaption>带图片的提醒，方框标出识别到的部分</figcaption></figure>
+<h3 id="person-detection--limits">哪些情况可能检测不到</h3>
+<p>应用可能会漏掉人，也可能把物体当成人。下面这些情况会让识别更困难：</p>
+<ul>
+<li>光线太暗，或者背后有强光</li>
+<li>人离得远，在画面里很小</li>
+<li>脸或身体大部分被遮住</li>
+<li>摄像头从正上方往下拍</li>
+</ul>
+<p>它只识别有没有人，不识别是谁。</p>
+<h3 id="person-detection--mount">摄像头放在哪里</h3>
+<p>装在两到三米高的地方，略微朝下，让人从画面里横穿，而不是正对着摄像头走来。夜里要保证现场有光线。</p>
+</section>
+<section id="sound-detection" class="ch"><p class="crumb">提醒</p><h2>声音检测（Sound detection） <span class="plus">Plus</span></h2><p class="lede">应用通过摄像头的麦克风听声音，声音明显比平时大并且持续足够久时，就会提醒你。</p><h3 id="sound-detection--on">打开检测</h3>
+<ol>
+<li>打开<strong lang="en">Settings</strong>（设置）。</li>
+<li>打开<strong lang="en">Sound detection</strong>。</li>
+<li>设置下方的两个滑块。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/settings-sound.jpg"><img src="/img/manual/settings-sound.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="两个滑块"></a><figcaption>两个滑块</figcaption></figure>
+<p>摄像头需要有麦克风，并且已经打开。有些摄像头还有一个单独的选项，控制视频流里是否带声音。</p>
+<h3 id="sound-detection--sliders">两个滑块</h3>
+<div class="tw"><table><thead><tr><th scope="col">滑块</th><th scope="col">范围</th><th scope="col">默认值</th><th scope="col">作用</th></tr></thead><tbody>
+<tr><td>Alert when sound rises above the room by（声音比环境声高出多少时提醒）</td><td>6到30 dB</td><td>18 dB</td><td>声音要比平时的背景声大多少</td></tr>
+<tr><td>and it lasts at least（并且至少持续）</td><td>0.2到5.0秒</td><td>1.5秒</td><td>声音要持续多久</td></tr>
+</tbody></table></div>
+<p>第一个数值从环境里平时的声音大小算起，而不是从完全安静算起。所以同样的设置，在安静的车库和繁忙的马路边都适用。</p>
+<div class="tw"><table><thead><tr><th scope="col">分贝</th><th scope="col">效果</th></tr></thead><tbody>
+<tr><td>6到10</td><td>非常灵敏，很小的声音也会提醒。</td></tr>
+<tr><td>11到20</td><td>明显的响声</td></tr>
+<tr><td>21到30</td><td>只有非常响的声音</td></tr>
+</tbody></table></div>
+<h3 id="sound-detection--tune">找到合适的数值</h3>
+<ol>
+<li>先用默认值。</li>
+<li>在摄像头旁边发出测试声音，大小和长短与你想收到提醒的声音差不多。</li>
+<li>没有提醒：调低分贝。提醒太多：先调高秒数，再调高分贝。</li>
+</ol>
+<h3 id="sound-detection--limits">局限</h3>
+<p>应用只告诉你声音大，不会告诉你是什么发出的声音。风吹到室外麦克风，或雨打在金属屋顶上，都可能触发提醒。</p>
+</section>
+<section id="watch-every-camera" class="ch"><p class="crumb">提醒</p><h2>监看所有摄像头</h2><p class="lede">平时应用只检测你选中的摄像头。下面两个设置可以扩大范围。</p><h3 id="watch-every-camera--all">监看所有摄像头（Watch every camera） <span class="plus">Plus</span></h3>
+<ol>
+<li>打开<strong lang="en">Settings</strong>（设置）。</li>
+<li>打开<strong lang="en">Watch every camera</strong>（监看所有摄像头）。</li>
+</ol>
+<p>之后应用会打开每个已配对摄像头较小的视频流，在所有画面里检测移动和人。需要安卓10或更高版本。</p>
+<p class="notice">这样会更耗电，也更占用Wi-Fi，因为每个摄像头都要保持一路视频流。请给设备接上充电器。</p>
+<p>声音检测（Sound detection）仍然只听你选中的那个摄像头。</p>
+<h3 id="watch-every-camera--jump">跳转到有动静的摄像头</h3>
+<p>打开<strong lang="en">Jump to the camera that detects</strong>（跳转到有动静的摄像头）后，实时画面会全屏显示那个摄像头五秒，然后回到你原来看的画面。安装后默认是打开的。</p>
+<ul>
+<li>想继续看这个摄像头，就在这五秒内点一下屏幕，应用便不会再自动返回。</li>
+<li>每次跳转后，应用至少等一分钟才会再次跳转，避免画面来回切换。</li>
+</ul>
+<p>这只在实时画面打开时有效。其他时候你会收到通知。</p>
+</section>
+<section id="alert-type" class="ch"><p class="crumb">提醒</p><h2>提醒方式</h2><p class="lede">选择手机振动、显示通知，还是两者都要。</p><h3 id="alert-type--types">三种方式</h3>
+<p>打开<strong lang="en">Settings</strong>（设置），在<strong lang="en">Alert Type</strong>（提醒方式）里选择：</p>
+<div class="tw"><table><thead><tr><th scope="col">方式</th><th scope="col">效果</th></tr></thead><tbody>
+<tr><td>Audible（振动）</td><td>手机振动，没有通知。</td></tr>
+<tr><td>On Screen（屏幕通知）</td><td>显示带图片的通知，并播放手机的通知提示音</td></tr>
+<tr><td>Both（两者都要）</td><td>两种同时使用。这是默认方式。</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/manual/settings-alerts.jpg"><img src="/img/manual/settings-alerts.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Alert Type在设置页面的右半边"></a><figcaption>Alert Type在设置页面的右半边</figcaption></figure>
+<p class="notice">没有振动马达的平板，选<strong lang="en">Audible</strong>时不会有任何提示。请改选<strong lang="en">On Screen</strong>或<strong lang="en">Both</strong>。</p>
+<h3 id="alert-type--notification">通知</h3>
+<figure class="shot"><a href="/img/manual/notification.jpg"><img src="/img/manual/notification.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="带有触发画面的通知"></a><figcaption>带有触发画面的通知</figcaption></figure>
+<p>通知里有<strong lang="en">ALERT!</strong>（提醒）、摄像头编号、检测到的内容和摄像头名称。向下拉可以看到更大的图片。点一下就会打开应用并显示那个摄像头。</p>
+<h3 id="alert-type--tone">更换提示音或调大音量</h3>
+<p>通知的声音由安卓系统决定。打开安卓的系统设置，进入“应用”、ProSight、“通知”，再打开提醒那一项。在那里可以选择提示音，以及是否允许在勿扰模式下响起。</p>
+<h3 id="alert-type--silent">没有声音或没有通知</h3>
+<ul>
+<li>打开了勿扰模式或静音模式。</li>
+<li>安卓系统设置里没有允许本应用发送通知。</li>
+<li>省电功能停止了应用：见<a href="#background">应用在后台时的提醒</a>。</li>
+<li>这个摄像头的上一次同类提醒还不到30秒。</li>
+</ul>
+</section>
+<section id="alert-history" class="ch"><p class="crumb">提醒</p><h2>提醒历史</h2><p class="lede">所有提醒及其图片，最新的排在最前面。</p><h3 id="alert-history--open">打开列表</h3>
+<p>点左侧的<strong lang="en">Alerts</strong>（提醒）。那里出现橙黄色圆点，表示有还没看过的提醒。</p>
+<figure class="shot"><a href="/img/manual/alert-history.jpg"><img src="/img/manual/alert-history.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="点左边的一条提醒，右边会显示它的图片"></a><figcaption>点左边的一条提醒，右边会显示它的图片</figcaption></figure>
+<p>每条记录都会显示检测到了什么、是哪个摄像头、在什么时间。</p>
+<h3 id="alert-history--keep">提醒保留多久</h3>
+<p>在<strong lang="en">Settings</strong>（设置）的<strong lang="en">Keep Alert History For</strong>（提醒历史保留时间）里选择3天、7天或30天，默认是7天。更早的提醒会连同图片自动从手机上删除。</p>
+<p>为了节省空间，应用只保留最新40条提醒的图片。更早的记录仍在列表里，但没有图片。</p>
+<h3 id="alert-history--delete">全部删除</h3>
+<p>点<strong lang="en">Clear alert history</strong>（清除提醒历史）。此操作无法撤销。</p>
+<h3 id="alert-history--where">保存在哪里</h3>
+<p>只保存在这部手机上。提醒历史不会复制到你的账号，也不会出现在你的其他设备上。</p>
+</section>
+<section id="background" class="ch"><p class="crumb">提醒</p><h2>应用在后台时的提醒</h2><p class="lede">屏幕关闭或打开其他应用时，监看仍会继续。运行期间，安卓会一直显示一条静音通知。</p><h3 id="background--notification">Monitoring通知</h3>
+<p>通知上写着<strong lang="en">Monitoring</strong>（正在监看）和摄像头的名称。只要能看到它，应用就在监看。点通知里的<strong lang="en">Stop</strong>（停止）可以结束监看。</p>
+<figure class="shot"><a href="/img/manual/monitoring.jpg"><img src="/img/manual/monitoring.jpg" width="1600" height="524" style="max-width:min(100%,1600px)" loading="lazy" alt="监看运行时的通知"></a><figcaption>监看运行时的通知</figcaption></figure>
+<h3 id="background--battery">不让安卓关闭应用</h3>
+<p>很多手机会为了省电而关闭应用。如果夜里收不到提醒：</p>
+<ol>
+<li>打开安卓的系统设置，进入“应用”、ProSight、“电池”。</li>
+<li>选择“不受限制”或“无限制”。</li>
+<li>在Xiaomi、Huawei、Oppo、vivo或Samsung的手机上，还要找到管理应用休眠或自启动的列表，把ProSight从休眠列表里移除，或者允许它自启动。</li>
+</ol>
+<h3 id="background--night">整夜使用</h3>
+<ul>
+<li>让手机一直接着充电器。</li>
+<li>如果手机发热，请使用<strong lang="en">SD</strong>（标清）并只看一个摄像头。</li>
+<li>在真正依靠它之前先测试一次：锁定手机，等十分钟，然后在画面里走动。</li>
+</ul>
+<p class="notice">应用始终需要你的Wi-Fi。如果路由器、摄像头或手机断电或断网，就不会有任何提醒。ProSight不能代替报警系统。</p>
+</section>
+<section id="account" class="ch"><p class="crumb">账号和设置</p><h2>你的账号</h2><p class="lede"><strong lang="en">Account</strong>（账号）标签页显示当前登录的账号、已保存的内容，以及所有相关选项。</p><h3 id="account--entries">页面上的内容</h3>
+<div class="tw"><table><thead><tr><th scope="col">条目</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>Signed in with（登录方式）</td><td>登录的邮箱地址和登录方式</td></tr>
+<tr><td>Cameras paired（已配对的摄像头）</td><td>你有多少个摄像头</td></tr>
+<tr><td>Fingerprint sign-in（指纹登录）</td><td>这部手机是否已打开指纹登录</td></tr>
+<tr><td>Backup（备份）</td><td>上次保存设置的时间</td></tr>
+<tr><td>Subscription（订阅）</td><td>ProSight Plus是否有效</td></tr>
+<tr><td>Refer a friend（推荐给朋友）</td><td>你的个人推荐码</td></tr>
+</tbody></table></div>
+<h3 id="account--fingerprint">指纹登录</h3>
+<ol>
+<li>点<strong lang="en">Turn on fingerprint sign-in</strong>（打开指纹登录）。</li>
+<li>输入一次账号密码。</li>
+<li>把手指放在指纹识别处。</li>
+</ol>
+<p>以后在登录页面点<strong lang="en">Sign in with fingerprint</strong>（用指纹登录）就可以了。<strong lang="en">Forget the saved sign-in on this phone</strong>（忘记这部手机上保存的登录信息）会关闭这项功能。手机需要有指纹识别功能，并且已在安卓系统设置里录入至少一个指纹。</p>
+<h3 id="account--backup">账号里的设置和摄像头</h3>
+<p>你的设置和已配对的摄像头会保存到账号里，换新手机时可以直接接着用，不必重新配对。有改动后会自动保存；点<strong lang="en">Save to my account now</strong>（立即保存到我的账号）可以马上保存。</p>
+<p>提醒图片、录像、截图和提醒历史不会保存到账号，它们只留在手机上。</p>
+<h3 id="account--new-phone">换新手机</h3>
+<ol>
+<li>在旧手机上点<strong lang="en">Save to my account now</strong>，等待显示的时间更新。</li>
+<li>在新手机上安装ProSight，登录同一个账号。</li>
+<li>如果使用指纹登录，请重新打开它，并允许发送通知。</li>
+</ol>
+<h3 id="account--plus">ProSight Plus</h3>
+<p><strong lang="en">See what Plus includes</strong>（查看Plus包含的功能）列出本说明书中带有 <span class="plus">Plus</span>标记的功能。订阅由Google Play收费，属于你的Google账号，更改或取消也在那里进行。换手机后，只要Google Play登录的是同一个Google账号，点<strong lang="en">Restore purchase</strong>（恢复购买）就能找回订阅。</p>
+<h3 id="account--refer">推荐给朋友</h3>
+<p>点<strong lang="en">Share your code</strong>（分享推荐码），可以把你的推荐码发给朋友。朋友安装ProSight并创建账号，在配对第一个摄像头之前输入推荐码，然后配对一个摄像头，你们两人都会获得几天的ProSight Plus。页面上会显示能获得多少天、可以推荐多少次，以及哪些朋友还没有配对摄像头。</p>
+<p>如果你收到了推荐码，请在配对第一个摄像头之前，把它填到<strong lang="en">Referral code</strong>（推荐码）里，再点<strong lang="en">Use code</strong>（使用推荐码）。</p>
+<h3 id="account--sign-out">退出登录</h3>
+<p>点<strong lang="en">Sign Out</strong>（退出登录）会结束这部手机上的监看。重新登录后，你的摄像头还在。</p>
+<h3 id="account--delete">删除账号</h3>
+<ol>
+<li>点<strong lang="en">Delete my account</strong>（删除我的账号）。</li>
+<li>阅读提示并确认。</li>
+</ol>
+<p>这会删除你的账号、你的设置，以及账号里保存的所有摄像头。此操作无法撤销。相册里的图片和视频会保留。正在生效的订阅不会因此取消，请到Google Play里取消。</p>
+</section>
+<section id="settings" class="ch"><p class="crumb">账号和设置</p><h2>全部设置一览</h2><p class="lede">设置页面的每一项，包括可选内容和安装后的默认值。</p><figure class="shot"><a href="/img/manual/settings-alerts.jpg"><img src="/img/manual/settings-alerts.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="左半边：摄像头和提醒"></a><figcaption>左半边：摄像头和提醒</figcaption></figure>
+<figure class="shot"><a href="/img/manual/settings-right.jpg"><img src="/img/manual/settings-right.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="两边往下滚动：声音检测（Sound detection）的滑块、提醒保留时间、温度和法律文本"></a><figcaption>两边往下滚动：声音检测（Sound detection）的滑块、提醒保留时间、温度和法律文本</figcaption></figure>
+<figure class="shot"><a href="/img/manual/settings-bottom.jpg"><img src="/img/manual/settings-bottom.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="页面底部：About、Sign Out和Reset to factory defaults"></a><figcaption>页面底部：About、Sign Out和Reset to factory defaults</figcaption></figure>
+<h3 id="settings--left">左半边</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">选项</th><th scope="col">默认值</th><th scope="col">详细说明</th></tr></thead><tbody>
+<tr><td>Pair / Un-Pair Cameras（配对/取消配对摄像头）</td><td>打开配对页面</td><td></td><td><a href="#pair-a-camera">配对摄像头</a></td></tr>
+<tr><td>Alert History（提醒历史）</td><td>打开提醒列表</td><td></td><td><a href="#alert-history">提醒历史</a></td></tr>
+<tr><td>Motion detection（移动检测）</td><td>开、关</td><td>开</td><td><a href="#motion-alerts">移动提醒</a></td></tr>
+<tr><td>声音检测（Sound detection） <span class="plus">Plus</span></td><td>开、关，两个滑块</td><td>开，18 dB，1.5秒</td><td><a href="#sound-detection">声音检测（Sound detection）</a></td></tr>
+<tr><td>Person detection（人形检测） <span class="plus">Plus</span></td><td>开、关</td><td>开</td><td><a href="#person-detection">人形检测</a></td></tr>
+<tr><td>Watch every camera（监看所有摄像头） <span class="plus">Plus</span></td><td>开、关</td><td>关</td><td><a href="#watch-every-camera">监看所有摄像头</a></td></tr>
+<tr><td>Eight-camera grid（八画面） <span class="plus">Plus</span></td><td>开、关</td><td>关</td><td><a href="#several-cameras--eight">同时看多个摄像头</a></td></tr>
+<tr><td>Jump to the camera that detects（跳转到有动静的摄像头）</td><td>开、关</td><td>开</td><td><a href="#watch-every-camera--jump">跳转</a></td></tr>
+</tbody></table></div>
+<h3 id="settings--right">右半边</h3>
+<div class="tw"><table><thead><tr><th scope="col">设置</th><th scope="col">选项</th><th scope="col">默认值</th><th scope="col">详细说明</th></tr></thead><tbody>
+<tr><td>Motion &amp; Person Sensitivity（移动和人形灵敏度）</td><td>Low（低）、Med（中）、Hi（高）</td><td>Med</td><td><a href="#motion-alerts--sensitivity">灵敏度</a></td></tr>
+<tr><td>Alert Type（提醒方式）</td><td>Audible（振动）、On Screen（屏幕通知）、Both（两者都要）</td><td>Both</td><td><a href="#alert-type">提醒方式</a></td></tr>
+<tr><td>Keep Alert History For（提醒历史保留时间）</td><td>3天、7天或30天</td><td>7天</td><td><a href="#alert-history--keep">提醒历史</a></td></tr>
+<tr><td>Temperature（温度）</td><td>C°、F°</td><td>C°</td><td>摄像头提供温度时使用</td></tr>
+<tr><td>Terms of Service（服务条款）、Privacy Policy（隐私政策）</td><td>打开相应文本</td><td></td><td></td></tr>
+<tr><td>About（关于）</td><td>版本和更新</td><td></td><td><a href="#settings--update">更新应用</a></td></tr>
+<tr><td>Sign Out（退出登录）</td><td></td><td></td><td><a href="#account--sign-out">退出登录</a></td></tr>
+<tr><td>Reset to factory defaults（恢复出厂设置）</td><td></td><td></td><td><a href="#settings--reset">恢复出厂设置</a></td></tr>
+</tbody></table></div>
+<h3 id="settings--update">版本和更新</h3>
+<p>打开右半边底部的<strong lang="en">About</strong>（关于）。这里显示版本、构建号，以及Google Play上有没有更新的版本。点<strong lang="en">Update in Play Store</strong>（在Play商店更新）会打开商店页面。</p>
+<p>更新一般会通过Google Play自动安装。</p>
+<h3 id="settings--reset">恢复出厂设置</h3>
+<p>点<strong lang="en">Reset to factory defaults</strong>（恢复出厂设置）并用<strong lang="en">YES</strong>（是）确认后，会清除所有已配对的摄像头、提醒历史和全部设置。此操作无法撤销。你的账号会保留，相册里的图片和视频也会保留。</p>
+<figure class="shot"><a href="/img/manual/reset.jpg"><img src="/img/manual/reset.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="恢复出厂设置前的确认提示"></a><figcaption>恢复出厂设置前的确认提示</figcaption></figure>
+</section>
+<section id="image" class="ch"><p class="crumb">账号和设置</p><h2>画面：亮度和流畅度</h2><p class="lede">设置屏幕有多亮、画面有多流畅。</p><h3 id="image--open">打开页面</h3>
+<p>点<strong lang="en">More</strong>（更多），再点<strong lang="en">Image</strong>（画面）。</p>
+<figure class="shot"><a href="/img/manual/image.jpg"><img src="/img/manual/image.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Image页面"></a><figcaption>Image页面</figcaption></figure>
+<h3 id="image--brightness">亮度</h3>
+<p>拖动滑块，设置应用打开时的亮度。之后应用会一直使用这个亮度。点<strong lang="en">Give brightness back to the phone</strong>（把亮度交还给手机）会恢复手机自己的亮度。</p>
+<p>打开<strong lang="en">Also dim the whole device</strong>（同时调暗整部设备）后，在应用之外也会保持所选的亮度。为此，安卓会请求修改系统设置的权限。</p>
+<h3 id="image--smoothness">视频流畅度</h3>
+<div class="tw"><table><thead><tr><th scope="col">选项</th><th scope="col">比实时晚</th><th scope="col">适合什么情况</th></tr></thead><tbody>
+<tr><td>Live（实时）</td><td>0.3秒</td><td>Wi-Fi信号好，通过摄像头说话，转动摄像头</td></tr>
+<tr><td>Balanced（均衡）</td><td>0.8秒</td><td>默认选项</td></tr>
+<tr><td>Smooth（流畅）</td><td>1.8秒</td><td>Wi-Fi信号弱，画面卡顿</td></tr>
+</tbody></table></div>
+<p>延迟越长，应用就越有时间弥补连接中的短暂中断。</p>
+<h3 id="image--night">夜视</h3>
+<p>什么时候切换到红外夜视由摄像头决定。可以在摄像头自己的应用或网页里强制打开或关闭，不能在这里设置。</p>
+</section>
+<section id="old-phone-as-screen" class="ch"><p class="crumb">账号和设置</p><h2>用旧手机或平板当屏幕</h2><p class="lede">抽屉里的旧设备可以变成固定的监看屏幕。它负责显示画面，拍摄的仍然是你的IP摄像头。</p><h3 id="old-phone-as-screen--which">什么样的设备合适</h3>
+<ul>
+<li>安卓8.0或更高版本，可以在系统设置的“关于手机”里查看</li>
+<li>电池没有鼓包，充电器正常</li>
+<li>摆放的地方有Wi-Fi</li>
+</ul>
+<p>不需要SIM卡。</p>
+<h3 id="old-phone-as-screen--set-up">设置方法</h3>
+<ol>
+<li>如果设备以前是别人用的，先恢复出厂设置，再连接到你的Wi-Fi。</li>
+<li>安装ProSight，登录你手机上使用的那个账号。你的摄像头会自动出现。</li>
+<li>关闭其他应用的声音和通知。</li>
+<li>打开实时画面，给设备接上充电器。屏幕会保持常亮。</li>
+</ol>
+<h3 id="old-phone-as-screen--well">长期使用的注意事项</h3>
+<ul>
+<li>设备背面要能通风。不要放在垫子上或阳光下。</li>
+<li>使用<strong lang="en">SD</strong>（标清），只显示需要的摄像头。<a href="#sequence">轮播</a>可以依次显示多个摄像头，对设备负担很小。</li>
+<li>调低<a href="#image--brightness">亮度</a>。</li>
+<li>不时检查一下电池。如果外壳鼓起或设备发烫，请停止使用。</li>
+</ul>
+<h3 id="old-phone-as-screen--both">同时使用自己的手机</h3>
+<p>两部设备可以同时显示同一个摄像头。大多数摄像头只允许少量连接，所以如果其中一部没有画面，请在另一部上关闭这个摄像头。</p>
+</section>
+<section id="troubleshooting" class="ch"><p class="crumb">帮助</p><h2>故障排除</h2><p class="lede">按看到的现象查找。最常见的原因排在最前面。</p><h3 id="troubleshooting--not-found">找不到摄像头</h3>
+<ol>
+<li>摄像头通电了吗？在厂商自己的应用里能看到画面吗？</li>
+<li>摄像头里打开ONVIF或RTSP了吗？很多摄像头出厂时是关闭的。见<a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>。</li>
+<li>两者在同一个网络里吗？不要用访客Wi-Fi、VPN或移动数据。</li>
+<li>路由器是不是把设备隔开了？请关闭客户端隔离或AP隔离。</li>
+<li>然后点<strong lang="en">Search again</strong>（重新搜索）。如果还是没有，请<a href="#add-by-rtsp-url">用RTSP地址添加</a>。</li>
+</ol>
+<h3 id="troubleshooting--pairing-fails">配对失败</h3>
+<div class="tw"><table><thead><tr><th scope="col">提示或现象</th><th scope="col">解决办法</th></tr></thead><tbody>
+<tr><td>用户名或密码错误</td><td>使用摄像头的登录信息，不是某个应用或ProSight的。见<a href="#camera-passwords">摄像头密码</a>。</td></tr>
+<tr><td>昨天还能用，现在被拒绝</td><td>摄像头可能因为输错密码被锁定了。等半小时或重启摄像头。</td></tr>
+<tr><td>摄像头没有视频配置文件</td><td>在摄像头的设置里创建或重置视频配置文件，或者用RTSP地址添加</td></tr>
+<tr><td>能登录，但视频流打不开</td><td>如果摄像头有单独的RTSP或ONVIF用户，请创建一个；并检查RTSP端口</td></tr>
+</tbody></table></div>
+<h3 id="troubleshooting--no-picture">已配对，但没有画面</h3>
+<ol>
+<li>点屏幕上的提示重试。</li>
+<li>在<strong lang="en">HD</strong>（高清）和<strong lang="en">SD</strong>（标清）之间切换。</li>
+<li>关闭正在显示同一个摄像头的其他应用和设备。</li>
+<li>打开摄像头的<strong lang="en">Edit</strong>（编辑），从列表里换一个路径试试。</li>
+<li>如果摄像头发送的是H.265或某种“智能”编码格式，请改成H.264。</li>
+</ol>
+<h3 id="troubleshooting--stops">画面停止或卡顿</h3>
+<ul>
+<li>挪动摄像头或路由器的位置，或者给摄像头接网线。最常见的原因是摄像头那里的Wi-Fi信号弱。</li>
+<li>切换到<strong lang="en">SD</strong>（标清）。</li>
+<li>在<a href="#image--smoothness">视频流畅度</a>里选择<strong lang="en">Smooth</strong>（流畅）。</li>
+<li>减少同时显示的摄像头。</li>
+<li>在摄像头里降低分辨率或码率。</li>
+</ul>
+<h3 id="troubleshooting--no-sound">没有声音</h3>
+<ol>
+<li>调高手机的媒体音量。</li>
+<li>屏幕上有多个摄像头时，点你想听的那一个。</li>
+<li>在摄像头里打开麦克风，并在视频流设置里打开声音。</li>
+<li>试着把摄像头的声音格式设为G.711或AAC。</li>
+</ol>
+<h3 id="troubleshooting--no-alerts">收不到提醒</h3>
+<ol>
+<li><strong lang="en">Settings</strong>（设置）里的检测功能打开了吗？</li>
+<li>安卓系统设置里允许ProSight发送通知了吗？勿扰模式关闭了吗？</li>
+<li>选中的是你要看的摄像头吗？或者<strong lang="en">Watch every camera</strong>（监看所有摄像头）打开了吗？</li>
+<li>能看到<strong lang="en">Monitoring</strong>（正在监看）通知吗？如果没有，请重新打开应用，并查看<a href="#background">应用在后台时的提醒</a>。</li>
+<li>把灵敏度调高一级，然后在画面里走动。</li>
+</ol>
+<h3 id="troubleshooting--too-many">提醒太多</h3>
+<p>请按<a href="#motion-alerts--false">减少误报</a>逐条检查。声音提醒见<a href="#sound-detection--tune">找到合适的数值</a>。</p>
+<h3 id="troubleshooting--talk">对讲（Talk）不可用</h3>
+<p>摄像头需要有扬声器，并且能通过ONVIF或RTSP接收声音。请通过ONVIF配对，不要用RTSP地址添加。有些摄像头虽然有扬声器，但只有厂商自己的应用才能使用。</p>
+<h3 id="troubleshooting--hot">手机发热或耗电快</h3>
+<p>使用<strong lang="en">SD</strong>（标清），减少显示的摄像头，关闭<strong lang="en">Watch every camera</strong>（监看所有摄像头），并调低亮度。给手机接上充电器，周围留出通风的空间。</p>
+<h3 id="troubleshooting--contact">联系我们</h3>
+<p>请发邮件到<a href="mailto:support@dimitec.ca">support@dimitec.ca</a>，写明应用版本、手机型号、摄像头的品牌和型号，以及屏幕上看到的内容。请不要把密码发给我们。</p>
+</section>
+<section id="privacy" class="ch"><p class="crumb">帮助</p><h2>你的数据在哪里</h2><p class="lede">画面从摄像头直接传到你的手机。其他数据在哪里，都列在本页。</p><h3 id="privacy--where">数据的位置</h3>
+<div class="tw"><table><thead><tr><th scope="col">数据</th><th scope="col">位置</th></tr></thead><tbody>
+<tr><td>实时画面和声音</td><td>通过你自己的网络，从摄像头传到你的设备</td></tr>
+<tr><td>检测</td><td>在你的设备上进行</td></tr>
+<tr><td>提醒历史及其图片</td><td>只在你的设备上</td></tr>
+<tr><td>截图和录像</td><td>在你设备的相册里</td></tr>
+<tr><td>姓名和电子邮箱</td><td>在你的ProSight账号里</td></tr>
+<tr><td>设置和已配对的摄像头，以及在另一部手机上重新打开它们所需的信息</td><td>在你的设备上和你的ProSight账号里</td></tr>
+<tr><td>付款</td><td>在Google Play。我们看不到你的银行卡。</td></tr>
+</tbody></table></div>
+<p>如果手机会把相册复制到Google Photos之类的云端，截图和录像也会传到那里。可以在那个应用的设置里更改。</p>
+<h3 id="privacy--permissions">权限</h3>
+<div class="tw"><table><thead><tr><th scope="col">权限</th><th scope="col">用途</th><th scope="col">不允许的话</th></tr></thead><tbody>
+<tr><td>通知</td><td>显示提醒和Monitoring通知</td><td>在应用之外看不到提醒</td></tr>
+<tr><td>麦克风</td><td>通过摄像头说话</td><td>其他功能都正常</td></tr>
+<tr><td>修改系统设置</td><td>在应用之外也调暗屏幕</td><td>只有应用自己的画面会变暗</td></tr>
+<tr><td>存储（安卓9及更早版本）</td><td>保存截图和录像</td><td>无法保存</td></tr>
+</tbody></table></div>
+<p>完整内容见<a href="https://prosight.dimitec.ca/privacy.html">隐私政策</a>。</p>
+<h3 id="privacy--others">画面里的其他人</h3>
+<p>在很多国家，你必须告诉别人他们正在被拍摄，而且不能拍摄街道或邻居的花园。请把摄像头对准自己的房间和院子，拍摄访客或员工之前先征得同意。</p>
+</section>
+<section id="glossary" class="ch"><p class="crumb">帮助</p><h2>术语解释</h2><p class="lede">本说明书里的技术词语，每个用一两句话说明。</p><h3 id="glossary--a">词语</h3>
+<div class="tw"><table><thead><tr><th scope="col">词语</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>码率</td><td>摄像头每秒发送多少数据。码率越高画面越好，对Wi-Fi的要求也越高。</td></tr>
+<tr><td>客户端隔离</td><td>路由器的一项设置，让Wi-Fi里的设备无法互相访问。这时应用看不到摄像头。</td></tr>
+<tr><td>分贝（dB）</td><td>声音大小的单位。增加10 dB，听起来大约响一倍。</td></tr>
+<tr><td>H.264、H.265</td><td>压缩视频的方式。H.265需要的数据更少，H.264能在更多设备上使用。</td></tr>
+<tr><td>IP地址</td><td>设备在你网络里的编号，例如192.168.1.64</td></tr>
+<tr><td>IP摄像头</td><td>通过网络传送画面的摄像头</td></tr>
+<tr><td>主码流、子码流</td><td>同一画面的精细版和轻量版。在应用里分别是HD和SD。</td></tr>
+<tr><td>ONVIF</td><td>许多厂商的摄像头共同使用的语言。应用通过它找到并控制摄像头。</td></tr>
+<tr><td>端口</td><td>设备上带编号的入口。摄像头的RTSP通常使用554。</td></tr>
+<tr><td>PTZ（云台）</td><td>水平转动、上下转动和变焦：可以远程控制方向的摄像头</td></tr>
+<tr><td>RTSP</td><td>摄像头通过网络传送实时画面和声音的方式</td></tr>
+<tr><td>双向音频</td><td>你能听到摄像头那边的声音，也能通过它说话</td></tr>
+</tbody></table></div>
+</section></div></main>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

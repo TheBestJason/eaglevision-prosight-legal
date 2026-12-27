@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>双向对讲：用ProSight通过摄像头说话</title>
+<meta name="description" content="在ProSight里按住麦克风按钮，就能通过IP摄像头的扬声器说话。对摄像头有什么要求，怎样允许使用麦克风，以及有回声怎么办。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/manual/talk/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/manual/talk/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/manual/talk/">
+<link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/manual/talk/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/manual/talk/">
+<meta property="og:title" content="双向对讲：用ProSight通过摄像头说话"><meta property="og:description" content="在ProSight里按住麦克风按钮，就能通过IP摄像头的扬声器说话。对摄像头有什么要求，怎样允许使用麦克风，以及有回声怎么办。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/manual/talk/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"通过摄像头对讲","description":"在ProSight里按住麦克风按钮，就能通过IP摄像头的扬声器说话。对摄像头有什么要求，怎样允许使用麦克风，以及有回声怎么办。","url":"https://prosight.dimitec.ca/zh/manual/talk/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight","operatingSystem":"Android 8.0 or later"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"EagleVision ProSight安卓版使用说明书","item":"https://prosight.dimitec.ca/zh/manual/"},{"@type":"ListItem","position":3,"name":"通过摄像头对讲","item":"https://prosight.dimitec.ca/zh/manual/talk/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/manual/talk/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/manual/talk/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li><li><a href="/fa/manual/talk/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/manual/what-you-need/">需要准备什么</a></li><li><a href="/zh/manual/install-and-create-account/">安装应用并创建账号</a></li><li><a href="/zh/manual/first-camera/">第一个摄像头</a></li><li><a href="/zh/manual/find-your-way/">熟悉界面</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/manual/pair-a-camera/">配对摄像头</a></li><li><a href="/zh/manual/camera-passwords/">摄像头密码</a></li><li><a href="/zh/manual/add-by-rtsp-url/">用RTSP地址添加摄像头</a></li><li><a href="/zh/manual/manual-setup/">手动设置（高级）</a></li><li><a href="/zh/manual/edit-or-remove-a-camera/">更改或移除摄像头</a></li><li><a href="/zh/manual/supported-brands/">应用能识别的摄像头品牌</a></li></ul>
+<p class="pt">实时画面</p><ul><li><a href="/zh/manual/live-view/">实时画面</a></li><li><a href="/zh/manual/several-cameras/">同时看多个摄像头</a></li><li><a href="/zh/manual/sequence/">轮播：依次显示每个摄像头</a></li><li><a href="/zh/manual/hd-and-sd/">HD和SD</a></li><li><a href="/zh/manual/zoom/">放大画面</a></li><li><a href="/zh/manual/move-a-camera/">转动摄像头</a></li><li><a href="/zh/manual/talk/" aria-current="page">通过摄像头对讲</a></li><li><a href="/zh/manual/snapshots/">截图</a></li><li><a href="/zh/manual/recording/">录像</a></li></ul>
+<p class="pt">提醒</p><ul><li><a href="/zh/manual/motion-alerts/">移动提醒</a></li><li><a href="/zh/manual/person-detection/">人形检测（Person detection）</a></li><li><a href="/zh/manual/sound-detection/">声音检测（Sound detection）</a></li><li><a href="/zh/manual/watch-every-camera/">监看所有摄像头</a></li><li><a href="/zh/manual/alert-type/">提醒方式</a></li><li><a href="/zh/manual/alert-history/">提醒历史</a></li><li><a href="/zh/manual/background/">应用在后台时的提醒</a></li></ul>
+<p class="pt">账号和设置</p><ul><li><a href="/zh/manual/account/">你的账号</a></li><li><a href="/zh/manual/settings/">全部设置一览</a></li><li><a href="/zh/manual/image/">画面：亮度和流畅度</a></li><li><a href="/zh/manual/old-phone-as-screen/">用旧手机或平板当屏幕</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/manual/troubleshooting/">故障排除</a></li><li><a href="/zh/manual/privacy/">你的数据在哪里</a></li><li><a href="/zh/manual/glossary/">术语解释</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/manual/">EagleVision ProSight安卓版使用说明书</a></p>
+<h1>通过摄像头对讲</h1>
+<p class="lede">按住按钮说话，说完松开。声音会从摄像头的扬声器传出。</p>
+<nav class="here" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#use">操作方法</a></li><li><a href="#available">什么时候可以使用</a></li><li><a href="#echo">啸叫和回声</a></li></ul></nav>
+<h2 id="use">操作方法</h2>
+<ol>
+<li>在实时画面里显示要用的摄像头。</li>
+<li>按住右下角的麦克风按钮。</li>
+<li>说话，说完后松开。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/talk.jpg"><img src="/img/manual/talk.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="右下角是麦克风按钮。摄像头不接收应用发出的声音时，会出现图中的提示"></a><figcaption>右下角是麦克风按钮。摄像头不接收应用发出的声音时，会出现图中的提示</figcaption></figure>
+<p>第一次使用时，安卓会询问是否允许应用使用麦克风。请选择允许，然后再按住按钮。</p>
+<h2 id="available">什么时候可以使用</h2>
+<div class="tw"><table><thead><tr><th scope="col">条件</th><th scope="col">原因</th></tr></thead><tbody>
+<tr><td>摄像头有扬声器并且能接收声音</td><td>应用在配对时会测试</td></tr>
+<tr><td>你手里的设备有麦克风</td><td>有些平板和电视盒子没有</td></tr>
+</tbody></table></div>
+<p>缺少其中一项，按钮就不可用。只用RTSP地址添加的摄像头不能使用这项功能，除非在<a href="/zh/manual/manual-setup/">手动设置</a>里打开了<strong lang="en">Camera has a speaker</strong>（摄像头有扬声器）。</p>
+<h2 id="echo">啸叫和回声</h2>
+<p>如果手机和摄像头在同一个房间，手机的扬声器和摄像头的麦克风会互相干扰。请调低手机音量，或者到另一个房间去。</p>
+
+<nav class="pn"><a class="prev" href="/zh/manual/move-a-camera/"><span>上一页</span>转动摄像头</a><a class="next" href="/zh/manual/snapshots/"><span>下一页</span>截图</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

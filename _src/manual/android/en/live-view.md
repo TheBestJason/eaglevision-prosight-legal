@@ -14,7 +14,7 @@ lede: The picture fills the screen. All controls lie on top of it, in the same c
 | Top right | Camera | Saves a [snapshot](snapshots) |
 | Top right | Video camera | Starts and stops a [recording](recording) |
 | Bottom left | CH1 to CH8 | Chooses the camera. The selected one is blue; places without a camera are pale and do nothing. |
-| Bottom right | Microphone | [Talk(talk), if the camera can do it |
+| Bottom right | Microphone | [Talk](talk), if the camera can do it |
 | Right | Arrows, plus and minus | [Move the camera](move-a-camera), if it has a motor |
 
 ## sound | Sound

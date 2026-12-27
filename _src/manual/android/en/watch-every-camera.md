@@ -18,7 +18,7 @@ Sound detection still listens only to the camera you have selected.
 
 With **Jump to the camera that detects** on, the live view shows the camera on the whole screen for five seconds and then returns to what you were watching. It is on when you install the app.
 
-- Touch the screen to stay where you are; the app then goes back at once.
+- Touch the screen during those five seconds if you want to stay with that camera. The app then does not go back by itself.
 - After a jump the app waits a minute before it jumps again, so the picture does not flip back and forth.
 
 This works only while the live view is open. Otherwise you get the notification.

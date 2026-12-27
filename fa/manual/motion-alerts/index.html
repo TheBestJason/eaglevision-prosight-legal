@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هشدار حرکت برای دوربین RTSP یا ONVIF با ProSight</title>
+<meta name="description" content="وقتی تصویر دوربین تغییر می‌کند اعلان بگیرید. تشخیص حرکت را در ProSight روشن کنید، حساسیت را انتخاب کنید و هشدارهای اشتباه را کم کنید.">
+<link rel="canonical" href="https://prosight.dimitec.ca/fa/manual/motion-alerts/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/manual/motion-alerts/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/manual/motion-alerts/">
+<link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/manual/motion-alerts/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/manual/motion-alerts/">
+<meta property="og:title" content="هشدار حرکت برای دوربین RTSP یا ONVIF با ProSight"><meta property="og:description" content="وقتی تصویر دوربین تغییر می‌کند اعلان بگیرید. تشخیص حرکت را در ProSight روشن کنید، حساسیت را انتخاب کنید و هشدارهای اشتباه را کم کنید."><meta property="og:url" content="https://prosight.dimitec.ca/fa/manual/motion-alerts/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"هشدار حرکت","description":"وقتی تصویر دوربین تغییر می‌کند اعلان بگیرید. تشخیص حرکت را در ProSight روشن کنید، حساسیت را انتخاب کنید و هشدارهای اشتباه را کم کنید.","url":"https://prosight.dimitec.ca/fa/manual/motion-alerts/","inLanguage":"fa","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight","operatingSystem":"Android 8.0 or later"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/fa/"},{"@type":"ListItem","position":2,"name":"EagleVision ProSight برای اندروید: راهنمای کاربر","item":"https://prosight.dimitec.ca/fa/manual/"},{"@type":"ListItem","position":3,"name":"هشدار حرکت","item":"https://prosight.dimitec.ca/fa/manual/motion-alerts/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/fa/"><img src="/img/icon.png" alt=""><bdi dir="ltr">ProSight</bdi></a>
+  <nav aria-label="Site"><a href="/fa/manual/">راهنمای کاربر</a><a href="https://guides.dimitec.ca/fa/">راهنمای دوربین‌ها</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 فارسی</summary><ul><li><a href="/manual/motion-alerts/" hreflang="en" lang="en" data-lang="en"><bdi dir="ltr">English</bdi></a></li><li><a href="/zh/manual/motion-alerts/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/fa/manual/motion-alerts/" hreflang="fa" lang="fa" data-lang="fa" aria-current="true">فارسی</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>فهرست</summary><p class="pt">شروع کار</p><ul><li><a href="/fa/manual/what-you-need/">چه لازم دارید</a></li><li><a href="/fa/manual/install-and-create-account/">نصب برنامه و ساختن حساب</a></li><li><a href="/fa/manual/first-camera/">اولین دوربین شما</a></li><li><a href="/fa/manual/find-your-way/">آشنایی با صفحه‌ها</a></li></ul>
+<p class="pt">دوربین‌ها</p><ul><li><a href="/fa/manual/pair-a-camera/">جفت کردن دوربین</a></li><li><a href="/fa/manual/camera-passwords/">رمز عبور دوربین</a></li><li><a href="/fa/manual/add-by-rtsp-url/">افزودن دوربین با نشانی <bdi dir="ltr">RTSP</bdi></a></li><li><a href="/fa/manual/manual-setup/">تنظیم دستی (پیشرفته)</a></li><li><a href="/fa/manual/edit-or-remove-a-camera/">تغییر یا حذف دوربین</a></li><li><a href="/fa/manual/supported-brands/">برندهایی که برنامه می‌شناسد</a></li></ul>
+<p class="pt">نمای زنده</p><ul><li><a href="/fa/manual/live-view/">نمای زنده</a></li><li><a href="/fa/manual/several-cameras/">چند دوربین هم‌زمان</a></li><li><a href="/fa/manual/sequence/"><bdi dir="ltr">Sequence</bdi>: نمایش نوبتی دوربین‌ها</a></li><li><a href="/fa/manual/hd-and-sd/"><bdi dir="ltr">HD</bdi> و <bdi dir="ltr">SD</bdi></a></li><li><a href="/fa/manual/zoom/">زوم روی تصویر</a></li><li><a href="/fa/manual/move-a-camera/">حرکت دادن دوربین</a></li><li><a href="/fa/manual/talk/">صحبت از راه دوربین</a></li><li><a href="/fa/manual/snapshots/">عکس گرفتن</a></li><li><a href="/fa/manual/recording/">ضبط ویدئو</a></li></ul>
+<p class="pt">هشدارها</p><ul><li><a href="/fa/manual/motion-alerts/" aria-current="page">هشدار حرکت</a></li><li><a href="/fa/manual/person-detection/">تشخیص انسان</a></li><li><a href="/fa/manual/sound-detection/">تشخیص صدا <bdi dir="ltr">(Sound detection)</bdi></a></li><li><a href="/fa/manual/watch-every-camera/">پایش همهٔ دوربین‌ها</a></li><li><a href="/fa/manual/alert-type/">چطور خبردار می‌شوید</a></li><li><a href="/fa/manual/alert-history/">تاریخچهٔ هشدارها</a></li><li><a href="/fa/manual/background/">هشدارها هنگام کار برنامه در پس‌زمینه</a></li></ul>
+<p class="pt">حساب کاربری و تنظیمات</p><ul><li><a href="/fa/manual/account/">حساب شما</a></li><li><a href="/fa/manual/settings/">همهٔ تنظیمات در یک نگاه</a></li><li><a href="/fa/manual/image/"><bdi dir="ltr">Image</bdi>: روشنایی و روانی تصویر</a></li><li><a href="/fa/manual/old-phone-as-screen/">گوشی یا تبلت قدیمی به‌عنوان صفحه‌نمایش</a></li></ul>
+<p class="pt">رفع اشکال و اطلاعات بیشتر</p><ul><li><a href="/fa/manual/troubleshooting/">رفع اشکال</a></li><li><a href="/fa/manual/privacy/">داده‌های شما کجاست</a></li><li><a href="/fa/manual/glossary/">واژه‌نامه</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/fa/manual/"><bdi dir="ltr">EagleVision ProSight</bdi> برای اندروید: راهنمای کاربر</a></p>
+<h1>هشدار حرکت</h1>
+<p class="lede">گوشی تصویرهای دوربین را با هم مقایسه می‌کند و وقتی بخش به‌قدر کافی بزرگی تغییر کند به شما خبر می‌دهد.</p>
+<nav class="here" aria-label="در این صفحه"><p>در این صفحه</p><ul><li><a href="#on">روشن کردن</a></li><li><a href="#which">کدام دوربین پایش می‌شود</a></li><li><a href="#sensitivity">حساسیت</a></li><li><a href="#often">هر چند وقت یک بار خبر می‌دهد</a></li><li><a href="#false">کم کردن هشدارهای اشتباه</a></li></ul></nav>
+<h2 id="on">روشن کردن</h2>
+<ol>
+<li><strong lang="en"><bdi dir="ltr">Settings</bdi></strong> (تنظیمات) را باز کنید.</li>
+<li><strong lang="en"><bdi dir="ltr">Motion detection</bdi></strong> (تشخیص حرکت) را روشن کنید. هنگام نصب برنامه روشن است.</li>
+<li>زیر <strong lang="en"><bdi dir="ltr">Motion &amp; Person Sensitivity</bdi></strong> (حساسیت حرکت و انسان) یکی از <strong lang="en"><bdi dir="ltr">Low</bdi></strong> (کم)، <strong lang="en"><bdi dir="ltr">Med</bdi></strong> (متوسط) یا <strong lang="en"><bdi dir="ltr">Hi</bdi></strong> (زیاد) را انتخاب کنید.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/settings-alerts.jpg"><img src="/img/manual/settings-alerts.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="تنظیمات هشدار"></a><figcaption>تنظیمات هشدار</figcaption></figure>
+<p>تشخیص روی گوشی شما انجام می‌شود. پس دوربین لازم نیست خودش چنین امکانی داشته باشد و هیچ تصویری جایی فرستاده نمی‌شود.</p>
+<h2 id="which">کدام دوربین پایش می‌شود</h2>
+<p>دوربینی که انتخاب کرده‌اید. برای پایش همهٔ آن‌ها <a href="/fa/manual/watch-every-camera/">پایش همهٔ دوربین‌ها</a> را ببینید.</p>
+<h2 id="sensitivity">حساسیت</h2>
+<div class="tw"><table><thead><tr><th scope="col">سطح</th><th scope="col">چه چیزی هشدار می‌دهد</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Low</bdi> (کم)</td><td>تغییر بزرگ‌تر در یک جا. مناسب وقتی که درخت، رفت‌وآمد خودرو یا سایه در تصویر هست.</td></tr>
+<tr><td><bdi dir="ltr">Med</bdi> (متوسط)</td><td>حالت پیش‌فرض</td></tr>
+<tr><td><bdi dir="ltr">Hi</bdi> (زیاد)</td><td>حرکت کوچک هم کافی است. هشدار اشتباه بیشتری انتظار داشته باشید.</td></tr>
+</tbody></table></div>
+<p>برنامه دنبال یک ناحیهٔ به‌هم‌پیوسته می‌گردد که حرکت می‌کند، تا نویز ریز تصویر تاریک حرکت به حساب نیاید.</p>
+<h2 id="often">هر چند وقت یک بار خبر می‌دهد</h2>
+<p>برای هر دوربین، هشدار هم‌نوع حداکثر هر 30 ثانیه یک بار می‌آید. پس چیزی که پیوسته حرکت می‌کند گوشی شما را پر از اعلان نمی‌کند.</p>
+<h2 id="false">کم کردن هشدارهای اشتباه</h2>
+<ul>
+<li>دوربین را طوری بچرخانید که خیابان، درخت یا تلویزیون در تصویر نباشد.</li>
+<li>حساسیت را یک سطح کم کنید.</li>
+<li><a href="/fa/manual/person-detection/">تشخیص انسان</a> را همراه با تشخیص حرکت یا به‌جای آن به کار ببرید.</li>
+<li>به یاد داشته باشید که وقتی دوربین به دید در شب می‌رود کل تصویر عوض می‌شود و ممکن است هنگام غروب و سپیده‌دم یک هشدار بدهد.</li>
+</ul>
+
+<nav class="pn"><a class="prev" href="/fa/manual/recording/"><span>قبلی</span>ضبط ویدئو</a><a class="next" href="/fa/manual/person-detection/"><span>بعدی</span>تشخیص انسان</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/"><bdi dir="ltr">Dimitec Technologies Inc.</bdi></a> · <a href="mailto:support@dimitec.ca"><bdi dir="ltr">support@dimitec.ca</bdi></a></div>
+  <div><a href="/privacy.html">حریم خصوصی</a> · <a href="/terms.html">شرایط استفاده</a></div>
+</div></footer>
+</body></html>

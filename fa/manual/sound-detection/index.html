@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تشخیص صدا برای دوربین IP با ProSight</title>
+<meta name="description" content="وقتی کنار دوربین سروصدا می‌شود از ProSight هشدار بگیرید. تعیین کنید صدا چند دسی‌بل بالاتر از صدای محیط باشد و چقدر طول بکشد.">
+<link rel="canonical" href="https://prosight.dimitec.ca/fa/manual/sound-detection/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/manual/sound-detection/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/manual/sound-detection/">
+<link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/manual/sound-detection/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/manual/sound-detection/">
+<meta property="og:title" content="تشخیص صدا برای دوربین IP با ProSight"><meta property="og:description" content="وقتی کنار دوربین سروصدا می‌شود از ProSight هشدار بگیرید. تعیین کنید صدا چند دسی‌بل بالاتر از صدای محیط باشد و چقدر طول بکشد."><meta property="og:url" content="https://prosight.dimitec.ca/fa/manual/sound-detection/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"تشخیص صدا (Sound detection)","description":"وقتی کنار دوربین سروصدا می‌شود از ProSight هشدار بگیرید. تعیین کنید صدا چند دسی‌بل بالاتر از صدای محیط باشد و چقدر طول بکشد.","url":"https://prosight.dimitec.ca/fa/manual/sound-detection/","inLanguage":"fa","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight","operatingSystem":"Android 8.0 or later"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/fa/"},{"@type":"ListItem","position":2,"name":"EagleVision ProSight برای اندروید: راهنمای کاربر","item":"https://prosight.dimitec.ca/fa/manual/"},{"@type":"ListItem","position":3,"name":"تشخیص صدا (Sound detection)","item":"https://prosight.dimitec.ca/fa/manual/sound-detection/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/fa/"><img src="/img/icon.png" alt=""><bdi dir="ltr">ProSight</bdi></a>
+  <nav aria-label="Site"><a href="/fa/manual/">راهنمای کاربر</a><a href="https://guides.dimitec.ca/fa/">راهنمای دوربین‌ها</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 فارسی</summary><ul><li><a href="/manual/sound-detection/" hreflang="en" lang="en" data-lang="en"><bdi dir="ltr">English</bdi></a></li><li><a href="/zh/manual/sound-detection/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/fa/manual/sound-detection/" hreflang="fa" lang="fa" data-lang="fa" aria-current="true">فارسی</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>فهرست</summary><p class="pt">شروع کار</p><ul><li><a href="/fa/manual/what-you-need/">چه لازم دارید</a></li><li><a href="/fa/manual/install-and-create-account/">نصب برنامه و ساختن حساب</a></li><li><a href="/fa/manual/first-camera/">اولین دوربین شما</a></li><li><a href="/fa/manual/find-your-way/">آشنایی با صفحه‌ها</a></li></ul>
+<p class="pt">دوربین‌ها</p><ul><li><a href="/fa/manual/pair-a-camera/">جفت کردن دوربین</a></li><li><a href="/fa/manual/camera-passwords/">رمز عبور دوربین</a></li><li><a href="/fa/manual/add-by-rtsp-url/">افزودن دوربین با نشانی <bdi dir="ltr">RTSP</bdi></a></li><li><a href="/fa/manual/manual-setup/">تنظیم دستی (پیشرفته)</a></li><li><a href="/fa/manual/edit-or-remove-a-camera/">تغییر یا حذف دوربین</a></li><li><a href="/fa/manual/supported-brands/">برندهایی که برنامه می‌شناسد</a></li></ul>
+<p class="pt">نمای زنده</p><ul><li><a href="/fa/manual/live-view/">نمای زنده</a></li><li><a href="/fa/manual/several-cameras/">چند دوربین هم‌زمان</a></li><li><a href="/fa/manual/sequence/"><bdi dir="ltr">Sequence</bdi>: نمایش نوبتی دوربین‌ها</a></li><li><a href="/fa/manual/hd-and-sd/"><bdi dir="ltr">HD</bdi> و <bdi dir="ltr">SD</bdi></a></li><li><a href="/fa/manual/zoom/">زوم روی تصویر</a></li><li><a href="/fa/manual/move-a-camera/">حرکت دادن دوربین</a></li><li><a href="/fa/manual/talk/">صحبت از راه دوربین</a></li><li><a href="/fa/manual/snapshots/">عکس گرفتن</a></li><li><a href="/fa/manual/recording/">ضبط ویدئو</a></li></ul>
+<p class="pt">هشدارها</p><ul><li><a href="/fa/manual/motion-alerts/">هشدار حرکت</a></li><li><a href="/fa/manual/person-detection/">تشخیص انسان</a></li><li><a href="/fa/manual/sound-detection/" aria-current="page">تشخیص صدا <bdi dir="ltr">(Sound detection)</bdi></a></li><li><a href="/fa/manual/watch-every-camera/">پایش همهٔ دوربین‌ها</a></li><li><a href="/fa/manual/alert-type/">چطور خبردار می‌شوید</a></li><li><a href="/fa/manual/alert-history/">تاریخچهٔ هشدارها</a></li><li><a href="/fa/manual/background/">هشدارها هنگام کار برنامه در پس‌زمینه</a></li></ul>
+<p class="pt">حساب کاربری و تنظیمات</p><ul><li><a href="/fa/manual/account/">حساب شما</a></li><li><a href="/fa/manual/settings/">همهٔ تنظیمات در یک نگاه</a></li><li><a href="/fa/manual/image/"><bdi dir="ltr">Image</bdi>: روشنایی و روانی تصویر</a></li><li><a href="/fa/manual/old-phone-as-screen/">گوشی یا تبلت قدیمی به‌عنوان صفحه‌نمایش</a></li></ul>
+<p class="pt">رفع اشکال و اطلاعات بیشتر</p><ul><li><a href="/fa/manual/troubleshooting/">رفع اشکال</a></li><li><a href="/fa/manual/privacy/">داده‌های شما کجاست</a></li><li><a href="/fa/manual/glossary/">واژه‌نامه</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/fa/manual/"><bdi dir="ltr">EagleVision ProSight</bdi> برای اندروید: راهنمای کاربر</a></p>
+<h1>تشخیص صدا <bdi dir="ltr">(Sound detection)</bdi> <span class="plus"><bdi dir="ltr">Plus</bdi></span></h1>
+<p class="lede">برنامه از میکروفون دوربین گوش می‌دهد و صدایی را خبر می‌دهد که آشکارا بلندتر از معمول باشد و به‌قدر کافی طول بکشد.</p>
+<nav class="here" aria-label="در این صفحه"><p>در این صفحه</p><ul><li><a href="#on">روشن کردن</a></li><li><a href="#sliders">دو نوار لغزنده</a></li><li><a href="#tune">پیدا کردن مقدار مناسب</a></li><li><a href="#limits">محدودیت‌ها</a></li></ul></nav>
+<h2 id="on">روشن کردن</h2>
+<ol>
+<li><strong lang="en"><bdi dir="ltr">Settings</bdi></strong> (تنظیمات) را باز کنید.</li>
+<li><strong lang="en"><bdi dir="ltr">Sound detection</bdi></strong> را روشن کنید.</li>
+<li>دو نوار لغزندهٔ زیر آن را تنظیم کنید.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/settings-sound.jpg"><img src="/img/manual/settings-sound.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="دو نوار لغزنده"></a><figcaption>دو نوار لغزنده</figcaption></figure>
+<p>دوربین باید میکروفون داشته باشد و میکروفون روشن باشد. بعضی دوربین‌ها برای صدای استریم تنظیم جداگانه‌ای دارند.</p>
+<h2 id="sliders">دو نوار لغزنده</h2>
+<div class="tw"><table><thead><tr><th scope="col">نوار لغزنده</th><th scope="col">بازه</th><th scope="col">پیش‌فرض</th><th scope="col">چه می‌کند</th></tr></thead><tbody>
+<tr><td><bdi dir="ltr">Alert when sound rises above the room by</bdi> (هشدار وقتی صدا این‌قدر از صدای محیط بالاتر برود)</td><td>6 تا <bdi dir="ltr">30 dB</bdi></td><td><bdi dir="ltr">18 dB</bdi></td><td>صدا باید چقدر بلندتر از صدای معمول محیط باشد</td></tr>
+<tr><td><bdi dir="ltr">and it lasts at least</bdi> (و دست‌کم این مدت طول بکشد)</td><td>0.2 تا 5.0 ثانیه</td><td>1.5 ثانیه</td><td>صدا باید چه مدت ادامه داشته باشد</td></tr>
+</tbody></table></div>
+<p>مقدار اول از سطح معمول صدای محیط حساب می‌شود، نه از سکوت. برای همین یک تنظیم واحد هم در پارکینگ ساکت کار می‌کند و هم کنار خیابان شلوغ.</p>
+<div class="tw"><table><thead><tr><th scope="col">دسی‌بل</th><th scope="col">نتیجه</th></tr></thead><tbody>
+<tr><td>6 تا 10</td><td>بسیار حساس. صداهای کوچک هم خبر داده می‌شوند.</td></tr>
+<tr><td>11 تا 20</td><td>صدای واضح</td></tr>
+<tr><td>21 تا 30</td><td>فقط صدای واقعاً بلند</td></tr>
+</tbody></table></div>
+<h2 id="tune">پیدا کردن مقدار مناسب</h2>
+<ol>
+<li>با مقدارهای پیش‌فرض شروع کنید.</li>
+<li>کنار دوربین صدایی آزمایشی دربیاورید، به همان بلندی و طولی که می‌خواهید از آن خبردار شوید.</li>
+<li>اگر هشدار نیامد، دسی‌بل را کم کنید. اگر هشدار زیاد است، اول ثانیه را بیشتر کنید و بعد دسی‌بل را.</li>
+</ol>
+<h2 id="limits">محدودیت‌ها</h2>
+<p>برنامه خبر می‌دهد که صدا بلند است، نه اینکه چه چیزی صدا کرده. وزش باد به میکروفون بیرون از خانه و بارش باران روی سقف فلزی ممکن است هشدار بدهد.</p>
+
+<nav class="pn"><a class="prev" href="/fa/manual/person-detection/"><span>قبلی</span>تشخیص انسان</a><a class="next" href="/fa/manual/watch-every-camera/"><span>بعدی</span>پایش همهٔ دوربین‌ها</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/"><bdi dir="ltr">Dimitec Technologies Inc.</bdi></a> · <a href="mailto:support@dimitec.ca"><bdi dir="ltr">support@dimitec.ca</bdi></a></div>
+  <div><a href="/privacy.html">حریم خصوصی</a> · <a href="/terms.html">شرایط استفاده</a></div>
+</div></footer>
+</body></html>

@@ -26,6 +26,8 @@ const siteHas = l => l === 'en' || fs.existsSync(path.join(ROOT, l, 'index.html'
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const plain = s => s.replace(/ ?\{P\}/g, '');
 const rtl = fs.existsSync(path.join(__dirname, 'rtl.js')) ? require('./rtl.js') : x => x;
+// Bold names in Latin letters keep their own closing sign: "ALERT!"
+const ltrNames = h => h.replace(/<strong>((?:<\/?bdi[^>]*>|[^<\u0600-\u06ff])*)<\/strong>/g, (m, x) => (/[A-Za-z]/.test(x) ? `<strong dir="ltr">${x}</strong>` : m));
 const bad = []; const fail = m => bad.push(m);
 
 function size(file) {
@@ -121,7 +123,7 @@ ${main}
 </div></footer>
 </body></html>
 `; };
-    const write = (rel, html) => { const f = path.join(ROOT, rel, 'index.html'); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, rel.startsWith('fa/') ? rtl(html) : html); };
+    const write = (rel, html) => { const f = path.join(ROOT, rel, 'index.html'); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, rel.startsWith('fa/') ? ltrNames(rtl(html)) : html); };
     slugs.forEach((s, i) => {
       const m = D[s].meta, h2 = D[s].body.filter(x => /^## /.test(x)).map(x => x.slice(3).split(' | '));
       const toc = h2.length > 2 ? `<nav class="here" aria-label="${esc(u.here)}"><p>${esc(u.here)}</p><ul>${h2.map(([id, h]) => `<li><a href="#${id}">${esc(h.replace(/ ?\{P\}/g, '').replace(/\*\*/g, ''))}</a></li>`).join('')}</ul></nav>` : '';

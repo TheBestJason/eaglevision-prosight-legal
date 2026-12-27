@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>用ProSight接收RTSP/ONVIF摄像头移动提醒</title>
+<meta name="description" content="摄像头画面有变化时收到通知。怎样在ProSight里打开移动检测，怎样选择灵敏度，以及怎样减少误报。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/manual/motion-alerts/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/manual/motion-alerts/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/manual/motion-alerts/">
+<link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/manual/motion-alerts/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/manual/motion-alerts/">
+<meta property="og:title" content="用ProSight接收RTSP/ONVIF摄像头移动提醒"><meta property="og:description" content="摄像头画面有变化时收到通知。怎样在ProSight里打开移动检测，怎样选择灵敏度，以及怎样减少误报。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/manual/motion-alerts/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"移动提醒","description":"摄像头画面有变化时收到通知。怎样在ProSight里打开移动检测，怎样选择灵敏度，以及怎样减少误报。","url":"https://prosight.dimitec.ca/zh/manual/motion-alerts/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight","operatingSystem":"Android 8.0 or later"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"EagleVision ProSight安卓版使用说明书","item":"https://prosight.dimitec.ca/zh/manual/"},{"@type":"ListItem","position":3,"name":"移动提醒","item":"https://prosight.dimitec.ca/zh/manual/motion-alerts/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/manual/motion-alerts/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/manual/motion-alerts/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li><li><a href="/fa/manual/motion-alerts/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/manual/what-you-need/">需要准备什么</a></li><li><a href="/zh/manual/install-and-create-account/">安装应用并创建账号</a></li><li><a href="/zh/manual/first-camera/">第一个摄像头</a></li><li><a href="/zh/manual/find-your-way/">熟悉界面</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/manual/pair-a-camera/">配对摄像头</a></li><li><a href="/zh/manual/camera-passwords/">摄像头密码</a></li><li><a href="/zh/manual/add-by-rtsp-url/">用RTSP地址添加摄像头</a></li><li><a href="/zh/manual/manual-setup/">手动设置（高级）</a></li><li><a href="/zh/manual/edit-or-remove-a-camera/">更改或移除摄像头</a></li><li><a href="/zh/manual/supported-brands/">应用能识别的摄像头品牌</a></li></ul>
+<p class="pt">实时画面</p><ul><li><a href="/zh/manual/live-view/">实时画面</a></li><li><a href="/zh/manual/several-cameras/">同时看多个摄像头</a></li><li><a href="/zh/manual/sequence/">轮播：依次显示每个摄像头</a></li><li><a href="/zh/manual/hd-and-sd/">HD和SD</a></li><li><a href="/zh/manual/zoom/">放大画面</a></li><li><a href="/zh/manual/move-a-camera/">转动摄像头</a></li><li><a href="/zh/manual/talk/">通过摄像头对讲</a></li><li><a href="/zh/manual/snapshots/">截图</a></li><li><a href="/zh/manual/recording/">录像</a></li></ul>
+<p class="pt">提醒</p><ul><li><a href="/zh/manual/motion-alerts/" aria-current="page">移动提醒</a></li><li><a href="/zh/manual/person-detection/">人形检测（Person detection）</a></li><li><a href="/zh/manual/sound-detection/">声音检测（Sound detection）</a></li><li><a href="/zh/manual/watch-every-camera/">监看所有摄像头</a></li><li><a href="/zh/manual/alert-type/">提醒方式</a></li><li><a href="/zh/manual/alert-history/">提醒历史</a></li><li><a href="/zh/manual/background/">应用在后台时的提醒</a></li></ul>
+<p class="pt">账号和设置</p><ul><li><a href="/zh/manual/account/">你的账号</a></li><li><a href="/zh/manual/settings/">全部设置一览</a></li><li><a href="/zh/manual/image/">画面：亮度和流畅度</a></li><li><a href="/zh/manual/old-phone-as-screen/">用旧手机或平板当屏幕</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/manual/troubleshooting/">故障排除</a></li><li><a href="/zh/manual/privacy/">你的数据在哪里</a></li><li><a href="/zh/manual/glossary/">术语解释</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/manual/">EagleVision ProSight安卓版使用说明书</a></p>
+<h1>移动提醒</h1>
+<p class="lede">手机会对比摄像头的画面，变化的部分足够大时就提醒你。</p>
+<nav class="here" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#on">打开移动检测</a></li><li><a href="#which">检测哪个摄像头</a></li><li><a href="#sensitivity">灵敏度</a></li><li><a href="#often">提醒的频率</a></li><li><a href="#false">减少误报</a></li></ul></nav>
+<h2 id="on">打开移动检测</h2>
+<ol>
+<li>打开<strong lang="en">Settings</strong>（设置）。</li>
+<li>打开<strong lang="en">Motion detection</strong>（移动检测）。安装后默认是打开的。</li>
+<li>在<strong lang="en">Motion &amp; Person Sensitivity</strong>（移动和人形灵敏度）里选择<strong lang="en">Low</strong>（低）、<strong lang="en">Med</strong>（中）或<strong lang="en">Hi</strong>（高）。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/settings-alerts.jpg"><img src="/img/manual/settings-alerts.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="提醒设置"></a><figcaption>提醒设置</figcaption></figure>
+<p>检测在你的手机上进行，所以摄像头不需要自带这项功能，也不会把画面发送到任何地方。</p>
+<h2 id="which">检测哪个摄像头</h2>
+<p>检测的是你选中的摄像头。想同时检测所有摄像头，见<a href="/zh/manual/watch-every-camera/">监看所有摄像头</a>。</p>
+<h2 id="sensitivity">灵敏度</h2>
+<div class="tw"><table><thead><tr><th scope="col">级别</th><th scope="col">触发条件</th></tr></thead><tbody>
+<tr><td>Low（低）</td><td>某一处有较大的变化。适合画面里有树、车流或影子的情况。</td></tr>
+<tr><td>Med（中）</td><td>默认级别</td></tr>
+<tr><td>Hi（高）</td><td>很小的动作就会触发，误报也会更多。</td></tr>
+</tbody></table></div>
+<p>应用寻找的是一整块连在一起的移动区域，所以昏暗画面里的细小噪点不会算作移动。</p>
+<h2 id="often">提醒的频率</h2>
+<p>同一个摄像头的同类提醒，最多每30秒一次。所以即使一直有东西在动，手机也不会塞满通知。</p>
+<h2 id="false">减少误报</h2>
+<ul>
+<li>调整摄像头的方向，不要让道路、树木或电视出现在画面里。</li>
+<li>把灵敏度调低一级。</li>
+<li>把<a href="/zh/manual/person-detection/">人形检测</a>和移动检测一起使用，或者用它代替移动检测。</li>
+<li>摄像头切换到夜视时，整个画面都会变化，所以天黑和天亮时可能各出现一次提醒。</li>
+</ul>
+
+<nav class="pn"><a class="prev" href="/zh/manual/recording/"><span>上一页</span>录像</a><a class="next" href="/zh/manual/person-detection/"><span>下一页</span>人形检测（Person detection）</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

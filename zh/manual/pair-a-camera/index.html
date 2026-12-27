@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在ProSight中配对ONVIF或RTSP摄像头</title>
+<meta name="description" content="ProSight怎样在Wi-Fi里找到摄像头，列表里显示什么，怎样登录摄像头，各种提示是什么意思，以及位置编号怎样分配。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/manual/pair-a-camera/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/manual/pair-a-camera/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/manual/pair-a-camera/">
+<link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/manual/pair-a-camera/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/manual/pair-a-camera/">
+<meta property="og:title" content="在ProSight中配对ONVIF或RTSP摄像头"><meta property="og:description" content="ProSight怎样在Wi-Fi里找到摄像头，列表里显示什么，怎样登录摄像头，各种提示是什么意思，以及位置编号怎样分配。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/manual/pair-a-camera/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"配对摄像头","description":"ProSight怎样在Wi-Fi里找到摄像头，列表里显示什么，怎样登录摄像头，各种提示是什么意思，以及位置编号怎样分配。","url":"https://prosight.dimitec.ca/zh/manual/pair-a-camera/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight","operatingSystem":"Android 8.0 or later"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"EagleVision ProSight安卓版使用说明书","item":"https://prosight.dimitec.ca/zh/manual/"},{"@type":"ListItem","position":3,"name":"配对摄像头","item":"https://prosight.dimitec.ca/zh/manual/pair-a-camera/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/manual/pair-a-camera/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/manual/pair-a-camera/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li><li><a href="/fa/manual/pair-a-camera/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/manual/what-you-need/">需要准备什么</a></li><li><a href="/zh/manual/install-and-create-account/">安装应用并创建账号</a></li><li><a href="/zh/manual/first-camera/">第一个摄像头</a></li><li><a href="/zh/manual/find-your-way/">熟悉界面</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/manual/pair-a-camera/" aria-current="page">配对摄像头</a></li><li><a href="/zh/manual/camera-passwords/">摄像头密码</a></li><li><a href="/zh/manual/add-by-rtsp-url/">用RTSP地址添加摄像头</a></li><li><a href="/zh/manual/manual-setup/">手动设置（高级）</a></li><li><a href="/zh/manual/edit-or-remove-a-camera/">更改或移除摄像头</a></li><li><a href="/zh/manual/supported-brands/">应用能识别的摄像头品牌</a></li></ul>
+<p class="pt">实时画面</p><ul><li><a href="/zh/manual/live-view/">实时画面</a></li><li><a href="/zh/manual/several-cameras/">同时看多个摄像头</a></li><li><a href="/zh/manual/sequence/">轮播：依次显示每个摄像头</a></li><li><a href="/zh/manual/hd-and-sd/">HD和SD</a></li><li><a href="/zh/manual/zoom/">放大画面</a></li><li><a href="/zh/manual/move-a-camera/">转动摄像头</a></li><li><a href="/zh/manual/talk/">通过摄像头对讲</a></li><li><a href="/zh/manual/snapshots/">截图</a></li><li><a href="/zh/manual/recording/">录像</a></li></ul>
+<p class="pt">提醒</p><ul><li><a href="/zh/manual/motion-alerts/">移动提醒</a></li><li><a href="/zh/manual/person-detection/">人形检测（Person detection）</a></li><li><a href="/zh/manual/sound-detection/">声音检测（Sound detection）</a></li><li><a href="/zh/manual/watch-every-camera/">监看所有摄像头</a></li><li><a href="/zh/manual/alert-type/">提醒方式</a></li><li><a href="/zh/manual/alert-history/">提醒历史</a></li><li><a href="/zh/manual/background/">应用在后台时的提醒</a></li></ul>
+<p class="pt">账号和设置</p><ul><li><a href="/zh/manual/account/">你的账号</a></li><li><a href="/zh/manual/settings/">全部设置一览</a></li><li><a href="/zh/manual/image/">画面：亮度和流畅度</a></li><li><a href="/zh/manual/old-phone-as-screen/">用旧手机或平板当屏幕</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/manual/troubleshooting/">故障排除</a></li><li><a href="/zh/manual/privacy/">你的数据在哪里</a></li><li><a href="/zh/manual/glossary/">术语解释</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/manual/">EagleVision ProSight安卓版使用说明书</a></p>
+<h1>配对摄像头</h1>
+<p class="lede">应用会搜索你自己的网络，列出找到的设备，然后要求输入摄像头的密码。</p>
+<nav class="here" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#open">打开配对页面</a></li><li><a href="#search">搜索是怎样进行的</a></li><li><a href="#sign-in">登录摄像头</a></li><li><a href="#result">配对结果</a></li><li><a href="#places">位置和名称</a></li><li><a href="#lookup">查询我的摄像头</a></li></ul></nav>
+<h2 id="open">打开配对页面</h2>
+<p>打开<strong lang="en">Devices</strong>（设备）标签页。左半边是找到的摄像头，右半边是已经配对的摄像头。</p>
+<figure class="shot"><a href="/img/manual/search-found.jpg"><img src="/img/manual/search-found.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="左边是找到的摄像头，右边是已配对的摄像头"></a><figcaption>左边是找到的摄像头，右边是已配对的摄像头</figcaption></figure>
+<h2 id="search">搜索是怎样进行的</h2>
+<p>打开这个页面，搜索就会开始，并同时使用两种方法：</p>
+<ul>
+<li>通过ONVIF询问网络里的所有设备，请它们应答。通常大约需要一秒。</li>
+<li>同时逐个尝试网络里的每个地址，留下真正像摄像头那样应答的。这样找到的条目会标有“found by scan”（扫描找到）。</li>
+</ul>
+<p>搜索时绝不会尝试密码。在摄像头或路由器里改过设置后，点<strong lang="en">Search again</strong>（重新搜索）。</p>
+<div class="tw"><table><thead><tr><th scope="col">列表里的内容</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>第一行</td><td>摄像头报告的名称或型号；没有的话显示地址</td></tr>
+<tr><td>地址，例如192.168.1.101</td><td>摄像头在你网络里的位置</td></tr>
+<tr><td>品牌名称</td><td>应用识别出的厂商，用来推荐正确的路径和登录信息。</td></tr>
+<tr><td>found by scan（扫描找到）</td><td>摄像头没有主动应答，是应用逐个尝试地址找到的</td></tr>
+<tr><td>two-way audio（双向音频）</td><td>摄像头表示自己有扬声器</td></tr>
+</tbody></table></div>
+<h2 id="sign-in">登录摄像头</h2>
+<ol>
+<li>点摄像头旁边的<strong lang="en">Pair</strong>（配对）。</li>
+<li>输入摄像头自己的用户名和密码。有些品牌已经填好了出厂登录信息。</li>
+<li>点<strong lang="en">Pair</strong>。</li>
+</ol>
+<figure class="shot"><a href="/img/manual/camera-login.jpg"><img src="/img/manual/camera-login.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="登录摄像头"></a><figcaption>登录摄像头</figcaption></figure>
+<p>如果厂商公布过默认密码，摄像头下方会有一行小字<strong lang="en">Try … default password</strong>（尝试该品牌的默认密码）。它只尝试厂商公布的那几组登录信息，而且只有你点了才会尝试。</p>
+<p class="notice">大多数摄像头在输错大约五次密码后会锁定账号，要等几分钟或重启后才能解锁。请查清密码，不要靠猜。见<a href="/zh/manual/camera-passwords/">摄像头密码</a>。</p>
+<p>如果摄像头没有ONVIF，点<strong lang="en">Pair</strong>会打开填写RTSP地址的表单，并已填好该品牌的常用路径。见<a href="/zh/manual/add-by-rtsp-url/">用RTSP地址添加摄像头</a>。</p>
+<h2 id="result">配对结果</h2>
+<p>应用会读取摄像头的视频流，确认画面真的能传过来，然后才保存摄像头。</p>
+<figure class="shot"><a href="/img/manual/paired.jpg"><img src="/img/manual/paired.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="摄像头可以使用了"></a><figcaption>摄像头可以使用了</figcaption></figure>
+<p><strong lang="en">Pairing Failed!</strong>（配对失败）会同时显示原因。最常见的几种见<a href="/zh/manual/troubleshooting/#pairing-fails">配对失败</a>。</p>
+<h2 id="places">位置和名称</h2>
+<p>最多可以配对八个摄像头。每个摄像头会分到编号最小的空闲通道，从CH1到CH8，之后保持不变。请给摄像头起一个在提醒里一看就懂的名字，例如“前门”或“车库”：<a href="/zh/manual/edit-or-remove-a-camera/">更改或移除摄像头</a>。</p>
+<h2 id="lookup">查询我的摄像头</h2>
+<p><strong lang="en">Look up my camera</strong>（查询我的摄像头）会在浏览器里打开一个网页，可以搜索你的型号，看看需要哪些设置。搜索不到摄像头时可以用它：很多摄像头出厂时ONVIF或RTSP是关闭的。</p>
+
+<nav class="pn"><a class="prev" href="/zh/manual/find-your-way/"><span>上一页</span>熟悉界面</a><a class="next" href="/zh/manual/camera-passwords/"><span>下一页</span>摄像头密码</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProSight里的HD和SD：主码流、子码流怎么选</title>
+<meta name="description" content="ProSight里HD和SD的含义，怎样在摄像头的主码流和子码流之间切换，多画面为什么默认用SD，以及为什么有时没有这个标志。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/manual/hd-and-sd/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/manual/hd-and-sd/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/manual/hd-and-sd/">
+<link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/manual/hd-and-sd/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/manual/hd-and-sd/">
+<meta property="og:title" content="ProSight里的HD和SD：主码流、子码流怎么选"><meta property="og:description" content="ProSight里HD和SD的含义，怎样在摄像头的主码流和子码流之间切换，多画面为什么默认用SD，以及为什么有时没有这个标志。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/manual/hd-and-sd/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"HD和SD","description":"ProSight里HD和SD的含义，怎样在摄像头的主码流和子码流之间切换，多画面为什么默认用SD，以及为什么有时没有这个标志。","url":"https://prosight.dimitec.ca/zh/manual/hd-and-sd/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight","operatingSystem":"Android 8.0 or later"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"EagleVision ProSight安卓版使用说明书","item":"https://prosight.dimitec.ca/zh/manual/"},{"@type":"ListItem","position":3,"name":"HD和SD","item":"https://prosight.dimitec.ca/zh/manual/hd-and-sd/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/manual/hd-and-sd/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/manual/hd-and-sd/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li><li><a href="/fa/manual/hd-and-sd/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/manual/what-you-need/">需要准备什么</a></li><li><a href="/zh/manual/install-and-create-account/">安装应用并创建账号</a></li><li><a href="/zh/manual/first-camera/">第一个摄像头</a></li><li><a href="/zh/manual/find-your-way/">熟悉界面</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/manual/pair-a-camera/">配对摄像头</a></li><li><a href="/zh/manual/camera-passwords/">摄像头密码</a></li><li><a href="/zh/manual/add-by-rtsp-url/">用RTSP地址添加摄像头</a></li><li><a href="/zh/manual/manual-setup/">手动设置（高级）</a></li><li><a href="/zh/manual/edit-or-remove-a-camera/">更改或移除摄像头</a></li><li><a href="/zh/manual/supported-brands/">应用能识别的摄像头品牌</a></li></ul>
+<p class="pt">实时画面</p><ul><li><a href="/zh/manual/live-view/">实时画面</a></li><li><a href="/zh/manual/several-cameras/">同时看多个摄像头</a></li><li><a href="/zh/manual/sequence/">轮播：依次显示每个摄像头</a></li><li><a href="/zh/manual/hd-and-sd/" aria-current="page">HD和SD</a></li><li><a href="/zh/manual/zoom/">放大画面</a></li><li><a href="/zh/manual/move-a-camera/">转动摄像头</a></li><li><a href="/zh/manual/talk/">通过摄像头对讲</a></li><li><a href="/zh/manual/snapshots/">截图</a></li><li><a href="/zh/manual/recording/">录像</a></li></ul>
+<p class="pt">提醒</p><ul><li><a href="/zh/manual/motion-alerts/">移动提醒</a></li><li><a href="/zh/manual/person-detection/">人形检测（Person detection）</a></li><li><a href="/zh/manual/sound-detection/">声音检测（Sound detection）</a></li><li><a href="/zh/manual/watch-every-camera/">监看所有摄像头</a></li><li><a href="/zh/manual/alert-type/">提醒方式</a></li><li><a href="/zh/manual/alert-history/">提醒历史</a></li><li><a href="/zh/manual/background/">应用在后台时的提醒</a></li></ul>
+<p class="pt">账号和设置</p><ul><li><a href="/zh/manual/account/">你的账号</a></li><li><a href="/zh/manual/settings/">全部设置一览</a></li><li><a href="/zh/manual/image/">画面：亮度和流畅度</a></li><li><a href="/zh/manual/old-phone-as-screen/">用旧手机或平板当屏幕</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/manual/troubleshooting/">故障排除</a></li><li><a href="/zh/manual/privacy/">你的数据在哪里</a></li><li><a href="/zh/manual/glossary/">术语解释</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/manual/">EagleVision ProSight安卓版使用说明书</a></p>
+<h1>HD和SD</h1>
+<p class="lede">大多数摄像头会同时发送两路视频流：一路细节丰富，一路占用较小。看哪一路由你选择。</p>
+<nav class="here" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#switch">切换视频流</a></li><li><a href="#missing">没有这个标志</a></li><li><a href="#quality">在摄像头里提高画质</a></li></ul></nav>
+<h2 id="switch">切换视频流</h2>
+<p>点<strong lang="en">HD</strong>（高清）或<strong lang="en">SD</strong>（标清）标志。画面会停顿一下，然后以另一种画质恢复。在双画面和四画面里，每个画面都有自己的标志。</p>
+<figure class="shot"><a href="/img/manual/hd-badge.jpg"><img src="/img/manual/hd-badge.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="右上角的标志"></a><figcaption>右上角的标志</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">标志</th><th scope="col">视频流</th><th scope="col">适合</th></tr></thead><tbody>
+<tr><td>HD</td><td>主码流</td><td>全屏看一个摄像头，以及放大画面</td></tr>
+<tr><td>SD</td><td>子码流</td><td>同时看多个摄像头、Wi-Fi信号弱、旧手机、想省电</td></tr>
+</tbody></table></div>
+<h2 id="missing">没有这个标志</h2>
+<p>只有应用知道第二路视频流时，才会显示这个标志。用RTSP地址添加的摄像头只有一个地址，所以没有可切换的内容。请通过ONVIF配对摄像头，或者在<strong lang="en">Edit</strong>（编辑）里填入另一路视频流的地址。</p>
+<h2 id="quality">在摄像头里提高画质</h2>
+<p>HD和SD实际有多清晰，取决于摄像头里的设置，而不是ProSight。在手机上观看，主码流用H.264、1080p就很合适。如果应用同时找到H.264和H.265两种视频流，会选用H.264，因为所有安卓设备都能播放它。</p>
+
+<nav class="pn"><a class="prev" href="/zh/manual/sequence/"><span>上一页</span>轮播：依次显示每个摄像头</a><a class="next" href="/zh/manual/zoom/"><span>下一页</span>放大画面</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

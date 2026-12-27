@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProSight术语：RTSP、ONVIF、PTZ、H.264</title>
+<meta name="description" content="用简短通俗的话解释本说明书里的技术词语：RTSP、ONVIF、主码流和子码流、PTZ、端口、客户端隔离、H.264等。">
+<link rel="canonical" href="https://prosight.dimitec.ca/zh/manual/glossary/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/manual/glossary/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/manual/glossary/">
+<link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/manual/glossary/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/manual/glossary/">
+<meta property="og:title" content="ProSight术语：RTSP、ONVIF、PTZ、H.264"><meta property="og:description" content="用简短通俗的话解释本说明书里的技术词语：RTSP、ONVIF、主码流和子码流、PTZ、端口、客户端隔离、H.264等。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/manual/glossary/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"术语解释","description":"用简短通俗的话解释本说明书里的技术词语：RTSP、ONVIF、主码流和子码流、PTZ、端口、客户端隔离、H.264等。","url":"https://prosight.dimitec.ca/zh/manual/glossary/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight","operatingSystem":"Android 8.0 or later"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"EagleVision ProSight安卓版使用说明书","item":"https://prosight.dimitec.ca/zh/manual/"},{"@type":"ListItem","position":3,"name":"术语解释","item":"https://prosight.dimitec.ca/zh/manual/glossary/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/zh/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/manual/glossary/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/manual/glossary/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li><li><a href="/fa/manual/glossary/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/manual/what-you-need/">需要准备什么</a></li><li><a href="/zh/manual/install-and-create-account/">安装应用并创建账号</a></li><li><a href="/zh/manual/first-camera/">第一个摄像头</a></li><li><a href="/zh/manual/find-your-way/">熟悉界面</a></li></ul>
+<p class="pt">摄像头</p><ul><li><a href="/zh/manual/pair-a-camera/">配对摄像头</a></li><li><a href="/zh/manual/camera-passwords/">摄像头密码</a></li><li><a href="/zh/manual/add-by-rtsp-url/">用RTSP地址添加摄像头</a></li><li><a href="/zh/manual/manual-setup/">手动设置（高级）</a></li><li><a href="/zh/manual/edit-or-remove-a-camera/">更改或移除摄像头</a></li><li><a href="/zh/manual/supported-brands/">应用能识别的摄像头品牌</a></li></ul>
+<p class="pt">实时画面</p><ul><li><a href="/zh/manual/live-view/">实时画面</a></li><li><a href="/zh/manual/several-cameras/">同时看多个摄像头</a></li><li><a href="/zh/manual/sequence/">轮播：依次显示每个摄像头</a></li><li><a href="/zh/manual/hd-and-sd/">HD和SD</a></li><li><a href="/zh/manual/zoom/">放大画面</a></li><li><a href="/zh/manual/move-a-camera/">转动摄像头</a></li><li><a href="/zh/manual/talk/">通过摄像头对讲</a></li><li><a href="/zh/manual/snapshots/">截图</a></li><li><a href="/zh/manual/recording/">录像</a></li></ul>
+<p class="pt">提醒</p><ul><li><a href="/zh/manual/motion-alerts/">移动提醒</a></li><li><a href="/zh/manual/person-detection/">人形检测（Person detection）</a></li><li><a href="/zh/manual/sound-detection/">声音检测（Sound detection）</a></li><li><a href="/zh/manual/watch-every-camera/">监看所有摄像头</a></li><li><a href="/zh/manual/alert-type/">提醒方式</a></li><li><a href="/zh/manual/alert-history/">提醒历史</a></li><li><a href="/zh/manual/background/">应用在后台时的提醒</a></li></ul>
+<p class="pt">账号和设置</p><ul><li><a href="/zh/manual/account/">你的账号</a></li><li><a href="/zh/manual/settings/">全部设置一览</a></li><li><a href="/zh/manual/image/">画面：亮度和流畅度</a></li><li><a href="/zh/manual/old-phone-as-screen/">用旧手机或平板当屏幕</a></li></ul>
+<p class="pt">帮助</p><ul><li><a href="/zh/manual/troubleshooting/">故障排除</a></li><li><a href="/zh/manual/privacy/">你的数据在哪里</a></li><li><a href="/zh/manual/glossary/" aria-current="page">术语解释</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/zh/manual/">EagleVision ProSight安卓版使用说明书</a></p>
+<h1>术语解释</h1>
+<p class="lede">本说明书里的技术词语，每个用一两句话说明。</p>
+
+<h2 id="a">词语</h2>
+<div class="tw"><table><thead><tr><th scope="col">词语</th><th scope="col">含义</th></tr></thead><tbody>
+<tr><td>码率</td><td>摄像头每秒发送多少数据。码率越高画面越好，对Wi-Fi的要求也越高。</td></tr>
+<tr><td>客户端隔离</td><td>路由器的一项设置，让Wi-Fi里的设备无法互相访问。这时应用看不到摄像头。</td></tr>
+<tr><td>分贝（dB）</td><td>声音大小的单位。增加10 dB，听起来大约响一倍。</td></tr>
+<tr><td>H.264、H.265</td><td>压缩视频的方式。H.265需要的数据更少，H.264能在更多设备上使用。</td></tr>
+<tr><td>IP地址</td><td>设备在你网络里的编号，例如192.168.1.64</td></tr>
+<tr><td>IP摄像头</td><td>通过网络传送画面的摄像头</td></tr>
+<tr><td>主码流、子码流</td><td>同一画面的精细版和轻量版。在应用里分别是HD和SD。</td></tr>
+<tr><td>ONVIF</td><td>许多厂商的摄像头共同使用的语言。应用通过它找到并控制摄像头。</td></tr>
+<tr><td>端口</td><td>设备上带编号的入口。摄像头的RTSP通常使用554。</td></tr>
+<tr><td>PTZ（云台）</td><td>水平转动、上下转动和变焦：可以远程控制方向的摄像头</td></tr>
+<tr><td>RTSP</td><td>摄像头通过网络传送实时画面和声音的方式</td></tr>
+<tr><td>双向音频</td><td>你能听到摄像头那边的声音，也能通过它说话</td></tr>
+</tbody></table></div>
+
+<nav class="pn"><a class="prev" href="/zh/manual/privacy/"><span>上一页</span>你的数据在哪里</a><span></span></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a></div>
+</div></footer>
+</body></html>

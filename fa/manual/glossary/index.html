@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RTSP، ONVIF، PTZ و H.264 یعنی چه؟ واژه‌نامهٔ ProSight</title>
+<meta name="description" content="توضیح کوتاه و سادهٔ واژه‌های فنی این راهنما: RTSP، ONVIF، استریم اصلی و فرعی، PTZ، پورت، client isolation، H.264 و چند واژهٔ دیگر.">
+<link rel="canonical" href="https://prosight.dimitec.ca/fa/manual/glossary/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/manual/glossary/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/manual/glossary/">
+<link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/manual/glossary/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/manual/glossary/">
+<meta property="og:title" content="RTSP، ONVIF، PTZ و H.264 یعنی چه؟ واژه‌نامهٔ ProSight"><meta property="og:description" content="توضیح کوتاه و سادهٔ واژه‌های فنی این راهنما: RTSP، ONVIF، استریم اصلی و فرعی، PTZ، پورت، client isolation، H.264 و چند واژهٔ دیگر."><meta property="og:url" content="https://prosight.dimitec.ca/fa/manual/glossary/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"واژه‌نامه","description":"توضیح کوتاه و سادهٔ واژه‌های فنی این راهنما: RTSP، ONVIF، استریم اصلی و فرعی، PTZ، پورت، client isolation، H.264 و چند واژهٔ دیگر.","url":"https://prosight.dimitec.ca/fa/manual/glossary/","inLanguage":"fa","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight","operatingSystem":"Android 8.0 or later"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/fa/"},{"@type":"ListItem","position":2,"name":"EagleVision ProSight برای اندروید: راهنمای کاربر","item":"https://prosight.dimitec.ca/fa/manual/"},{"@type":"ListItem","position":3,"name":"واژه‌نامه","item":"https://prosight.dimitec.ca/fa/manual/glossary/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/fa/"><img src="/img/icon.png" alt=""><bdi dir="ltr">ProSight</bdi></a>
+  <nav aria-label="Site"><a href="/fa/manual/">راهنمای کاربر</a><a href="https://guides.dimitec.ca/fa/">راهنمای دوربین‌ها</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 فارسی</summary><ul><li><a href="/manual/glossary/" hreflang="en" lang="en" data-lang="en"><bdi dir="ltr">English</bdi></a></li><li><a href="/zh/manual/glossary/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/fa/manual/glossary/" hreflang="fa" lang="fa" data-lang="fa" aria-current="true">فارسی</a></li></ul></details>
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>فهرست</summary><p class="pt">شروع کار</p><ul><li><a href="/fa/manual/what-you-need/">چه لازم دارید</a></li><li><a href="/fa/manual/install-and-create-account/">نصب برنامه و ساختن حساب</a></li><li><a href="/fa/manual/first-camera/">اولین دوربین شما</a></li><li><a href="/fa/manual/find-your-way/">آشنایی با صفحه‌ها</a></li></ul>
+<p class="pt">دوربین‌ها</p><ul><li><a href="/fa/manual/pair-a-camera/">جفت کردن دوربین</a></li><li><a href="/fa/manual/camera-passwords/">رمز عبور دوربین</a></li><li><a href="/fa/manual/add-by-rtsp-url/">افزودن دوربین با نشانی <bdi dir="ltr">RTSP</bdi></a></li><li><a href="/fa/manual/manual-setup/">تنظیم دستی (پیشرفته)</a></li><li><a href="/fa/manual/edit-or-remove-a-camera/">تغییر یا حذف دوربین</a></li><li><a href="/fa/manual/supported-brands/">برندهایی که برنامه می‌شناسد</a></li></ul>
+<p class="pt">نمای زنده</p><ul><li><a href="/fa/manual/live-view/">نمای زنده</a></li><li><a href="/fa/manual/several-cameras/">چند دوربین هم‌زمان</a></li><li><a href="/fa/manual/sequence/"><bdi dir="ltr">Sequence</bdi>: نمایش نوبتی دوربین‌ها</a></li><li><a href="/fa/manual/hd-and-sd/"><bdi dir="ltr">HD</bdi> و <bdi dir="ltr">SD</bdi></a></li><li><a href="/fa/manual/zoom/">زوم روی تصویر</a></li><li><a href="/fa/manual/move-a-camera/">حرکت دادن دوربین</a></li><li><a href="/fa/manual/talk/">صحبت از راه دوربین</a></li><li><a href="/fa/manual/snapshots/">عکس گرفتن</a></li><li><a href="/fa/manual/recording/">ضبط ویدئو</a></li></ul>
+<p class="pt">هشدارها</p><ul><li><a href="/fa/manual/motion-alerts/">هشدار حرکت</a></li><li><a href="/fa/manual/person-detection/">تشخیص انسان</a></li><li><a href="/fa/manual/sound-detection/">تشخیص صدا <bdi dir="ltr">(Sound detection)</bdi></a></li><li><a href="/fa/manual/watch-every-camera/">پایش همهٔ دوربین‌ها</a></li><li><a href="/fa/manual/alert-type/">چطور خبردار می‌شوید</a></li><li><a href="/fa/manual/alert-history/">تاریخچهٔ هشدارها</a></li><li><a href="/fa/manual/background/">هشدارها هنگام کار برنامه در پس‌زمینه</a></li></ul>
+<p class="pt">حساب کاربری و تنظیمات</p><ul><li><a href="/fa/manual/account/">حساب شما</a></li><li><a href="/fa/manual/settings/">همهٔ تنظیمات در یک نگاه</a></li><li><a href="/fa/manual/image/"><bdi dir="ltr">Image</bdi>: روشنایی و روانی تصویر</a></li><li><a href="/fa/manual/old-phone-as-screen/">گوشی یا تبلت قدیمی به‌عنوان صفحه‌نمایش</a></li></ul>
+<p class="pt">رفع اشکال و اطلاعات بیشتر</p><ul><li><a href="/fa/manual/troubleshooting/">رفع اشکال</a></li><li><a href="/fa/manual/privacy/">داده‌های شما کجاست</a></li><li><a href="/fa/manual/glossary/" aria-current="page">واژه‌نامه</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/fa/manual/"><bdi dir="ltr">EagleVision ProSight</bdi> برای اندروید: راهنمای کاربر</a></p>
+<h1>واژه‌نامه</h1>
+<p class="lede">واژه‌های فنی این راهنما، هر کدام در یکی دو جمله.</p>
+
+<h2 id="a">واژه‌ها</h2>
+<div class="tw"><table><thead><tr><th scope="col">واژه</th><th scope="col">معنی</th></tr></thead><tbody>
+<tr><td>نرخ بیت <bdi dir="ltr">(Bit rate)</bdi></td><td>مقدار داده‌ای که دوربین در هر ثانیه می‌فرستد. هر چه بیشتر باشد تصویر بهتر است و وای‌فای بهتری لازم دارد.</td></tr>
+<tr><td>جداسازی دستگاه‌ها <bdi dir="ltr">(Client isolation)</bdi></td><td>تنظیمی در روتر که نمی‌گذارد دستگاه‌های وای‌فای به هم دسترسی داشته باشند. در این حالت برنامه دوربین را نمی‌بیند.</td></tr>
+<tr><td>دسی‌بل، <bdi dir="ltr">dB</bdi></td><td>واحد بلندی صدا. <bdi dir="ltr">10 dB</bdi> بیشتر، حدود دو برابر بلندتر به گوش می‌رسد.</td></tr>
+<tr><td><bdi dir="ltr">H.264</bdi>، <bdi dir="ltr">H.265</bdi></td><td>روش‌های فشرده کردن ویدئو. <bdi dir="ltr">H.265</bdi> دادهٔ کمتری لازم دارد، <bdi dir="ltr">H.264</bdi> روی دستگاه‌های بیشتری کار می‌کند.</td></tr>
+<tr><td>نشانی <bdi dir="ltr">IP (IP address)</bdi></td><td>شمارهٔ یک دستگاه در شبکهٔ شما، مانند 192.168.1.64</td></tr>
+<tr><td>دوربین <bdi dir="ltr">IP (IP camera)</bdi></td><td>دوربینی که تصویرش را از راه شبکه می‌فرستد</td></tr>
+<tr><td>استریم اصلی، استریم فرعی <bdi dir="ltr">(Main stream, sub stream)</bdi></td><td>نسخهٔ پرجزئیات و نسخهٔ سبک یک تصویر. در برنامه: <bdi dir="ltr">HD</bdi> و <bdi dir="ltr">SD</bdi>.</td></tr>
+<tr><td><bdi dir="ltr">ONVIF</bdi></td><td>زبان مشترکی که دوربین‌های سازنده‌های بسیاری با آن حرف می‌زنند. برنامه با آن دوربین را پیدا و کنترل می‌کند.</td></tr>
+<tr><td>پورت <bdi dir="ltr">(Port)</bdi></td><td>ورودی شماره‌دار یک دستگاه. دوربین‌ها برای <bdi dir="ltr">RTSP</bdi> معمولاً از 554 استفاده می‌کنند.</td></tr>
+<tr><td><bdi dir="ltr">PTZ</bdi></td><td>مخفف <bdi dir="ltr">Pan, tilt, zoom</bdi> یعنی چرخش افقی، چرخش عمودی و زوم: دوربینی که می‌شود از دور حرکتش داد</td></tr>
+<tr><td><bdi dir="ltr">RTSP</bdi></td><td>روشی که دوربین با آن تصویر و صدای زنده را از راه شبکه می‌فرستد</td></tr>
+<tr><td>صدای دوطرفه <bdi dir="ltr">(Two-way audio)</bdi></td><td>صدای دوربین را می‌شنوید و می‌توانید از راه آن حرف بزنید</td></tr>
+</tbody></table></div>
+
+<nav class="pn"><a class="prev" href="/fa/manual/privacy/"><span>قبلی</span>داده‌های شما کجاست</a><span></span></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/"><bdi dir="ltr">Dimitec Technologies Inc.</bdi></a> · <a href="mailto:support@dimitec.ca"><bdi dir="ltr">support@dimitec.ca</bdi></a></div>
+  <div><a href="/privacy.html">حریم خصوصی</a> · <a href="/terms.html">شرایط استفاده</a></div>
+</div></footer>
+</body></html>
