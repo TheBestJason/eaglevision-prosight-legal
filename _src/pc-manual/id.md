@@ -1,10 +1,10 @@
 t: ProSight untuk Windows: panduan pengguna
 d: Cara memasang ProSight di PC, menambahkan kamera RTSP dan ONVIF, merekam, mencari kejadian, mengatur aturan keamanan dan penghitungan orang, serta melihat dari ponsel di rumah.
 h1: ProSight untuk Windows: panduan pengguna
-lede: Dari pemasangan sampai menghitung orang, langkah demi langkah. Untuk versi 0.3.0 (beta).
+lede: Dari pemasangan sampai menghitung orang, langkah demi langkah. Untuk versi 0.4.0 (beta).
 toc: Daftar isi
 plus: Plus
-intro: Program ini berbahasa Inggris, jadi tombol dan pengaturan ditulis tebal di sini, persis seperti di layar. Bagian bertanda {P} memerlukan langganan ProSight Plus.
+intro: Program ini tersedia dalam bahasa Inggris, Tionghoa Sederhana, dan Persia; bahasanya dipilih di **Settings**. Tombol dan pengaturan ditulis tebal di sini dengan nama bahasa Inggrisnya. Bagian bertanda {P} memerlukan langganan ProSight Plus.
 back: Tentang ProSight untuk Windows
 
 ## install | Memasang dan memulai
