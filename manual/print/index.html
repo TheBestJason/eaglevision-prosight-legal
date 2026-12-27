@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EagleVision ProSight for Android: user manual</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
+    
+  </nav>
+</div></div>
+<main class="manual book-print"><div class="wrap narrow"><h1>EagleVision ProSight for Android: user manual</h1><p class="lede">Every screen, button and setting of the Android app, with pictures. Start with the first camera, or go straight to the chapter you need.</p><p>This manual describes version 0.2.15. The app's own texts are in English. Button names in this manual are written exactly as you see them on the screen.</p>
+<p>Functions marked <span class="plus">Plus</span> are part of ProSight Plus. All others work without it.</p>
+<p class="notice">ProSight is a monitoring aid, not an alarm system. It shows, records and alerts; it does not call anyone.</p>
+<p>The pictures show the real app. The camera pictures in them are illustrative.</p>
+
+<ol class="ptoc"><li><a href="#what-you-need">What you need</a></li><li><a href="#install-and-create-account">Install the app and create your account</a></li><li><a href="#first-camera">Your first camera</a></li><li><a href="#find-your-way">Find your way around</a></li><li><a href="#pair-a-camera">Pair a camera</a></li><li><a href="#camera-passwords">Camera passwords</a></li><li><a href="#add-by-rtsp-url">Add a camera by RTSP URL</a></li><li><a href="#manual-setup">Manual setup (advanced)</a></li><li><a href="#edit-or-remove-a-camera">Change or remove a camera</a></li><li><a href="#supported-brands">Camera brands the app knows</a></li><li><a href="#live-view">Live view</a></li><li><a href="#several-cameras">Several cameras at once</a></li><li><a href="#sequence">Sequence: one camera after another</a></li><li><a href="#hd-and-sd">HD and SD</a></li><li><a href="#zoom">Zoom into the picture</a></li><li><a href="#move-a-camera">Move a camera</a></li><li><a href="#talk">Talk through a camera</a></li><li><a href="#snapshots">Snapshots</a></li><li><a href="#recording">Record video</a></li><li><a href="#motion-alerts">Motion alerts</a></li><li><a href="#person-detection">Person detection</a></li><li><a href="#sound-detection">Sound detection</a></li><li><a href="#watch-every-camera">Watch every camera</a></li><li><a href="#alert-type">How you are alerted</a></li><li><a href="#alert-history">Alert history</a></li><li><a href="#background">Alerts while the app is in the background</a></li><li><a href="#account">Your account</a></li><li><a href="#settings">All settings at a glance</a></li><li><a href="#image">Image: brightness and smoothness</a></li><li><a href="#old-phone-as-screen">Use an old phone or tablet as the screen</a></li><li><a href="#troubleshooting">Troubleshooting</a></li><li><a href="#privacy">Where your data is</a></li><li><a href="#glossary">Terms explained</a></li></ol>
+<section id="what-you-need" class="ch"><p class="crumb">Getting started</p><h2>What you need</h2><p class="lede">An Android phone or tablet, an IP camera that speaks RTSP or ONVIF, and one Wi-Fi network for both.</p><h3 id="what-you-need--phone">The phone or tablet</h3>
+<div class="tw"><table><thead><tr><th scope="col">Item</th><th scope="col">What is needed</th></tr></thead><tbody>
+<tr><td>Android version</td><td>Android 8.0 or newer. <strong lang="en">Watch every camera</strong> needs Android 10 or newer.</td></tr>
+<tr><td>Screen</td><td>Any phone or tablet. On a phone, sign-in is upright and everything after it is on its side. On a tablet you can hold it either way.</td></tr>
+<tr><td>Internet</td><td>Needed to create your account and sign in. The camera picture itself comes over your own Wi-Fi.</td></tr>
+<tr><td>Microphone</td><td>Only for talking through a camera.</td></tr>
+<tr><td>Fingerprint reader</td><td>Only for fingerprint sign-in.</td></tr>
+</tbody></table></div>
+<p>An older device that still runs Android 8 can become the permanent screen. See <a href="#old-phone-as-screen">Use an old phone or tablet as the screen</a>.</p>
+<h3 id="what-you-need--camera">The camera</h3>
+<p>The camera must offer an RTSP video stream. Most cameras that carry the ONVIF name do. ONVIF lets the app find the camera, sign in to it and learn what it can do; RTSP carries picture and sound.</p>
+<div class="tw"><table><thead><tr><th scope="col">Function</th><th scope="col">What the camera needs</th></tr></thead><tbody>
+<tr><td>Live picture</td><td>RTSP</td></tr>
+<tr><td>Automatic search</td><td>ONVIF switched on, or an RTSP port that answers</td></tr>
+<tr><td>Sound</td><td>A microphone, switched on in the camera</td></tr>
+<tr><td>Talk</td><td>A speaker that accepts sound over ONVIF or RTSP</td></tr>
+<tr><td>Moving the camera</td><td>A motor, and ONVIF control for it</td></tr>
+<tr><td>HD and SD</td><td>A second, smaller stream</td></tr>
+</tbody></table></div>
+<p>Cameras that work only through their maker's cloud, and battery cameras that sleep between events, usually have no RTSP stream and cannot be used. The <a href="https://guides.dimitec.ca/">camera guides</a> tell you brand by brand what to switch on.</p>
+<h3 id="what-you-need--network">The network</h3>
+<p>Phone and camera must be on the same local network. A camera on a cable and a phone on Wi-Fi are fine when both hang on the same router. These things get in the way:</p>
+<ul>
+<li>a guest network, which keeps devices apart</li>
+<li>a router setting called client isolation, AP isolation or wireless isolation</li>
+<li>a VPN on the phone</li>
+<li>a second router behind the first one, which makes two separate networks</li>
+</ul>
+<p>The app does not show your cameras when you are away from home.</p>
+</section>
+<section id="install-and-create-account" class="ch"><p class="crumb">Getting started</p><h2>Install the app and create your account</h2><p class="lede">Install from Google Play, choose a name, email address and password, and type in the code from the email.</p><h3 id="install-and-create-account--install">Install the app</h3>
+<ol>
+<li>Open <a href="https://play.google.com/store/apps/details?id=com.dimitec.prosight">ProSight on Google Play</a> on the phone or tablet that will be the screen.</li>
+<li>Tap Install, then open the app.</li>
+<li>Create an account, or sign in if you have one. On a phone the picture turns on its side after that.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/welcome.jpg"><img src="/img/manual/welcome.jpg" width="640" height="1422" style="max-width:min(100%,360px)" loading="lazy" alt="The first screen"></a><figcaption>The first screen</figcaption></figure>
+<p>Android asks for permission to send notifications. Allow it, or alerts will not appear when another app is open. You can change it later in Android's own settings for the app.</p>
+<h3 id="install-and-create-account--create">Create an account</h3>
+<ol>
+<li>Tap <strong lang="en">Create Account</strong>.</li>
+<li>Enter your name, email address and a password of at least 8 characters, and type the password a second time.</li>
+<li>Read the terms and the privacy policy, and tick the box.</li>
+<li>Tap <strong lang="en">Create Account</strong>.</li>
+<li>Open the email from the app and type the code it contains.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/sign-up.jpg"><img src="/img/manual/sign-up.jpg" width="640" height="1422" style="max-width:min(100%,360px)" loading="lazy" alt="Creating an account"></a><figcaption>Creating an account</figcaption></figure>
+<p class="notice">The first code stops working after a day. Ask for a new one on the same screen if it is too old, and look in the spam folder if nothing arrives.</p>
+<h3 id="install-and-create-account--sign-in">Sign in</h3>
+<p>On the next start the app remembers you. After signing out, tap <strong lang="en">Sign In</strong> and enter the email address and password.</p>
+<figure class="shot"><a href="/img/manual/sign-in.jpg"><img src="/img/manual/sign-in.jpg" width="640" height="1422" style="max-width:min(100%,360px)" loading="lazy" alt="Signing in"></a><figcaption>Signing in</figcaption></figure>
+<p>You can also sign in with your fingerprint. See <a href="#account--fingerprint">Fingerprint sign-in</a>.</p>
+<h3 id="install-and-create-account--forgot">Forgotten password</h3>
+<ol>
+<li>On the sign-in screen, enter your email address and tap <strong lang="en">Forgot password?</strong></li>
+<li>Open the email and copy the code.</li>
+<li>Enter the code and a new password.</li>
+</ol>
+<h3 id="install-and-create-account--several">More than one phone</h3>
+<p>Sign in with the same account on another phone or tablet, and it receives your settings and cameras. See <a href="#account--backup">Settings and cameras in your account</a>.</p>
+</section>
+<section id="first-camera" class="ch"><p class="crumb">Getting started</p><h2>Your first camera</h2><p class="lede">The short way from an installed app to a live picture.</p><h3 id="first-camera--steps">Step by step</h3>
+<ol>
+<li>Set the camera up once in its maker's own app or web page, so that it is on your Wi-Fi and has a password.</li>
+<li>Look for a setting called ONVIF or RTSP there and turn it on. Many cameras are delivered with it off. The <a href="https://guides.dimitec.ca/">camera guides</a> show where it is.</li>
+<li>In ProSight, open <strong lang="en">Devices</strong>. The search starts by itself.</li>
+<li>Find the camera in the list and tap <strong lang="en">Pair</strong>.</li>
+<li>Enter the username and password of the camera, not those of your ProSight account, and tap <strong lang="en">Pair</strong>.</li>
+<li>Wait while the app checks the stream. <strong lang="en">Pairing Success!</strong> tells you which place the camera got.</li>
+<li>Open <strong lang="en">Live</strong>.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/search-found.jpg"><img src="/img/manual/search-found.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Cameras found on the network"></a><figcaption>Cameras found on the network</figcaption></figure>
+<figure class="shot"><a href="/img/manual/live-single.jpg"><img src="/img/manual/live-single.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The live picture"></a><figcaption>The live picture</figcaption></figure>
+<h3 id="first-camera--not-found">If the camera is not in the list</h3>
+<p>Tap <strong lang="en">Search again</strong> once. If it is still missing, go to <a href="#troubleshooting--not-found">The camera is not found</a>, or add it by its address: <a href="#add-by-rtsp-url">Add a camera by RTSP URL</a>.</p>
+<h3 id="first-camera--next">What to do next</h3>
+<ul>
+<li>Pair the others, up to eight in all.</li>
+<li>Check that <a href="#motion-alerts">motion alerts</a> reach you by walking through the picture.</li>
+<li>Put the device on its charger if it should run all day.</li>
+</ul>
+</section>
+<section id="find-your-way" class="ch"><p class="crumb">Getting started</p><h2>Find your way around</h2><p class="lede">A bar on the left leads to everything. The live picture is always one tap away.</p><h3 id="find-your-way--tabs">The tabs</h3>
+<figure class="shot"><a href="/img/manual/live-quad.jpg"><img src="/img/manual/live-quad.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The bar on the left, with four cameras next to it"></a><figcaption>The bar on the left, with four cameras next to it</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">Tab</th><th scope="col">What it opens</th></tr></thead><tbody>
+<tr><td>Live</td><td>The <a href="#live-view">live view</a> of your cameras</td></tr>
+<tr><td>Alerts</td><td>The <a href="#alert-history">alert history</a>. An amber dot means there are alerts you have not looked at.</td></tr>
+<tr><td>Devices</td><td><a href="#pair-a-camera">Pairing, changing and removing cameras</a></td></tr>
+<tr><td>Settings</td><td><a href="#settings">All settings</a></td></tr>
+<tr><td>Account</td><td><a href="#account">Your account</a>, fingerprint and backup</td></tr>
+<tr><td>More</td><td>Image, Support and the version of the app</td></tr>
+</tbody></table></div>
+<h3 id="find-your-way--more">The More tab</h3>
+<figure class="shot"><a href="/img/manual/more.jpg"><img src="/img/manual/more.jpg" width="1600" height="374" style="max-width:min(100%,1600px)" loading="lazy" alt="The More tab"></a><figcaption>The More tab</figcaption></figure>
+<p><strong lang="en">Image</strong> opens <a href="#image">brightness and video smoothness</a>. <strong lang="en">Support</strong> opens short answers to common questions and the support address. The last line shows the version you have installed, which support will ask for.</p>
+<h3 id="find-your-way--back">Going back</h3>
+<p>On a phone, the arrow at the top left of a page goes back one step. Tapping a tab does the same. In the live view a tap on the arrow leaves the picture; alerts keep working as described in <a href="#background">Alerts while the app is in the background</a>.</p>
+</section>
+<section id="pair-a-camera" class="ch"><p class="crumb">Cameras</p><h2>Pair a camera</h2><p class="lede">The app searches your own network, lists what it finds, and asks for the camera's password.</p><h3 id="pair-a-camera--open">Open the pairing screen</h3>
+<p>Open the <strong lang="en">Devices</strong> tab. The left half shows cameras that were found, the right half the cameras you already have.</p>
+<figure class="shot"><a href="/img/manual/search-found.jpg"><img src="/img/manual/search-found.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Found cameras on the left, paired cameras on the right"></a><figcaption>Found cameras on the left, paired cameras on the right</figcaption></figure>
+<h3 id="pair-a-camera--search">How the search works</h3>
+<p>The search starts when you open the screen and uses two ways at the same time:</p>
+<ul>
+<li>It asks all devices on the network to report over ONVIF. This usually takes about a second.</li>
+<li>It also tries every address of your network and keeps those that really answer as a camera. Such entries carry the words &quot;found by scan&quot;.</li>
+</ul>
+<p>The search never tries a password. Tap <strong lang="en">Search again</strong> after you have changed something in the camera or the router.</p>
+<div class="tw"><table><thead><tr><th scope="col">In the list</th><th scope="col">Meaning</th></tr></thead><tbody>
+<tr><td>First line</td><td>The name or model the camera reports, otherwise its address</td></tr>
+<tr><td>Address, such as 192.168.1.101</td><td>Where the camera is on your network</td></tr>
+<tr><td>Brand name</td><td>The maker the app recognised. It uses this to suggest the right path and login.</td></tr>
+<tr><td>found by scan</td><td>The camera did not report itself; the app found it by trying addresses</td></tr>
+<tr><td>two-way audio</td><td>The camera says it has a speaker</td></tr>
+</tbody></table></div>
+<h3 id="pair-a-camera--sign-in">Sign in to the camera</h3>
+<ol>
+<li>Tap <strong lang="en">Pair</strong> next to the camera.</li>
+<li>Enter the camera's own username and password. For some brands the factory login is filled in already.</li>
+<li>Tap <strong lang="en">Pair</strong>.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/camera-login.jpg"><img src="/img/manual/camera-login.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Signing in to a camera"></a><figcaption>Signing in to a camera</figcaption></figure>
+<p>A small line below a camera offers <strong lang="en">Try … default password</strong> when its maker published one. It tries only the few logins the maker published, and only when you tap it.</p>
+<p class="notice">Most cameras lock their account after about five wrong passwords, for some minutes or until a restart. Look the password up instead of guessing. See <a href="#camera-passwords">Camera passwords</a>.</p>
+<p>If a camera has no ONVIF, <strong lang="en">Pair</strong> opens the form for an RTSP address with the usual path of that brand filled in. See <a href="#add-by-rtsp-url">Add a camera by RTSP URL</a>.</p>
+<h3 id="pair-a-camera--result">The result</h3>
+<p>The app reads the camera's streams, checks that the picture really arrives, and only then saves the camera.</p>
+<figure class="shot"><a href="/img/manual/paired.jpg"><img src="/img/manual/paired.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The camera is ready"></a><figcaption>The camera is ready</figcaption></figure>
+<p><strong lang="en">Pairing Failed!</strong> comes with the reason. The most common ones are explained under <a href="#troubleshooting--pairing-fails">Pairing fails</a>.</p>
+<h3 id="pair-a-camera--places">Places and names</h3>
+<p>You can pair up to eight cameras. Each gets the lowest free channel, CH1 to CH8, and keeps it. Give the camera a name you will recognise in an alert, such as Front door or Garage: <a href="#edit-or-remove-a-camera">Change or remove a camera</a>.</p>
+<h3 id="pair-a-camera--lookup">Look up my camera</h3>
+<p><strong lang="en">Look up my camera</strong> opens a web page in the browser where you can search for your model and read which settings it needs. Use it when the search finds nothing: many cameras are delivered with ONVIF or RTSP turned off.</p>
+</section>
+<section id="camera-passwords" class="ch"><p class="crumb">Cameras</p><h2>Camera passwords</h2><p class="lede">Three different logins are easily mixed up: the one for ProSight, the one for the camera maker's app, and the one of the camera itself.</p><h3 id="camera-passwords--which">Which one is needed</h3>
+<p>Pairing needs the login of the camera itself. It is often the user <code>admin</code> with the password you chose when you set the camera up. On some cameras you must create an extra user for ONVIF or RTSP in the camera's settings.</p>
+<h3 id="camera-passwords--brands">Brands with their own rules</h3>
+<div class="tw"><table><thead><tr><th scope="col">Brand</th><th scope="col">What the app tells you</th></tr></thead><tbody>
+<tr><td>Hikvision</td><td>Newer cameras must be activated with your own password first.</td></tr>
+<tr><td>Dahua, Amcrest</td><td>You set the password at the first start.</td></tr>
+<tr><td>Reolink</td><td>Older models have the user admin and no password; newer ones make you set one.</td></tr>
+<tr><td>Tapo</td><td>Create a separate camera account in the Tapo app. The login of your Tapo account does not work.</td></tr>
+<tr><td>EZVIZ</td><td>Turn RTSP on in the EZVIZ app. The password is the six-character code on the label.</td></tr>
+<tr><td>Imou</td><td>The password is the safety code printed on the camera.</td></tr>
+<tr><td>Ubiquiti UniFi</td><td>The address of the stream comes from the Protect console.</td></tr>
+<tr><td>eufy</td><td>Turn on RTSP in the eufy Security app, which then creates the address and login.</td></tr>
+</tbody></table></div>
+<p>The <a href="https://guides.dimitec.ca/">camera guides</a> describe each brand step by step.</p>
+<h3 id="camera-passwords--lockout">Locked out after wrong passwords</h3>
+<p>After about five wrong tries most cameras refuse every login for a while, even the right one. Wait half an hour or restart the camera, then enter the right password once.</p>
+<h3 id="camera-passwords--changed">You changed the password in the camera</h3>
+<p>The picture stops and the app says the username or password is wrong. Open <strong lang="en">Devices</strong>, tap <strong lang="en">Edit</strong> next to the camera, enter the new password and tap <strong lang="en">Save</strong>.</p>
+</section>
+<section id="add-by-rtsp-url" class="ch"><p class="crumb">Cameras</p><h2>Add a camera by RTSP URL</h2><p class="lede">Use this when you know the address of the video stream, or when the camera has RTSP but no ONVIF.</p><h3 id="add-by-rtsp-url--steps">Step by step</h3>
+<ol>
+<li>On the pairing screen, tap <strong lang="en">Add by RTSP URL</strong>.</li>
+<li>Type the address into <strong lang="en">RTSP URL</strong>.</li>
+<li>Type a <strong lang="en">Name</strong>.</li>
+<li>Enter the camera's <strong lang="en">Username</strong> and <strong lang="en">Password</strong> in their own fields, not in the address.</li>
+<li>Tap <strong lang="en">Add</strong>. The app contacts the camera before it saves anything.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/rtsp-url.jpg"><img src="/img/manual/rtsp-url.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Adding a camera by its address"></a><figcaption>Adding a camera by its address</figcaption></figure>
+<h3 id="add-by-rtsp-url--parts">The parts of the address</h3>
+<p><code>rtsp://192.168.1.64:554/stream1</code></p>
+<div class="tw"><table><thead><tr><th scope="col">Part</th><th scope="col">Example</th><th scope="col">Meaning</th></tr></thead><tbody>
+<tr><td>Start</td><td><code>rtsp://</code></td><td>Always the same</td></tr>
+<tr><td>Address</td><td><code>192.168.1.64</code></td><td>The address of the camera on your network. Your router lists it.</td></tr>
+<tr><td>Port</td><td><code>:554</code></td><td>554 is the usual one and can be left out. A few brands use another, such as 8554.</td></tr>
+<tr><td>Path</td><td><code>/stream1</code></td><td>Different for every brand, and it chooses between the large and the small stream</td></tr>
+</tbody></table></div>
+<p>If you opened the form from a camera in the list, the usual paths of its brand appear above the fields. Tap one to use it.</p>
+<h3 id="add-by-rtsp-url--limits">What is different without ONVIF</h3>
+<ul>
+<li><strong lang="en">Talk</strong> stays unavailable.</li>
+<li>There are no buttons for moving the camera.</li>
+<li>There is no switch between HD and SD.</li>
+</ul>
+<p>If you need one of these, turn ONVIF on in the camera, remove it from the app and pair it from the list.</p>
+</section>
+<section id="manual-setup" class="ch"><p class="crumb">Cameras</p><h2>Manual setup (advanced)</h2><p class="lede">Every part of the camera's address as its own field, with the finished address shown while you type.</p><h3 id="manual-setup--open">Open the screen</h3>
+<p>On the pairing screen, tap <strong lang="en">Manual setup (advanced)</strong>.</p>
+<figure class="shot"><a href="/img/manual/manual-setup.jpg"><img src="/img/manual/manual-setup.jpg" width="1600" height="620" style="max-width:min(100%,1600px)" loading="lazy" alt="Manual setup"></a><figcaption>Manual setup</figcaption></figure>
+<h3 id="manual-setup--fields">The fields</h3>
+<div class="tw"><table><thead><tr><th scope="col">Field</th><th scope="col">What to enter</th></tr></thead><tbody>
+<tr><td>Fill from a brand preset (optional)</td><td>Choose the maker. This fills in the port and the usual path. You can change both afterwards.</td></tr>
+<tr><td>Name</td><td>The name shown in the live view and in alerts</td></tr>
+<tr><td>IP address</td><td>The address of the camera, for example <code>192.168.1.64</code></td></tr>
+<tr><td>Port</td><td>554 unless the camera uses another one</td></tr>
+<tr><td>Stream path</td><td>The part after the address, for example <code>/stream1</code>. After you chose a brand, the button with three dots lists the other paths it uses.</td></tr>
+<tr><td>Username, Password</td><td>The login of the camera. <strong lang="en">SHOW</strong> and <strong lang="en">HIDE</strong> make the password readable or hide it again.</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/manual/brand-preset.jpg"><img src="/img/manual/brand-preset.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Choosing a brand preset"></a><figcaption>Choosing a brand preset</figcaption></figure>
+<h3 id="manual-setup--switches">The switches</h3>
+<div class="tw"><table><thead><tr><th scope="col">Switch</th><th scope="col">When to turn it on</th></tr></thead><tbody>
+<tr><td>Credentials in the path</td><td>For Hiseeu, Escam and other Xiongmai cameras, which expect the login inside the path.</td></tr>
+<tr><td>Camera has a microphone</td><td>The camera sends sound. Needed for Sound detection.</td></tr>
+<tr><td>Camera has a speaker</td><td>The camera can play sound. Turns on <strong lang="en">Talk</strong>.</td></tr>
+</tbody></table></div>
+<h3 id="manual-setup--test">Test and add</h3>
+<p><strong lang="en">Stream address</strong> shows the complete address that will be used. It contains the password in readable form, so look who is next to you. Tap <strong lang="en">Test and add</strong>: the app contacts the camera and saves it only if it answers. If it does not, the message says why and the fields stay as they are, so you can correct one thing and try again.</p>
+</section>
+<section id="edit-or-remove-a-camera" class="ch"><p class="crumb">Cameras</p><h2>Change or remove a camera</h2><p class="lede">Both are on the right half of the pairing screen, next to each camera.</p><figure class="shot"><a href="/img/manual/search-found.jpg"><img src="/img/manual/search-found.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Edit and Un-Pair are next to each paired camera"></a><figcaption>Edit and Un-Pair are next to each paired camera</figcaption></figure>
+<h3 id="edit-or-remove-a-camera--edit">Change a camera</h3>
+<ol>
+<li>Tap <strong lang="en">Edit</strong> next to the camera.</li>
+<li>Change what you need.</li>
+<li>Tap <strong lang="en">Save</strong>.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/edit-camera.jpg"><img src="/img/manual/edit-camera.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Changing a camera"></a><figcaption>Changing a camera</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">Field</th><th scope="col">When you need it</th></tr></thead><tbody>
+<tr><td>RTSP URL</td><td>The picture does not start, or the camera has a new address. Known paths of the brand are listed above and can be tapped.</td></tr>
+<tr><td>Name</td><td>You want a clearer name in the live view and in alerts</td></tr>
+<tr><td>Username, Password</td><td>You changed the login in the camera</td></tr>
+</tbody></table></div>
+<h3 id="edit-or-remove-a-camera--address">The camera has a new address</h3>
+<p>A router can give a camera another address after a restart. For a camera that was found over ONVIF, the app looks for it again on the network by itself. If the picture does not come back, change the address in <strong lang="en">RTSP URL</strong>. To avoid it for good, reserve a fixed address for the camera in your router.</p>
+<h3 id="edit-or-remove-a-camera--remove">Remove a camera</h3>
+<ol>
+<li>Tap <strong lang="en">Un-Pair</strong> next to the camera.</li>
+<li>Confirm with <strong lang="en">YES</strong>.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/unpair.jpg"><img src="/img/manual/unpair.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Removing a camera"></a><figcaption>Removing a camera</figcaption></figure>
+<p>The place becomes free for another camera. The camera itself is not changed. Snapshots and recordings in your gallery stay.</p>
+</section>
+<section id="supported-brands" class="ch"><p class="crumb">Cameras</p><h2>Camera brands the app knows</h2><p class="lede">The app contains presets for 41 brands. Any other camera with RTSP or ONVIF can be added too.</p><h3 id="supported-brands--list">The brands</h3>
+<p>Hikvision, Dahua, Amcrest, Reolink, Foscam, Axis, Vivotek, Hanwha / Samsung, Uniview, Bosch, Ubiquiti UniFi, Ubiquiti UniFi Protect, TP-Link / Tapo, TP-Link Tapo, TP-Link VIGI, Annke, Lorex, Swann, Wyze, Defender, Imou, HiLook / HiWatch, Anpviz, EZVIZ, Hiseeu / Escam / Xiongmai, Zosi, VStarcam / Sricam, Revotech, Speco, GeoVision, ACTi, Aqara, Milesight, Pelco, Wansview, Digital Watchdog, Grandstream, TRENDnet, D-Link, Sunell, eufy.</p>
+<h3 id="supported-brands--means">What a preset does</h3>
+<p>A preset fills in the usual port and stream path and shows a hint about the login. It does not mean that every model of the brand has RTSP: many makers leave it out of battery and app-only models. The names belong to their owners, who have nothing to do with this app.</p>
+<h3 id="supported-brands--other">Another brand</h3>
+<p>Pair the camera from the list if it is found; it then appears without a brand name. Otherwise look for its RTSP address in its manual and use <a href="#add-by-rtsp-url">Add a camera by RTSP URL</a>.</p>
+</section>
+<section id="live-view" class="ch"><p class="crumb">Live view</p><h2>Live view</h2><p class="lede">The picture fills the screen. All controls lie on top of it, in the same corners every time.</p><figure class="shot"><a href="/img/manual/live-single.jpg"><img src="/img/manual/live-single.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The live view with one camera"></a><figcaption>The live view with one camera</figcaption></figure>
+<h3 id="live-view--buttons">What is where</h3>
+<div class="tw"><table><thead><tr><th scope="col">Place</th><th scope="col">Control</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td>Top left</td><td>Arrow</td><td>Leaves the live view</td></tr>
+<tr><td>Top right</td><td>HD or SD</td><td>Shows which stream you see. Tap to change it. See <a href="#hd-and-sd">HD and SD</a>.</td></tr>
+<tr><td>Top right</td><td>Layout</td><td>One tap goes to the next layout. See <a href="#several-cameras">Several cameras at once</a>.</td></tr>
+<tr><td>Top right</td><td>Camera</td><td>Saves a <a href="#snapshots">snapshot</a></td></tr>
+<tr><td>Top right</td><td>Video camera</td><td>Starts and stops a <a href="#recording">recording</a></td></tr>
+<tr><td>Bottom left</td><td>CH1 to CH8</td><td>Chooses the camera. The selected one is blue; places without a camera are pale and do nothing.</td></tr>
+<tr><td>Bottom right</td><td>Microphone</td><td>[Talk(talk), if the camera can do it</td></tr>
+<tr><td>Right</td><td>Arrows, plus and minus</td><td><a href="#move-a-camera">Move the camera</a>, if it has a motor</td></tr>
+</tbody></table></div>
+<h3 id="live-view--sound">Sound</h3>
+<p>You hear the selected camera. In a layout with several cameras, tap another picture to hear that one. Use the volume keys of the phone to make it louder or quieter.</p>
+<p>If you hear nothing, look at <a href="#troubleshooting--no-sound">There is no sound</a>.</p>
+<h3 id="live-view--lost">When the picture stops</h3>
+<p>The app tries again by itself and shows <strong lang="en">Camera Out-of-Range!</strong> when the camera does not answer. It then says what it found out, for example that the username or password is wrong. Tap <strong lang="en">Retry</strong> to try again at once.</p>
+<figure class="shot"><a href="/img/manual/out-of-range.jpg"><img src="/img/manual/out-of-range.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The camera does not answer"></a><figcaption>The camera does not answer</figcaption></figure>
+<p>See <a href="#troubleshooting--stops">The picture stops or stutters</a> for the usual causes.</p>
+<h3 id="live-view--screen">The screen stays on</h3>
+<p>The screen does not switch off while the live view is open. Keep the device on its charger when it is used for hours.</p>
+</section>
+<section id="several-cameras" class="ch"><p class="crumb">Live view</p><h2>Several cameras at once</h2><p class="lede">One button walks through all layouts.</p><h3 id="several-cameras--layouts">The layouts</h3>
+<p>Tap the layout button at the top right. Each tap moves on: Single, Split, Quad, the eight-camera grid if it is turned on, Sequence, and back to Single.</p>
+<div class="tw"><table><thead><tr><th scope="col">Layout</th><th scope="col">What you see</th></tr></thead><tbody>
+<tr><td>Single</td><td>One camera, filling the screen</td></tr>
+<tr><td>Split <span class="plus">Plus</span></td><td>Two cameras side by side</td></tr>
+<tr><td>Quad <span class="plus">Plus</span></td><td>Four cameras in two rows</td></tr>
+<tr><td>Eight-camera grid <span class="plus">Plus</span></td><td>Eight cameras in two rows of four</td></tr>
+<tr><td>Sequence</td><td>One camera after another, five seconds each</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/manual/live-split.jpg"><img src="/img/manual/live-split.jpg" width="1200" height="600" style="max-width:min(100%,1200px)" loading="lazy" alt="Split"></a><figcaption>Split</figcaption></figure>
+<figure class="shot"><a href="/img/manual/live-quad.jpg"><img src="/img/manual/live-quad.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Quad"></a><figcaption>Quad</figcaption></figure>
+<figure class="shot"><a href="/img/manual/live-octo.jpg"><img src="/img/manual/live-octo.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The eight-camera grid"></a><figcaption>The eight-camera grid</figcaption></figure>
+<h3 id="several-cameras--eight">Turn on the eight-camera grid <span class="plus">Plus</span></h3>
+<ol>
+<li>Open <strong lang="en">Settings</strong>.</li>
+<li>Turn on <strong lang="en">Eight-camera grid</strong>.</li>
+<li>In the live view, tap the layout button until eight pictures appear.</li>
+</ol>
+<p class="notice">Eight streams at once are a lot of work for a phone. On a simple phone expect missing frames and a warm device. Four is what most phones do well.</p>
+<h3 id="several-cameras--focus">Choose and hear a camera</h3>
+<p>Tap a picture. It gets a blue frame, and you hear its sound. The camera strip at the bottom left does the same.</p>
+<p>In Split, the camera you select there takes one of the two places, so you decide which two are next to each other.</p>
+<h3 id="several-cameras--empty">Empty places</h3>
+<p><strong lang="en">Camera 3 not paired</strong> and <strong lang="en">Please pair an additional camera</strong> mean only that there is no camera for this place yet.</p>
+<h3 id="several-cameras--smooth">Why several pictures start on SD</h3>
+<p>With more than one picture the app uses the small stream of each camera. That is enough for a small picture and keeps phone and Wi-Fi from being overloaded. You can switch each one to HD: <a href="#hd-and-sd">HD and SD</a>.</p>
+</section>
+<section id="sequence" class="ch"><p class="crumb">Live view</p><h2>Sequence: one camera after another</h2><p class="lede">Each camera gets the whole screen for five seconds, then the next one follows.</p><h3 id="sequence--start">Start and stop</h3>
+<p>Tap the layout button at the top right until you reach the sign with the round arrow. Another tap ends the sequence and brings back the single picture.</p>
+<figure class="shot"><a href="/img/manual/sequence.jpg"><img src="/img/manual/sequence.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The sequence is running"></a><figcaption>The sequence is running</figcaption></figure>
+<h3 id="sequence--good-for">When it helps</h3>
+<p>Use it on a tablet or an old phone on the wall when you want to see each picture large, or when the device is too slow for several streams at once. Only one stream runs at a time.</p>
+<p>Between two cameras you may see a short pause while the next stream opens.</p>
+<h3 id="sequence--alert">When something is detected</h3>
+<p>If <strong lang="en">Jump to the camera that detects</strong> is on, a detection interrupts the sequence and shows that camera for five seconds. See <a href="#watch-every-camera--jump">Jump to the camera that detects</a>.</p>
+</section>
+<section id="hd-and-sd" class="ch"><p class="crumb">Live view</p><h2>HD and SD</h2><p class="lede">Most cameras send two streams at once: a detailed one and a light one. You choose which one you see.</p><h3 id="hd-and-sd--switch">Change the stream</h3>
+<p>Tap the <strong lang="en">HD</strong> or <strong lang="en">SD</strong> badge. The picture stops for a moment and comes back in the other quality. In Split and Quad each picture has its own badge.</p>
+<figure class="shot"><a href="/img/manual/hd-badge.jpg"><img src="/img/manual/hd-badge.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The badge at the top right"></a><figcaption>The badge at the top right</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">Badge</th><th scope="col">Stream</th><th scope="col">Use it for</th></tr></thead><tbody>
+<tr><td>HD</td><td>Main stream</td><td>One camera on the whole screen, and for zooming in</td></tr>
+<tr><td>SD</td><td>Sub stream</td><td>Several cameras at once, weak Wi-Fi, an old phone, less battery use</td></tr>
+</tbody></table></div>
+<h3 id="hd-and-sd--missing">There is no badge</h3>
+<p>The badge appears only when the app knows a second stream. Cameras added by RTSP address have one address, so there is nothing to switch. Pair the camera over ONVIF, or enter the address of the other stream under <strong lang="en">Edit</strong>.</p>
+<h3 id="hd-and-sd--quality">Better quality in the camera</h3>
+<p>How sharp HD and SD really are is set in the camera, not in ProSight. For a phone, 1080p in H.264 is a good choice for the main stream. If the app finds streams in both H.264 and H.265, it takes H.264, because every Android device can show it.</p>
+</section>
+<section id="zoom" class="ch"><p class="crumb">Live view</p><h2>Zoom into the picture</h2><p class="lede">Works with every camera, because the phone enlarges the picture and the camera does not move.</p><h3 id="zoom--how">How it works</h3>
+<ol>
+<li>Show one camera on the whole screen.</li>
+<li>Spread two fingers on the picture. It grows up to six times.</li>
+<li>Drag with one finger to look at another part.</li>
+<li>Double-tap to go back.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/zoom.jpg"><img src="/img/manual/zoom.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The label at the top shows how much the picture is enlarged"></a><figcaption>The label at the top shows how much the picture is enlarged</figcaption></figure>
+<p>While you zoom, a label such as &quot;2.0x · double-tap to reset&quot; is shown at the top.</p>
+<h3 id="zoom--detail">What you can expect</h3>
+<p>Enlarging shows no detail that the stream does not contain. Switch to <strong lang="en">HD</strong> first. A camera with a zoom lens can come closer for real: <a href="#move-a-camera">Move a camera</a>.</p>
+</section>
+<section id="move-a-camera" class="ch"><p class="crumb">Live view</p><h2>Move a camera</h2><p class="lede">For cameras with a motor. Buttons for turning and zooming lie over the picture.</p><figure class="shot"><a href="/img/manual/ptz.jpg"><img src="/img/manual/ptz.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Arrows and zoom buttons over the picture"></a><figcaption>Arrows and zoom buttons over the picture</figcaption></figure>
+<h3 id="move-a-camera--use">How to use it</h3>
+<p>Hold an arrow to turn the camera, and let go to stop. Hold plus or minus to zoom with the lens. The camera moves only as long as you hold.</p>
+<h3 id="move-a-camera--visible">When the buttons appear</h3>
+<ul>
+<li>Only with one camera on the screen, not in Split or Quad</li>
+<li>Only if the camera told the app over ONVIF that it can move. A camera that can turn but not zoom shows only the arrows.</li>
+</ul>
+<p>The app reads this once, when you pair the camera. If you turned the function on in the camera later, remove the camera and pair it again.</p>
+<h3 id="move-a-camera--not-moving">The camera does not move</h3>
+<p>Check that the user you paired with may control the camera; some cameras give that right separately. Some models move only through their maker's own app.</p>
+</section>
+<section id="talk" class="ch"><p class="crumb">Live view</p><h2>Talk through a camera</h2><p class="lede">Hold the button, speak, let go. Your voice comes out of the camera's speaker.</p><h3 id="talk--use">How to use it</h3>
+<ol>
+<li>Show the camera in the live view.</li>
+<li>Hold the microphone button at the bottom right.</li>
+<li>Speak, and let go when you have finished.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/talk.jpg"><img src="/img/manual/talk.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The microphone button at the bottom right. The message appears when a camera does not accept sound from the app"></a><figcaption>The microphone button at the bottom right. The message appears when a camera does not accept sound from the app</figcaption></figure>
+<p>The first time, Android asks whether the app may use the microphone. Allow it and hold the button again.</p>
+<h3 id="talk--available">When the button works</h3>
+<div class="tw"><table><thead><tr><th scope="col">Condition</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><td>The camera has a speaker and accepts sound</td><td>The app tests this while pairing</td></tr>
+<tr><td>The device you hold has a microphone</td><td>Some tablets and TV boxes have none</td></tr>
+</tbody></table></div>
+<p>If one of them is missing, the button is not available. Cameras that were added only by RTSP address cannot be used for this, unless you turned on <strong lang="en">Camera has a speaker</strong> in <a href="#manual-setup">Manual setup</a>.</p>
+<h3 id="talk--echo">Whistling and echo</h3>
+<p>If the phone is in the same room as the camera, its speaker and the camera's microphone hear each other. Turn the volume of the phone down or go to another room.</p>
+</section>
+<section id="snapshots" class="ch"><p class="crumb">Live view</p><h2>Snapshots <span class="plus">Plus</span></h2><p class="lede">One tap saves the picture you are looking at to the gallery of your phone.</p><h3 id="snapshots--take">Take a snapshot</h3>
+<ol>
+<li>Show the camera you want. With several on the screen, tap the one you mean.</li>
+<li>Tap the camera sign at the top right.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/snapshot.jpg"><img src="/img/manual/snapshot.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The message shows where the picture was saved"></a><figcaption>The message shows where the picture was saved</figcaption></figure>
+<p>A message with <strong lang="en">Saved to</strong> and the place appears for three seconds.</p>
+<h3 id="snapshots--find">Find it again</h3>
+<p>Open the gallery or Photos app of your phone. File names begin with ProSight. From there you can share, print or delete the picture like any other.</p>
+<p>On Android 9 and older the app asks for permission to save files the first time.</p>
+<h3 id="snapshots--quality">Quality</h3>
+<p>The picture comes from the stream you are watching. Switch to <strong lang="en">HD</strong> first for the most detail.</p>
+</section>
+<section id="recording" class="ch"><p class="crumb">Live view</p><h2>Record video <span class="plus">Plus</span></h2><p class="lede">Records what the selected camera shows, straight to your phone.</p><h3 id="recording--record">Start and stop</h3>
+<ol>
+<li>Show the camera you want to record.</li>
+<li>Tap the video sign at the top right. A blinking dot and a clock show that it is running.</li>
+<li>Tap the same place to stop.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/recording.jpg"><img src="/img/manual/recording.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The clock shows how long the recording has been running"></a><figcaption>The clock shows how long the recording has been running</figcaption></figure>
+<p>The video is then in the gallery of your phone, with a name beginning with ProSight.</p>
+<h3 id="recording--know">Good to know</h3>
+<ul>
+<li>The recording has no sound.</li>
+<li>It runs while the live view shows the camera. It is meant for a moment you want to keep, not for recording all day.</li>
+<li>Video needs space. Look at the free space of the phone before a long recording.</li>
+</ul>
+<h3 id="recording--all-day">Recording all day</h3>
+<p>The Android app does not record in the background. To record several cameras around the clock, use <a href="https://prosight.dimitec.ca/windows/">ProSight for Windows</a>, which turns a PC into a recorder with a timeline.</p>
+</section>
+<section id="motion-alerts" class="ch"><p class="crumb">Alerts</p><h2>Motion alerts</h2><p class="lede">The phone compares the pictures from the camera and tells you when a large enough part changes.</p><h3 id="motion-alerts--on">Turn it on</h3>
+<ol>
+<li>Open <strong lang="en">Settings</strong>.</li>
+<li>Turn on <strong lang="en">Motion detection</strong>. It is on when you install the app.</li>
+<li>Choose <strong lang="en">Low</strong>, <strong lang="en">Med</strong> or <strong lang="en">Hi</strong> under <strong lang="en">Motion &amp; Person Sensitivity</strong>.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/settings-alerts.jpg"><img src="/img/manual/settings-alerts.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The alert settings"></a><figcaption>The alert settings</figcaption></figure>
+<p>Detection runs on your phone, so the camera needs no function of its own for it, and no picture is sent anywhere.</p>
+<h3 id="motion-alerts--which">Which camera is watched</h3>
+<p>The camera you have selected. To watch all of them, see <a href="#watch-every-camera">Watch every camera</a>.</p>
+<h3 id="motion-alerts--sensitivity">Sensitivity</h3>
+<div class="tw"><table><thead><tr><th scope="col">Level</th><th scope="col">What it takes</th></tr></thead><tbody>
+<tr><td>Low</td><td>A larger change in one place. Good with trees, traffic or shadows in the picture.</td></tr>
+<tr><td>Med</td><td>The standard</td></tr>
+<tr><td>Hi</td><td>A small movement is enough. Expect more false alarms.</td></tr>
+</tbody></table></div>
+<p>The app looks for one connected area that moves, so that fine noise in a dark picture does not count as movement.</p>
+<h3 id="motion-alerts--often">How often it reports</h3>
+<p>For each camera, the same kind of alert comes at most once every 30 seconds. Something that keeps moving therefore does not fill your phone with notifications.</p>
+<h3 id="motion-alerts--false">Fewer false alarms</h3>
+<ul>
+<li>Turn the camera so that no road, tree or television is in the picture.</li>
+<li>Go one level down.</li>
+<li>Use <a href="#person-detection">person detection</a> together with or instead of motion.</li>
+<li>Remember that a camera switching to night vision changes the whole picture and can cause one alert at dusk and dawn.</li>
+</ul>
+</section>
+<section id="person-detection" class="ch"><p class="crumb">Alerts</p><h2>Person detection <span class="plus">Plus</span></h2><p class="lede">The app looks for a face or a body in the picture, on the phone itself.</p><h3 id="person-detection--on">Turn it on</h3>
+<ol>
+<li>Open <strong lang="en">Settings</strong>.</li>
+<li>Turn on <strong lang="en">Person detection</strong>.</li>
+<li>Choose the level under <strong lang="en">Motion &amp; Person Sensitivity</strong>. It applies here too.</li>
+</ol>
+<h3 id="person-detection--alerts">What you are told</h3>
+<div class="tw"><table><thead><tr><th scope="col">Message</th><th scope="col">Meaning</th></tr></thead><tbody>
+<tr><td>Person detected</td><td>A face or body appeared in the picture</td></tr>
+<tr><td>Area clear</td><td>The app no longer sees one</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/manual/alert-person.jpg"><img src="/img/manual/alert-person.jpg" width="1200" height="1080" style="max-width:min(100%,1200px)" loading="lazy" alt="The alert with its picture; a frame marks what was recognised"></a><figcaption>The alert with its picture; a frame marks what was recognised</figcaption></figure>
+<h3 id="person-detection--limits">What it can miss</h3>
+<p>The app can overlook someone and can take an object for a person. These things make it harder:</p>
+<ul>
+<li>darkness and strong light from behind</li>
+<li>a person who is far away and small in the picture</li>
+<li>a face or body that is mostly covered</li>
+<li>a view straight from above</li>
+</ul>
+<p>It recognises that a person is there, not who it is.</p>
+<h3 id="person-detection--mount">Where to put the camera</h3>
+<p>Mount it at a height of two to three metres, looking slightly down, so that people cross the picture instead of walking straight towards it. Make sure there is light on the scene at night.</p>
+</section>
+<section id="sound-detection" class="ch"><p class="crumb">Alerts</p><h2>Sound detection <span class="plus">Plus</span></h2><p class="lede">The app listens through the camera's microphone and reports a sound that is clearly louder than usual and lasts long enough.</p><h3 id="sound-detection--on">Turn it on</h3>
+<ol>
+<li>Open <strong lang="en">Settings</strong>.</li>
+<li>Turn on <strong lang="en">Sound detection</strong>.</li>
+<li>Set the two sliders below it.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/settings-sound.jpg"><img src="/img/manual/settings-sound.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The two sliders"></a><figcaption>The two sliders</figcaption></figure>
+<p>The camera needs a microphone that is switched on. Some cameras have a separate setting for sound in the stream.</p>
+<h3 id="sound-detection--sliders">The two sliders</h3>
+<div class="tw"><table><thead><tr><th scope="col">Slider</th><th scope="col">Range</th><th scope="col">Default</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td>Alert when sound rises above the room by</td><td>6 to 30 dB</td><td>18 dB</td><td>How much louder than the usual background it must be</td></tr>
+<tr><td>and it lasts at least</td><td>0.2 to 5.0 seconds</td><td>1.5 seconds</td><td>How long the sound must go on</td></tr>
+</tbody></table></div>
+<p>The first value is counted from the usual level of the room, not from silence. That is why the same setting works in a quiet garage and next to a busy road.</p>
+<div class="tw"><table><thead><tr><th scope="col">Decibels</th><th scope="col">Result</th></tr></thead><tbody>
+<tr><td>6 to 10</td><td>Very sensitive. Small noises are reported.</td></tr>
+<tr><td>11 to 20</td><td>A clear noise</td></tr>
+<tr><td>21 to 30</td><td>Only something really loud</td></tr>
+</tbody></table></div>
+<h3 id="sound-detection--tune">Find the right values</h3>
+<ol>
+<li>Start with the standard values.</li>
+<li>Make a test sound next to the camera, as loud and long as what you want to hear about.</li>
+<li>No alert: lower the decibels. Too many alerts: raise the seconds first, then the decibels.</li>
+</ol>
+<h3 id="sound-detection--limits">Limits</h3>
+<p>The app reports that it is loud, not what made the noise. Wind on an outdoor microphone and rain on a metal roof can cause alerts.</p>
+</section>
+<section id="watch-every-camera" class="ch"><p class="crumb">Alerts</p><h2>Watch every camera</h2><p class="lede">Normally the app detects on the camera you have selected. These two settings widen that.</p><h3 id="watch-every-camera--all">Watch every camera <span class="plus">Plus</span></h3>
+<ol>
+<li>Open <strong lang="en">Settings</strong>.</li>
+<li>Turn on <strong lang="en">Watch every camera</strong>.</li>
+</ol>
+<p>The app then opens the small stream of each paired camera and looks for movement and people in all of them. It needs Android 10 or newer.</p>
+<p class="notice">This uses more battery and more Wi-Fi, because every camera keeps a stream open. Keep the device on its charger.</p>
+<p>Sound detection still listens only to the camera you have selected.</p>
+<h3 id="watch-every-camera--jump">Jump to the camera that detects</h3>
+<p>With <strong lang="en">Jump to the camera that detects</strong> on, the live view shows the camera on the whole screen for five seconds and then returns to what you were watching. It is on when you install the app.</p>
+<ul>
+<li>Touch the screen to stay where you are; the app then goes back at once.</li>
+<li>After a jump the app waits a minute before it jumps again, so the picture does not flip back and forth.</li>
+</ul>
+<p>This works only while the live view is open. Otherwise you get the notification.</p>
+</section>
+<section id="alert-type" class="ch"><p class="crumb">Alerts</p><h2>How you are alerted</h2><p class="lede">Choose whether the phone vibrates, shows a notification, or both.</p><h3 id="alert-type--types">The three types</h3>
+<p>Open <strong lang="en">Settings</strong> and choose under <strong lang="en">Alert Type</strong>:</p>
+<div class="tw"><table><thead><tr><th scope="col">Type</th><th scope="col">What happens</th></tr></thead><tbody>
+<tr><td>Audible</td><td>The phone vibrates. There is no notification.</td></tr>
+<tr><td>On Screen</td><td>A notification with the picture and the notification tone of your phone</td></tr>
+<tr><td>Both</td><td>Both together. This is the standard.</td></tr>
+</tbody></table></div>
+<figure class="shot"><a href="/img/manual/settings-alerts.jpg"><img src="/img/manual/settings-alerts.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Alert Type is on the right half of the settings"></a><figcaption>Alert Type is on the right half of the settings</figcaption></figure>
+<p class="notice">A tablet without a vibration motor gives no sign at all with <strong lang="en">Audible</strong>. Choose <strong lang="en">On Screen</strong> or <strong lang="en">Both</strong> there.</p>
+<h3 id="alert-type--notification">The notification</h3>
+<figure class="shot"><a href="/img/manual/notification.jpg"><img src="/img/manual/notification.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="A notification with the picture that caused it"></a><figcaption>A notification with the picture that caused it</figcaption></figure>
+<p>It says <strong lang="en">ALERT!</strong>, the number of the camera, what was detected and the name of the camera. Pull it down to see the picture larger. Tap it to open the app at that camera.</p>
+<h3 id="alert-type--tone">Another tone, or louder</h3>
+<p>Android decides how a notification sounds. Open Android's settings, Apps, ProSight, Notifications, and then the alerts entry. There you choose the tone and whether it may break through Do Not Disturb.</p>
+<h3 id="alert-type--silent">No sound or no notification</h3>
+<ul>
+<li>Do Not Disturb or silent mode is on.</li>
+<li>Notifications for the app are not allowed in Android's settings.</li>
+<li>Battery saving stopped the app: see <a href="#background">Alerts while the app is in the background</a>.</li>
+<li>The last alert of this kind from this camera was less than 30 seconds ago.</li>
+</ul>
+</section>
+<section id="alert-history" class="ch"><p class="crumb">Alerts</p><h2>Alert history</h2><p class="lede">All alerts with their pictures, the newest first.</p><h3 id="alert-history--open">Open the list</h3>
+<p>Tap <strong lang="en">Alerts</strong> on the left. An amber dot there means there are alerts you have not seen.</p>
+<figure class="shot"><a href="/img/manual/alert-history.jpg"><img src="/img/manual/alert-history.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Tap an alert on the left to see its picture on the right"></a><figcaption>Tap an alert on the left to see its picture on the right</figcaption></figure>
+<p>Each entry shows what was detected, on which camera and when.</p>
+<h3 id="alert-history--keep">How long alerts are kept</h3>
+<p>Under <strong lang="en">Keep Alert History For</strong> in <strong lang="en">Settings</strong> you choose 3, 7 or 30 days; 7 is the standard. Older alerts are deleted from the phone by themselves, along with their pictures.</p>
+<p>To save space, the app keeps the pictures of the newest 40 alerts only. Older entries stay in the list without a picture.</p>
+<h3 id="alert-history--delete">Delete everything</h3>
+<p>Tap <strong lang="en">Clear alert history</strong>. This cannot be undone.</p>
+<h3 id="alert-history--where">Where it is stored</h3>
+<p>Only on this phone. The history is not copied to your account and does not appear on your other devices.</p>
+</section>
+<section id="background" class="ch"><p class="crumb">Alerts</p><h2>Alerts while the app is in the background</h2><p class="lede">The monitor goes on when the screen is off or another app is open. Android shows a quiet notification for as long as it runs.</p><h3 id="background--notification">The Monitoring notification</h3>
+<p>It says <strong lang="en">Monitoring</strong> and the name of the camera. As long as you see it, the app is watching. Tap <strong lang="en">Stop</strong> in it to end the monitor.</p>
+<figure class="shot"><a href="/img/manual/monitoring.jpg"><img src="/img/manual/monitoring.jpg" width="1600" height="524" style="max-width:min(100%,1600px)" loading="lazy" alt="The notification while the monitor is running"></a><figcaption>The notification while the monitor is running</figcaption></figure>
+<h3 id="background--battery">Stop Android from ending the app</h3>
+<p>Many phones close apps to save battery. If alerts stay away at night:</p>
+<ol>
+<li>Open Android's settings, Apps, ProSight, Battery.</li>
+<li>Choose Unrestricted, or No restrictions.</li>
+<li>On phones by Xiaomi, Huawei, Oppo, vivo or Samsung also look for a list of apps that may sleep or start by themselves, and take ProSight out of it or allow it.</li>
+</ol>
+<h3 id="background--night">For the whole night</h3>
+<ul>
+<li>Leave the phone on its charger.</li>
+<li>Use <strong lang="en">SD</strong> and one camera if the phone gets warm.</li>
+<li>Do a test before you rely on it: lock the phone, wait ten minutes and walk through the picture.</li>
+</ul>
+<p class="notice">The app needs your Wi-Fi all the time. If the router, the camera or the phone loses power or connection, no alert can come. ProSight does not replace an alarm system.</p>
+</section>
+<section id="account" class="ch"><p class="crumb">Account and settings</p><h2>Your account</h2><p class="lede">The <strong lang="en">Account</strong> tab shows who is signed in, what is saved, and all options around it.</p><h3 id="account--entries">What the page shows</h3>
+<div class="tw"><table><thead><tr><th scope="col">Entry</th><th scope="col">Meaning</th></tr></thead><tbody>
+<tr><td>Signed in with</td><td>The address and the way you signed in</td></tr>
+<tr><td>Cameras paired</td><td>How many cameras you have</td></tr>
+<tr><td>Fingerprint sign-in</td><td>Whether it is on for this phone</td></tr>
+<tr><td>Backup</td><td>When your settings were last saved</td></tr>
+<tr><td>Subscription</td><td>Whether ProSight Plus is active</td></tr>
+<tr><td>Refer a friend</td><td>Your personal code</td></tr>
+</tbody></table></div>
+<h3 id="account--fingerprint">Fingerprint sign-in</h3>
+<ol>
+<li>Tap <strong lang="en">Turn on fingerprint sign-in</strong>.</li>
+<li>Enter the password of your account once.</li>
+<li>Put your finger on the reader.</li>
+</ol>
+<p>From then on, <strong lang="en">Sign in with fingerprint</strong> on the sign-in screen is enough. <strong lang="en">Forget the saved sign-in on this phone</strong> turns it off again. The phone needs a fingerprint reader with at least one finger registered in Android's settings.</p>
+<h3 id="account--backup">Settings and cameras in your account</h3>
+<p>Your settings and your paired cameras are saved to your account, so that a new phone can take them over without pairing again. This happens by itself after a change; <strong lang="en">Save to my account now</strong> does it at once.</p>
+<p>Pictures, recordings, snapshots and the alert history are not saved there. They stay on the phone.</p>
+<h3 id="account--new-phone">Change to a new phone</h3>
+<ol>
+<li>On the old phone, tap <strong lang="en">Save to my account now</strong> and wait for the time to change.</li>
+<li>Install ProSight on the new phone and sign in with the same account.</li>
+<li>Turn on fingerprint sign-in again if you use it, and allow notifications.</li>
+</ol>
+<h3 id="account--plus">ProSight Plus</h3>
+<p><strong lang="en">See what Plus includes</strong> lists the functions marked <span class="plus">Plus</span> in this manual. A subscription is billed by Google Play and belongs to your Google account; you change or cancel it there. <strong lang="en">Restore purchase</strong> brings it back after you changed phones, as long as the same Google account is signed in to Google Play.</p>
+<h3 id="account--refer">Refer a friend</h3>
+<p>Your code can be sent to a friend with <strong lang="en">Share your code</strong>. When the friend installs ProSight, creates an account, enters the code before pairing the first camera and then pairs one, you both receive some days of ProSight Plus. The page shows how many days, how often you can do this and who is still missing a camera.</p>
+<p>If you received a code, enter it under <strong lang="en">Referral code</strong> and tap <strong lang="en">Use code</strong> before you pair your first camera.</p>
+<h3 id="account--sign-out">Sign out</h3>
+<p><strong lang="en">Sign Out</strong> ends the monitor on this phone. Your cameras are there again when you sign in.</p>
+<h3 id="account--delete">Delete the account</h3>
+<ol>
+<li>Tap <strong lang="en">Delete my account</strong>.</li>
+<li>Read the message and confirm.</li>
+</ol>
+<p>This removes your account, your settings and every camera saved in it. It cannot be undone. Pictures and videos in your gallery stay. A running subscription is not cancelled by this; do that in Google Play.</p>
+</section>
+<section id="settings" class="ch"><p class="crumb">Account and settings</p><h2>All settings at a glance</h2><p class="lede">Every entry of the Settings screen, with its choices and what is set when you install the app.</p><figure class="shot"><a href="/img/manual/settings-alerts.jpg"><img src="/img/manual/settings-alerts.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The left half: cameras and alerts"></a><figcaption>The left half: cameras and alerts</figcaption></figure>
+<figure class="shot"><a href="/img/manual/settings-right.jpg"><img src="/img/manual/settings-right.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Further down on both sides: the slider of Sound detection, how long alerts are kept, temperature and legal texts"></a><figcaption>Further down on both sides: the slider of Sound detection, how long alerts are kept, temperature and legal texts</figcaption></figure>
+<figure class="shot"><a href="/img/manual/settings-bottom.jpg"><img src="/img/manual/settings-bottom.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The end of the page: About, Sign Out and Factory Reset"></a><figcaption>The end of the page: About, Sign Out and Factory Reset</figcaption></figure>
+<h3 id="settings--left">Left half</h3>
+<div class="tw"><table><thead><tr><th scope="col">Setting</th><th scope="col">Choices</th><th scope="col">Default</th><th scope="col">More</th></tr></thead><tbody>
+<tr><td>Pair / Un-Pair Cameras</td><td>Opens the pairing screen</td><td></td><td><a href="#pair-a-camera">Pair a camera</a></td></tr>
+<tr><td>Alert History</td><td>Opens the list of alerts</td><td></td><td><a href="#alert-history">Alert history</a></td></tr>
+<tr><td>Motion detection</td><td>On, off</td><td>On</td><td><a href="#motion-alerts">Motion alerts</a></td></tr>
+<tr><td>Sound detection <span class="plus">Plus</span></td><td>On, off, two sliders</td><td>On, 18 dB, 1.5 s</td><td><a href="#sound-detection">Sound detection</a></td></tr>
+<tr><td>Person detection <span class="plus">Plus</span></td><td>On, off</td><td>On</td><td>[Person detection(person-detection)</td></tr>
+<tr><td>Watch every camera <span class="plus">Plus</span></td><td>On, off</td><td>Off</td><td><a href="#watch-every-camera">Watch every camera</a></td></tr>
+<tr><td>Eight-camera grid <span class="plus">Plus</span></td><td>On, off</td><td>Off</td><td><a href="#several-cameras--eight">Several cameras at once</a></td></tr>
+<tr><td>Jump to the camera that detects</td><td>On, off</td><td>On</td><td><a href="#watch-every-camera--jump">Jump</a></td></tr>
+</tbody></table></div>
+<h3 id="settings--right">Right half</h3>
+<div class="tw"><table><thead><tr><th scope="col">Setting</th><th scope="col">Choices</th><th scope="col">Default</th><th scope="col">More</th></tr></thead><tbody>
+<tr><td>Motion &amp; Person Sensitivity</td><td>Low, Med, Hi</td><td>Med</td><td><a href="#motion-alerts--sensitivity">Sensitivity</a></td></tr>
+<tr><td>Alert Type</td><td>Audible, On Screen, Both</td><td>Both</td><td><a href="#alert-type">How you are alerted</a></td></tr>
+<tr><td>Keep Alert History For</td><td>3, 7 or 30 days</td><td>7 days</td><td><a href="#alert-history--keep">Alert history</a></td></tr>
+<tr><td>Temperature</td><td>C°, F°</td><td>C°</td><td>Used when a camera reports a temperature</td></tr>
+<tr><td>Terms of Service, Privacy Policy</td><td>Open the texts</td><td></td><td></td></tr>
+<tr><td>About</td><td>Version and updates</td><td></td><td><a href="#settings--update">Update the app</a></td></tr>
+<tr><td>Sign Out</td><td></td><td></td><td><a href="#account--sign-out">Sign out</a></td></tr>
+<tr><td>Reset to factory defaults</td><td></td><td></td><td><a href="#settings--reset">Factory reset</a></td></tr>
+</tbody></table></div>
+<h3 id="settings--update">Version and updates</h3>
+<p>Open <strong lang="en">About</strong> at the bottom of the right half. It shows the version, the build number and whether Google Play has a newer one. <strong lang="en">Update in Play Store</strong> takes you there.</p>
+<p>Updates normally arrive through Google Play by themselves.</p>
+<h3 id="settings--reset">Factory reset</h3>
+<p><strong lang="en">Reset to factory defaults</strong> removes all paired cameras, the alert history and all settings after you confirm with <strong lang="en">YES</strong>. It cannot be undone. Your account stays, and so do pictures and videos in the gallery.</p>
+<figure class="shot"><a href="/img/manual/reset.jpg"><img src="/img/manual/reset.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The question before a reset"></a><figcaption>The question before a reset</figcaption></figure>
+</section>
+<section id="image" class="ch"><p class="crumb">Account and settings</p><h2>Image: brightness and smoothness</h2><p class="lede">How bright the screen is and how smoothly the picture runs.</p><h3 id="image--open">Open the screen</h3>
+<p>Tap <strong lang="en">More</strong>, then <strong lang="en">Image</strong>.</p>
+<figure class="shot"><a href="/img/manual/image.jpg"><img src="/img/manual/image.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The Image screen"></a><figcaption>The Image screen</figcaption></figure>
+<h3 id="image--brightness">Brightness</h3>
+<p>Move the slider to set the brightness while the app is open. From then on the app keeps this value. <strong lang="en">Give brightness back to the phone</strong> returns to the phone's own brightness.</p>
+<p><strong lang="en">Also dim the whole device</strong> keeps the chosen brightness outside the app too. Android asks for the permission to change system settings for this.</p>
+<h3 id="image--smoothness">Video smoothness</h3>
+<div class="tw"><table><thead><tr><th scope="col">Choice</th><th scope="col">Behind live</th><th scope="col">When to use it</th></tr></thead><tbody>
+<tr><td>Live</td><td>0.3 seconds</td><td>Good Wi-Fi, talking through the camera, moving a camera</td></tr>
+<tr><td>Balanced</td><td>0.8 seconds</td><td>The standard</td></tr>
+<tr><td>Smooth</td><td>1.8 seconds</td><td>The picture stutters because the Wi-Fi is weak</td></tr>
+</tbody></table></div>
+<p>A longer delay gives the app more time to bridge short gaps in the connection.</p>
+<h3 id="image--night">Night vision</h3>
+<p>The camera decides when it switches to infrared. You can force it on or off in the camera's own app or web page, not here.</p>
+</section>
+<section id="old-phone-as-screen" class="ch"><p class="crumb">Account and settings</p><h2>Use an old phone or tablet as the screen</h2><p class="lede">The device in the drawer can become a permanent monitor. It shows the picture; the camera is still your IP camera.</p><h3 id="old-phone-as-screen--which">Which device is suitable</h3>
+<ul>
+<li>Android 8.0 or newer; see Android's settings under About phone</li>
+<li>a battery that is not swollen, and a charger that works</li>
+<li>Wi-Fi in the place where it will stand</li>
+</ul>
+<p>It needs no SIM card.</p>
+<h3 id="old-phone-as-screen--set-up">Set it up</h3>
+<ol>
+<li>Reset the device to factory settings if somebody else used it, and connect it to your Wi-Fi.</li>
+<li>Install ProSight and sign in with the account you use on your phone. Your cameras appear by themselves.</li>
+<li>Turn off sounds and notifications of other apps.</li>
+<li>Open the live view and put the device on its charger. The screen stays on.</li>
+</ol>
+<h3 id="old-phone-as-screen--well">So that it lasts</h3>
+<ul>
+<li>Give the back of the device air. Do not put it on a cushion or in the sun.</li>
+<li>Use <strong lang="en">SD</strong>, and only as many cameras as you need. <a href="#sequence">Sequence</a> shows several one after another with little work.</li>
+<li>Lower the <a href="#image--brightness">brightness</a>.</li>
+<li>Look at the battery from time to time. Stop using the device if the case bulges or it gets hot.</li>
+</ul>
+<h3 id="old-phone-as-screen--both">Your own phone at the same time</h3>
+<p>Both devices can show the same camera. Most cameras allow only a few connections at once, so if the picture stays away on one of them, close it on another.</p>
+</section>
+<section id="troubleshooting" class="ch"><p class="crumb">Help</p><h2>Troubleshooting</h2><p class="lede">Look for what you see. The most frequent cause comes first.</p><h3 id="troubleshooting--not-found">The camera is not found</h3>
+<ol>
+<li>Is the camera on, and does it show a picture in its maker's app?</li>
+<li>Is ONVIF or RTSP turned on in the camera? Many are delivered with it off. See the <a href="https://guides.dimitec.ca/">camera guides</a>.</li>
+<li>Are both on the same network? No guest Wi-Fi, no VPN, no mobile data.</li>
+<li>Does the router separate devices? Turn client isolation or AP isolation off.</li>
+<li>Then tap <strong lang="en">Search again</strong>. If it is still missing, <a href="#add-by-rtsp-url">add it by RTSP URL</a>.</li>
+</ol>
+<h3 id="troubleshooting--pairing-fails">Pairing fails</h3>
+<div class="tw"><table><thead><tr><th scope="col">Message or sign</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><td>Wrong username or password</td><td>Use the login of the camera, not of an app or of ProSight. See <a href="#camera-passwords">Camera passwords</a>.</td></tr>
+<tr><td>It was right yesterday, now it is refused</td><td>The camera may be locked after wrong tries. Wait half an hour or restart it.</td></tr>
+<tr><td>Camera has no video profile</td><td>Create or reset the video profile in the camera's settings, or add it by RTSP address</td></tr>
+<tr><td>Login works, but the stream does not</td><td>Create an RTSP or ONVIF user in the camera if it has separate ones; check the RTSP port</td></tr>
+</tbody></table></div>
+<h3 id="troubleshooting--no-picture">Paired, but no picture</h3>
+<ol>
+<li>Tap the message to try again.</li>
+<li>Switch between <strong lang="en">HD</strong> and <strong lang="en">SD</strong>.</li>
+<li>Close other apps and devices that show the same camera.</li>
+<li>Open <strong lang="en">Edit</strong> for the camera and try another path from the list.</li>
+<li>Set the camera to H.264 if it sends H.265 or a &quot;smart&quot; format.</li>
+</ol>
+<h3 id="troubleshooting--stops">The picture stops or stutters</h3>
+<ul>
+<li>Move the camera or the router, or use a cable for the camera. Weak Wi-Fi at the camera is the usual cause.</li>
+<li>Switch to <strong lang="en">SD</strong>.</li>
+<li>Choose <strong lang="en">Smooth</strong> under <a href="#image--smoothness">Video smoothness</a>.</li>
+<li>Show fewer cameras at once.</li>
+<li>Lower the resolution or the bit rate in the camera.</li>
+</ul>
+<h3 id="troubleshooting--no-sound">There is no sound</h3>
+<ol>
+<li>Turn up the media volume of the phone.</li>
+<li>With several cameras on the screen, tap the one you want to hear.</li>
+<li>Turn the microphone on in the camera, and sound in its stream settings.</li>
+<li>Try G.711 or AAC as the sound format in the camera.</li>
+</ol>
+<h3 id="troubleshooting--no-alerts">No alerts come</h3>
+<ol>
+<li>Are the detections turned on in <strong lang="en">Settings</strong>?</li>
+<li>Are notifications for ProSight allowed in Android's settings, and is Do Not Disturb off?</li>
+<li>Is the camera you mean selected, or <strong lang="en">Watch every camera</strong> on?</li>
+<li>Is the <strong lang="en">Monitoring</strong> notification there? If not, open the app again and see <a href="#background">Alerts while the app is in the background</a>.</li>
+<li>Raise the sensitivity by one level and walk through the picture.</li>
+</ol>
+<h3 id="troubleshooting--too-many">Too many alerts</h3>
+<p>Go through <a href="#motion-alerts--false">Fewer false alarms</a>. For sound, see <a href="#sound-detection--tune">Find the right values</a>.</p>
+<h3 id="troubleshooting--talk">Talk is not available</h3>
+<p>The camera needs a speaker and must accept sound over ONVIF or RTSP. Pair it over ONVIF, not by RTSP address. Some cameras have a speaker that only their maker's app can use.</p>
+<h3 id="troubleshooting--hot">The phone gets hot or the battery runs down</h3>
+<p>Use <strong lang="en">SD</strong>, show fewer cameras, turn off <strong lang="en">Watch every camera</strong> and lower the brightness. Put the phone on its charger and leave room for air.</p>
+<h3 id="troubleshooting--contact">Ask us</h3>
+<p>Write to <a href="mailto:support@dimitec.ca">support@dimitec.ca</a> with the version of the app, the model of the phone, the brand and model of the camera, and what you see on the screen. Please do not send us passwords.</p>
+</section>
+<section id="privacy" class="ch"><p class="crumb">Help</p><h2>Where your data is</h2><p class="lede">The picture goes straight from the camera to your phone. This page lists the rest.</p><h3 id="privacy--where">What is where</h3>
+<div class="tw"><table><thead><tr><th scope="col">Data</th><th scope="col">Where it is</th></tr></thead><tbody>
+<tr><td>Live picture and sound</td><td>From the camera to your device, over your own network</td></tr>
+<tr><td>Detection</td><td>Worked out on your device</td></tr>
+<tr><td>Alert history and its pictures</td><td>On your device only</td></tr>
+<tr><td>Snapshots and recordings</td><td>In the gallery of your device</td></tr>
+<tr><td>Name and email address</td><td>In your ProSight account</td></tr>
+<tr><td>Settings and paired cameras, with what is needed to open them again on another phone</td><td>On your device and in your ProSight account</td></tr>
+<tr><td>Payment</td><td>At Google Play. We do not see your card.</td></tr>
+</tbody></table></div>
+<p>If your phone copies its gallery to a cloud such as Google Photos, snapshots and recordings go there too. You change that in the settings of that app.</p>
+<h3 id="privacy--permissions">Permissions</h3>
+<div class="tw"><table><thead><tr><th scope="col">Permission</th><th scope="col">What for</th><th scope="col">Without it</th></tr></thead><tbody>
+<tr><td>Notifications</td><td>Alerts and the Monitoring notification</td><td>You see no alerts outside the app</td></tr>
+<tr><td>Microphone</td><td>Talking through a camera</td><td>Everything else works</td></tr>
+<tr><td>Modify system settings</td><td>Dimming outside the app</td><td>The app dims only itself</td></tr>
+<tr><td>Storage, Android 9 and older</td><td>Saving snapshots and recordings</td><td>They cannot be saved</td></tr>
+</tbody></table></div>
+<p>The full text is in the <a href="https://prosight.dimitec.ca/privacy.html">privacy policy</a>.</p>
+<h3 id="privacy--others">Other people in the picture</h3>
+<p>In many countries you must tell people that they are being filmed, and you may not film the street or a neighbour's garden. Point the camera at your own rooms and grounds, and ask before you film visitors or staff.</p>
+</section>
+<section id="glossary" class="ch"><p class="crumb">Help</p><h2>Terms explained</h2><p class="lede">The technical words in this manual, in one or two sentences each.</p><h3 id="glossary--a">The words</h3>
+<div class="tw"><table><thead><tr><th scope="col">Term</th><th scope="col">Meaning</th></tr></thead><tbody>
+<tr><td>Bit rate</td><td>How much data per second the camera sends. More gives a better picture and needs better Wi-Fi.</td></tr>
+<tr><td>Client isolation</td><td>A router setting that stops devices on the Wi-Fi from reaching each other. The app then cannot see the camera.</td></tr>
+<tr><td>Decibel, dB</td><td>The measure of loudness. 10 dB more sounds about twice as loud.</td></tr>
+<tr><td>H.264, H.265</td><td>Ways to compress video. H.265 needs less data, H.264 works on more devices.</td></tr>
+<tr><td>IP address</td><td>The number of a device on your network, such as 192.168.1.64</td></tr>
+<tr><td>IP camera</td><td>A camera that sends its picture over the network</td></tr>
+<tr><td>Main stream, sub stream</td><td>The detailed and the light version of the same picture. In the app: HD and SD.</td></tr>
+<tr><td>ONVIF</td><td>A common language that cameras of many makers speak. It lets the app find and control a camera.</td></tr>
+<tr><td>Port</td><td>A numbered entrance of a device. Cameras usually use 554 for RTSP.</td></tr>
+<tr><td>PTZ</td><td>Pan, tilt, zoom: a camera that can be moved from afar</td></tr>
+<tr><td>RTSP</td><td>The way a camera sends live picture and sound over the network</td></tr>
+<tr><td>Two-way audio</td><td>You hear the camera and can speak through it</td></tr>
+</tbody></table></div>
+</section></div></main>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></div>
+</div></footer>
+</body></html>

@@ -1,0 +1,67 @@
+{
+ "parts": [
+  [
+   "Getting started",
+   [
+    "what-you-need",
+    "install-and-create-account",
+    "first-camera",
+    "find-your-way"
+   ]
+  ],
+  [
+   "Cameras",
+   [
+    "pair-a-camera",
+    "camera-passwords",
+    "add-by-rtsp-url",
+    "manual-setup",
+    "edit-or-remove-a-camera",
+    "supported-brands"
+   ]
+  ],
+  [
+   "Live view",
+   [
+    "live-view",
+    "several-cameras",
+    "sequence",
+    "hd-and-sd",
+    "zoom",
+    "move-a-camera",
+    "talk",
+    "snapshots",
+    "recording"
+   ]
+  ],
+  [
+   "Alerts",
+   [
+    "motion-alerts",
+    "person-detection",
+    "sound-detection",
+    "watch-every-camera",
+    "alert-type",
+    "alert-history",
+    "background"
+   ]
+  ],
+  [
+   "Account and settings",
+   [
+    "account",
+    "settings",
+    "image",
+    "old-phone-as-screen"
+   ]
+  ],
+  [
+   "Help",
+   [
+    "troubleshooting",
+    "privacy",
+    "glossary"
+   ]
+  ]
+ ]
+}

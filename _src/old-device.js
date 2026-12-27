@@ -37,4 +37,10 @@ module.exports = {
   'pt-br': { h: 'Transforme seu celular ou tablet Android antigo em uma central de monitoramento', q: 'Posso usar um celular ou tablet Android antigo como monitor de câmeras?',
     a: 'Deixe-o em uma mesa ou perto da porta de entrada, ligue na tomada e abra o ProSight. A tela fica ligada enquanto o app está aberto.',
     b: 'Funciona com até oito das suas câmeras IP; o celular ou tablet é a tela, não a câmera.', c: 'É preciso ter Android 8.0 ou mais recente e a mesma rede das câmeras.' },
+  zh: { h: '把旧安卓手机或平板变成摄像头监控屏', q: '旧安卓手机或平板可以当摄像头监控屏用吗？',
+    a: '把它立在书桌上或家门旁，接上电源，打开ProSight。只要应用开着，屏幕就会一直亮着。',
+    b: '它最多可以查看您自己的8个IP摄像头；手机或平板是屏幕，不是摄像头。', c: '需要安卓8.0或更高版本，并且与摄像头在同一个网络里。' },
+  fa: { h: 'گوشی یا تبلت اندرویدی قدیمی را به مرکز پایش دوربین‌ها تبدیل کنید', q: 'می‌توانم از گوشی یا تبلت اندرویدی قدیمی به‌عنوان مانیتور دوربین استفاده کنم؟',
+    a: 'آن را روی میز یا کنار در ورودی بگذارید، به برق وصل کنید و ProSight را باز کنید. تا وقتی برنامه باز است صفحه روشن می‌ماند.',
+    b: 'با حداکثر هشت دوربین IP خودتان کار می‌کند؛ گوشی یا تبلت صفحه‌نمایش است، نه دوربین.', c: 'به اندروید 8.0 یا بالاتر و همان شبکهٔ دوربین‌ها نیاز دارد.' },
 };

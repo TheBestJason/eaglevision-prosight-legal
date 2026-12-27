@@ -25,16 +25,18 @@
 <link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/">
 <link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/">
 <link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/">
+<link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/">
 <script>(function(){try{var d=document,h=d.documentElement,K="dimitec-lang",ua=navigator.userAgent;
 d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-lang"))}catch(x){}});
 if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
 var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
 var s=null;try{s=localStorage.getItem(K)}catch(x){}
-function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+function go(t){if(t.slice(0,2)==="zh")t="zh-hans";if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
 if(s){if(s!=="en")go(s);return}
 var L=navigator.languages||[navigator.language||""];
-for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(b==="zh")b="zh-hans";if(alt[b]){go(b);return}}
 }catch(e){}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"EagleVision ProSight","alternateName":"ProSight","operatingSystem":"Android 8.0+","applicationCategory":"MultimediaApplication","applicationSubCategory":"IP camera viewer","inLanguage":"fr","description":"ProSight est une visionneuse Android pour les caméras RTSP et ONVIF que vous avez déjà : Reolink, Amcrest, Hikvision, Dahua et 41 marques au total. Jusqu'à huit caméras, son en direct, interphone bidirectionnel et alertes de mouvement, gratuit et sans publicité.","url":"https://prosight.dimitec.ca/fr/","image":"https://prosight.dimitec.ca/img/feature.jpg","installUrl":"https://play.google.com/store/apps/details?id=com.dimitec.prosight","downloadUrl":"https://play.google.com/store/apps/details?id=com.dimitec.prosight","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/","email":"support@dimitec.ca"}}</script>
 </head>
@@ -49,7 +51,7 @@ for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(
     <a href="#plus">Plus</a>
     <a href="#privacy">Votre vidéo</a>
     <a href="https://www.dimitec.ca/press">Presse</a>
-    <details class="lang-menu"><summary aria-label="Language">🌐 Français</summary><ul><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="./" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+    <details class="lang-menu"><summary aria-label="Language">🌐 Français</summary><ul><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="./" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="../fa/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
   </nav>
 </div></div>
 

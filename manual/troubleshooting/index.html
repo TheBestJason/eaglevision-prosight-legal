@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProSight troubleshooting: camera not found, no picture</title>
+<meta name="description" content="Fix the common problems in ProSight: camera not found, pairing fails, wrong password, picture stops or stutters, no sound, no alerts, app closes at night.">
+<link rel="canonical" href="https://prosight.dimitec.ca/manual/troubleshooting/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/manual/troubleshooting/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/manual/troubleshooting/">
+<meta property="og:title" content="ProSight troubleshooting: camera not found, no picture"><meta property="og:description" content="Fix the common problems in ProSight: camera not found, pairing fails, wrong password, picture stops or stutters, no sound, no alerts, app closes at night."><meta property="og:url" content="https://prosight.dimitec.ca/manual/troubleshooting/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Troubleshooting","description":"Fix the common problems in ProSight: camera not found, pairing fails, wrong password, picture stops or stutters, no sound, no alerts, app closes at night.","url":"https://prosight.dimitec.ca/manual/troubleshooting/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight","operatingSystem":"Android 8.0 or later"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"EagleVision ProSight for Android: user manual","item":"https://prosight.dimitec.ca/manual/"},{"@type":"ListItem","position":3,"name":"Troubleshooting","item":"https://prosight.dimitec.ca/manual/troubleshooting/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
+    
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>Contents</summary><p class="pt">Getting started</p><ul><li><a href="/manual/what-you-need/">What you need</a></li><li><a href="/manual/install-and-create-account/">Install the app and create your account</a></li><li><a href="/manual/first-camera/">Your first camera</a></li><li><a href="/manual/find-your-way/">Find your way around</a></li></ul>
+<p class="pt">Cameras</p><ul><li><a href="/manual/pair-a-camera/">Pair a camera</a></li><li><a href="/manual/camera-passwords/">Camera passwords</a></li><li><a href="/manual/add-by-rtsp-url/">Add a camera by RTSP URL</a></li><li><a href="/manual/manual-setup/">Manual setup (advanced)</a></li><li><a href="/manual/edit-or-remove-a-camera/">Change or remove a camera</a></li><li><a href="/manual/supported-brands/">Camera brands the app knows</a></li></ul>
+<p class="pt">Live view</p><ul><li><a href="/manual/live-view/">Live view</a></li><li><a href="/manual/several-cameras/">Several cameras at once</a></li><li><a href="/manual/sequence/">Sequence: one camera after another</a></li><li><a href="/manual/hd-and-sd/">HD and SD</a></li><li><a href="/manual/zoom/">Zoom into the picture</a></li><li><a href="/manual/move-a-camera/">Move a camera</a></li><li><a href="/manual/talk/">Talk through a camera</a></li><li><a href="/manual/snapshots/">Snapshots</a></li><li><a href="/manual/recording/">Record video</a></li></ul>
+<p class="pt">Alerts</p><ul><li><a href="/manual/motion-alerts/">Motion alerts</a></li><li><a href="/manual/person-detection/">Person detection</a></li><li><a href="/manual/sound-detection/">Sound detection</a></li><li><a href="/manual/watch-every-camera/">Watch every camera</a></li><li><a href="/manual/alert-type/">How you are alerted</a></li><li><a href="/manual/alert-history/">Alert history</a></li><li><a href="/manual/background/">Alerts while the app is in the background</a></li></ul>
+<p class="pt">Account and settings</p><ul><li><a href="/manual/account/">Your account</a></li><li><a href="/manual/settings/">All settings at a glance</a></li><li><a href="/manual/image/">Image: brightness and smoothness</a></li><li><a href="/manual/old-phone-as-screen/">Use an old phone or tablet as the screen</a></li></ul>
+<p class="pt">Help</p><ul><li><a href="/manual/troubleshooting/" aria-current="page">Troubleshooting</a></li><li><a href="/manual/privacy/">Where your data is</a></li><li><a href="/manual/glossary/">Terms explained</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/manual/">EagleVision ProSight for Android: user manual</a></p>
+<h1>Troubleshooting</h1>
+<p class="lede">Look for what you see. The most frequent cause comes first.</p>
+<nav class="here" aria-label="On this page"><p>On this page</p><ul><li><a href="#not-found">The camera is not found</a></li><li><a href="#pairing-fails">Pairing fails</a></li><li><a href="#no-picture">Paired, but no picture</a></li><li><a href="#stops">The picture stops or stutters</a></li><li><a href="#no-sound">There is no sound</a></li><li><a href="#no-alerts">No alerts come</a></li><li><a href="#too-many">Too many alerts</a></li><li><a href="#talk">Talk is not available</a></li><li><a href="#hot">The phone gets hot or the battery runs down</a></li><li><a href="#contact">Ask us</a></li></ul></nav>
+<h2 id="not-found">The camera is not found</h2>
+<ol>
+<li>Is the camera on, and does it show a picture in its maker's app?</li>
+<li>Is ONVIF or RTSP turned on in the camera? Many are delivered with it off. See the <a href="https://guides.dimitec.ca/">camera guides</a>.</li>
+<li>Are both on the same network? No guest Wi-Fi, no VPN, no mobile data.</li>
+<li>Does the router separate devices? Turn client isolation or AP isolation off.</li>
+<li>Then tap <strong lang="en">Search again</strong>. If it is still missing, <a href="/manual/add-by-rtsp-url/">add it by RTSP URL</a>.</li>
+</ol>
+<h2 id="pairing-fails">Pairing fails</h2>
+<div class="tw"><table><thead><tr><th scope="col">Message or sign</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><td>Wrong username or password</td><td>Use the login of the camera, not of an app or of ProSight. See <a href="/manual/camera-passwords/">Camera passwords</a>.</td></tr>
+<tr><td>It was right yesterday, now it is refused</td><td>The camera may be locked after wrong tries. Wait half an hour or restart it.</td></tr>
+<tr><td>Camera has no video profile</td><td>Create or reset the video profile in the camera's settings, or add it by RTSP address</td></tr>
+<tr><td>Login works, but the stream does not</td><td>Create an RTSP or ONVIF user in the camera if it has separate ones; check the RTSP port</td></tr>
+</tbody></table></div>
+<h2 id="no-picture">Paired, but no picture</h2>
+<ol>
+<li>Tap the message to try again.</li>
+<li>Switch between <strong lang="en">HD</strong> and <strong lang="en">SD</strong>.</li>
+<li>Close other apps and devices that show the same camera.</li>
+<li>Open <strong lang="en">Edit</strong> for the camera and try another path from the list.</li>
+<li>Set the camera to H.264 if it sends H.265 or a &quot;smart&quot; format.</li>
+</ol>
+<h2 id="stops">The picture stops or stutters</h2>
+<ul>
+<li>Move the camera or the router, or use a cable for the camera. Weak Wi-Fi at the camera is the usual cause.</li>
+<li>Switch to <strong lang="en">SD</strong>.</li>
+<li>Choose <strong lang="en">Smooth</strong> under <a href="/manual/image/#smoothness">Video smoothness</a>.</li>
+<li>Show fewer cameras at once.</li>
+<li>Lower the resolution or the bit rate in the camera.</li>
+</ul>
+<h2 id="no-sound">There is no sound</h2>
+<ol>
+<li>Turn up the media volume of the phone.</li>
+<li>With several cameras on the screen, tap the one you want to hear.</li>
+<li>Turn the microphone on in the camera, and sound in its stream settings.</li>
+<li>Try G.711 or AAC as the sound format in the camera.</li>
+</ol>
+<h2 id="no-alerts">No alerts come</h2>
+<ol>
+<li>Are the detections turned on in <strong lang="en">Settings</strong>?</li>
+<li>Are notifications for ProSight allowed in Android's settings, and is Do Not Disturb off?</li>
+<li>Is the camera you mean selected, or <strong lang="en">Watch every camera</strong> on?</li>
+<li>Is the <strong lang="en">Monitoring</strong> notification there? If not, open the app again and see <a href="/manual/background/">Alerts while the app is in the background</a>.</li>
+<li>Raise the sensitivity by one level and walk through the picture.</li>
+</ol>
+<h2 id="too-many">Too many alerts</h2>
+<p>Go through <a href="/manual/motion-alerts/#false">Fewer false alarms</a>. For sound, see <a href="/manual/sound-detection/#tune">Find the right values</a>.</p>
+<h2 id="talk">Talk is not available</h2>
+<p>The camera needs a speaker and must accept sound over ONVIF or RTSP. Pair it over ONVIF, not by RTSP address. Some cameras have a speaker that only their maker's app can use.</p>
+<h2 id="hot">The phone gets hot or the battery runs down</h2>
+<p>Use <strong lang="en">SD</strong>, show fewer cameras, turn off <strong lang="en">Watch every camera</strong> and lower the brightness. Put the phone on its charger and leave room for air.</p>
+<h2 id="contact">Ask us</h2>
+<p>Write to <a href="mailto:support@dimitec.ca">support@dimitec.ca</a> with the version of the app, the model of the phone, the brand and model of the camera, and what you see on the screen. Please do not send us passwords.</p>
+
+<nav class="pn"><a class="prev" href="/manual/old-phone-as-screen/"><span>Previous</span>Use an old phone or tablet as the screen</a><a class="next" href="/manual/privacy/"><span>Next</span>Where your data is</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></div>
+</div></footer>
+</body></html>

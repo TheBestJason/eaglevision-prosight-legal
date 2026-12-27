@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pair an ONVIF or RTSP camera with ProSight</title>
+<meta name="description" content="How ProSight finds cameras on your Wi-Fi, what the list shows, how to sign in to a camera, what the messages mean and how places are given out.">
+<link rel="canonical" href="https://prosight.dimitec.ca/manual/pair-a-camera/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/manual/pair-a-camera/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/manual/pair-a-camera/">
+<meta property="og:title" content="Pair an ONVIF or RTSP camera with ProSight"><meta property="og:description" content="How ProSight finds cameras on your Wi-Fi, what the list shows, how to sign in to a camera, what the messages mean and how places are given out."><meta property="og:url" content="https://prosight.dimitec.ca/manual/pair-a-camera/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Pair a camera","description":"How ProSight finds cameras on your Wi-Fi, what the list shows, how to sign in to a camera, what the messages mean and how places are given out.","url":"https://prosight.dimitec.ca/manual/pair-a-camera/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight","operatingSystem":"Android 8.0 or later"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"EagleVision ProSight for Android: user manual","item":"https://prosight.dimitec.ca/manual/"},{"@type":"ListItem","position":3,"name":"Pair a camera","item":"https://prosight.dimitec.ca/manual/pair-a-camera/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
+    
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>Contents</summary><p class="pt">Getting started</p><ul><li><a href="/manual/what-you-need/">What you need</a></li><li><a href="/manual/install-and-create-account/">Install the app and create your account</a></li><li><a href="/manual/first-camera/">Your first camera</a></li><li><a href="/manual/find-your-way/">Find your way around</a></li></ul>
+<p class="pt">Cameras</p><ul><li><a href="/manual/pair-a-camera/" aria-current="page">Pair a camera</a></li><li><a href="/manual/camera-passwords/">Camera passwords</a></li><li><a href="/manual/add-by-rtsp-url/">Add a camera by RTSP URL</a></li><li><a href="/manual/manual-setup/">Manual setup (advanced)</a></li><li><a href="/manual/edit-or-remove-a-camera/">Change or remove a camera</a></li><li><a href="/manual/supported-brands/">Camera brands the app knows</a></li></ul>
+<p class="pt">Live view</p><ul><li><a href="/manual/live-view/">Live view</a></li><li><a href="/manual/several-cameras/">Several cameras at once</a></li><li><a href="/manual/sequence/">Sequence: one camera after another</a></li><li><a href="/manual/hd-and-sd/">HD and SD</a></li><li><a href="/manual/zoom/">Zoom into the picture</a></li><li><a href="/manual/move-a-camera/">Move a camera</a></li><li><a href="/manual/talk/">Talk through a camera</a></li><li><a href="/manual/snapshots/">Snapshots</a></li><li><a href="/manual/recording/">Record video</a></li></ul>
+<p class="pt">Alerts</p><ul><li><a href="/manual/motion-alerts/">Motion alerts</a></li><li><a href="/manual/person-detection/">Person detection</a></li><li><a href="/manual/sound-detection/">Sound detection</a></li><li><a href="/manual/watch-every-camera/">Watch every camera</a></li><li><a href="/manual/alert-type/">How you are alerted</a></li><li><a href="/manual/alert-history/">Alert history</a></li><li><a href="/manual/background/">Alerts while the app is in the background</a></li></ul>
+<p class="pt">Account and settings</p><ul><li><a href="/manual/account/">Your account</a></li><li><a href="/manual/settings/">All settings at a glance</a></li><li><a href="/manual/image/">Image: brightness and smoothness</a></li><li><a href="/manual/old-phone-as-screen/">Use an old phone or tablet as the screen</a></li></ul>
+<p class="pt">Help</p><ul><li><a href="/manual/troubleshooting/">Troubleshooting</a></li><li><a href="/manual/privacy/">Where your data is</a></li><li><a href="/manual/glossary/">Terms explained</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/manual/">EagleVision ProSight for Android: user manual</a></p>
+<h1>Pair a camera</h1>
+<p class="lede">The app searches your own network, lists what it finds, and asks for the camera's password.</p>
+<nav class="here" aria-label="On this page"><p>On this page</p><ul><li><a href="#open">Open the pairing screen</a></li><li><a href="#search">How the search works</a></li><li><a href="#sign-in">Sign in to the camera</a></li><li><a href="#result">The result</a></li><li><a href="#places">Places and names</a></li><li><a href="#lookup">Look up my camera</a></li></ul></nav>
+<h2 id="open">Open the pairing screen</h2>
+<p>Open the <strong lang="en">Devices</strong> tab. The left half shows cameras that were found, the right half the cameras you already have.</p>
+<figure class="shot"><a href="/img/manual/search-found.jpg"><img src="/img/manual/search-found.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Found cameras on the left, paired cameras on the right"></a><figcaption>Found cameras on the left, paired cameras on the right</figcaption></figure>
+<h2 id="search">How the search works</h2>
+<p>The search starts when you open the screen and uses two ways at the same time:</p>
+<ul>
+<li>It asks all devices on the network to report over ONVIF. This usually takes about a second.</li>
+<li>It also tries every address of your network and keeps those that really answer as a camera. Such entries carry the words &quot;found by scan&quot;.</li>
+</ul>
+<p>The search never tries a password. Tap <strong lang="en">Search again</strong> after you have changed something in the camera or the router.</p>
+<div class="tw"><table><thead><tr><th scope="col">In the list</th><th scope="col">Meaning</th></tr></thead><tbody>
+<tr><td>First line</td><td>The name or model the camera reports, otherwise its address</td></tr>
+<tr><td>Address, such as 192.168.1.101</td><td>Where the camera is on your network</td></tr>
+<tr><td>Brand name</td><td>The maker the app recognised. It uses this to suggest the right path and login.</td></tr>
+<tr><td>found by scan</td><td>The camera did not report itself; the app found it by trying addresses</td></tr>
+<tr><td>two-way audio</td><td>The camera says it has a speaker</td></tr>
+</tbody></table></div>
+<h2 id="sign-in">Sign in to the camera</h2>
+<ol>
+<li>Tap <strong lang="en">Pair</strong> next to the camera.</li>
+<li>Enter the camera's own username and password. For some brands the factory login is filled in already.</li>
+<li>Tap <strong lang="en">Pair</strong>.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/camera-login.jpg"><img src="/img/manual/camera-login.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="Signing in to a camera"></a><figcaption>Signing in to a camera</figcaption></figure>
+<p>A small line below a camera offers <strong lang="en">Try … default password</strong> when its maker published one. It tries only the few logins the maker published, and only when you tap it.</p>
+<p class="notice">Most cameras lock their account after about five wrong passwords, for some minutes or until a restart. Look the password up instead of guessing. See <a href="/manual/camera-passwords/">Camera passwords</a>.</p>
+<p>If a camera has no ONVIF, <strong lang="en">Pair</strong> opens the form for an RTSP address with the usual path of that brand filled in. See <a href="/manual/add-by-rtsp-url/">Add a camera by RTSP URL</a>.</p>
+<h2 id="result">The result</h2>
+<p>The app reads the camera's streams, checks that the picture really arrives, and only then saves the camera.</p>
+<figure class="shot"><a href="/img/manual/paired.jpg"><img src="/img/manual/paired.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The camera is ready"></a><figcaption>The camera is ready</figcaption></figure>
+<p><strong lang="en">Pairing Failed!</strong> comes with the reason. The most common ones are explained under <a href="/manual/troubleshooting/#pairing-fails">Pairing fails</a>.</p>
+<h2 id="places">Places and names</h2>
+<p>You can pair up to eight cameras. Each gets the lowest free channel, CH1 to CH8, and keeps it. Give the camera a name you will recognise in an alert, such as Front door or Garage: <a href="/manual/edit-or-remove-a-camera/">Change or remove a camera</a>.</p>
+<h2 id="lookup">Look up my camera</h2>
+<p><strong lang="en">Look up my camera</strong> opens a web page in the browser where you can search for your model and read which settings it needs. Use it when the search finds nothing: many cameras are delivered with ONVIF or RTSP turned off.</p>
+
+<nav class="pn"><a class="prev" href="/manual/find-your-way/"><span>Previous</span>Find your way around</a><a class="next" href="/manual/camera-passwords/"><span>Next</span>Camera passwords</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></div>
+</div></footer>
+</body></html>

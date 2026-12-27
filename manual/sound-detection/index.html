@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sound detection for IP cameras with ProSight</title>
+<meta name="description" content="Let ProSight alert you when it gets loud at a camera. Set how many decibels above the room and how long the sound must last.">
+<link rel="canonical" href="https://prosight.dimitec.ca/manual/sound-detection/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/manual/sound-detection/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/manual/sound-detection/">
+<meta property="og:title" content="Sound detection for IP cameras with ProSight"><meta property="og:description" content="Let ProSight alert you when it gets loud at a camera. Set how many decibels above the room and how long the sound must last."><meta property="og:url" content="https://prosight.dimitec.ca/manual/sound-detection/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Sound detection","description":"Let ProSight alert you when it gets loud at a camera. Set how many decibels above the room and how long the sound must last.","url":"https://prosight.dimitec.ca/manual/sound-detection/","inLanguage":"en","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight","operatingSystem":"Android 8.0 or later"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/"},{"@type":"ListItem","position":2,"name":"EagleVision ProSight for Android: user manual","item":"https://prosight.dimitec.ca/manual/"},{"@type":"ListItem","position":3,"name":"Sound detection","item":"https://prosight.dimitec.ca/manual/sound-detection/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/"><img src="/img/icon.png" alt="">ProSight</a>
+  <nav aria-label="Site"><a href="/manual/">User manual</a><a href="https://guides.dimitec.ca/">Camera guides</a>
+    
+  </nav>
+</div></div>
+<div class="book wrap">
+<aside><details open><summary>Contents</summary><p class="pt">Getting started</p><ul><li><a href="/manual/what-you-need/">What you need</a></li><li><a href="/manual/install-and-create-account/">Install the app and create your account</a></li><li><a href="/manual/first-camera/">Your first camera</a></li><li><a href="/manual/find-your-way/">Find your way around</a></li></ul>
+<p class="pt">Cameras</p><ul><li><a href="/manual/pair-a-camera/">Pair a camera</a></li><li><a href="/manual/camera-passwords/">Camera passwords</a></li><li><a href="/manual/add-by-rtsp-url/">Add a camera by RTSP URL</a></li><li><a href="/manual/manual-setup/">Manual setup (advanced)</a></li><li><a href="/manual/edit-or-remove-a-camera/">Change or remove a camera</a></li><li><a href="/manual/supported-brands/">Camera brands the app knows</a></li></ul>
+<p class="pt">Live view</p><ul><li><a href="/manual/live-view/">Live view</a></li><li><a href="/manual/several-cameras/">Several cameras at once</a></li><li><a href="/manual/sequence/">Sequence: one camera after another</a></li><li><a href="/manual/hd-and-sd/">HD and SD</a></li><li><a href="/manual/zoom/">Zoom into the picture</a></li><li><a href="/manual/move-a-camera/">Move a camera</a></li><li><a href="/manual/talk/">Talk through a camera</a></li><li><a href="/manual/snapshots/">Snapshots</a></li><li><a href="/manual/recording/">Record video</a></li></ul>
+<p class="pt">Alerts</p><ul><li><a href="/manual/motion-alerts/">Motion alerts</a></li><li><a href="/manual/person-detection/">Person detection</a></li><li><a href="/manual/sound-detection/" aria-current="page">Sound detection</a></li><li><a href="/manual/watch-every-camera/">Watch every camera</a></li><li><a href="/manual/alert-type/">How you are alerted</a></li><li><a href="/manual/alert-history/">Alert history</a></li><li><a href="/manual/background/">Alerts while the app is in the background</a></li></ul>
+<p class="pt">Account and settings</p><ul><li><a href="/manual/account/">Your account</a></li><li><a href="/manual/settings/">All settings at a glance</a></li><li><a href="/manual/image/">Image: brightness and smoothness</a></li><li><a href="/manual/old-phone-as-screen/">Use an old phone or tablet as the screen</a></li></ul>
+<p class="pt">Help</p><ul><li><a href="/manual/troubleshooting/">Troubleshooting</a></li><li><a href="/manual/privacy/">Where your data is</a></li><li><a href="/manual/glossary/">Terms explained</a></li></ul></details></aside>
+<main class="manual"><p class="crumb"><a href="/manual/">EagleVision ProSight for Android: user manual</a></p>
+<h1>Sound detection <span class="plus">Plus</span></h1>
+<p class="lede">The app listens through the camera's microphone and reports a sound that is clearly louder than usual and lasts long enough.</p>
+<nav class="here" aria-label="On this page"><p>On this page</p><ul><li><a href="#on">Turn it on</a></li><li><a href="#sliders">The two sliders</a></li><li><a href="#tune">Find the right values</a></li><li><a href="#limits">Limits</a></li></ul></nav>
+<h2 id="on">Turn it on</h2>
+<ol>
+<li>Open <strong lang="en">Settings</strong>.</li>
+<li>Turn on <strong lang="en">Sound detection</strong>.</li>
+<li>Set the two sliders below it.</li>
+</ol>
+<figure class="shot"><a href="/img/manual/settings-sound.jpg"><img src="/img/manual/settings-sound.jpg" width="1600" height="720" style="max-width:min(100%,1600px)" loading="lazy" alt="The two sliders"></a><figcaption>The two sliders</figcaption></figure>
+<p>The camera needs a microphone that is switched on. Some cameras have a separate setting for sound in the stream.</p>
+<h2 id="sliders">The two sliders</h2>
+<div class="tw"><table><thead><tr><th scope="col">Slider</th><th scope="col">Range</th><th scope="col">Default</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td>Alert when sound rises above the room by</td><td>6 to 30 dB</td><td>18 dB</td><td>How much louder than the usual background it must be</td></tr>
+<tr><td>and it lasts at least</td><td>0.2 to 5.0 seconds</td><td>1.5 seconds</td><td>How long the sound must go on</td></tr>
+</tbody></table></div>
+<p>The first value is counted from the usual level of the room, not from silence. That is why the same setting works in a quiet garage and next to a busy road.</p>
+<div class="tw"><table><thead><tr><th scope="col">Decibels</th><th scope="col">Result</th></tr></thead><tbody>
+<tr><td>6 to 10</td><td>Very sensitive. Small noises are reported.</td></tr>
+<tr><td>11 to 20</td><td>A clear noise</td></tr>
+<tr><td>21 to 30</td><td>Only something really loud</td></tr>
+</tbody></table></div>
+<h2 id="tune">Find the right values</h2>
+<ol>
+<li>Start with the standard values.</li>
+<li>Make a test sound next to the camera, as loud and long as what you want to hear about.</li>
+<li>No alert: lower the decibels. Too many alerts: raise the seconds first, then the decibels.</li>
+</ol>
+<h2 id="limits">Limits</h2>
+<p>The app reports that it is loud, not what made the noise. Wind on an outdoor microphone and rain on a metal roof can cause alerts.</p>
+
+<nav class="pn"><a class="prev" href="/manual/person-detection/"><span>Previous</span>Person detection</a><a class="next" href="/manual/watch-every-camera/"><span>Next</span>Watch every camera</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/">Dimitec Technologies Inc.</a> · <a href="mailto:support@dimitec.ca">support@dimitec.ca</a></div>
+  <div><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></div>
+</div></footer>
+</body></html>

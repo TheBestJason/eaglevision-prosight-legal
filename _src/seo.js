@@ -61,4 +61,14 @@ module.exports = {
     faq: ['ProSight: perguntas sobre o visualizador RTSP e ONVIF', 'Respostas sobre o ProSight, o app Android grátis para câmeras IP RTSP e ONVIF: marcas compatíveis, preço, privacidade, acesso fora de casa, gravação.'],
     alt: ['ProSight ou tinyCam, IP Cam Viewer e Onvier?', 'Procurando alternativa ao tinyCam, IP Cam Viewer ou Onvier? O ProSight é grátis e sem anúncios, encontra câmeras ONVIF e conhece 41 marcas.'],
   },
+  zh: {
+    home: ['ProSight：安卓IP摄像头查看器，支持RTSP和ONVIF', '在安卓手机上查看您已有的RTSP和ONVIF摄像头：Reolink、海康威视、大华等共41个品牌。最多8个摄像头，实时声音和提醒。免费，无广告。'],
+    faq: ['ProSight常见问题：安卓RTSP和ONVIF查看器', '关于ProSight的解答：这款免费安卓应用用来查看RTSP和ONVIF摄像头。支持哪些品牌、价格、隐私、外出查看、录像和设置方法。'],
+    alt: ['ProSight与tinyCam、IP Cam Viewer、Onvier对比', '在找tinyCam、IP Cam Viewer或Onvier的替代应用？ProSight免费无广告，能自动找到ONVIF摄像头，内置41个品牌的设置。'],
+  },
+  fa: {
+    home: ['نمایشگر دوربین IP برای اندروید: ProSight با RTSP و ONVIF', 'دوربین‌های RTSP و ONVIF خود را در اندروید ببینید: Reolink، Hikvision، Dahua و در مجموع 41 برند. تا 8 دوربین، صدای زنده و هشدار. رایگان، بدون تبلیغات.'],
+    faq: ['پرسش‌های متداول ProSight: نمایشگر RTSP و ONVIF اندروید', 'پاسخ‌هایی دربارهٔ ProSight، برنامهٔ رایگان اندروید برای دوربین‌های RTSP و ONVIF: برندها، قیمت، حریم خصوصی، تماشا از راه دور، ضبط و راه‌اندازی.'],
+    alt: ['مقایسهٔ ProSight با tinyCam، IP Cam Viewer و Onvier', 'دنبال جایگزینی برای tinyCam، IP Cam Viewer یا Onvier هستید؟ ProSight رایگان و بدون تبلیغات است، دوربین‌های ONVIF را پیدا می‌کند و 41 برند را می‌شناسد.'],
+  },
 };

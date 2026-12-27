@@ -18,6 +18,8 @@
 <link rel="alternate" hreflang="ko" href="https://prosight.dimitec.ca/ko/alternatives/">
 <link rel="alternate" hreflang="id" href="https://prosight.dimitec.ca/id/alternatives/">
 <link rel="alternate" hreflang="pt-BR" href="https://prosight.dimitec.ca/pt-br/alternatives/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/alternatives/">
+<link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/alternatives/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/alternatives/">
 <meta property="og:title" content="ProSight: alternatywa bez reklam dla tinyCam, IP Cam Viewer i Onvier">
 <meta property="og:description" content="Szukasz alternatywy dla tinyCam, IP Cam Viewer lub Onvier? ProSight jest darmowy i bez reklam, sam znajduje kamery ONVIF, zna 41 marek i trzyma obraz w twojej sieci.">
@@ -29,20 +31,20 @@ d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(
 if(h.lang!=="en"||/bot|crawl|spider|slurp|preview|lighthouse/i.test(ua))return;
 var alt={};[].forEach.call(d.querySelectorAll('link[rel=alternate][hreflang]'),function(l){alt[l.hreflang.toLowerCase()]=l.href});
 var s=null;try{s=localStorage.getItem(K)}catch(x){}
-function go(t){if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
+function go(t){if(t.slice(0,2)==="zh")t="zh-hans";if(alt[t]&&alt[t]!==location.href.split("#")[0])location.replace(alt[t]+location.hash)}
 if(s){if(s!=="en")go(s);return}
 var L=navigator.languages||[navigator.language||""];
-for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(alt[b]){go(b);return}}
+for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(b==="zh")b="zh-hans";if(alt[b]){go(b);return}}
 }catch(e){}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://prosight.dimitec.ca/pl/alternatives/","url":"https://prosight.dimitec.ca/pl/alternatives/","name":"Szukasz alternatywy dla tinyCam, IP Cam Viewer lub Onvier?","description":"Szukasz alternatywy dla tinyCam, IP Cam Viewer lub Onvier? ProSight jest darmowy i bez reklam, sam znajduje kamery ONVIF i zna 41 marek.","inLanguage":"pl","about":{"@type":"MobileApplication","name":"ProSight","operatingSystem":"Android 8.0+","url":"https://prosight.dimitec.ca/pl/","installUrl":"https://play.google.com/store/apps/details?id=com.dimitec.prosight"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/pl/"},{"@type":"ListItem","position":2,"name":"ProSight czy tinyCam, IP Cam Viewer i Onvier?","item":"https://prosight.dimitec.ca/pl/alternatives/"}]}]}</script>
 <style>table.cmp{border-collapse:collapse;width:100%;margin:1rem 0 1.5rem;font-size:.95rem}
-table.cmp th,table.cmp td{border:1px solid #ddd;padding:.5rem .6rem;text-align:left;vertical-align:top}
+table.cmp th,table.cmp td{border:1px solid #ddd;padding:.5rem .6rem;text-align:start;vertical-align:top}
 table.cmp th{background:#f4f6f8}.wrapx{overflow-x:auto}</style>
 </head><body>
 <div class="top"><div class="wrap">
   <a class="brand" href="../../pl/"><img src="../../img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="../../pl/">Strona główna</a><a href="../../pl/faq/">FAQ</a><a href="https://guides.dimitec.ca/pl/">Poradniki kamer</a><a href="https://www.dimitec.ca/press">Prasa</a>
-    <details class="lang-menu"><summary aria-label="Language">🌐 Polski</summary><ul><li><a href="../../alternatives/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../de/alternatives/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../fr/alternatives/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../es/alternatives/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../it/alternatives/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../nl/alternatives/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../pl/alternatives/" hreflang="pl" lang="pl" data-lang="pl" aria-current="true">Polski</a></li><li><a href="../../tr/alternatives/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../ja/alternatives/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../ko/alternatives/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../id/alternatives/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../pt-br/alternatives/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
+    <details class="lang-menu"><summary aria-label="Language">🌐 Polski</summary><ul><li><a href="../../alternatives/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../de/alternatives/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../fr/alternatives/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../es/alternatives/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../it/alternatives/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../nl/alternatives/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../pl/alternatives/" hreflang="pl" lang="pl" data-lang="pl" aria-current="true">Polski</a></li><li><a href="../../tr/alternatives/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../ja/alternatives/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../ko/alternatives/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../id/alternatives/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../pt-br/alternatives/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="../../zh/alternatives/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="../../fa/alternatives/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
   </nav>
 </div></div>
 <main><div class="wrap narrow">

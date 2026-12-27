@@ -1,0 +1,13 @@
+{"parts":[
+["Getting started",["requirements","install","first-start","window-and-tray-icon"]],
+["Cameras",["prepare-a-camera","add-a-camera","add-a-camera-by-address","main-and-sub-stream","camera-settings","rename-or-remove-a-camera","camera-events","covered-or-moved-camera"]],
+["Watching live",["live-view","layouts","zoom-sound-and-pictures","turn-a-camera"]],
+["Recording",["recording-modes","recording-schedule","movement","storage-space","keep-recordings","several-disks","second-copy","recording-files"]],
+["Finding recordings",["playback","timeline","export-a-clip","protect-and-delete","events","problems","notifications"]],
+["People, vehicles and animals",["detection","detection-model","graphics-chip"]],
+["Security rules and counting",["security-rules","zone","line","staying-too-long","no-parking-zone","too-many-people","counting-line","counting-page"]],
+["Viewing from other devices at home",["network-viewing","network-users","view-on-a-phone"]],
+["Account and subscription",["account","subscription"]],
+["Looking after ProSight",["update","move-to-another-pc","uninstall","files-and-log"]],
+["Help",["camera-problems","recording-problems","network-and-account-problems","settings-reference","keyboard-and-mouse","glossary"]]
+]}
