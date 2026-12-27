@@ -1,5 +1,8 @@
 # EagleVision ProSight — site and policies
 
+> **Since 27 Dec 2026 these pages are published as part of www.dimitec.ca.** Edit and push here as before,
+> then run `./deploy.sh` in `C:/Projects/dimitec-site`. Without that, a change does not reach visitors.
+
 Serves <https://prosight.dimitec.ca> on GitHub Pages.
 
 `privacy.html` and `terms.html` are **generated**, not hand-written. They come
