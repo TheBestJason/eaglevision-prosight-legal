@@ -126,7 +126,7 @@ ${p.sub.map(x => `<li>${esc(x)}</li>`).join('\n')}
   // The menu of the home page, once.
   const file = path.join(ROOT, lh, 'index.html');
   let page = fs.readFileSync(file, 'utf8');
-  if (!page.includes('href="windows/"')) {
+  if (!/href="[^"]*windows\/"/.test(page)) {
     const nav = /<nav aria-label="[^"]*">\s*/;
     if (!nav.test(page)) throw new Error(`${file}: no menu`);
     page = page.replace(nav, m => `${m}<a href="windows/">Windows</a>\n    `);
