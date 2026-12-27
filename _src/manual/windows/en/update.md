@@ -3,7 +3,7 @@ d: How to update ProSight for Windows: find your version, get the new installer,
 h1: Updating
 lede: There are no automatic updates. Install the new version over the old one. Cameras, settings and recordings stay.
 ## version | Which version do I have?
-It is at the right end of the top bar, for example **v0.5.0**. The newest one is named on the [ProSight for Windows](https://prosight.dimitec.ca/windows/) page.
+It is at the right end of the top bar, for example **v0.6.0**. The newest one is named on the [ProSight for Windows](https://prosight.dimitec.ca/windows/) page.
 ## steps | Update
 1. Download the new installer from that page, and from nowhere else.
 2. Open it. The [warning by Windows](install#warning) may appear again.

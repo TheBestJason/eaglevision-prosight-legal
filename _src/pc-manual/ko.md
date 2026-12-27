@@ -1,10 +1,10 @@
 t: Windows용 ProSight: 사용 설명서
 d: PC에 ProSight 설치, RTSP·ONVIF 카메라 추가, 녹화, 이벤트 찾기, 보안 규칙과 인원 계수 설정, 집에서 휴대폰으로 보는 방법.
 h1: Windows용 ProSight: 사용 설명서
-lede: 설치부터 인원 계수까지 단계별로 설명합니다. 버전 0.5.0(베타)용입니다.
+lede: 설치부터 인원 계수까지 단계별로 설명합니다. 버전 0.6.0(베타)용입니다.
 toc: 목차
 plus: Plus
-intro: 프로그램은 영어, 중국어 간체, 페르시아어로 쓸 수 있으며 **Settings**에서 고릅니다. 버튼과 설정 이름은 여기에 영어 이름으로 굵게 적었습니다. {P} 표시가 있는 부분은 ProSight Plus 구독이 필요합니다.
+intro: 프로그램은 한국어를 포함한 14개 언어로 쓸 수 있으며 **Settings**에서 고릅니다. 버튼과 설정은 프로그램에 나오는 이름으로 굵게 적었습니다. 그림은 영어 화면입니다. {P} 표시가 있는 부분은 ProSight Plus 구독이 필요합니다.
 back: Windows용 ProSight 소개
 
 ## install | 설치와 시작

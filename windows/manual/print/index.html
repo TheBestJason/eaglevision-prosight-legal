@@ -21,12 +21,12 @@
 </nav>
 <details class="lang-menu"><summary aria-label="Language">🌐 English</summary><ul><li><a href="/windows/manual/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh/windows/manual/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/fa/windows/manual/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
 <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button><!--bar--></div></div><!--/top-->
-<div class="wrap first"><div class="say"><!--title--><h1>ProSight for Windows: user manual</h1><p class="lede">Every page, button and setting of the program that turns a Windows PC into a recorder for your network cameras. For version 0.5.0 (beta).</p><!--/title--></div><img class="house" src="/img/dusk/pc.svg" width="400" height="326" alt=""></div>
+<div class="wrap first"><div class="say"><!--title--><h1>ProSight for Windows: user manual</h1><p class="lede">Every page, button and setting of the program that turns a Windows PC into a recorder for your network cameras. For version 0.6.0 (beta).</p><!--/title--></div><img class="house" src="/img/dusk/pc.svg" width="400" height="326" alt=""></div>
 </div><!--/dusk-->
 <main class="manual book-print"><div class="wrap narrow"><!--title was here--><p>New here? Read <a href="#requirements">What you need</a>, <a href="#install">Installing</a>, <a href="#first-start">The first start</a> and <a href="#add-a-camera">Add a camera</a>, in that order. After that your PC is recording.</p>
 <p>Something does not work? Go to <a href="#camera-problems">Camera problems</a>, <a href="#recording-problems">Recording problems</a> or <a href="#network-and-account-problems">Network and account problems</a>. All settings with their defaults and limits are in one list under <a href="#settings-reference">All settings</a>.</p>
 <ul>
-<li>The program speaks English, Simplified Chinese and Persian. <a href="#first-start--language">Choose the language</a> in <strong>Settings</strong>. Names of buttons and settings are given in bold, exactly as they are on the English screen.</li>
+<li>The program speaks 14 languages, the ones of this website. <a href="#first-start--language">Choose the language</a> in <strong>Settings</strong>. Names of buttons and settings are given in bold, exactly as they are on the English screen.</li>
 <li> <span class="plus">Plus</span> marks what needs the ProSight subscription. Everything without this mark works without an account.</li>
 <li>The camera pictures in this manual are illustrative. Names, addresses, dates and numbers in the screenshots are made up.</li>
 </ul>
@@ -64,7 +64,7 @@
 </ul>
 </section>
 <section id="install" class="ch"><p class="crumb">Getting started</p><h2>Installing</h2><p class="lede">One installer, no administrator needed. Windows warns about an unknown publisher, because the beta is not signed yet.</p><h3 id="install--download">Download</h3>
-<p>Get the installer only from the <a href="https://prosight.dimitec.ca/windows/">ProSight for Windows</a> page. The file is called <code>ProSight-Setup-0.5.0.exe</code>. The page also shows its SHA-256 number. To compare it, open PowerShell in the folder with the file and type <code>Get-FileHash ProSight-Setup-0.5.0.exe</code>. If the two numbers differ, do not open the file. Download it again.</p>
+<p>Get the installer only from the <a href="https://prosight.dimitec.ca/windows/">ProSight for Windows</a> page. The file is called <code>ProSight-Setup-0.6.0.exe</code>. The page also shows its SHA-256 number. To compare it, open PowerShell in the folder with the file and type <code>Get-FileHash ProSight-Setup-0.6.0.exe</code>. If the two numbers differ, do not open the file. Download it again.</p>
 <h3 id="install--warning">The warning by Windows</h3>
 <p>Windows shows a warning about an unknown publisher. It appears because this beta version has no publisher's signature yet. If you downloaded the file from the page above, choose <strong>More info</strong> and then <strong>Run anyway</strong>.</p>
 <p class="notice">If Smart App Control is switched on, expect Windows to block the installer or parts of the program. Leave your protection switched on. Do not turn off Smart App Control, your virus scanner or any other protection for ProSight. Wait for the version that is being prepared for the Microsoft Store.</p>
@@ -89,7 +89,7 @@
 <section id="first-start" class="ch"><p class="crumb">Getting started</p><h2>The first start</h2><p class="lede">Five steps, about ten minutes: a camera, starting with Windows, no sleeping, enough space, and a test.</p><p>When ProSight opens for the first time it shows the <strong>Live</strong> page with &quot;No cameras yet&quot;.</p>
 <figure class="shot"><a href="/img/pc/manual/first-start.png"><img src="/img/pc/manual/first-start.png" width="1280" height="800" style="max-width:min(100%,1280px)" loading="lazy" alt="The Live page before the first camera is added."></a><figcaption>The Live page before the first camera is added.</figcaption></figure>
 <h3 id="first-start--language">The language</h3>
-<p>ProSight starts in the language of Windows if that is Chinese or Persian, and otherwise in English. To change it, open <strong>Settings</strong> and find <strong>Language</strong>, just above <strong>This program</strong>. The page starts again in the new language. Notifications and the menu beside the clock follow.</p>
+<p>ProSight starts in the language of Windows if it speaks it, and otherwise in English. It speaks English, German, French, Spanish, Italian, Dutch, Polish, Turkish, Japanese, Korean, Indonesian, Portuguese (Brazil), Simplified Chinese and Persian. To change it, open <strong>Settings</strong> and find <strong>Language</strong>, just above <strong>This program</strong>. The page starts again in the new language. Notifications and the menu beside the clock follow.</p>
 <p>The choice belongs to the device. Somebody who <a href="#view-on-a-phone">looks from a phone</a> chooses on the sign-in page. The installer, the steps for identifying a camera, and messages that come word for word from Windows stay in English.</p>
 <h3 id="first-start--camera">1. Add a camera</h3>
 <p>Choose <strong>Add camera</strong> and follow <a href="#add-a-camera">Add a camera</a>. A new camera starts recording at once, around movement.</p>
@@ -128,7 +128,7 @@
 <tr><td><strong>backend</strong></td><td>The recorder answers</td><td>Red: the window cannot reach the recorder. ProSight starts it again by itself. If it stays red, quit and start ProSight again</td></tr>
 <tr><td><strong>streaming</strong></td><td>Live video comes the quick way</td><td>Amber, with the words <strong>streaming (simple)</strong>: a part called mediamtx is not running. Live view still works, one to two seconds later. Hold the mouse over it to read why</td></tr>
 <tr><td>The name of an encoder</td><td>H.265 cameras are converted for live view by the graphics hardware</td><td>Amber: the processor does it, which is more work for the PC</td></tr>
-<tr><td><strong>v0.5.0</strong></td><td>The version. Hold the mouse over it for details</td><td></td></tr>
+<tr><td><strong>v0.6.0</strong></td><td>The version. Hold the mouse over it for details</td><td></td></tr>
 </tbody></table></div>
 <p>The state is read again every 10 seconds. The dots say nothing about single cameras. Those have <a href="#live-view--bar">a dot of their own</a>.</p>
 <h3 id="window-and-tray-icon--warning">The banner</h3>
@@ -293,7 +293,7 @@
 <li>If live view of such a camera stutters, set its sub stream to H.264 and watch in <strong>Low quality</strong>.</li>
 </ul>
 <h3 id="main-and-sub-stream--change">Change the streams later</h3>
-<p>The addresses are read when the camera is added. In version 0.5.0 there is no field to change them afterwards. If you changed them in the camera, <a href="#rename-or-remove-a-camera--new">remove the camera and add it again</a>. Changes of size or format under the same address need nothing. ProSight reads them from the stream.</p>
+<p>The addresses are read when the camera is added. In version 0.6.0 there is no field to change them afterwards. If you changed them in the camera, <a href="#rename-or-remove-a-camera--new">remove the camera and add it again</a>. Changes of size or format under the same address need nothing. ProSight reads them from the stream.</p>
 </section>
 <section id="camera-settings" class="ch"><p class="crumb">Cameras</p><h2>The settings of a camera</h2><p class="lede">One window per camera. What you set here is for this camera only. Settings for all cameras are on the Settings page.</p><h3 id="camera-settings--open">Open the window</h3>
 <p>Choose <strong>Settings</strong> below a camera on the <strong>Live</strong> page, or beside its name in the list at the top of the <strong>Settings</strong> page. Changes apply when you choose <strong>Save</strong>. <strong>Close</strong> leaves everything as it was.</p>
@@ -331,7 +331,7 @@
 <tr><td>Nothing is known yet</td><td>The camera has not answered so far. Check port, user name and password</td></tr>
 </tbody></table></div>
 <h3 id="camera-settings--not-here">What cannot be changed here</h3>
-<p>In version 0.5.0 the RTSP addresses, the user name and the password cannot be changed after adding. If they change in the camera, <a href="#rename-or-remove-a-camera--new">remove the camera and add it again</a>. Its earlier recordings stay.</p>
+<p>In version 0.6.0 the RTSP addresses, the user name and the password cannot be changed after adding. If they change in the camera, <a href="#rename-or-remove-a-camera--new">remove the camera and add it again</a>. Its earlier recordings stay.</p>
 </section>
 <section id="rename-or-remove-a-camera" class="ch"><p class="crumb">Cameras</p><h2>Rename, remove or replace a camera</h2><p class="lede">Removing a camera does not delete its recordings. They stay on the disk and in Playback.</p><h3 id="rename-or-remove-a-camera--rename">Rename</h3>
 <ol>
@@ -356,7 +356,7 @@
 </tbody></table></div>
 <p>To get rid of the recordings too, <a href="#protect-and-delete--delete">delete them in Playback</a>.</p>
 <h3 id="rename-or-remove-a-camera--new">New password, new address or a new device</h3>
-<p>In version 0.5.0 the address and the password of a camera are set when it is added.</p>
+<p>In version 0.6.0 the address and the password of a camera are set when it is added.</p>
 <ol>
 <li>Write down the settings and rules you want to keep.</li>
 <li>Remove the camera.</li>
@@ -1619,7 +1619,7 @@
 <p>With a new subscription everything is there again as you had set it up.</p>
 </section>
 <section id="update" class="ch"><p class="crumb">Looking after ProSight</p><h2>Updating</h2><p class="lede">There are no automatic updates. Install the new version over the old one. Cameras, settings and recordings stay.</p><h3 id="update--version">Which version do I have?</h3>
-<p>It is at the right end of the top bar, for example <strong>v0.5.0</strong>. The newest one is named on the <a href="https://prosight.dimitec.ca/windows/">ProSight for Windows</a> page.</p>
+<p>It is at the right end of the top bar, for example <strong>v0.6.0</strong>. The newest one is named on the <a href="https://prosight.dimitec.ca/windows/">ProSight for Windows</a> page.</p>
 <h3 id="update--steps">Update</h3>
 <ol>
 <li>Download the new installer from that page, and from nowhere else.</li>

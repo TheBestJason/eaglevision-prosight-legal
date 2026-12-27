@@ -1,5 +1,6 @@
 // Builds windows/manual/index.html and <lang>/windows/manual/index.html from _src/pc-manual/<lang>.md.
-// Refuses a language whose structure or English button names differ from en.md.
+// Refuses a language whose structure or English button names differ from en.md. The page shows the names
+// of the program in that language: names.json, made by pc-manual-names.js.
 // The short manual. Languages that have the full one (_src/manual/windows/<lang>) are left to manual-build.js.
 // Run: node _src/pc-manual-build.js [lang...], then node _src/manual-build.js
 const fs = require('fs'), path = require('path');
@@ -21,6 +22,7 @@ function read(l) {
   for (; !lines[i].startsWith('## '); i++) { const [, k, v] = lines[i].match(/^(\w+): (.*)$/); meta[k] = v; }
   return { meta, body: lines.slice(i) };
 }
+const NAMES = require('./pc-manual/names.json');
 const signs = x => [...x.matchAll(/\*\*(.+?)\*\*/g)].map(m => m[1]).sort().concat([...x.matchAll(/\]\((.+?)\)/g)].map(m => m[1]), x.includes('{P}') ? ['P'] : []).join('|');
 const en = read('en');
 const wrong = [];
@@ -37,7 +39,8 @@ if (wrong.length) { console.error(wrong.slice(0, 40).join('\n')); process.exit(1
 for (const l of Object.keys(docs)) {
   const { meta: m, body } = docs[l], f = F[l], up = l === 'en' ? '../../' : '../../../', lh = l === 'en' ? '' : `${l}/`;
   const badge = `<span class="plus">${esc(m.plus)}</span>`;
-  const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong lang="en">$1</strong>').replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, t, h) => `<a href="${h === 'https://guides.dimitec.ca/' ? h + lh : h}">${t}</a>`).replace(/ ?\{P\}/g, ` ${badge}`);
+  const name = k => { const n = l === 'en' ? k : NAMES[l]?.[k]; if (!n) throw new Error(`${l}: ${k} is not in names.json. Run pc-manual-names.js.`); return esc(n); };
+  const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, (_, k) => `<strong>${name(k.replace(/&quot;/g, '"').replace(/&amp;/g, '&'))}</strong>`).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, t, h) => `<a href="${h === 'https://guides.dimitec.ca/' ? h + lh : h}">${t}</a>`).replace(/ ?\{P\}/g, ` ${badge}`);
   let out = '', open = null; const toc = [];
   const list = t => { if (open !== t) { if (open) out += `</${open}>\n`; if (t) out += `<${t}>\n`; open = t; } };
   for (const x of body) {

@@ -5,7 +5,7 @@ lede: Five steps, about ten minutes: a camera, starting with Windows, no sleepin
 When ProSight opens for the first time it shows the **Live** page with "No cameras yet".
 ![first-start.png] The Live page before the first camera is added.
 ## language | The language
-ProSight starts in the language of Windows if that is Chinese or Persian, and otherwise in English. To change it, open **Settings** and find **Language**, just above **This program**. The page starts again in the new language. Notifications and the menu beside the clock follow.
+ProSight starts in the language of Windows if it speaks it, and otherwise in English. It speaks English, German, French, Spanish, Italian, Dutch, Polish, Turkish, Japanese, Korean, Indonesian, Portuguese (Brazil), Simplified Chinese and Persian. To change it, open **Settings** and find **Language**, just above **This program**. The page starts again in the new language. Notifications and the menu beside the clock follow.
 
 The choice belongs to the device. Somebody who [looks from a phone](view-on-a-phone) chooses on the sign-in page. The installer, the steps for identifying a camera, and messages that come word for word from Windows stay in English.
 
