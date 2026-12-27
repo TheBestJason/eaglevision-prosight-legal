@@ -27,7 +27,7 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, 
 const plain = s => s.replace(/ ?\{P\}/g, '');
 const rtl = fs.existsSync(path.join(__dirname, 'rtl.js')) ? require('./rtl.js') : x => x;
 // Bold names in Latin letters keep their own closing sign: "ALERT!"
-const ltrNames = h => h.replace(/<strong>((?:<\/?bdi[^>]*>|[^<\u0600-\u06ff])*)<\/strong>/g, (m, x) => (/[A-Za-z]/.test(x) ? `<strong dir="ltr">${x}</strong>` : m));
+const ltrNames = h => h.replace(/<strong(?: lang="en")?>((?:<\/?bdi[^>]*>|[^<\u0600-\u06ff])*)<\/strong>/g, (m, x) => (/[A-Za-z]/.test(x) ? `<strong lang="en" dir="ltr">${x}</strong>` : m));
 const bad = []; const fail = m => bad.push(m);
 
 function size(file) {
