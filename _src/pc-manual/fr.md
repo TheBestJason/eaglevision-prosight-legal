@@ -1,7 +1,7 @@
 t: ProSight pour Windows : mode d’emploi
 d: Installer ProSight sur un PC, ajouter des caméras RTSP et ONVIF, enregistrer, retrouver les événements, régler la sécurité et le comptage, et regarder depuis le téléphone à la maison.
 h1: ProSight pour Windows : mode d’emploi
-lede: De l’installation au comptage de personnes, étape par étape. Pour la version 0.4.0 (bêta).
+lede: De l’installation au comptage de personnes, étape par étape. Pour la version 0.5.0 (bêta).
 toc: Sommaire
 plus: Plus
 intro: Le logiciel existe en anglais, en chinois simplifié et en persan ; la langue se choisit dans **Settings**. Les boutons et réglages sont écrits ici en gras, avec leur nom anglais. Ce qui porte la mention {P} fait partie de l’abonnement ProSight Plus.
@@ -105,7 +105,7 @@ Sous **Settings**, **Second copy**, les enregistrements avec événements et ceu
 Si le dossier réseau demande un mot de passe, ouvrez-le une fois dans l’Explorateur Windows et laissez Windows le retenir. Les copies ne sont pas chiffrées, et elles restent quand vous supprimez l’original.
 
 ## account | Compte et abonnement
-Aucun compte n’est nécessaire pour regarder et enregistrer. Pour l’abonnement, ouvrez **Account** et connectez-vous avec le compte que vous utilisez dans ProSight pour Android. Il ne peut pas encore être acheté sur le PC.
+Aucun compte n’est nécessaire pour regarder et enregistrer. Pour l’abonnement, ouvrez **Account** et connectez-vous avec le compte que vous utilisez dans ProSight pour Android. Il ne peut pas encore être acheté sur le PC. Si vous vous connectez avec Google sur le téléphone, choisissez **Sign in with Google**.
 - Le PC doit accéder à Internet au moins tous les 14 jours pour confirmer l’abonnement.
 - Quand il prend fin, tout ce qui a été enregistré reste et peut être lu et téléchargé.
 

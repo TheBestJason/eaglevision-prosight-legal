@@ -1,7 +1,7 @@
 t: ProSight voor Windows: handleiding
 d: ProSight op een pc installeren, RTSP- en ONVIF-camera’s toevoegen, opnemen, gebeurtenissen vinden, beveiligingsregels en personen tellen instellen, en thuis op je telefoon kijken.
 h1: ProSight voor Windows: handleiding
-lede: Van installeren tot personen tellen, stap voor stap. Voor versie 0.4.0 (bèta).
+lede: Van installeren tot personen tellen, stap voor stap. Voor versie 0.5.0 (bèta).
 toc: Inhoud
 plus: Plus
 intro: Het programma is er in het Engels, vereenvoudigd Chinees en Perzisch; je kiest de taal onder **Settings**. Knoppen en instellingen staan hier vet, met hun Engelse naam. Wat met {P} is gemarkeerd, hoort bij het ProSight Plus-abonnement.
@@ -105,7 +105,7 @@ Onder **Settings**, **Second copy** worden opnamen met gebeurtenissen en bescher
 Vraagt de netwerkmap om een wachtwoord, open hem dan één keer in Windows Verkenner en laat Windows het onthouden. De kopieën zijn niet versleuteld en blijven staan als je het origineel verwijdert.
 
 ## account | Account en abonnement
-Om te kijken en op te nemen heb je geen account nodig. Open voor het abonnement **Account** en log in met het account dat je in ProSight voor Android gebruikt. Op de pc is het nog niet te koop.
+Om te kijken en op te nemen heb je geen account nodig. Open voor het abonnement **Account** en log in met het account dat je in ProSight voor Android gebruikt. Op de pc is het nog niet te koop. Log je op je telefoon in met Google, kies dan **Sign in with Google**.
 - De pc moet minstens elke 14 dagen internet hebben om het abonnement te bevestigen.
 - Als het stopt, blijft alles wat is opgenomen bestaan en kun je het afspelen en downloaden.
 

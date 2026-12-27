@@ -6,6 +6,8 @@ It is the same account as in ProSight for Android, WhataBaby and Canada Residenc
 ## sign-in | Sign in
 ![account-sign-in.png] Signing in on the Account page.
 Enter e-mail address and password, and choose **Sign in**. ProSight then asks once whether the account has a [subscription](subscription). You stay signed in until you choose **Sign out**.
+If you sign in with Google in the phone app, choose **Sign in with Google** here too. The page of Google opens in your browser. Finish there and go back to ProSight: you are then signed in by itself.
+> An account with a password and one with Google are two accounts, even with the same address. The subscription belongs to the one it was bought with.
 ## create | Create an account
 1. Choose **Create an account**.
 2. Enter name, e-mail address and a password, and choose **Create account**.
@@ -24,6 +26,8 @@ ProSight does not say whether an address has an account. If no code comes, it ma
 ![account-wrong.png] The answer to a wrong password.
 | Message | What to do |
 | That email and password do not match. | Check both. Use **Forgotten password** if needed |
+| An account that signs in with Google has no password here. Go back and choose Google. | Choose **Sign in with Google** |
+| Signing in did not work | Go back to ProSight and try again |
 | There is already an account with that email. Sign in instead. | Sign in, or set a new password |
 | That code is not right. Check the latest email and try again. | Use the code of the newest e-mail |
 | That code has expired. Ask for a new one. | **Send another code** |

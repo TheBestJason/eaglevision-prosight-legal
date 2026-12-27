@@ -25,4 +25,4 @@ H.265 needs less disk space for the same picture. Its drawback is live view: a b
 - An H.265 recording may not play in **Playback** if Windows has no decoder for it. It can still be [downloaded](playback#files) and opened in another player.
 - If live view of such a camera stutters, set its sub stream to H.264 and watch in **Low quality**.
 ## change | Change the streams later
-The addresses are read when the camera is added. In version 0.4.0 there is no field to change them afterwards. If you changed them in the camera, [remove the camera and add it again](rename-or-remove-a-camera#new). Changes of size or format under the same address need nothing. ProSight reads them from the stream.
+The addresses are read when the camera is added. In version 0.5.0 there is no field to change them afterwards. If you changed them in the camera, [remove the camera and add it again](rename-or-remove-a-camera#new). Changes of size or format under the same address need nothing. ProSight reads them from the stream.

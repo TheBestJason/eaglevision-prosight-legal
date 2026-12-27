@@ -21,7 +21,7 @@
 </nav>
 <details class="lang-menu"><summary aria-label="Language">🌐 فارسی</summary><ul><li><a href="/windows/manual/" hreflang="en" lang="en" data-lang="en"><bdi dir="ltr">English</bdi></a></li><li><a href="/zh/windows/manual/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/fa/windows/manual/" hreflang="fa" lang="fa" data-lang="fa" aria-current="true">فارسی</a></li></ul></details>
 <button class="burger" type="button" aria-expanded="false" aria-controls="menu">منو</button><!--bar--></div></div><!--/top-->
-<div class="wrap first"><div class="say"><!--title--><h1><bdi dir="ltr">ProSight</bdi> برای ویندوز: راهنمای کاربر</h1><p class="lede">همهٔ صفحه‌ها، دکمه‌ها و تنظیمات برنامه‌ای که رایانهٔ ویندوزی را به دستگاه ضبط دوربین‌های شبکه تبدیل می‌کند. برای نسخهٔ 0.4.0 (آزمایشی).</p><!--/title--></div><img class="house" src="/img/dusk/pc.svg" width="400" height="326" alt=""></div>
+<div class="wrap first"><div class="say"><!--title--><h1><bdi dir="ltr">ProSight</bdi> برای ویندوز: راهنمای کاربر</h1><p class="lede">همهٔ صفحه‌ها، دکمه‌ها و تنظیمات برنامه‌ای که رایانهٔ ویندوزی را به دستگاه ضبط دوربین‌های شبکه تبدیل می‌کند. برای نسخهٔ 0.5.0 (آزمایشی).</p><!--/title--></div><img class="house" src="/img/dusk/pc.svg" width="400" height="326" alt=""></div>
 </div><!--/dusk-->
 <main class="manual book-print"><div class="wrap narrow"><!--title was here--><p>تازه شروع کرده‌اید؟ به همین ترتیب بخوانید: <a href="#requirements">چه چیزهایی لازم دارید</a>، <a href="#install">نصب</a>، <a href="#first-start">اولین اجرا</a> و <a href="#add-a-camera">افزودن دوربین</a>. پس از آن رایانهٔ شما در حال ضبط است.</p>
 <p>چیزی کار نمی‌کند؟ <a href="#camera-problems">مشکلات دوربین</a>، <a href="#recording-problems">مشکلات ضبط</a> یا <a href="#network-and-account-problems">مشکلات شبکه و حساب</a> را ببینید. همهٔ تنظیمات، با مقدار پیش‌فرض و محدودیت‌ها، در یک فهرست آمده است: <a href="#settings-reference">همهٔ تنظیمات</a>.</p>
@@ -64,7 +64,7 @@
 </ul>
 </section>
 <section id="install" class="ch"><p class="crumb">شروع کار</p><h2>نصب</h2><p class="lede">فقط یک فایل نصب، بدون نیاز به دسترسی مدیر. ویندوز دربارهٔ ناشر ناشناس هشدار می‌دهد، چون نسخهٔ آزمایشی هنوز امضا ندارد.</p><h3 id="install--download">دانلود</h3>
-<p>فایل نصب را فقط از صفحهٔ <a href="https://prosight.dimitec.ca/windows/"><bdi dir="ltr">ProSight</bdi> برای ویندوز</a> بگیرید. نام فایل <code>ProSight-Setup-0.4.0.exe</code> است. در همان صفحه عدد <bdi dir="ltr">SHA-256</bdi> آن هم آمده است. برای مقایسه، در پوشهٔ فایل <bdi dir="ltr">PowerShell</bdi> را باز کنید و بنویسید <code>Get-FileHash ProSight-Setup-0.4.0.exe</code>. اگر دو عدد یکی نبودند، فایل را باز نکنید و دوباره دانلودش کنید.</p>
+<p>فایل نصب را فقط از صفحهٔ <a href="https://prosight.dimitec.ca/windows/"><bdi dir="ltr">ProSight</bdi> برای ویندوز</a> بگیرید. نام فایل <code>ProSight-Setup-0.5.0.exe</code> است. در همان صفحه عدد <bdi dir="ltr">SHA-256</bdi> آن هم آمده است. برای مقایسه، در پوشهٔ فایل <bdi dir="ltr">PowerShell</bdi> را باز کنید و بنویسید <code>Get-FileHash ProSight-Setup-0.5.0.exe</code>. اگر دو عدد یکی نبودند، فایل را باز نکنید و دوباره دانلودش کنید.</p>
 <h3 id="install--warning">هشدار ویندوز</h3>
 <p>ویندوز دربارهٔ ناشر ناشناس هشدار می‌دهد. دلیلش این است که این نسخهٔ آزمایشی هنوز امضای ناشر ندارد. اگر فایل را از صفحهٔ بالا گرفته‌اید، <strong lang="en" dir="ltr"><bdi dir="ltr">More info</bdi></strong> (اطلاعات بیشتر) و سپس <strong lang="en" dir="ltr"><bdi dir="ltr">Run anyway</bdi></strong> (با این حال اجرا شود) را بزنید.</p>
 <p class="notice">اگر <bdi dir="ltr">Smart App Control</bdi> روشن است، انتظار داشته باشید که ویندوز جلوی فایل نصب یا بخش‌هایی از برنامه را بگیرد. محافظت خود را روشن نگه دارید. به‌خاطر <bdi dir="ltr">ProSight</bdi> نه <bdi dir="ltr">Smart App Control</bdi> را خاموش کنید، نه ضدویروس و نه هیچ محافظ دیگری را. منتظر نسخه‌ای بمانید که برای <bdi dir="ltr">Microsoft Store</bdi> آماده می‌شود.</p>
@@ -128,7 +128,7 @@
 <tr><td><strong>سرویس</strong></td><td>بخش ضبط پاسخ می‌دهد</td><td>قرمز: پنجره به بخش ضبط نمی‌رسد. <bdi dir="ltr">ProSight</bdi> خودش آن را دوباره راه می‌اندازد. اگر قرمز ماند، از <bdi dir="ltr">ProSight</bdi> خارج شوید و دوباره اجرایش کنید</td></tr>
 <tr><td><strong>ویدئو</strong></td><td>ویدئوی زنده از راه سریع می‌آید</td><td>نارنجی، با نوشتهٔ <strong>ویدئو (ساده)</strong>: بخشی به نام <bdi dir="ltr">mediamtx</bdi> اجرا نیست. نمای زنده باز هم کار می‌کند، یک تا دو ثانیه دیرتر. نشانگر ماوس را روی آن نگه دارید تا دلیلش را ببینید</td></tr>
 <tr><td>نام یک رمزگذار ویدئو</td><td>سخت‌افزار گرافیک ویدئوی دوربین‌های <bdi dir="ltr">H.265</bdi> را برای نمای زنده تبدیل می‌کند</td><td>نارنجی: پردازنده این کار را می‌کند که برای رایانه سنگین‌تر است</td></tr>
-<tr><td><strong lang="en" dir="ltr"><bdi dir="ltr">v0.4.0</bdi></strong></td><td>نسخهٔ برنامه. برای جزئیات نشانگر ماوس را روی آن نگه دارید</td><td></td></tr>
+<tr><td><strong lang="en" dir="ltr"><bdi dir="ltr">v0.5.0</bdi></strong></td><td>نسخهٔ برنامه. برای جزئیات نشانگر ماوس را روی آن نگه دارید</td><td></td></tr>
 </tbody></table></div>
 <p>وضعیت هر 10 ثانیه یک بار تازه می‌شود. این نقطه‌ها چیزی دربارهٔ تک‌تک دوربین‌ها نمی‌گویند. هر دوربین <a href="#live-view--bar">نقطهٔ خودش</a> را دارد.</p>
 <h3 id="window-and-tray-icon--warning">نوار هشدار</h3>
@@ -293,7 +293,7 @@
 <li>اگر نمای زندهٔ چنین دوربینی گیر می‌کند، استریم فرعی آن را روی <bdi dir="ltr">H.264</bdi> بگذارید و با <strong>کیفیت پایین</strong> تماشا کنید.</li>
 </ul>
 <h3 id="main-and-sub-stream--change">تغییر استریم‌ها در آینده</h3>
-<p>نشانی‌ها هنگام افزودن دوربین خوانده می‌شوند. در نسخهٔ 0.4.0 جایی برای تغییر بعدی آن‌ها نیست. اگر آن‌ها را در دوربین عوض کرده‌اید، <a href="#rename-or-remove-a-camera--new">دوربین را حذف و دوباره اضافه کنید</a>. تغییر اندازه یا قالب با همان نشانی کاری لازم ندارد. <bdi dir="ltr">ProSight</bdi> آن را از خود استریم می‌خواند.</p>
+<p>نشانی‌ها هنگام افزودن دوربین خوانده می‌شوند. در نسخهٔ 0.5.0 جایی برای تغییر بعدی آن‌ها نیست. اگر آن‌ها را در دوربین عوض کرده‌اید، <a href="#rename-or-remove-a-camera--new">دوربین را حذف و دوباره اضافه کنید</a>. تغییر اندازه یا قالب با همان نشانی کاری لازم ندارد. <bdi dir="ltr">ProSight</bdi> آن را از خود استریم می‌خواند.</p>
 </section>
 <section id="camera-settings" class="ch"><p class="crumb">دوربین‌ها</p><h2>تنظیمات دوربین</h2><p class="lede">هر دوربین پنجرهٔ خودش را دارد. آنچه اینجا تنظیم می‌کنید فقط برای همین دوربین است. تنظیمات مشترک همهٔ دوربین‌ها در صفحهٔ «تنظیمات» است.</p><h3 id="camera-settings--open">باز کردن پنجره</h3>
 <p>در صفحهٔ <strong>زنده</strong>، زیر تصویر دوربین <strong>تنظیمات</strong> را بزنید، یا همین دکمه را کنار نام دوربین در فهرست بالای صفحهٔ <strong>تنظیمات</strong>. تغییرها وقتی اعمال می‌شوند که <strong>ذخیره</strong> را بزنید. <strong>بستن</strong> همه چیز را مثل قبل می‌گذارد.</p>
@@ -331,7 +331,7 @@
 <tr><td>هنوز معلوم نیست</td><td>دوربین تا اکنون پاسخ نداده است. پورت، نام کاربری و رمز عبور را بررسی کنید</td></tr>
 </tbody></table></div>
 <h3 id="camera-settings--not-here">آنچه اینجا قابل تغییر نیست</h3>
-<p>در نسخهٔ 0.4.0 نشانی‌های <bdi dir="ltr">RTSP</bdi>، نام کاربری و رمز عبور را پس از افزودن نمی‌توان تغییر داد. اگر این‌ها در دوربین عوض شدند، <a href="#rename-or-remove-a-camera--new">دوربین را حذف و دوباره اضافه کنید</a>. ضبط‌های قبلی آن می‌مانند.</p>
+<p>در نسخهٔ 0.5.0 نشانی‌های <bdi dir="ltr">RTSP</bdi>، نام کاربری و رمز عبور را پس از افزودن نمی‌توان تغییر داد. اگر این‌ها در دوربین عوض شدند، <a href="#rename-or-remove-a-camera--new">دوربین را حذف و دوباره اضافه کنید</a>. ضبط‌های قبلی آن می‌مانند.</p>
 </section>
 <section id="rename-or-remove-a-camera" class="ch"><p class="crumb">دوربین‌ها</p><h2>تغییر نام، حذف یا تعویض دوربین</h2><p class="lede">با حذف دوربین، ضبط‌های آن حذف نمی‌شود. روی دیسک و در «بازپخش» می‌مانند.</p><h3 id="rename-or-remove-a-camera--rename">تغییر نام</h3>
 <ol>
@@ -356,7 +356,7 @@
 </tbody></table></div>
 <p>اگر می‌خواهید ضبط‌ها هم نمانند، <a href="#protect-and-delete--delete">آن‌ها را در «بازپخش» حذف کنید</a>.</p>
 <h3 id="rename-or-remove-a-camera--new">رمز عبور تازه، نشانی تازه یا دستگاه تازه</h3>
-<p>در نسخهٔ 0.4.0 نشانی و رمز عبور دوربین هنگام افزودن آن تعیین می‌شود.</p>
+<p>در نسخهٔ 0.5.0 نشانی و رمز عبور دوربین هنگام افزودن آن تعیین می‌شود.</p>
 <ol>
 <li>تنظیمات و قوانینی را که می‌خواهید نگه دارید یادداشت کنید.</li>
 <li>دوربین را حذف کنید.</li>
@@ -1534,8 +1534,10 @@
 </section>
 <section id="account" class="ch"><p class="crumb">حساب و اشتراک</p><h2>حساب</h2><p class="lede">برای تماشا و ضبط به حساب نیاز ندارید. ورود برای اشتراک است.</p><p>همان حسابی است که در <bdi dir="ltr">ProSight</bdi> برای اندروید، <bdi dir="ltr">WhataBaby</bdi> و <bdi dir="ltr">Canada Residency Tracker</bdi> دارید. صفحهٔ <strong>حساب</strong> فقط روی رایانه هست، نه در دستگاه‌های دیگر.</p>
 <h3 id="account--sign-in">ورود</h3>
-<figure class="shot"><a href="/img/pc/manual/account-sign-in.png"><img src="/img/pc/manual/account-sign-in.png" width="640" height="347" style="max-width:min(100%,640px)" loading="lazy" alt="ورود در صفحهٔ «حساب»."></a><figcaption>ورود در صفحهٔ «حساب».</figcaption></figure>
+<figure class="shot"><a href="/img/pc/manual/account-sign-in.png"><img src="/img/pc/manual/account-sign-in.png" width="640" height="436" style="max-width:min(100%,640px)" loading="lazy" alt="ورود در صفحهٔ «حساب»."></a><figcaption>ورود در صفحهٔ «حساب».</figcaption></figure>
 <p>نشانی ایمیل و رمز عبور را وارد کنید و <strong>ورود</strong> را بزنید. سپس <bdi dir="ltr">ProSight</bdi> یک بار می‌پرسد که آیا این حساب <a href="#subscription">اشتراک</a> دارد. تا وقتی <strong>خروج از حساب</strong> را نزنید واردشده می‌مانید.</p>
+<p>اگر در برنامهٔ تلفن با <bdi dir="ltr">Google</bdi> وارد می‌شوید، اینجا هم <strong>ورود با <bdi dir="ltr">Google</bdi></strong> را بزنید. صفحهٔ <bdi dir="ltr">Google</bdi> در مرورگر شما باز می‌شود. کار را آنجا تمام کنید و به <bdi dir="ltr">ProSight</bdi> برگردید؛ اینجا خودبه‌خود وارد می‌شوید.</p>
+<p class="notice">حساب دارای رمز عبور و حساب <bdi dir="ltr">Google</bdi> دو حساب جدا هستند، حتی با یک نشانی ایمیل. اشتراک به همان حسابی تعلق دارد که با آن خریده شده است.</p>
 <h3 id="account--create">ساختن حساب</h3>
 <ol>
 <li><strong>ساختن حساب</strong> را بزنید.</li>
@@ -1558,6 +1560,8 @@
 <figure class="shot"><a href="/img/pc/manual/account-wrong.png"><img src="/img/pc/manual/account-wrong.png" width="640" height="410" style="max-width:min(100%,640px)" loading="lazy" alt="پاسخ به رمز عبور اشتباه."></a><figcaption>پاسخ به رمز عبور اشتباه.</figcaption></figure>
 <div class="tw"><table><thead><tr><th scope="col">پیام</th><th scope="col">چه کنید</th></tr></thead><tbody>
 <tr><td>ایمیل و رمز عبور با هم جور نیستند.</td><td>هر دو را بررسی کنید. اگر لازم بود از <strong>رمز عبور را فراموش کرده‌اید</strong> استفاده کنید</td></tr>
+<tr><td>حسابی که با <bdi dir="ltr">Google</bdi> وارد می‌شود اینجا رمز عبور ندارد. برگردید و <bdi dir="ltr">Google</bdi> را انتخاب کنید.</td><td><strong>ورود با <bdi dir="ltr">Google</bdi></strong> را بزنید</td></tr>
+<tr><td>ورود انجام نشد</td><td>به <bdi dir="ltr">ProSight</bdi> برگردید و دوباره امتحان کنید</td></tr>
 <tr><td>با این ایمیل از قبل حسابی هست. به‌جای آن وارد شوید.</td><td>وارد شوید یا رمز عبور تازه‌ای بگذارید</td></tr>
 <tr><td>این کد درست نیست. آخرین ایمیل را ببینید و دوباره امتحان کنید.</td><td>کد تازه‌ترین ایمیل را به کار ببرید</td></tr>
 <tr><td>این کد منقضی شده است. کد تازه‌ای بخواهید.</td><td><strong>فرستادن کد دیگر</strong></td></tr>
@@ -1615,7 +1619,7 @@
 <p>با اشتراک تازه، همه چیز همان‌طور که تنظیم کرده بودید برمی‌گردد.</p>
 </section>
 <section id="update" class="ch"><p class="crumb">نگهداری از <bdi dir="ltr">ProSight</bdi></p><h2>به‌روزرسانی</h2><p class="lede">به‌روزرسانی خودکار ندارد. نسخهٔ تازه را روی نسخهٔ قدیمی نصب کنید. دوربین‌ها، تنظیمات و ضبط‌ها می‌مانند.</p><h3 id="update--version">کدام نسخه را دارم؟</h3>
-<p>در برنامهٔ فارسی، انتهای نوار بالا در سمت چپ نوشته شده است، مثلاً <strong lang="en" dir="ltr"><bdi dir="ltr">v0.4.0</bdi></strong>. تازه‌ترین نسخه در صفحهٔ <a href="https://prosight.dimitec.ca/windows/"><bdi dir="ltr">ProSight</bdi> برای ویندوز</a> آمده است.</p>
+<p>در برنامهٔ فارسی، انتهای نوار بالا در سمت چپ نوشته شده است، مثلاً <strong lang="en" dir="ltr"><bdi dir="ltr">v0.5.0</bdi></strong>. تازه‌ترین نسخه در صفحهٔ <a href="https://prosight.dimitec.ca/windows/"><bdi dir="ltr">ProSight</bdi> برای ویندوز</a> آمده است.</p>
 <h3 id="update--steps">به‌روزرسانی</h3>
 <ol>
 <li>فایل نصب تازه را از همان صفحه دانلود کنید، و نه از جای دیگر.</li>
@@ -1765,6 +1769,7 @@
 <li>میکروفون را در دوربین روشن کنید، سپس دوربین را دوباره اضافه کنید.</li>
 <li>روی تصویر <strong>صدا خاموش</strong> را بزنید تا نوشتهٔ آن <strong>صدا روشن</strong> شود.</li>
 <li>برای ضبط‌ها، <strong>ضبط صدا</strong> باید تیک داشته باشد، در زمان ضبط هم.</li>
+<li>بعضی دوربین‌ها صدا را فقط به یک دستگاه می‌فرستند: دستگاهی که آخر از همه درخواست کرده است. اگر برنامهٔ تلفن در حال شنیدن باشد، <bdi dir="ltr">ProSight</bdi> ضبط تصویر را بدون صدا ادامه می‌دهد. پس از ۲ دقیقه دوباره صدا را درخواست می‌کند و سپس با فاصله‌های بیشتر.</li>
 </ul>
 <h3 id="camera-problems--ptz">دوربین نمی‌چرخد</h3>
 <ul>

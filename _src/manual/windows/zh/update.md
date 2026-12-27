@@ -3,7 +3,7 @@ d: 怎样更新 ProSight Windows 版：查看当前版本，下载新的安装�
 h1: 更新
 lede: 没有自动更新。请把新版本直接安装在旧版本之上。摄像头、设置和录像都会保留。
 ## version | 我用的是哪个版本？
-版本号在顶栏的最右边，例如 **v0.4.0**。最新版本请看 [ProSight Windows 版](https://prosight.dimitec.ca/windows/)页面。
+版本号在顶栏的最右边，例如 **v0.5.0**。最新版本请看 [ProSight Windows 版](https://prosight.dimitec.ca/windows/)页面。
 ## steps | 更新步骤
 1. 从这个页面下载新的安装程序，不要从其他地方下载。
 2. 打开安装程序。[Windows 的警告](install#warning)可能会再次出现。

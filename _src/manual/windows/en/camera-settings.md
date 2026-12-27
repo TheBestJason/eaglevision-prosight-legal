@@ -34,4 +34,4 @@ Open **Connection** at the end of the window.
 | The camera does not say that it can turn | It is a fixed camera, or its ONVIF user may not turn it |
 | Nothing is known yet | The camera has not answered so far. Check port, user name and password |
 ## not-here | What cannot be changed here
-In version 0.4.0 the RTSP addresses, the user name and the password cannot be changed after adding. If they change in the camera, [remove the camera and add it again](rename-or-remove-a-camera#new). Its earlier recordings stay.
+In version 0.5.0 the RTSP addresses, the user name and the password cannot be changed after adding. If they change in the camera, [remove the camera and add it again](rename-or-remove-a-camera#new). Its earlier recordings stay.

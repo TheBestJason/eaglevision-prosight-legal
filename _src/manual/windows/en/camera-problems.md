@@ -40,6 +40,7 @@ The camera sends whole pictures rarely. Set its distance between key frames to o
 - Switch the microphone on in the camera, then add the camera again.
 - Choose **Sound off** on the picture, so that it says **Sound on**.
 - For recordings, **Record sound** has to be ticked, also at the time of the recording.
+- Some cameras send their sound to one device only: the one that asked last. If the phone app is listening, ProSight goes on recording the picture without sound. It asks for the sound again after 2 minutes, then less and less often.
 ## ptz | The camera does not turn
 - Is **Move** missing? Set the ONVIF port and choose **Ask the camera again**. [Connection](camera-settings#connection)
 - The camera's ONVIF user needs the right to turn it.

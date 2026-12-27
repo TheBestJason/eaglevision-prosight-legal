@@ -1,7 +1,7 @@
 t: ProSight untuk Windows: panduan pengguna
 d: Cara memasang ProSight di PC, menambahkan kamera RTSP dan ONVIF, merekam, mencari kejadian, mengatur aturan keamanan dan penghitungan orang, serta melihat dari ponsel di rumah.
 h1: ProSight untuk Windows: panduan pengguna
-lede: Dari pemasangan sampai menghitung orang, langkah demi langkah. Untuk versi 0.4.0 (beta).
+lede: Dari pemasangan sampai menghitung orang, langkah demi langkah. Untuk versi 0.5.0 (beta).
 toc: Daftar isi
 plus: Plus
 intro: Program ini tersedia dalam bahasa Inggris, Tionghoa Sederhana, dan Persia; bahasanya dipilih di **Settings**. Tombol dan pengaturan ditulis tebal di sini dengan nama bahasa Inggrisnya. Bagian bertanda {P} memerlukan langganan ProSight Plus.
@@ -105,7 +105,7 @@ Di **Settings**, **Second copy**, rekaman yang memuat kejadian dan yang dilindun
 Jika folder jaringan meminta kata sandi, buka sekali di Windows Explorer dan biarkan Windows mengingatnya. Salinannya tidak dienkripsi dan tetap ada saat Anda menghapus aslinya.
 
 ## account | Akun dan langganan
-Anda tidak perlu akun untuk melihat dan merekam. Untuk langganan, buka **Account** dan masuk dengan akun yang Anda pakai di ProSight untuk Android. Langganan belum bisa dibeli di PC.
+Anda tidak perlu akun untuk melihat dan merekam. Untuk langganan, buka **Account** dan masuk dengan akun yang Anda pakai di ProSight untuk Android. Langganan belum bisa dibeli di PC. Jika di ponsel Anda masuk dengan Google, pilih **Sign in with Google**.
 - PC harus terhubung ke internet setidaknya setiap 14 hari untuk memastikan langganan.
 - Saat langganan berakhir, semua yang sudah direkam tetap ada dan bisa diputar serta diunduh.
 

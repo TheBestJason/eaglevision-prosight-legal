@@ -1,7 +1,7 @@
 t: Windows için ProSight: kullanım kılavuzu
 d: ProSight’ı bilgisayara kurma, RTSP ve ONVIF kamera ekleme, kayıt, olayları bulma, güvenlik kuralları ve kişi sayımı, evde telefondan izleme.
 h1: Windows için ProSight: kullanım kılavuzu
-lede: Kurulumdan kişi sayımına, adım adım. Sürüm 0.4.0 (beta) için.
+lede: Kurulumdan kişi sayımına, adım adım. Sürüm 0.5.0 (beta) için.
 toc: İçindekiler
 plus: Plus
 intro: Program İngilizce, Basitleştirilmiş Çince ve Farsça kullanılabilir; dil **Settings** altında seçilir. Düğmeler ve ayarlar burada İngilizce adlarıyla kalın yazılmıştır. {P} ile işaretli bölümler ProSight Plus aboneliği gerektirir.
@@ -105,7 +105,7 @@ Bu yalnızca ev ağınızda çalışır. Bunun için yönlendiricinizde bağlant
 Ağ klasörü parola istiyorsa onu Windows Gezgini’nde bir kez açın ve Windows’un hatırlamasına izin verin. Kopyalar şifreli değildir ve aslını sildiğinizde yerinde kalır.
 
 ## account | Hesap ve abonelik
-İzlemek ve kaydetmek için hesap gerekmez. Abonelik için **Account** sayfasını açın ve Android için ProSight’ta kullandığınız hesapla oturum açın. Bilgisayarda henüz satın alınamaz.
+İzlemek ve kaydetmek için hesap gerekmez. Abonelik için **Account** sayfasını açın ve Android için ProSight’ta kullandığınız hesapla oturum açın. Bilgisayarda henüz satın alınamaz. Telefonda Google ile oturum açıyorsanız **Sign in with Google** seçeneğini kullanın.
 - Aboneliğin doğrulanması için bilgisayarın en az 14 günde bir internete bağlanması gerekir.
 - Abonelik bitince kaydedilen her şey kalır; oynatılabilir ve indirilebilir.
 
