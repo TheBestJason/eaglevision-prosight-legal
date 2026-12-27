@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>افزودن دوربین با IP یا نشانی RTSP: ProSight برای ویندوز</title>
+<meta name="description" content="افزودن دوربین RTSP به رایانه با IP یا نشانی RTSP: اتصال با IP، پیدا کردن نشانی استریم با ProSight، آزمایش اتصال و معنی همهٔ پیام‌های خطا.">
+<link rel="canonical" href="https://prosight.dimitec.ca/fa/windows/manual/add-a-camera-by-address/">
+<link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/add-a-camera-by-address/">
+<link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/add-a-camera-by-address/">
+<link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/windows/manual/add-a-camera-by-address/">
+<link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/add-a-camera-by-address/">
+<meta property="og:title" content="افزودن دوربین با IP یا نشانی RTSP: ProSight برای ویندوز"><meta property="og:description" content="افزودن دوربین RTSP به رایانه با IP یا نشانی RTSP: اتصال با IP، پیدا کردن نشانی استریم با ProSight، آزمایش اتصال و معنی همهٔ پیام‌های خطا."><meta property="og:url" content="https://prosight.dimitec.ca/fa/windows/manual/add-a-camera-by-address/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"افزودن دوربین با نشانی","description":"افزودن دوربین RTSP به رایانه با IP یا نشانی RTSP: اتصال با IP، پیدا کردن نشانی استریم با ProSight، آزمایش اتصال و معنی همهٔ پیام‌های خطا.","url":"https://prosight.dimitec.ca/fa/windows/manual/add-a-camera-by-address/","inLanguage":"fa","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/fa/"},{"@type":"ListItem","position":2,"name":"ProSight برای ویندوز: راهنمای کاربر","item":"https://prosight.dimitec.ca/fa/windows/manual/"},{"@type":"ListItem","position":3,"name":"افزودن دوربین با نشانی","item":"https://prosight.dimitec.ca/fa/windows/manual/add-a-camera-by-address/"}]}]</script>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
+<meta name="theme-color" content="#0e3a35">
+<link rel="stylesheet" href="/dusk.css">
+</head><body class="is-pc">
+<div class="dusk inner">
+<!--top--><div class="top"><div class="wrap">
+  <a class="brand" href="/fa/"><img src="/img/icon.png" alt=""><bdi dir="ltr">ProSight</bdi></a>
+  <nav aria-label="Site"><a href="/fa/windows/manual/">راهنمای کاربر</a><a href="https://guides.dimitec.ca/fa/">راهنمای دوربین‌ها</a>
+    <details class="lang-menu"><summary aria-label="Language">🌐 فارسی</summary><ul><li><a href="/windows/manual/add-a-camera-by-address/" hreflang="en" lang="en" data-lang="en"><bdi dir="ltr">English</bdi></a></li><li><a href="/zh/windows/manual/add-a-camera-by-address/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/fa/windows/manual/add-a-camera-by-address/" hreflang="fa" lang="fa" data-lang="fa" aria-current="true">فارسی</a></li></ul></details>
+  </nav>
+</div></div><!--/top-->
+<div class="wrap first"><div class="say"><!--title--><p class="crumb"><a href="/fa/windows/manual/"><bdi dir="ltr">ProSight</bdi> برای ویندوز: راهنمای کاربر</a></p>
+<h1>افزودن دوربین با نشانی</h1>
+<p class="lede">سه راه برای دوربین‌هایی که در جست‌وجو پیدا نمی‌شوند: اتصال با <bdi dir="ltr">IP</bdi> از راه <bdi dir="ltr">ONVIF</bdi>، امتحان نشانی‌های رایج <bdi dir="ltr">RTSP</bdi> با خود <bdi dir="ltr">ProSight</bdi>، یا نوشتن نشانی <bdi dir="ltr">RTSP</bdi> به دست خودتان.</p><!--/title--></div><img class="house" src="/img/dusk/pc.svg" width="400" height="326" alt=""></div>
+</div><!--/dusk-->
+<div class="book wrap">
+<aside><details open><summary>فهرست</summary><p class="pt">شروع کار</p><ul><li><a href="/fa/windows/manual/requirements/">چه چیزهایی لازم دارید</a></li><li><a href="/fa/windows/manual/install/">نصب</a></li><li><a href="/fa/windows/manual/first-start/">اولین اجرا</a></li><li><a href="/fa/windows/manual/window-and-tray-icon/">پنجره و نماد کنار ساعت</a></li></ul>
+<p class="pt">دوربین‌ها</p><ul><li><a href="/fa/windows/manual/prepare-a-camera/">آماده کردن دوربین</a></li><li><a href="/fa/windows/manual/add-a-camera/">افزودن دوربین</a></li><li><a href="/fa/windows/manual/add-a-camera-by-address/" aria-current="page">افزودن دوربین با نشانی</a></li><li><a href="/fa/windows/manual/main-and-sub-stream/">استریم اصلی و فرعی</a></li><li><a href="/fa/windows/manual/camera-settings/">تنظیمات دوربین</a></li><li><a href="/fa/windows/manual/rename-or-remove-a-camera/">تغییر نام، حذف یا تعویض دوربین</a></li><li><a href="/fa/windows/manual/camera-events/">آنچه خود دوربین متوجه می‌شود</a></li><li><a href="/fa/windows/manual/covered-or-moved-camera/">وقتی دوربین پوشانده، جابه‌جا یا تار می‌شود</a></li></ul>
+<p class="pt">تماشای زنده</p><ul><li><a href="/fa/windows/manual/live-view/">نمای زنده</a></li><li><a href="/fa/windows/manual/layouts/">چیدمان، صفحه‌ها و ورق زدن خودکار</a></li><li><a href="/fa/windows/manual/zoom-sound-and-pictures/">زوم، صدا و ذخیرهٔ تصویر</a></li><li><a href="/fa/windows/manual/turn-a-camera/">چرخاندن دوربین <bdi dir="ltr">(PTZ)</bdi></a></li></ul>
+<p class="pt">ضبط</p><ul><li><a href="/fa/windows/manual/recording-modes/">دوربین چه وقت ضبط می‌کند</a></li><li><a href="/fa/windows/manual/recording-schedule/">ضبط طبق برنامهٔ زمانی</a></li><li><a href="/fa/windows/manual/movement/">حرکت: حساسیت و ثانیه‌ها</a></li><li><a href="/fa/windows/manual/storage-space/">فضای دیسک</a></li><li><a href="/fa/windows/manual/keep-recordings/">ضبط‌ها چه مدت می‌مانند</a></li><li><a href="/fa/windows/manual/several-disks/">چند دیسک</a></li><li><a href="/fa/windows/manual/second-copy/">نسخهٔ دوم</a></li><li><a href="/fa/windows/manual/recording-files/">فایل‌های ضبط</a></li></ul>
+<p class="pt">پیدا کردن ضبط‌ها</p><ul><li><a href="/fa/windows/manual/playback/">بازپخش</a></li><li><a href="/fa/windows/manual/timeline/">خط زمان</a></li><li><a href="/fa/windows/manual/export-a-clip/">خروجی گرفتن از کلیپ</a></li><li><a href="/fa/windows/manual/protect-and-delete/">محافظت و حذف ضبط‌ها</a></li><li><a href="/fa/windows/manual/events/">رویدادها</a></li><li><a href="/fa/windows/manual/problems/">مشکلات</a></li><li><a href="/fa/windows/manual/notifications/">اعلان‌ها</a></li></ul>
+<p class="pt">انسان، خودرو و حیوان</p><ul><li><a href="/fa/windows/manual/detection/">انسان، خودرو و حیوان</a></li><li><a href="/fa/windows/manual/detection-model/">معمولی یا دقیق‌تر</a></li><li><a href="/fa/windows/manual/graphics-chip/">استفاده از تراشهٔ گرافیک</a></li></ul>
+<p class="pt">قوانین امنیتی و شمارش</p><ul><li><a href="/fa/windows/manual/security-rules/">قوانین امنیتی</a></li><li><a href="/fa/windows/manual/zone/">ناحیه</a></li><li><a href="/fa/windows/manual/line/">خط</a></li><li><a href="/fa/windows/manual/staying-too-long/">ماندن بیش از حد</a></li><li><a href="/fa/windows/manual/no-parking-zone/">پارک ممنوع</a></li><li><a href="/fa/windows/manual/too-many-people/">ازدحام</a></li><li><a href="/fa/windows/manual/counting-line/">خط شمارش</a></li><li><a href="/fa/windows/manual/counting-page/">صفحهٔ شمارش</a></li></ul>
+<p class="pt">تماشا از دستگاه‌های دیگر خانه</p><ul><li><a href="/fa/windows/manual/network-viewing/">تماشا از دستگاه‌های دیگر خانه</a></li><li><a href="/fa/windows/manual/network-users/">نام‌ها، رمزهای عبور و دسترسی‌ها</a></li><li><a href="/fa/windows/manual/view-on-a-phone/">روی گوشی یا تبلت</a></li></ul>
+<p class="pt">حساب و اشتراک</p><ul><li><a href="/fa/windows/manual/account/">حساب</a></li><li><a href="/fa/windows/manual/subscription/">اشتراک</a></li></ul>
+<p class="pt">نگهداری از <bdi dir="ltr">ProSight</bdi></p><ul><li><a href="/fa/windows/manual/update/">به‌روزرسانی</a></li><li><a href="/fa/windows/manual/move-to-another-pc/">انتقال به رایانه یا دیسک دیگر</a></li><li><a href="/fa/windows/manual/uninstall/">حذف نصب</a></li><li><a href="/fa/windows/manual/files-and-log/">فایل‌ها، گزارش برنامه و پورت‌های شبکه</a></li></ul>
+<p class="pt">کمک</p><ul><li><a href="/fa/windows/manual/camera-problems/">مشکلات دوربین</a></li><li><a href="/fa/windows/manual/recording-problems/">مشکلات ضبط</a></li><li><a href="/fa/windows/manual/network-and-account-problems/">مشکلات شبکه و حساب</a></li><li><a href="/fa/windows/manual/settings-reference/">همهٔ تنظیمات، پیش‌فرض‌ها و محدودیت‌ها</a></li><li><a href="/fa/windows/manual/keyboard-and-mouse/">صفحه‌کلید و ماوس</a></li><li><a href="/fa/windows/manual/glossary/">واژه‌نامه</a></li></ul></details></aside>
+<main class="manual"><!--title was here-->
+<nav class="here" aria-label="در این صفحه"><p>در این صفحه</p><ul><li><a href="#find-ip">پیدا کردن نشانی دوربین</a></li><li><a href="#ip">اتصال با <bdi dir="ltr">IP</bdi> از راه <bdi dir="ltr">ONVIF</bdi></a></li><li><a href="#find-url">نشانی <bdi dir="ltr">RTSP</bdi> را <bdi dir="ltr">ProSight</bdi> پیدا کند</a></li><li><a href="#url">نوشتن نشانی <bdi dir="ltr">RTSP</bdi></a></li><li><a href="#test">آزمایش اتصال</a></li><li><a href="#recorder">دوربین‌های پشت یک دستگاه ضبط دیگر</a></li></ul></nav>
+<h2 id="find-ip">پیدا کردن نشانی دوربین</h2>
+<p>فهرست دستگاه‌های متصل را در روتر ببینید، یا اطلاعات دستگاه را در برنامهٔ سازنده. نشانی چیزی شبیه <code>192.168.1.57</code> است.</p>
+<h2 id="ip">اتصال با <bdi dir="ltr">IP</bdi> از راه <bdi dir="ltr">ONVIF</bdi></h2>
+<ol>
+<li>در <strong>افزودن دوربین</strong>، بخش <strong>جست‌وجو در شبکه</strong>، سطر <strong>دوربین شما در فهرست نیست؟</strong> را پیدا کنید.</li>
+<li>نشانی را بنویسید. پورت 80 است، مگر اینکه تنظیمات دوربین چیز دیگری نشان دهد. 8000، 8080 و 2020 هم رایج‌اند.</li>
+<li><strong>اتصال با <bdi dir="ltr">IP</bdi></strong> را بزنید، نام کاربری و رمز عبور را وارد کنید و با <strong>گرفتن استریم‌ها</strong> مثل <a href="/fa/windows/manual/add-a-camera/#sign-in">افزودن دوربین</a> ادامه دهید.</li>
+</ol>
+<h2 id="find-url">نشانی <bdi dir="ltr">RTSP</bdi> را <bdi dir="ltr">ProSight</bdi> پیدا کند</h2>
+<ol>
+<li>بخش <strong>وارد کردن نشانی <bdi dir="ltr">RTSP</bdi></strong> را باز کنید.</li>
+<li>نامی بگذارید و نام کاربری و رمز عبور دوربین را وارد کنید.</li>
+<li>نشانی دوربین را کنار <strong>نشانی را نمی‌دانید؟</strong> بنویسید و <strong>پیدا کردن نشانی استریم</strong> را بزنید.</li>
+</ol>
+<figure class="shot"><a href="/img/pc/manual/add-by-address.png"><img src="/img/pc/manual/add-by-address.png" width="620" height="849" style="max-width:min(100%,360px)" loading="lazy" alt="بخش افزودن دوربین بدون ONVIF."></a><figcaption>بخش افزودن دوربین بدون <bdi dir="ltr">ONVIF</bdi>.</figcaption></figure>
+<p><bdi dir="ltr">ProSight</bdi> تا 24 نشانی رایج را روی پورت 554 امتحان می‌کند و از نشانی‌های سازندهٔ محتمل شروع می‌کند. این کار تا حدود 45 ثانیه طول می‌کشد. اگر یکی جواب بدهد، خانه‌های استریم اصلی و فرعی پر می‌شوند.</p>
+<figure class="shot"><a href="/img/pc/manual/find-stream.png"><img src="/img/pc/manual/find-stream.png" width="620" height="1035" style="max-width:min(100%,360px)" loading="lazy" alt="نشانی پیدا شد، همراه با مراحل تنظیم مربوط به این نوع دوربین."></a><figcaption>نشانی پیدا شد، همراه با مراحل تنظیم مربوط به این نوع دوربین.</figcaption></figure>
+<p>گاهی کادری بالای این بخش‌ها می‌گوید دوربین احتمالاً چیست: <strong>مطمئن</strong>، <strong>محتمل</strong> یا <strong>نامطمئن</strong>. <strong>چرا این‌طور فکر می‌کنیم</strong> دلیل‌ها را فهرست می‌کند و <strong>مراحل تنظیم</strong> می‌گوید <bdi dir="ltr">RTSP</bdi> یا <bdi dir="ltr">ONVIF</bdi> را در محصولات این سازنده چطور روشن کنید. آن را فقط یک راهنمایی بدانید. ممکن است اشتباه باشد.</p>
+<div class="tw"><table><thead><tr><th scope="col">پیام</th><th scope="col">معنی</th></tr></thead><tbody>
+<tr><td>استریم از نوع … پیدا شد</td><td>درست کار کرد. اندازه و استریم فرعی هم آمده است</td></tr>
+<tr><td>همهٔ مسیرها نام کاربری یا رمز عبور را رد کردند</td><td>دوربین پاسخ می‌دهد، اما نام کاربری یا رمز عبور اشتباه است</td></tr>
+<tr><td>… پس از … تلاش دیگر پاسخ نداد</td><td>دوربین تعداد تلاش‌ها را محدود می‌کند. یک دقیقه صبر کنید و دوباره امتحان کنید</td></tr>
+<tr><td>هیچ مسیر <bdi dir="ltr">RTSP</bdi> شناخته‌شده‌ای جواب نداد</td><td>شاید <bdi dir="ltr">RTSP</bdi> خاموش باشد یا نشانی غیرمعمول باشد. دفترچهٔ راهنمای دوربین را ببینید</td></tr>
+</tbody></table></div>
+<h2 id="url">نوشتن نشانی <bdi dir="ltr">RTSP</bdi></h2>
+<p>آن را در <strong>نشانی <bdi dir="ltr">RTSP</bdi> استریم اصلی</strong> بنویسید. با <code>rtsp://</code> شروع می‌شود و شبیه <code>rtsp://192.168.1.50:554/Streaming/Channels/101</code> است. بخش پس از پورت در هر سازنده فرق می‌کند. <a href="https://guides.dimitec.ca/fa/">راهنمای دوربین‌ها</a> آن را برای برندهای زیادی آورده است. نشانی‌هایی که با <code>rtsps://</code> شروع می‌شوند هم پذیرفته می‌شوند.</p>
+<p><strong>نشانی <bdi dir="ltr">RTSP</bdi> استریم فرعی</strong> اختیاری است. اگر دوربین آن را دارد، واردش کنید: برای تشخیص حرکت به کار می‌رود و کار رایانه را بسیار کمتر می‌کند.</p>
+<p>نام کاربری و رمز عبور را می‌توانید در دو خانهٔ خودشان بنویسید، یا داخل نشانی به شکل <code>rtsp://user:password@192.168.1.50/…</code>. در حالت دوم <bdi dir="ltr">ProSight</bdi> آن‌ها را از نشانی برمی‌دارد و جداگانه نگه می‌دارد.</p>
+<h2 id="test">آزمایش اتصال</h2>
+<p><strong>آزمایش اتصال</strong> استریم اصلی را باز می‌کند و تا 12 ثانیه منتظر می‌ماند.</p>
+<figure class="shot"><a href="/img/pc/manual/password-refused.png"><img src="/img/pc/manual/password-refused.png" width="598" height="143" style="max-width:min(100%,598px)" loading="lazy" alt="دوربین پاسخ می‌دهد، اما رمز عبور را نمی‌پذیرد."></a><figcaption>دوربین پاسخ می‌دهد، اما رمز عبور را نمی‌پذیرد.</figcaption></figure>
+<div class="tw"><table><thead><tr><th scope="col">پیام</th><th scope="col">چه کنید</th></tr></thead><tbody>
+<tr><td>وصل شد</td><td>همه چیز درست است. <strong>افزودن دوربین</strong> را بزنید</td></tr>
+<tr><td>دوربین نام کاربری یا رمز عبور را رد کرد (401).</td><td>نام کاربری و رمز عبور را بررسی کنید. اگر چند بار امتحان کرده‌اید چند دقیقه صبر کنید</td></tr>
+<tr><td>دوربین به این کاربر اجازه نداد (403).</td><td>این کاربر وجود دارد اما اجازهٔ تماشا ندارد. در دوربین به او اجازه بدهید یا کاربر دیگری به کار ببرید</td></tr>
+<tr><td>دوربین به‌موقع پاسخ نداد.</td><td>نشانی اشتباه است، دوربین خاموش است، یا برنامه‌های زیادی به آن وصل‌اند</td></tr>
+<tr><td>در این نشانی به دوربین نرسید.</td><td>نشانی را بررسی کنید، و اینکه رایانه و دوربین در یک شبکه باشند</td></tr>
+<tr><td>این مسیر <bdi dir="ltr">RTSP</bdi> در دوربین پیدا نشد (404).</td><td>شاید نشانی دستگاه و رمز عبور درست باشد، اما بخش پس از پورت اشتباه است</td></tr>
+<tr><td>ویدئویی پیدا نشد</td><td>نشانی کار می‌کند اما تصویری ندارد</td></tr>
+<tr><td>نشانی دوربین با <bdi dir="ltr">rtsp://</bdi> شروع می‌شود</td><td>چیز دیگری نوشته شده است، مثلاً نشانی یک وب‌سایت</td></tr>
+</tbody></table></div>
+<p><strong>افزودن دوربین</strong> بدون آزمایش موفق هم کار می‌کند. در این صورت <bdi dir="ltr">ProSight</bdi> مدام تلاش می‌کند وصل شود. این برای وقتی خوب است که دوربین فعلاً خاموش است.</p>
+<h2 id="recorder">دوربین‌های پشت یک دستگاه ضبط دیگر</h2>
+<p>بسیاری از دستگاه‌های ضبط، هر یک از دوربین‌هایشان را با نشانی <bdi dir="ltr">RTSP</bdi> و شمارهٔ کانال در اختیار می‌گذارند. هر کانال را به‌صورت یک دوربین جداگانه، با نشانی و رمز عبور دستگاه ضبط، اضافه کنید.</p>
+
+<nav class="pn"><a class="prev" href="/fa/windows/manual/add-a-camera/"><span>قبلی</span>افزودن دوربین</a><a class="next" href="/fa/windows/manual/main-and-sub-stream/"><span>بعدی</span>استریم اصلی و فرعی</a></nav></main></div>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector("aside details").open=false</script>
+<footer><div class="wrap">
+  <div>© 2026 <a href="https://www.dimitec.ca/"><bdi dir="ltr">Dimitec Technologies Inc.</bdi></a> · <a href="mailto:support@dimitec.ca"><bdi dir="ltr">support@dimitec.ca</bdi></a></div>
+  <div><a href="/privacy.html">حریم خصوصی</a> · <a href="/terms.html">شرایط استفاده</a></div>
+</div></footer>
+</body></html>

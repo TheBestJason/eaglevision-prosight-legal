@@ -36,6 +36,8 @@ Below, a line shows how long a picture takes and how many of the last pictures h
 - Switch detection off for cameras that do not need it.
 - Lower the [sensitivity](movement#sensitivity) of cameras that always see movement.
 Recording always comes first. A picture for which there is no time is skipped, and that moment is kept as movement.
+## not-working | When it does not work at all
+Detection needs the Visual C++ runtime from Microsoft. If this PC does not have it, or only an old version, ProSight says so on the **Settings** page and in the settings of the camera. Install it from [Microsoft](https://aka.ms/vc14/vc_redist.x64.exe) and start ProSight again. Recording works without it.
 ## how | How it works
 - It looks at the small stream of the camera, twice a second, and only while something moves. [Some rules](security-rules#still) also need looks at things that stand still.
 - When several cameras see movement at once, they take turns.

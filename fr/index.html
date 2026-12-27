@@ -39,10 +39,13 @@ var L=navigator.languages||[navigator.language||""];
 for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(b==="zh")b="zh-hans";if(alt[b]){go(b);return}}
 }catch(e){}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"EagleVision ProSight","alternateName":"ProSight","operatingSystem":"Android 8.0+","applicationCategory":"MultimediaApplication","applicationSubCategory":"IP camera viewer","inLanguage":"fr","description":"ProSight est une visionneuse Android pour les caméras RTSP et ONVIF que vous avez déjà : Reolink, Amcrest, Hikvision, Dahua et 41 marques au total. Jusqu'à huit caméras, son en direct, interphone bidirectionnel et alertes de mouvement, gratuit et sans publicité.","url":"https://prosight.dimitec.ca/fr/","image":"https://prosight.dimitec.ca/img/feature.jpg","installUrl":"https://play.google.com/store/apps/details?id=com.dimitec.prosight","downloadUrl":"https://play.google.com/store/apps/details?id=com.dimitec.prosight","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/","email":"support@dimitec.ca"}}</script>
+<meta name="theme-color" content="#0e3a35">
+<link rel="stylesheet" href="/dusk.css">
 </head>
-<body>
+<body class="is-phone">
 
-<div class="top"><div class="wrap">
+<div class="dusk front">
+<!--top--><div class="top"><div class="wrap">
   <a class="brand" href="./"><img src="../img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site">
     <a href="windows/">Windows</a>
@@ -53,10 +56,8 @@ for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(
     <a href="https://www.dimitec.ca/press">Presse</a>
     <details class="lang-menu"><summary aria-label="Language">🌐 Français</summary><ul><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="./" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="../fa/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
   </nav>
-</div></div>
-
-<main>
-<div class="hero"><div class="wrap">
+</div></div><!--/top-->
+<!--title--><div class="hero"><div class="wrap">
   <div>
     <p class="eyebrow">EagleVision ProSight · pour Android</p>
     <h1>Les caméras IP que vous avez déjà, sur un seul écran.</h1>
@@ -72,7 +73,11 @@ for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(
     <img src="../img/8grid.jpg" width="1200" height="600" alt="ProSight affichant huit vues de caméra, nommées CH1 à CH8, sur un téléphone Android">
     <figcaption>Écran de l'application. Les images affichées dans les vues de caméra sont des photos d'illustration.</figcaption>
   </figure>
-</div></div>
+</div></div><!--/title-->
+</div><!--/dusk-->
+
+<main>
+<!--title was here-->
 
 <section id="old-device"><div class="wrap narrow">
   <h2>Transformez votre ancien téléphone ou tablette Android en centre de surveillance</h2>

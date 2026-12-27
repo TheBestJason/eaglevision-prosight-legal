@@ -6,18 +6,26 @@
 <link rel="canonical" href="https://prosight.dimitec.ca/zh/windows/manual/security-rules/">
 <link rel="alternate" hreflang="en" href="https://prosight.dimitec.ca/windows/manual/security-rules/">
 <link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/manual/security-rules/">
+<link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/windows/manual/security-rules/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/manual/security-rules/">
 <meta property="og:title" content="监控区域、警戒线和提醒：ProSight Windows 版"><meta property="og:description" content="在 ProSight Windows 版的摄像头画面上画安防规则：六种规则、怎样画和保存、设定日期和时间，以及多条规则怎样一起起作用。"><meta property="og:url" content="https://prosight.dimitec.ca/zh/windows/manual/security-rules/">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"安防规则","description":"在 ProSight Windows 版的摄像头画面上画安防规则：六种规则、怎样画和保存、设定日期和时间，以及多条规则怎样一起起作用。","url":"https://prosight.dimitec.ca/zh/windows/manual/security-rules/","inLanguage":"zh-Hans","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProSight","item":"https://prosight.dimitec.ca/zh/"},{"@type":"ListItem","position":2,"name":"ProSight Windows 版使用说明书","item":"https://prosight.dimitec.ca/zh/windows/manual/"},{"@type":"ListItem","position":3,"name":"安防规则","item":"https://prosight.dimitec.ca/zh/windows/manual/security-rules/"}]}]</script>
 <link rel="icon" href="/img/icon.png">
 <link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/manual.css">
-</head><body>
-<div class="top"><div class="wrap">
+<meta name="theme-color" content="#0e3a35">
+<link rel="stylesheet" href="/dusk.css">
+</head><body class="is-pc">
+<div class="dusk inner">
+<!--top--><div class="top"><div class="wrap">
   <a class="brand" href="/zh/"><img src="/img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="/zh/windows/manual/">使用说明书</a><a href="https://guides.dimitec.ca/zh/">摄像头设置指南</a>
-    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/windows/manual/security-rules/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/windows/manual/security-rules/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li></ul></details>
+    <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/windows/manual/security-rules/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/windows/manual/security-rules/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li><li><a href="/fa/windows/manual/security-rules/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
   </nav>
-</div></div>
+</div></div><!--/top-->
+<div class="wrap first"><div class="say"><!--title--><p class="crumb"><a href="/zh/windows/manual/">ProSight Windows 版使用说明书</a></p>
+<h1>安防规则</h1>
+<p class="lede">在摄像头画面上画出区域和线，并设定在那里谁算数、什么时候算数。</p><!--/title--></div><img class="house" src="/img/dusk/pc.svg" width="400" height="326" alt=""></div>
+</div><!--/dusk-->
 <div class="book wrap">
 <aside><details open><summary>目录</summary><p class="pt">开始使用</p><ul><li><a href="/zh/windows/manual/requirements/">需要准备什么</a></li><li><a href="/zh/windows/manual/install/">安装</a></li><li><a href="/zh/windows/manual/first-start/">第一次启动</a></li><li><a href="/zh/windows/manual/window-and-tray-icon/">窗口和时钟旁的图标</a></li></ul>
 <p class="pt">摄像头</p><ul><li><a href="/zh/windows/manual/prepare-a-camera/">准备摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera/">添加摄像头</a></li><li><a href="/zh/windows/manual/add-a-camera-by-address/">按地址添加摄像头</a></li><li><a href="/zh/windows/manual/main-and-sub-stream/">主码流和子码流</a></li><li><a href="/zh/windows/manual/camera-settings/">摄像头的设置</a></li><li><a href="/zh/windows/manual/rename-or-remove-a-camera/">重命名、移除或更换摄像头</a></li><li><a href="/zh/windows/manual/camera-events/">摄像头自己发现的情况</a></li><li><a href="/zh/windows/manual/covered-or-moved-camera/">摄像头被遮挡、移动或失焦时</a></li></ul>
@@ -30,9 +38,7 @@
 <p class="pt">账号和订阅</p><ul><li><a href="/zh/windows/manual/account/">账号</a></li><li><a href="/zh/windows/manual/subscription/">订阅</a></li></ul>
 <p class="pt">维护 ProSight</p><ul><li><a href="/zh/windows/manual/update/">更新</a></li><li><a href="/zh/windows/manual/move-to-another-pc/">换到另一台电脑或硬盘</a></li><li><a href="/zh/windows/manual/uninstall/">卸载</a></li><li><a href="/zh/windows/manual/files-and-log/">文件、日志和网络端口</a></li></ul>
 <p class="pt">帮助</p><ul><li><a href="/zh/windows/manual/camera-problems/">摄像头问题</a></li><li><a href="/zh/windows/manual/recording-problems/">录像问题</a></li><li><a href="/zh/windows/manual/network-and-account-problems/">网络和账号问题</a></li><li><a href="/zh/windows/manual/settings-reference/">所有设置、默认值和范围</a></li><li><a href="/zh/windows/manual/keyboard-and-mouse/">键盘和鼠标</a></li><li><a href="/zh/windows/manual/glossary/">术语表</a></li></ul></details></aside>
-<main class="manual"><p class="crumb"><a href="/zh/windows/manual/">ProSight Windows 版使用说明书</a></p>
-<h1>安防规则</h1>
-<p class="lede">在摄像头画面上画出区域和线，并设定在那里谁算数、什么时候算数。</p>
+<main class="manual"><!--title was here-->
 <nav class="here" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#kinds">六种规则</a></li><li><a href="#draw">画一条规则</a></li><li><a href="#settings">每条规则都有的设置</a></li><li><a href="#times">只在某些时间生效</a></li><li><a href="#feet">怎样判断位置</a></li><li><a href="#together">多条规则怎样一起起作用</a></li><li><a href="#still">静止的目标</a></li><li><a href="#recorded">会录下什么</a></li><li><a href="#moved">移动摄像头后要重新画</a></li></ul></nav>
 <p> <span class="plus">Plus</span> 本章介绍的功能需要 ProSight 订阅。</p>
 <p class="notice">规则告诉你摄像头看到了什么。它不是报警系统，也不知道什么是允许的。它会犯与<a href="/zh/windows/manual/detection/">识别</a>相同的错误。</p>

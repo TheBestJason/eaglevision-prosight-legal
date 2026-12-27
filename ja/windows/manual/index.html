@@ -34,16 +34,21 @@ for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(
 }catch(e){}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Windows版 ProSight：取扱説明書","description":"ProSightのPCへのインストール、RTSP・ONVIFカメラの追加、録画、イベントの検索、セキュリティルールと人数カウント、家の中でスマートフォンから見る方法。","url":"https://prosight.dimitec.ca/ja/windows/manual/","inLanguage":"ja","dateModified":"2026-12-26","about":{"@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
 <style>.manual h2{margin-top:2.75rem;scroll-margin-top:1rem}.manual h3{margin:1.5rem 0 .25rem}.manual li{margin:.4rem 0}.manual ol,.manual ul{padding-left:1.4rem}.manual .shot{margin:1.25rem 0}.manual .shot img{max-width:100%;height:auto}.plus{font-size:.72rem;font-weight:600;border:1px solid var(--line);border-radius:1rem;padding:.05rem .5rem;color:var(--muted);white-space:nowrap;vertical-align:middle}.toc{columns:2 16rem;list-style:none;padding:0!important}@media print{.top,footer{display:none}}</style>
-</head><body>
-<div class="top"><div class="wrap">
+<meta name="theme-color" content="#0e3a35">
+<link rel="stylesheet" href="/dusk.css">
+</head><body class="is-pc">
+<div class="dusk inner">
+<!--top--><div class="top"><div class="wrap">
   <a class="brand" href="../../../ja/"><img src="../../../img/icon.png" alt="">ProSight</a>
   <nav aria-label="Site"><a href="../../../ja/">Android</a><a href="../">Windows</a><a href="../../../ja/faq/">よくある質問</a><a href="https://guides.dimitec.ca/ja/">カメラ設定ガイド</a>
     <details class="lang-menu"><summary aria-label="Language">🌐 日本語</summary><ul><li><a href="../../../de/windows/manual/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../../fr/windows/manual/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../../es/windows/manual/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../../it/windows/manual/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../../nl/windows/manual/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../../pl/windows/manual/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../../tr/windows/manual/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../../ja/windows/manual/" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li><li><a href="../../../ko/windows/manual/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../../id/windows/manual/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../../pt-br/windows/manual/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li></ul></details>
   </nav>
-</div></div>
+</div></div><!--/top-->
+<div class="wrap first"><div class="say"><!--title--><h1>Windows版 ProSight：取扱説明書</h1>
+<p class="lede">インストールから人数カウントまで、順を追って説明します。バージョン 0.4.0（ベータ）用。</p><!--/title--></div><img class="house" src="/img/dusk/pc.svg" width="400" height="326" alt=""></div>
+</div><!--/dusk-->
 <main><section><div class="wrap narrow manual">
-<h1>Windows版 ProSight：取扱説明書</h1>
-<p class="lede">インストールから人数カウントまで、順を追って説明します。バージョン 0.4.0（ベータ）用。</p>
+<!--title was here-->
 <p class="notice">画面表示は英語、簡体字中国語、ペルシア語に対応し、<strong lang="en">Settings</strong> で選べます。ここではボタンや設定の名前を英語表示のとおりに太字で記載しています。 <span class="plus">Plus</span> の付いた項目には ProSight Plus のサブスクリプションが必要です。</p>
 <p><strong>目次</strong></p>
 <ul class="toc"><li><a href="#install">インストールと起動</a></li><li><a href="#add">カメラを追加する</a></li><li><a href="#live">ライブ映像を見る</a></li><li><a href="#record">録画する内容を選ぶ</a></li><li><a href="#space">ディスクの容量</a></li><li><a href="#playback">録画を探して保存する</a></li><li><a href="#events">イベントと問題</a></li><li><a href="#detect">人・車両・動物</a></li><li><a href="#rules">セキュリティルール</a></li><li><a href="#count">人数を数える</a></li><li><a href="#network">家の中でスマートフォンから見る</a></li><li><a href="#copy">二重保存</a></li><li><a href="#account">アカウントとサブスクリプション</a></li><li><a href="#update">更新と削除</a></li><li><a href="#help">うまくいかないとき</a></li></ul>
