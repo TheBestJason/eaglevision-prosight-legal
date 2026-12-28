@@ -4,7 +4,7 @@ h1: ProSight untuk Windows: panduan pengguna
 lede: Dari pemasangan sampai menghitung orang, langkah demi langkah. Untuk versi 0.7.0 (beta).
 toc: Daftar isi
 plus: Plus
-intro: Program ini tersedia dalam 14 bahasa, termasuk bahasa Indonesia; bahasanya dipilih di **Settings**. Tombol dan pengaturan ditulis tebal di sini dengan nama yang dipakai di program. Gambar menampilkan versi bahasa Inggris. Bagian bertanda {P} memerlukan langganan ProSight Plus.
+intro: Program ini tersedia dalam 14 bahasa, termasuk bahasa Indonesia; bahasanya dipilih di **Settings**. Tombol dan pengaturan ditulis tebal di sini dengan nama yang dipakai di program. Gambar menampilkan versi bahasa Inggris. Bagian bertanda {P} memerlukan Pro.
 back: Tentang ProSight untuk Windows
 
 ## install | Memasang dan memulai
@@ -105,7 +105,7 @@ Di **Settings**, **Second copy**, rekaman yang memuat kejadian dan yang dilindun
 Jika folder jaringan meminta kata sandi, buka sekali di Windows Explorer dan biarkan Windows mengingatnya. Salinannya tidak dienkripsi dan tetap ada saat Anda menghapus aslinya.
 
 ## account | Akun dan langganan
-Anda tidak perlu akun untuk melihat dan merekam. Untuk langganan, buka **Account** dan masuk dengan akun yang Anda pakai di ProSight untuk Android. Langganan belum bisa dibeli di PC. Jika di ponsel Anda masuk dengan Google, pilih **Sign in with Google**.
+Anda tidak perlu akun untuk melihat dan merekam. Jika Anda berlangganan di ProSight untuk Android sebelum 28 Desember 2026, langganan itu juga berlaku di PC: buka **Account** dan masuk dengan akun yang sama. Langganan Android yang dibeli mulai hari itu hanya berlaku untuk ponsel. Pro untuk PC belum dijual untuk umum. Jika di ponsel Anda masuk dengan Google, pilih **Sign in with Google**.
 - PC harus terhubung ke internet setidaknya setiap 14 hari untuk memastikan langganan.
 - Saat langganan berakhir, semua yang sudah direkam tetap ada dan bisa diputar serta diunduh.
 
@@ -129,6 +129,6 @@ Lihat di **Events**, **Problems**. Sering kali PC sedang tidur atau kamera tidak
 ### Ponsel tidak bisa membuka halaman
 Ponsel dan PC harus berada di jaringan yang sama, dan firewall harus mengizinkan Node.js di jaringan privat.
 ### Langganan tidak dikenali
-Masuk di PC dengan akun yang sama seperti di ponsel, lalu pilih **Check again** di **Account**.
+Masuk di PC dengan akun yang sama seperti di ponsel, lalu pilih **Check again** di **Account**. Langganan Android yang dibeli mulai 28 Desember 2026 hanya berlaku untuk ponsel.
 ### Masih belum berfungsi
 Kirim email ke [support@dimitec.ca](mailto:support@dimitec.ca) dengan model kamera dan apa yang Anda lihat. Berkas lognya %LOCALAPPDATA%\EagleVision ProSight\prosight.log. Isinya bisa memuat nama dan alamat kamera Anda, jadi periksa dulu sebelum mengirimnya.

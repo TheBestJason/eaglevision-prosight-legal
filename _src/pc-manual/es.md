@@ -4,7 +4,7 @@ h1: ProSight para Windows: manual de uso
 lede: De la instalación al conteo de personas, paso a paso. Para la versión 0.7.0 (beta).
 toc: Contenido
 plus: Plus
-intro: El programa está en 14 idiomas, también en español; el idioma se elige en **Settings**. Los botones y ajustes aparecen aquí en negrita, con el nombre que tienen en el programa. Las imágenes muestran la versión en inglés. Lo marcado con {P} necesita la suscripción ProSight Plus.
+intro: El programa está en 14 idiomas, también en español; el idioma se elige en **Settings**. Los botones y ajustes aparecen aquí en negrita, con el nombre que tienen en el programa. Las imágenes muestran la versión en inglés. Lo marcado con {P} necesita Pro.
 back: Acerca de ProSight para Windows
 
 ## install | Instalar y empezar
@@ -105,7 +105,7 @@ En **Settings**, **Second copy**, las grabaciones con eventos y las protegidas s
 Si la carpeta de red pide contraseña, ábrela una vez en el Explorador de Windows y deja que Windows la recuerde. Las copias no están cifradas y permanecen cuando borras el original.
 
 ## account | Cuenta y suscripción
-No necesitas cuenta para ver y grabar. Para la suscripción, abre **Account** e inicia sesión con la cuenta que usas en ProSight para Android. Todavía no se puede comprar en el PC. Si en el teléfono inicias sesión con Google, elige **Sign in with Google**.
+No necesitas cuenta para ver y grabar. Si te suscribiste en ProSight para Android antes del 28 de diciembre de 2026, esa suscripción también funciona en el PC: abre **Account** e inicia sesión con la misma cuenta. Una suscripción de Android contratada desde ese día cubre solo el teléfono. Pro para PC todavía no está a la venta para todos. Si en el teléfono inicias sesión con Google, elige **Sign in with Google**.
 - El PC tiene que conectarse a internet al menos cada 14 días para confirmar la suscripción.
 - Cuando termina, todo lo grabado se queda y se puede reproducir y descargar.
 
@@ -129,6 +129,6 @@ Mira en **Events**, **Problems**. A menudo el PC estaba suspendido o la cámara 
 ### El teléfono no abre la página
 El teléfono y el PC deben estar en la misma red, y el firewall debe permitir Node.js en redes privadas.
 ### No reconoce la suscripción
-Inicia sesión en el PC con la misma cuenta que en el teléfono y elige **Check again** en **Account**.
+Inicia sesión en el PC con la misma cuenta que en el teléfono y elige **Check again** en **Account**. Una suscripción de Android contratada desde el 28 de diciembre de 2026 cubre solo el teléfono.
 ### Sigue sin funcionar
 Escribe a [support@dimitec.ca](mailto:support@dimitec.ca) con el modelo de la cámara y lo que ves. El registro es %LOCALAPPDATA%\EagleVision ProSight\prosight.log. Puede contener nombres y direcciones de tus cámaras, así que revísalo antes de enviarlo.

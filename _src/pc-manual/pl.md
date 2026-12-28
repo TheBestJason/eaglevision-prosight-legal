@@ -4,7 +4,7 @@ h1: ProSight dla Windows: instrukcja obsługi
 lede: Krok po kroku, od instalacji po liczenie osób. Dla wersji 0.7.0 (beta).
 toc: Spis treści
 plus: Plus
-intro: Program działa w 14 językach, także po polsku; język wybiera się w **Settings**. Przyciski i ustawienia podajemy tu pogrubione, pod nazwami z programu. Obrazy pokazują wersję angielską. To, co oznaczono {P}, wymaga subskrypcji ProSight Plus.
+intro: Program działa w 14 językach, także po polsku; język wybiera się w **Settings**. Przyciski i ustawienia podajemy tu pogrubione, pod nazwami z programu. Obrazy pokazują wersję angielską. To, co oznaczono {P}, wymaga Pro.
 back: O programie ProSight dla Windows
 
 ## install | Instalacja i uruchomienie
@@ -105,7 +105,7 @@ W **Settings**, **Second copy** nagrania ze zdarzeniami i nagrania chronione są
 Jeśli folder sieciowy wymaga hasła, otwórz go raz w Eksploratorze Windows i pozwól systemowi je zapamiętać. Kopie nie są szyfrowane i zostają, gdy usuniesz oryginał.
 
 ## account | Konto i subskrypcja
-Do oglądania i nagrywania konto nie jest potrzebne. Aby skorzystać z subskrypcji, otwórz **Account** i zaloguj się na konto używane w ProSight na Androida. Na komputerze nie można jej jeszcze kupić. Jeśli na telefonie logujesz się przez Google, wybierz **Sign in with Google**.
+Do oglądania i nagrywania konto nie jest potrzebne. Jeśli subskrypcja w ProSight na Androida została wykupiona przed 28 grudnia 2026, działa także na komputerze: otwórz **Account** i zaloguj się na to samo konto. Subskrypcja z Androida kupiona od tego dnia obejmuje tylko telefon. Pro na komputer nie jest jeszcze w ogólnej sprzedaży. Jeśli na telefonie logujesz się przez Google, wybierz **Sign in with Google**.
 - Komputer musi połączyć się z internetem co najmniej raz na 14 dni, aby potwierdzić subskrypcję.
 - Gdy się skończy, wszystko, co nagrano, zostaje i można to odtwarzać i pobierać.
 
@@ -129,6 +129,6 @@ Zajrzyj do **Events**, **Problems**. Często komputer był uśpiony albo kamera 
 ### Telefon nie otwiera strony
 Telefon i komputer muszą być w tej samej sieci, a zapora musi zezwalać programowi Node.js w sieciach prywatnych.
 ### Subskrypcja nie jest rozpoznawana
-Zaloguj się na komputerze na to samo konto co w telefonie, a potem wybierz **Check again** w **Account**.
+Zaloguj się na komputerze na to samo konto co w telefonie, a potem wybierz **Check again** w **Account**. Subskrypcja z Androida kupiona od 28 grudnia 2026 obejmuje tylko telefon.
 ### Nadal nie działa
 Napisz na [support@dimitec.ca](mailto:support@dimitec.ca), podając model kamery i to, co widzisz. Dziennik to %LOCALAPPDATA%\EagleVision ProSight\prosight.log. Może zawierać nazwy i adresy Twoich kamer, więc przejrzyj go przed wysłaniem.

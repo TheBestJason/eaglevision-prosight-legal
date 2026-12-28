@@ -4,7 +4,7 @@ h1: ProSight para Windows: manual do usuário
 lede: Da instalação à contagem de pessoas, passo a passo. Para a versão 0.7.0 (beta).
 toc: Conteúdo
 plus: Plus
-intro: O programa está em 14 idiomas, também em português do Brasil; o idioma é escolhido em **Settings**. Botões e configurações aparecem aqui em negrito, com o nome que têm no programa. As imagens mostram a versão em inglês. O que está marcado com {P} precisa da assinatura ProSight Plus.
+intro: O programa está em 14 idiomas, também em português do Brasil; o idioma é escolhido em **Settings**. Botões e configurações aparecem aqui em negrito, com o nome que têm no programa. As imagens mostram a versão em inglês. O que está marcado com {P} precisa do Pro.
 back: Sobre o ProSight para Windows
 
 ## install | Instalar e começar
@@ -105,7 +105,7 @@ Em **Settings**, **Second copy**, as gravações com eventos e as protegidas sã
 Se a pasta de rede pedir senha, abra-a uma vez no Explorador do Windows e deixe o Windows lembrar. As cópias não são criptografadas e continuam lá quando você apaga o original.
 
 ## account | Conta e assinatura
-Você não precisa de conta para ver e gravar. Para a assinatura, abra **Account** e entre com a conta que usa no ProSight para Android. Ainda não dá para comprar no PC. Se no celular você entra com o Google, escolha **Sign in with Google**.
+Você não precisa de conta para ver e gravar. Se você assinou no ProSight para Android antes de 28 de dezembro de 2026, essa assinatura também funciona no PC: abra **Account** e entre com a mesma conta. Uma assinatura do Android feita a partir desse dia vale só para o celular. O Pro para PC ainda não está à venda para todos. Se no celular você entra com o Google, escolha **Sign in with Google**.
 - O PC precisa se conectar à internet pelo menos a cada 14 dias para confirmar a assinatura.
 - Quando ela termina, tudo o que foi gravado continua lá e pode ser reproduzido e baixado.
 
@@ -129,6 +129,6 @@ Veja em **Events**, **Problems**. Muitas vezes o PC estava suspenso ou a câmera
 ### O celular não abre a página
 O celular e o PC precisam estar na mesma rede, e o firewall precisa permitir o Node.js em redes privadas.
 ### A assinatura não é reconhecida
-Entre no PC com a mesma conta do celular e escolha **Check again** em **Account**.
+Entre no PC com a mesma conta do celular e escolha **Check again** em **Account**. Uma assinatura do Android feita a partir de 28 de dezembro de 2026 vale só para o celular.
 ### Ainda não funciona
 Escreva para [support@dimitec.ca](mailto:support@dimitec.ca) com o modelo da câmera e o que você vê. O registro é %LOCALAPPDATA%\EagleVision ProSight\prosight.log. Ele pode conter nomes e endereços das suas câmeras, então revise antes de enviar.

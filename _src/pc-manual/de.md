@@ -4,7 +4,7 @@ h1: ProSight für Windows: Anleitung
 lede: Schritt für Schritt, von der Installation bis zur Personenzählung. Für Version 0.7.0 (Beta).
 toc: Inhalt
 plus: Plus
-intro: Das Programm gibt es in 14 Sprachen, auch auf Deutsch; du wählst die Sprache unter **Settings**. Schaltflächen und Einstellungen stehen hier fett, mit den Namen aus dem Programm. Die Bilder zeigen die englische Fassung. Was mit {P} markiert ist, gehört zum ProSight-Plus-Abo.
+intro: Das Programm gibt es in 14 Sprachen, auch auf Deutsch; du wählst die Sprache unter **Settings**. Schaltflächen und Einstellungen stehen hier fett, mit den Namen aus dem Programm. Die Bilder zeigen die englische Fassung. Was mit {P} markiert ist, gehört zu Pro.
 back: Über ProSight für Windows
 
 ## install | Installieren und starten
@@ -105,7 +105,7 @@ Unter **Settings**, **Second copy** werden Aufnahmen mit Ereignissen und geschü
 Braucht der Netzwerkordner ein Passwort, öffne ihn einmal im Windows-Explorer und lass Windows es speichern. Die Kopien sind nicht verschlüsselt und bleiben, wenn du das Original löschst.
 
 ## account | Konto und Abo
-Zum Ansehen und Aufnehmen brauchst du kein Konto. Für das Abo öffne **Account** und melde dich mit dem Konto an, das du in ProSight für Android nutzt. Am PC kann man es noch nicht kaufen. Wenn du dich am Handy mit Google anmeldest, wähle **Sign in with Google**.
+Zum Ansehen und Aufnehmen brauchst du kein Konto. Wenn du in ProSight für Android vor dem 28. Dezember 2026 ein Abo abgeschlossen hast, gilt es auch am PC: Öffne **Account** und melde dich mit demselben Konto an. Ein Android-Abo ab diesem Tag gilt nur für das Handy. Pro für den PC ist noch nicht allgemein erhältlich. Wenn du dich am Handy mit Google anmeldest, wähle **Sign in with Google**.
 - Der PC muss mindestens alle 14 Tage ins Internet, um das Abo zu bestätigen.
 - Wenn es endet, bleibt alles Aufgenommene da und kann abgespielt und heruntergeladen werden.
 
@@ -129,6 +129,6 @@ Sieh unter **Events**, **Problems** nach. Oft war der PC im Energiesparmodus ode
 ### Das Handy kann die Seite nicht öffnen
 Handy und PC müssen im selben Netzwerk sein, und die Firewall muss Node.js in privaten Netzwerken erlauben.
 ### Das Abo wird nicht erkannt
-Melde dich am PC mit demselben Konto an wie auf dem Handy und wähle dann **Check again** unter **Account**.
+Melde dich am PC mit demselben Konto an wie auf dem Handy und wähle dann **Check again** unter **Account**. Ein Android-Abo ab dem 28. Dezember 2026 gilt nur für das Handy.
 ### Es klappt immer noch nicht
 Schreib an [support@dimitec.ca](mailto:support@dimitec.ca), mit dem Modell der Kamera und dem, was du siehst. Das Protokoll ist %LOCALAPPDATA%\EagleVision ProSight\prosight.log. Es kann Namen und Adressen deiner Kameras enthalten, also sieh es durch, bevor du es schickst.

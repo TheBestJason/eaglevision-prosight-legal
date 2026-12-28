@@ -4,7 +4,7 @@ h1: Windows용 ProSight: 사용 설명서
 lede: 설치부터 인원 계수까지 단계별로 설명합니다. 버전 0.7.0(베타)용입니다.
 toc: 목차
 plus: Plus
-intro: 프로그램은 한국어를 포함한 14개 언어로 쓸 수 있으며 **Settings**에서 고릅니다. 버튼과 설정은 프로그램에 나오는 이름으로 굵게 적었습니다. 그림은 영어 화면입니다. {P} 표시가 있는 부분은 ProSight Plus 구독이 필요합니다.
+intro: 프로그램은 한국어를 포함한 14개 언어로 쓸 수 있으며 **Settings**에서 고릅니다. 버튼과 설정은 프로그램에 나오는 이름으로 굵게 적었습니다. 그림은 영어 화면입니다. {P} 표시가 있는 부분은 Pro가 필요합니다.
 back: Windows용 ProSight 소개
 
 ## install | 설치와 시작
@@ -105,7 +105,7 @@ back: Windows용 ProSight 소개
 네트워크 폴더에 비밀번호가 필요하면 Windows 탐색기에서 한 번 열고 Windows가 기억하게 하세요. 사본은 암호화되지 않으며 원본을 지워도 남습니다.
 
 ## account | 계정과 구독
-보고 녹화하는 데에는 계정이 필요 없습니다. 구독을 쓰려면 **Account** 페이지를 열고 Android용 ProSight에서 쓰는 계정으로 로그인하세요. PC에서는 아직 구매할 수 없습니다. 휴대전화에서 Google로 로그인한다면 **Sign in with Google**을 선택하세요.
+보고 녹화하는 데에는 계정이 필요 없습니다. 2026년 12월 28일 전에 Android용 ProSight에서 구독했다면 그 구독은 PC에서도 쓸 수 있습니다. **Account** 페이지를 열고 같은 계정으로 로그인하세요. 그날부터 구매한 Android 구독은 휴대폰에서만 쓸 수 있습니다. PC용 Pro는 아직 일반 판매를 하지 않습니다. 휴대전화에서 Google로 로그인한다면 **Sign in with Google**을 선택하세요.
 - 구독 확인을 위해 PC가 적어도 14일에 한 번은 인터넷에 연결되어야 합니다.
 - 구독이 끝나도 녹화한 것은 모두 남으며 재생하고 내려받을 수 있습니다.
 
@@ -129,6 +129,6 @@ back: Windows용 ProSight 소개
 ### 휴대폰에서 페이지가 열리지 않습니다
 휴대폰과 PC가 같은 네트워크에 있어야 하고, 방화벽이 개인 네트워크에서 Node.js를 허용해야 합니다.
 ### 구독이 인식되지 않습니다
-PC에서 휴대폰과 같은 계정으로 로그인한 다음 **Account** 페이지에서 **Check again** 버튼을 누르세요.
+PC에서 휴대폰과 같은 계정으로 로그인한 다음 **Account** 페이지에서 **Check again** 버튼을 누르세요. 2026년 12월 28일부터 구매한 Android 구독은 휴대폰에서만 쓸 수 있습니다.
 ### 그래도 안 됩니다
 카메라 모델과 증상을 [support@dimitec.ca](mailto:support@dimitec.ca) 주소로 보내 주세요. 로그 파일은 %LOCALAPPDATA%\EagleVision ProSight\prosight.log 입니다. 카메라 이름과 주소가 들어 있을 수 있으니 보내기 전에 살펴보세요.

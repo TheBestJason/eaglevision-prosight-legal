@@ -1,11 +1,11 @@
 t: Subscription states and offline use: ProSight for Windows
 d: How the ProSight subscription works on a PC: using one from Android, what each state means, how long it works offline, and what stays when it has ended.
 h1: Subscription
-lede: One subscription for ProSight on this PC and on Android. This chapter says how the PC knows about it, and what happens when it ends.
+lede: How the PC knows what you have bought, and what happens when it ends.
 What needs the subscription is marked {P} in this manual.
 ![needs-subscription.png] In the program, a line like this says that a function belongs to the subscription.
 ## use | Use a subscription from Android
-It cannot be bought on a PC yet. If you have one in ProSight for Android:
+It cannot be bought on a PC by everybody yet. If you subscribed in ProSight for Android **before 28 December 2026**, that subscription covers the PC too. One bought from that day on covers the phone only. To use yours on the PC:
 1. Open **Account** on the PC.
 2. Sign in with **the same account** as in the Android app.
 3. If the page does not say **Active** after a moment, choose **Check again**.

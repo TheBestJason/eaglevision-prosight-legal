@@ -4,7 +4,7 @@ h1: ProSight pour Windows : mode d’emploi
 lede: De l’installation au comptage de personnes, étape par étape. Pour la version 0.7.0 (bêta).
 toc: Sommaire
 plus: Plus
-intro: Le logiciel existe en 14 langues, dont le français ; la langue se choisit dans **Settings**. Les boutons et réglages sont écrits ici en gras, avec leur nom dans le logiciel. Les images montrent la version anglaise. Ce qui porte la mention {P} fait partie de l’abonnement ProSight Plus.
+intro: Le logiciel existe en 14 langues, dont le français ; la langue se choisit dans **Settings**. Les boutons et réglages sont écrits ici en gras, avec leur nom dans le logiciel. Les images montrent la version anglaise. Ce qui porte la mention {P} fait partie de Pro.
 back: À propos de ProSight pour Windows
 
 ## install | Installer et démarrer
@@ -105,7 +105,7 @@ Sous **Settings**, **Second copy**, les enregistrements avec événements et ceu
 Si le dossier réseau demande un mot de passe, ouvrez-le une fois dans l’Explorateur Windows et laissez Windows le retenir. Les copies ne sont pas chiffrées, et elles restent quand vous supprimez l’original.
 
 ## account | Compte et abonnement
-Aucun compte n’est nécessaire pour regarder et enregistrer. Pour l’abonnement, ouvrez **Account** et connectez-vous avec le compte que vous utilisez dans ProSight pour Android. Il ne peut pas encore être acheté sur le PC. Si vous vous connectez avec Google sur le téléphone, choisissez **Sign in with Google**.
+Aucun compte n’est nécessaire pour regarder et enregistrer. Si vous vous êtes abonné dans ProSight pour Android avant le 28 décembre 2026, cet abonnement fonctionne aussi sur le PC : ouvrez **Account** et connectez-vous avec le même compte. Un abonnement Android pris à partir de ce jour ne couvre que le téléphone. Pro pour le PC n’est pas encore en vente pour tous. Si vous vous connectez avec Google sur le téléphone, choisissez **Sign in with Google**.
 - Le PC doit accéder à Internet au moins tous les 14 jours pour confirmer l’abonnement.
 - Quand il prend fin, tout ce qui a été enregistré reste et peut être lu et téléchargé.
 
@@ -129,6 +129,6 @@ Regardez sous **Events**, **Problems**. Souvent, le PC était en veille ou la ca
 ### Le téléphone n’ouvre pas la page
 Le téléphone et le PC doivent être sur le même réseau, et le pare-feu doit autoriser Node.js sur les réseaux privés.
 ### L’abonnement n’est pas reconnu
-Connectez-vous sur le PC avec le même compte que sur le téléphone, puis choisissez **Check again** sous **Account**.
+Connectez-vous sur le PC avec le même compte que sur le téléphone, puis choisissez **Check again** sous **Account**. Un abonnement Android pris à partir du 28 décembre 2026 ne couvre que le téléphone.
 ### Cela ne marche toujours pas
 Écrivez à [support@dimitec.ca](mailto:support@dimitec.ca) avec le modèle de la caméra et ce que vous voyez. Le journal est %LOCALAPPDATA%\EagleVision ProSight\prosight.log. Il peut contenir les noms et adresses de vos caméras : relisez-le avant de l’envoyer.

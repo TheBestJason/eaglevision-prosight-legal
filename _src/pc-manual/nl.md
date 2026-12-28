@@ -4,7 +4,7 @@ h1: ProSight voor Windows: handleiding
 lede: Van installeren tot personen tellen, stap voor stap. Voor versie 0.7.0 (bèta).
 toc: Inhoud
 plus: Plus
-intro: Het programma is er in 14 talen, ook in het Nederlands; je kiest de taal onder **Settings**. Knoppen en instellingen staan hier vet, met de naam die ze in het programma hebben. De afbeeldingen tonen de Engelse versie. Wat met {P} is gemarkeerd, hoort bij het ProSight Plus-abonnement.
+intro: Het programma is er in 14 talen, ook in het Nederlands; je kiest de taal onder **Settings**. Knoppen en instellingen staan hier vet, met de naam die ze in het programma hebben. De afbeeldingen tonen de Engelse versie. Wat met {P} is gemarkeerd, hoort bij Pro.
 back: Over ProSight voor Windows
 
 ## install | Installeren en starten
@@ -105,7 +105,7 @@ Onder **Settings**, **Second copy** worden opnamen met gebeurtenissen en bescher
 Vraagt de netwerkmap om een wachtwoord, open hem dan één keer in Windows Verkenner en laat Windows het onthouden. De kopieën zijn niet versleuteld en blijven staan als je het origineel verwijdert.
 
 ## account | Account en abonnement
-Om te kijken en op te nemen heb je geen account nodig. Open voor het abonnement **Account** en log in met het account dat je in ProSight voor Android gebruikt. Op de pc is het nog niet te koop. Log je op je telefoon in met Google, kies dan **Sign in with Google**.
+Om te kijken en op te nemen heb je geen account nodig. Heb je vóór 28 december 2026 een abonnement genomen in ProSight voor Android, dan werkt dat ook op de pc: open **Account** en log in met hetzelfde account. Een Android-abonnement vanaf die dag geldt alleen voor de telefoon. Pro voor de pc is nog niet algemeen te koop. Log je op je telefoon in met Google, kies dan **Sign in with Google**.
 - De pc moet minstens elke 14 dagen internet hebben om het abonnement te bevestigen.
 - Als het stopt, blijft alles wat is opgenomen bestaan en kun je het afspelen en downloaden.
 
@@ -129,6 +129,6 @@ Kijk onder **Events**, **Problems**. Vaak stond de pc in slaapstand of was de ca
 ### De telefoon kan de pagina niet openen
 Telefoon en pc moeten in hetzelfde netwerk zitten, en de firewall moet Node.js toestaan op privénetwerken.
 ### Het abonnement wordt niet herkend
-Log op de pc in met hetzelfde account als op de telefoon en kies dan **Check again** onder **Account**.
+Log op de pc in met hetzelfde account als op de telefoon en kies dan **Check again** onder **Account**. Een Android-abonnement vanaf 28 december 2026 geldt alleen voor de telefoon.
 ### Het werkt nog steeds niet
 Mail naar [support@dimitec.ca](mailto:support@dimitec.ca) met het model van de camera en wat je ziet. Het logboek is %LOCALAPPDATA%\EagleVision ProSight\prosight.log. Er kunnen namen en adressen van je camera’s in staan, dus kijk het na voordat je het verstuurt.

@@ -4,7 +4,7 @@ h1: ProSight for Windows: user manual
 lede: From installing to counting people, step by step. For version 0.7.0 (beta).
 toc: Contents
 plus: Plus
-intro: The program speaks the 14 languages of this website; you choose in **Settings**. Buttons and settings are given here in bold. Parts marked {P} need the ProSight Plus subscription.
+intro: The program speaks the 14 languages of this website; you choose in **Settings**. Buttons and settings are given here in bold. Parts marked {P} need Pro.
 back: About ProSight for Windows
 
 ## install | Install and start
@@ -105,7 +105,7 @@ Under **Settings**, **Second copy**, recordings with events and protected ones a
 If the network folder needs a password, open it once in Windows Explorer and let Windows remember it. The copies are not encrypted, and they stay when you delete the original.
 
 ## account | Account and subscription
-You need no account to watch and record. For the subscription, open **Account** and sign in with the account you use in ProSight for Android. It cannot be bought on the PC yet. If you sign in with Google on the phone, choose **Sign in with Google**.
+You need no account to watch and record. If you subscribed in ProSight for Android before 28 December 2026, that subscription works on the PC too: open **Account** and sign in with the same account. An Android subscription bought from that day on covers the phone only. Pro for the PC is not on general sale yet. If you sign in with Google on the phone, choose **Sign in with Google**.
 - The PC has to reach the internet at least every 14 days to confirm the subscription.
 - When it ends, everything recorded stays and can be played and downloaded.
 
@@ -129,6 +129,6 @@ Look under **Events**, **Problems**. Often the PC was asleep or the camera was n
 ### The phone cannot open the page
 Phone and PC have to be in the same network, and the firewall has to allow Node.js on private networks.
 ### The subscription is not recognised
-Sign in on the PC with the same account as on the phone, then choose **Check again** under **Account**.
+Sign in on the PC with the same account as on the phone, then choose **Check again** under **Account**. An Android subscription bought on or after 28 December 2026 covers the phone only.
 ### It still does not work
 Write to [support@dimitec.ca](mailto:support@dimitec.ca) with the camera’s model and what you see. The log is %LOCALAPPDATA%\EagleVision ProSight\prosight.log. It can contain names and addresses of your cameras, so look through it before you send it.

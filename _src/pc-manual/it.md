@@ -4,7 +4,7 @@ h1: ProSight per Windows: manuale d’uso
 lede: Dall’installazione al conteggio delle persone, passo dopo passo. Per la versione 0.7.0 (beta).
 toc: Indice
 plus: Plus
-intro: Il programma è in 14 lingue, anche in italiano; la lingua si sceglie in **Settings**. Pulsanti e impostazioni sono riportati qui in grassetto, con il nome che hanno nel programma. Le immagini mostrano la versione inglese. Ciò che è segnato con {P} richiede l’abbonamento ProSight Plus.
+intro: Il programma è in 14 lingue, anche in italiano; la lingua si sceglie in **Settings**. Pulsanti e impostazioni sono riportati qui in grassetto, con il nome che hanno nel programma. Le immagini mostrano la versione inglese. Ciò che è segnato con {P} richiede Pro.
 back: Informazioni su ProSight per Windows
 
 ## install | Installare e avviare
@@ -105,7 +105,7 @@ In **Settings**, **Second copy**, le registrazioni con eventi e quelle protette 
 Se la cartella di rete chiede una password, aprila una volta in Esplora file e lascia che Windows la ricordi. Le copie non sono cifrate e restano quando elimini l’originale.
 
 ## account | Account e abbonamento
-Per guardare e registrare non serve un account. Per l’abbonamento apri **Account** e accedi con l’account che usi in ProSight per Android. Non si può ancora acquistare sul PC. Se sul telefono accedi con Google, scegli **Sign in with Google**.
+Per guardare e registrare non serve un account. Se ti sei abbonato in ProSight per Android prima del 28 dicembre 2026, quell’abbonamento funziona anche sul PC: apri **Account** e accedi con lo stesso account. Un abbonamento Android acquistato da quel giorno in poi vale solo per il telefono. Pro per PC non è ancora in vendita per tutti. Se sul telefono accedi con Google, scegli **Sign in with Google**.
 - Il PC deve collegarsi a internet almeno ogni 14 giorni per confermare l’abbonamento.
 - Quando finisce, tutto ciò che è stato registrato resta e si può riprodurre e scaricare.
 
@@ -129,6 +129,6 @@ Guarda in **Events**, **Problems**. Spesso il PC era in sospensione o la telecam
 ### Il telefono non apre la pagina
 Telefono e PC devono essere sulla stessa rete, e il firewall deve consentire Node.js sulle reti private.
 ### L’abbonamento non viene riconosciuto
-Accedi sul PC con lo stesso account del telefono, poi scegli **Check again** in **Account**.
+Accedi sul PC con lo stesso account del telefono, poi scegli **Check again** in **Account**. Un abbonamento Android acquistato dal 28 dicembre 2026 in poi vale solo per il telefono.
 ### Non funziona ancora
 Scrivi a [support@dimitec.ca](mailto:support@dimitec.ca) indicando il modello della telecamera e che cosa vedi. Il registro è %LOCALAPPDATA%\EagleVision ProSight\prosight.log. Può contenere nomi e indirizzi delle tue telecamere, quindi controllalo prima di inviarlo.
