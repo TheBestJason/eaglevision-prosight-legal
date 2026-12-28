@@ -22,7 +22,7 @@ It cannot be bought on a PC yet. If you have one in ProSight for Android:
 | The subscription has ended. Your recordings are still here to play and download. | See [below](#ended) |
 | The subscription has not been confirmed for a while. | Connect to the internet and choose **Check again** |
 | A gift from us until … | Days we gave you. Nothing is charged and nothing renews |
-| The subscription is active. / There is no active subscription on this account. | The answer to **Check again** |
+| Pro is on. / This account has nothing that covers this PC. | The answer to **Check again** |
 | The clock on this PC is behind. | Set the right date in Windows, or connect to the internet |
 | The stored subscription could not be verified. | Choose **Check again** |
 ## offline | Without internet

@@ -1,7 +1,7 @@
 t: ProSight für Windows: Anleitung
 d: ProSight auf dem PC installieren, RTSP- und ONVIF-Kameras hinzufügen, aufnehmen, Ereignisse finden, Sicherheitsregeln und Personenzählung einrichten und zu Hause vom Handy aus zusehen.
 h1: ProSight für Windows: Anleitung
-lede: Schritt für Schritt, von der Installation bis zur Personenzählung. Für Version 0.6.0 (Beta).
+lede: Schritt für Schritt, von der Installation bis zur Personenzählung. Für Version 0.7.0 (Beta).
 toc: Inhalt
 plus: Plus
 intro: Das Programm gibt es in 14 Sprachen, auch auf Deutsch; du wählst die Sprache unter **Settings**. Schaltflächen und Einstellungen stehen hier fett, mit den Namen aus dem Programm. Die Bilder zeigen die englische Fassung. Was mit {P} markiert ist, gehört zum ProSight-Plus-Abo.
