@@ -105,7 +105,7 @@ Bu yalnızca ev ağınızda çalışır. Bunun için yönlendiricinizde bağlant
 Ağ klasörü parola istiyorsa onu Windows Gezgini’nde bir kez açın ve Windows’un hatırlamasına izin verin. Kopyalar şifreli değildir ve aslını sildiğinizde yerinde kalır.
 
 ## account | Hesap ve abonelik
-İzlemek ve kaydetmek için hesap gerekmez. Android için ProSight’ta 28 Aralık 2026 tarihinden önce abone olduysanız bu abonelik bilgisayarda da geçerlidir: **Account** sayfasını açın ve aynı hesapla oturum açın. Bu tarihten itibaren alınan Android abonelikleri yalnızca telefonu kapsar. Bilgisayar için Pro henüz genel satışta değil. Telefonda Google ile oturum açıyorsanız **Sign in with Google** seçeneğini kullanın.
+İzlemek ve kaydetmek için hesap gerekmez. Android için ProSight’ta 28 Aralık 2026 tarihinden önce abone olduysanız bu abonelik bilgisayarda da geçerlidir: **Account** sayfasını açın ve aynı hesapla oturum açın. Bu tarihten itibaren alınan Android abonelikleri yalnızca telefonu kapsar. Pro’yu programda **Account** sayfasından da satın alabilirsiniz: yıllık olarak, bilgisayarınız ve Android telefonunuz için; ya da tek ödemeyle, yalnızca bilgisayarınız için. Fiyatı, varsa vergisiyle birlikte, ödemeden önce kendi para biriminizde görürsünüz. Telefonda Google ile oturum açıyorsanız **Sign in with Google** seçeneğini kullanın.
 - Aboneliğin doğrulanması için bilgisayarın en az 14 günde bir internete bağlanması gerekir.
 - Abonelik bitince kaydedilen her şey kalır; oynatılabilir ve indirilebilir.
 

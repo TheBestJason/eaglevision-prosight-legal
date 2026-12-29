@@ -105,7 +105,7 @@ Unter **Settings**, **Second copy** werden Aufnahmen mit Ereignissen und geschü
 Braucht der Netzwerkordner ein Passwort, öffne ihn einmal im Windows-Explorer und lass Windows es speichern. Die Kopien sind nicht verschlüsselt und bleiben, wenn du das Original löschst.
 
 ## account | Konto und Abo
-Zum Ansehen und Aufnehmen brauchst du kein Konto. Wenn du in ProSight für Android vor dem 28. Dezember 2026 ein Abo abgeschlossen hast, gilt es auch am PC: Öffne **Account** und melde dich mit demselben Konto an. Ein Android-Abo ab diesem Tag gilt nur für das Handy. Pro für den PC ist noch nicht allgemein erhältlich. Wenn du dich am Handy mit Google anmeldest, wähle **Sign in with Google**.
+Zum Ansehen und Aufnehmen brauchst du kein Konto. Wenn du in ProSight für Android vor dem 28. Dezember 2026 ein Abo abgeschlossen hast, gilt es auch am PC: Öffne **Account** und melde dich mit demselben Konto an. Ein Android-Abo ab diesem Tag gilt nur für das Handy. Du kannst Pro auch im Programm unter **Account** kaufen: jährlich, für deinen PC und dein Android-Handy, oder einmalig bezahlt, nur für deinen PC. Vor dem Bezahlen siehst du den Preis in deiner Währung, mit allen Steuern. Wenn du dich am Handy mit Google anmeldest, wähle **Sign in with Google**.
 - Der PC muss mindestens alle 14 Tage ins Internet, um das Abo zu bestätigen.
 - Wenn es endet, bleibt alles Aufgenommene da und kann abgespielt und heruntergeladen werden.
 

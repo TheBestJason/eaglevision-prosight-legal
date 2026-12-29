@@ -105,7 +105,7 @@ W **Settings**, **Second copy** nagrania ze zdarzeniami i nagrania chronione są
 Jeśli folder sieciowy wymaga hasła, otwórz go raz w Eksploratorze Windows i pozwól systemowi je zapamiętać. Kopie nie są szyfrowane i zostają, gdy usuniesz oryginał.
 
 ## account | Konto i subskrypcja
-Do oglądania i nagrywania konto nie jest potrzebne. Jeśli subskrypcja w ProSight na Androida została wykupiona przed 28 grudnia 2026, działa także na komputerze: otwórz **Account** i zaloguj się na to samo konto. Subskrypcja z Androida kupiona od tego dnia obejmuje tylko telefon. Pro na komputer nie jest jeszcze w ogólnej sprzedaży. Jeśli na telefonie logujesz się przez Google, wybierz **Sign in with Google**.
+Do oglądania i nagrywania konto nie jest potrzebne. Jeśli subskrypcja w ProSight na Androida została wykupiona przed 28 grudnia 2026, działa także na komputerze: otwórz **Account** i zaloguj się na to samo konto. Subskrypcja z Androida kupiona od tego dnia obejmuje tylko telefon. Pro można też kupić w programie, w sekcji **Account**: na rok, na komputer i telefon z Androidem, albo z jednorazową opłatą, tylko na komputer. Przed zapłatą zobaczysz cenę w swojej walucie, z ewentualnym podatkiem. Jeśli na telefonie logujesz się przez Google, wybierz **Sign in with Google**.
 - Komputer musi połączyć się z internetem co najmniej raz na 14 dni, aby potwierdzić subskrypcję.
 - Gdy się skończy, wszystko, co nagrano, zostaje i można to odtwarzać i pobierać.
 

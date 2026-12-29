@@ -33,7 +33,7 @@ en: {
   subH: 'With and without a subscription',
   subP: 'Without an account you can watch and record up to 4 cameras, with movement, people and vehicle detection, the event list and playback. Recordings are kept for 3 days. ProSight Pro adds:',
   sub: ['Up to 32 cameras, and recordings kept for as long as you choose', 'Security rules and people counting', 'Viewing from other devices at home, and a second copy on another disk', 'Schedules, notices when something moves, several cameras played together, and exact clips', 'A more accurate detection model, and detection on the graphics chip', 'Several disks, limits for each camera, and more screen layouts'],
-  subE: 'If you subscribed in ProSight for Android before 28 December 2026, that subscription works on the PC too: sign in with the same account. An Android subscription bought from that day on covers the phone only. Pro for the PC is not on general sale yet.',
+  subE: 'If you subscribed in ProSight for Android before 28 December 2026, that subscription works on the PC too: sign in with the same account. An Android subscription bought from that day on covers the phone only. You can also buy Pro in the program, under Account: by the year, for your PC and your Android phone, or paid once, for your PC only. You see the price in your currency, with any tax, before you pay.',
   needH: 'What you need, and what it will not do',
   need: [
     'A 64-bit PC with Windows 10 or 11 that stays on and awake. When it sleeps, nothing is recorded.',
@@ -77,7 +77,7 @@ de: {
   subH: 'Mit und ohne Abo',
   subP: 'Ohne Konto kannst du bis zu 4 Kameras ansehen und aufzeichnen, mit Erkennung von Bewegung, Personen und Fahrzeugen, Ereignisliste und Wiedergabe. Aufnahmen bleiben 3 Tage. ProSight Pro ergänzt:',
   sub: ['Bis zu 32 Kameras, und Aufnahmen bleiben so lange, wie du willst', 'Sicherheitsregeln und Personenzählung', 'Ansehen auf anderen Geräten zu Hause und eine zweite Kopie auf einer anderen Festplatte', 'Zeitpläne, Hinweise bei Bewegung, mehrere Kameras gleichzeitig abspielen und genaue Clips', 'Ein genaueres Erkennungsmodell und Erkennung auf dem Grafikchip', 'Mehrere Festplatten, Grenzen je Kamera und weitere Bildschirmaufteilungen'],
-  subE: 'Wenn du in ProSight für Android vor dem 28. Dezember 2026 ein Abo abgeschlossen hast, gilt es auch am PC: Melde dich mit demselben Konto an. Ein Android-Abo ab diesem Tag gilt nur für das Handy. Pro für den PC ist noch nicht allgemein erhältlich.',
+  subE: 'Wenn du in ProSight für Android vor dem 28. Dezember 2026 ein Abo abgeschlossen hast, gilt es auch am PC: Melde dich mit demselben Konto an. Ein Android-Abo ab diesem Tag gilt nur für das Handy. Du kannst Pro auch im Programm unter „Konto“ kaufen: jährlich, für deinen PC und dein Android-Handy, oder einmalig bezahlt, nur für deinen PC. Vor dem Bezahlen siehst du den Preis in deiner Währung, mit allen Steuern.',
   needH: 'Was du brauchst, und was es nicht kann',
   need: [
     'Einen 64-Bit-PC mit Windows 10 oder 11, der eingeschaltet und wach bleibt. Im Ruhezustand wird nichts aufgezeichnet.',
@@ -121,7 +121,7 @@ fr: {
   subH: 'Avec et sans abonnement',
   subP: 'Sans compte, vous pouvez regarder et enregistrer jusqu’à 4 caméras, avec la détection des mouvements, des personnes et des véhicules, la liste des événements et la lecture. Les enregistrements sont gardés 3 jours. ProSight Pro ajoute :',
   sub: ['Jusqu’à 32 caméras, et des enregistrements gardés aussi longtemps que vous voulez', 'Les règles de sécurité et le comptage de personnes', 'La consultation depuis d’autres appareils à la maison et une deuxième copie sur un autre disque', 'Les horaires, les avis de mouvement, la lecture de plusieurs caméras ensemble et les extraits précis', 'Un modèle de détection plus précis et la détection sur la puce graphique', 'Plusieurs disques, des limites par caméra et d’autres dispositions d’écran'],
-  subE: 'Si vous vous êtes abonné dans ProSight pour Android avant le 28 décembre 2026, cet abonnement fonctionne aussi sur le PC : connectez-vous avec le même compte. Un abonnement Android pris à partir de ce jour ne couvre que le téléphone. Pro pour le PC n’est pas encore en vente pour tous.',
+  subE: 'Si vous vous êtes abonné dans ProSight pour Android avant le 28 décembre 2026, cet abonnement fonctionne aussi sur le PC : connectez-vous avec le même compte. Un abonnement Android pris à partir de ce jour ne couvre que le téléphone. Vous pouvez aussi acheter Pro dans le programme, sous « Compte » : à l’année, pour votre PC et votre téléphone Android, ou en un seul paiement, pour votre PC uniquement. Vous voyez le prix dans votre monnaie, taxes éventuelles comprises, avant de payer.',
   needH: 'Ce qu’il vous faut, et ce qu’il ne fait pas',
   need: [
     'Un PC 64 bits sous Windows 10 ou 11 qui reste allumé et éveillé. En veille, rien n’est enregistré.',
@@ -165,7 +165,7 @@ es: {
   subH: 'Con y sin suscripción',
   subP: 'Sin cuenta puedes ver y grabar hasta 4 cámaras, con detección de movimiento, personas y vehículos, lista de eventos y reproducción. Las grabaciones se guardan 3 días. ProSight Pro añade:',
   sub: ['Hasta 32 cámaras, y grabaciones guardadas el tiempo que quieras', 'Reglas de seguridad y conteo de personas', 'Ver desde otros dispositivos en casa y una segunda copia en otro disco', 'Horarios, avisos de movimiento, varias cámaras reproducidas a la vez y clips exactos', 'Un modelo de detección más preciso y detección en el chip gráfico', 'Varios discos, límites por cámara y más distribuciones de pantalla'],
-  subE: 'Si te suscribiste en ProSight para Android antes del 28 de diciembre de 2026, esa suscripción también funciona en el PC: inicia sesión con la misma cuenta. Una suscripción de Android contratada desde ese día cubre solo el teléfono. Pro para PC todavía no está a la venta para todos.',
+  subE: 'Si te suscribiste en ProSight para Android antes del 28 de diciembre de 2026, esa suscripción también funciona en el PC: inicia sesión con la misma cuenta. Una suscripción de Android contratada desde ese día cubre solo el teléfono. También puedes comprar Pro en el programa, en «Cuenta»: por año, para tu PC y tu teléfono Android, o con un pago único, solo para tu PC. Ves el precio en tu moneda, con los impuestos que haya, antes de pagar.',
   needH: 'Qué necesitas y qué no hace',
   need: [
     'Un PC de 64 bits con Windows 10 u 11 que siga encendido y despierto. Si se suspende, no se graba nada.',
@@ -209,7 +209,7 @@ it: {
   subH: 'Con e senza abbonamento',
   subP: 'Senza account puoi guardare e registrare fino a 4 telecamere, con riconoscimento di movimento, persone e veicoli, elenco degli eventi e riproduzione. Le registrazioni restano 3 giorni. ProSight Pro aggiunge:',
   sub: ['Fino a 32 telecamere, e registrazioni conservate quanto vuoi', 'Regole di sicurezza e conteggio delle persone', 'Visione da altri dispositivi in casa e una seconda copia su un altro disco', 'Orari, avvisi di movimento, più telecamere riprodotte insieme e clip esatte', 'Un modello di riconoscimento più preciso e riconoscimento sul chip grafico', 'Più dischi, limiti per ogni telecamera e altre disposizioni dello schermo'],
-  subE: 'Se ti sei abbonato in ProSight per Android prima del 28 dicembre 2026, quell’abbonamento funziona anche sul PC: accedi con lo stesso account. Un abbonamento Android acquistato da quel giorno in poi vale solo per il telefono. Pro per PC non è ancora in vendita per tutti.',
+  subE: 'Se ti sei abbonato in ProSight per Android prima del 28 dicembre 2026, quell’abbonamento funziona anche sul PC: accedi con lo stesso account. Un abbonamento Android acquistato da quel giorno in poi vale solo per il telefono. Puoi anche acquistare Pro nel programma, in «Account»: all’anno, per il tuo PC e il tuo telefono Android, oppure con un pagamento unico, solo per il tuo PC. Vedi il prezzo nella tua valuta, con le eventuali tasse, prima di pagare.',
   needH: 'Che cosa serve, e che cosa non fa',
   need: [
     'Un PC a 64 bit con Windows 10 o 11 che resti acceso e attivo. Se va in sospensione non si registra nulla.',
@@ -253,7 +253,7 @@ nl: {
   subH: 'Met en zonder abonnement',
   subP: 'Zonder account kun je tot 4 camera’s bekijken en opnemen, met herkenning van beweging, personen en voertuigen, de lijst met gebeurtenissen en afspelen. Opnamen blijven 3 dagen bewaard. ProSight Pro voegt toe:',
   sub: ['Tot 32 camera’s, en opnamen bewaard zolang je wilt', 'Beveiligingsregels en personen tellen', 'Kijken op andere apparaten thuis en een tweede kopie op een andere schijf', 'Schema’s, meldingen bij beweging, meerdere camera’s tegelijk afspelen en precieze clips', 'Een nauwkeuriger herkenningsmodel en herkenning op de grafische chip', 'Meerdere schijven, limieten per camera en meer schermindelingen'],
-  subE: 'Heb je vóór 28 december 2026 een abonnement genomen in ProSight voor Android, dan werkt dat ook op de pc: log in met hetzelfde account. Een Android-abonnement vanaf die dag geldt alleen voor de telefoon. Pro voor de pc is nog niet algemeen te koop.',
+  subE: 'Heb je vóór 28 december 2026 een abonnement genomen in ProSight voor Android, dan werkt dat ook op de pc: log in met hetzelfde account. Een Android-abonnement vanaf die dag geldt alleen voor de telefoon. Je kunt Pro ook in het programma kopen, onder ‘Account’: per jaar, voor je pc en je Android-telefoon, of eenmalig betaald, alleen voor je pc. Je ziet de prijs in je eigen munteenheid, met eventuele belasting, voordat je betaalt.',
   needH: 'Wat je nodig hebt, en wat het niet doet',
   need: [
     'Een 64-bits pc met Windows 10 of 11 die aan en wakker blijft. In de slaapstand wordt niets opgenomen.',
@@ -297,7 +297,7 @@ pl: {
   subH: 'Z subskrypcją i bez niej',
   subP: 'Bez konta możesz oglądać i nagrywać do 4 kamer, z wykrywaniem ruchu, osób i pojazdów, listą zdarzeń i odtwarzaniem. Nagrania są przechowywane przez 3 dni. ProSight Pro dodaje:',
   sub: ['Do 32 kamer i nagrania przechowywane tak długo, jak chcesz', 'Reguły bezpieczeństwa i liczenie osób', 'Podgląd na innych urządzeniach w domu i drugą kopię na innym dysku', 'Harmonogramy, powiadomienia o ruchu, odtwarzanie kilku kamer naraz i dokładne klipy', 'Dokładniejszy model rozpoznawania i rozpoznawanie na układzie graficznym', 'Kilka dysków, limity dla każdej kamery i więcej układów ekranu'],
-  subE: 'Jeśli subskrypcja w ProSight na Androida została wykupiona przed 28 grudnia 2026, działa także na komputerze: zaloguj się na to samo konto. Subskrypcja z Androida kupiona od tego dnia obejmuje tylko telefon. Pro na komputer nie jest jeszcze w ogólnej sprzedaży.',
+  subE: 'Jeśli subskrypcja w ProSight na Androida została wykupiona przed 28 grudnia 2026, działa także na komputerze: zaloguj się na to samo konto. Subskrypcja z Androida kupiona od tego dnia obejmuje tylko telefon. Pro można też kupić w programie, w sekcji „Konto”: na rok, na komputer i telefon z Androidem, albo z jednorazową opłatą, tylko na komputer. Przed zapłatą zobaczysz cenę w swojej walucie, z ewentualnym podatkiem.',
   needH: 'Czego potrzebujesz i czego program nie zrobi',
   need: [
     '64-bitowy komputer z Windows 10 lub 11, który pozostaje włączony i nie zasypia. W uśpieniu nic się nie nagrywa.',
@@ -341,7 +341,7 @@ tr: {
   subH: 'Aboneliksiz ve abonelikle',
   subP: 'Hesap açmadan 4 kameraya kadar izleyip kaydedebilirsiniz; hareket, kişi ve araç algılama, olay listesi ve oynatma dahildir. Kayıtlar 3 gün saklanır. ProSight Pro şunları ekler:',
   sub: ['32 kameraya kadar ve istediğiniz süre saklanan kayıtlar', 'Güvenlik kuralları ve kişi sayımı', 'Evdeki diğer cihazlardan izleme ve başka bir diske ikinci kopya', 'Kayıt programları, hareket bildirimleri, birkaç kamerayı birlikte oynatma ve tam kesilmiş klipler', 'Daha isabetli bir tanıma modeli ve grafik çipinde tanıma', 'Birden çok disk, kamera başına sınırlar ve daha fazla ekran düzeni'],
-  subE: 'Android için ProSight’ta 28 Aralık 2026 tarihinden önce abone olduysanız bu abonelik bilgisayarda da geçerlidir: aynı hesapla oturum açın. Bu tarihten itibaren alınan Android abonelikleri yalnızca telefonu kapsar. Bilgisayar için Pro henüz genel satışta değil.',
+  subE: 'Android için ProSight’ta 28 Aralık 2026 tarihinden önce abone olduysanız bu abonelik bilgisayarda da geçerlidir: aynı hesapla oturum açın. Bu tarihten itibaren alınan Android abonelikleri yalnızca telefonu kapsar. Pro’yu programda “Hesap” sayfasından da satın alabilirsiniz: yıllık olarak, bilgisayarınız ve Android telefonunuz için; ya da tek ödemeyle, yalnızca bilgisayarınız için. Fiyatı, varsa vergisiyle birlikte, ödemeden önce kendi para biriminizde görürsünüz.',
   needH: 'Neye ihtiyacınız var ve neleri yapmaz',
   need: [
     'Açık ve uyanık kalan, Windows 10 veya 11 yüklü 64 bit bir bilgisayar. Uyku modunda hiçbir şey kaydedilmez.',
@@ -385,7 +385,7 @@ ja: {
   subH: 'サブスクリプションなし・あり',
   subP: 'アカウントなしで、4台までのカメラを視聴・録画できます。動き・人・車両の検出、イベント一覧、再生も使えます。録画の保存は3日間です。ProSight Proでは、次の機能が加わります。',
   sub: ['最大32台のカメラと、好きな期間の録画保存', 'セキュリティルールと人数カウント', '家の中の他の端末からの視聴と、別のディスクへの二重保存', 'スケジュール録画、動きの通知、複数カメラの同時再生、時間を指定したクリップ', 'より精度の高い検出モデルと、グラフィックスチップでの検出', '複数ディスク、カメラごとの上限、画面レイアウトの追加'],
-  subE: 'Android版 ProSightで2026年12月28日より前に登録したサブスクリプションは、PCでも使えます。同じアカウントでサインインしてください。この日以降に購入したAndroidのサブスクリプションは、スマートフォンだけが対象です。PC版のProは、まだ一般には販売していません。',
+  subE: 'Android版 ProSightで2026年12月28日より前に登録したサブスクリプションは、PCでも使えます。同じアカウントでサインインしてください。この日以降に購入したAndroidのサブスクリプションは、スマートフォンだけが対象です。Proは、プログラムの「アカウント」でも購入できます。年額プランはPCとAndroidスマートフォンで、買い切りはPCだけで使えます。お支払いの前に、税込みの価格がお使いの通貨で表示されます。',
   needH: '必要なものと、できないこと',
   need: [
     '電源が入ったままでスリープしない、64ビット版Windows 10または11のPC。スリープ中は録画されません。',
@@ -429,7 +429,7 @@ ko: {
   subH: '구독 없이, 그리고 구독하면',
   subP: '계정 없이 카메라 4대까지 보고 녹화할 수 있으며 움직임·사람·차량 감지, 이벤트 목록, 재생이 포함됩니다. 녹화는 3일간 보관됩니다. ProSight Pro에는 다음이 추가됩니다.',
   sub: ['카메라 최대 32대, 원하는 기간만큼 녹화 보관', '보안 규칙과 인원 계수', '집 안의 다른 기기에서 보기, 다른 디스크에 두 번째 사본 저장', '일정 녹화, 움직임 알림, 여러 카메라 동시 재생, 정확한 구간 클립', '더 정확한 감지 모델과 그래픽 칩을 이용한 감지', '여러 디스크, 카메라별 한도, 추가 화면 배치'],
-  subE: '2026년 12월 28일 전에 Android용 ProSight에서 구독했다면 그 구독은 PC에서도 쓸 수 있습니다. 같은 계정으로 로그인하세요. 그날부터 구매한 Android 구독은 휴대폰에서만 쓸 수 있습니다. PC용 Pro는 아직 일반 판매를 하지 않습니다.',
+  subE: '2026년 12월 28일 전에 Android용 ProSight에서 구독했다면 그 구독은 PC에서도 쓸 수 있습니다. 같은 계정으로 로그인하세요. 그날부터 구매한 Android 구독은 휴대폰에서만 쓸 수 있습니다. Pro는 프로그램의 ‘계정’ 페이지에서도 구매할 수 있습니다. 연간 구독은 PC와 Android 휴대폰에서, 한 번 결제하는 구매는 PC에서만 쓸 수 있습니다. 결제하기 전에 세금을 포함한 가격이 사용자의 통화로 표시됩니다.',
   needH: '필요한 것과 할 수 없는 것',
   need: [
     '계속 켜져 있고 절전 상태로 들어가지 않는 64비트 Windows 10 또는 11 PC. 절전 중에는 녹화되지 않습니다.',
@@ -473,7 +473,7 @@ id: {
   subH: 'Dengan dan tanpa langganan',
   subP: 'Tanpa akun, Anda dapat melihat dan merekam hingga 4 kamera, dengan deteksi gerakan, orang, dan kendaraan, daftar kejadian, dan pemutaran. Rekaman disimpan 3 hari. ProSight Pro menambahkan:',
   sub: ['Hingga 32 kamera, dan rekaman disimpan selama yang Anda mau', 'Aturan keamanan dan penghitungan orang', 'Melihat dari perangkat lain di rumah dan salinan kedua di disk lain', 'Jadwal, pemberitahuan gerakan, memutar beberapa kamera bersamaan, dan klip yang tepat', 'Model pengenalan yang lebih akurat dan pengenalan pada chip grafis', 'Beberapa disk, batas untuk tiap kamera, dan lebih banyak tata letak layar'],
-  subE: 'Jika Anda berlangganan di ProSight untuk Android sebelum 28 Desember 2026, langganan itu juga berlaku di PC: masuk dengan akun yang sama. Langganan Android yang dibeli mulai hari itu hanya berlaku untuk ponsel. Pro untuk PC belum dijual untuk umum.',
+  subE: 'Jika Anda berlangganan di ProSight untuk Android sebelum 28 Desember 2026, langganan itu juga berlaku di PC: masuk dengan akun yang sama. Langganan Android yang dibeli mulai hari itu hanya berlaku untuk ponsel. Anda juga dapat membeli Pro di dalam program, di bagian “Akun”: per tahun, untuk PC dan ponsel Android Anda, atau sekali bayar, hanya untuk PC Anda. Anda melihat harganya dalam mata uang Anda, beserta pajak jika ada, sebelum membayar.',
   needH: 'Yang Anda perlukan, dan yang tidak bisa dilakukan',
   need: [
     'PC 64-bit dengan Windows 10 atau 11 yang tetap menyala dan tidak tidur. Saat mode tidur, tidak ada yang direkam.',
@@ -517,7 +517,7 @@ id: {
   subH: 'Com e sem assinatura',
   subP: 'Sem conta, você pode ver e gravar até 4 câmeras, com detecção de movimento, pessoas e veículos, lista de eventos e reprodução. As gravações ficam guardadas por 3 dias. O ProSight Pro acrescenta:',
   sub: ['Até 32 câmeras, e gravações guardadas pelo tempo que você quiser', 'Regras de segurança e contagem de pessoas', 'Ver em outros aparelhos em casa e uma segunda cópia em outro disco', 'Horários, avisos de movimento, várias câmeras reproduzidas juntas e clipes exatos', 'Um modelo de detecção mais preciso e detecção no chip gráfico', 'Vários discos, limites por câmera e mais layouts de tela'],
-  subE: 'Se você assinou no ProSight para Android antes de 28 de dezembro de 2026, essa assinatura também funciona no PC: entre com a mesma conta. Uma assinatura do Android feita a partir desse dia vale só para o celular. O Pro para PC ainda não está à venda para todos.',
+  subE: 'Se você assinou no ProSight para Android antes de 28 de dezembro de 2026, essa assinatura também funciona no PC: entre com a mesma conta. Uma assinatura do Android feita a partir desse dia vale só para o celular. Você também pode comprar o Pro no programa, em “Conta”: por ano, para o seu PC e o seu celular Android, ou com pagamento único, só para o seu PC. Você vê o preço na sua moeda, com os impostos, antes de pagar.',
   needH: 'O que é preciso, e o que ele não faz',
   need: [
     'Um PC de 64 bits com Windows 10 ou 11 que fique ligado e sem suspender. Suspenso, ele não grava nada.',
@@ -569,7 +569,7 @@ zh: {
     '更准确的识别模型，以及用显卡进行识别',
     '多块硬盘、每个摄像头单独的上限，以及更多画面布局',
   ],
-  subE: '2026年12月28日之前在安卓版ProSight里订阅的，电脑上也能用，用同一个账号登录即可。从这一天起新买的安卓订阅只包含手机。电脑版Pro目前还没有对所有人开放购买。',
+  subE: '2026年12月28日之前在安卓版ProSight里订阅的，电脑上也能用，用同一个账号登录即可。从这一天起新买的安卓订阅只包含手机。也可以在程序的“账号”页购买Pro：按年付费，电脑和安卓手机都能用；或者一次买断，只用于电脑。付款前会显示以你的货币计算的价格和税费。',
   needH: '需要什么，以及它做不到什么',
   need: [
     '一台64位Windows 10或11电脑，要一直开着并且不休眠。电脑休眠时不会录像。',
@@ -621,7 +621,7 @@ fa: {
     'مدل تشخیص دقیق‌تر، و تشخیص با پردازندهٔ گرافیکی',
     'چند دیسک، محدودیت جداگانه برای هر دوربین و چیدمان‌های بیشتر صفحه',
   ],
-  subE: 'اگر پیش از 28 دسامبر 2026 در ProSight برای اندروید اشتراک گرفته‌اید، آن اشتراک روی کامپیوتر هم کار می‌کند: با همان حساب وارد شوید. اشتراک اندرویدی که از آن روز به بعد خریده شود فقط گوشی را پوشش می‌دهد. Pro برای کامپیوتر هنوز برای همه به فروش نمی‌رسد.',
+  subE: 'اگر پیش از 28 دسامبر 2026 در ProSight برای اندروید اشتراک گرفته‌اید، آن اشتراک روی کامپیوتر هم کار می‌کند: با همان حساب وارد شوید. اشتراک اندرویدی که از آن روز به بعد خریده شود فقط گوشی را پوشش می‌دهد. Pro را می‌توانید در خود برنامه، در بخش «حساب» هم بخرید: سالانه، برای کامپیوتر و گوشی اندرویدی شما، یا با یک بار پرداخت، فقط برای کامپیوتر. پیش از پرداخت، قیمت را به پول خودتان و با هر مالیاتی می‌بینید.',
   needH: 'چه لازم دارید و چه کاری از آن برنمی‌آید',
   need: [
     'یک کامپیوتر 64 بیتی با ویندوز 10 یا 11 که روشن و بیدار بماند. وقتی به خواب برود، چیزی ضبط نمی‌شود.',

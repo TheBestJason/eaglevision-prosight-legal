@@ -105,7 +105,7 @@ Under **Settings**, **Second copy**, recordings with events and protected ones a
 If the network folder needs a password, open it once in Windows Explorer and let Windows remember it. The copies are not encrypted, and they stay when you delete the original.
 
 ## account | Account and subscription
-You need no account to watch and record. If you subscribed in ProSight for Android before 28 December 2026, that subscription works on the PC too: open **Account** and sign in with the same account. An Android subscription bought from that day on covers the phone only. Pro for the PC is not on general sale yet. If you sign in with Google on the phone, choose **Sign in with Google**.
+You need no account to watch and record. If you subscribed in ProSight for Android before 28 December 2026, that subscription works on the PC too: open **Account** and sign in with the same account. An Android subscription bought from that day on covers the phone only. You can also buy Pro in the program, under **Account**: by the year, for your PC and your Android phone, or paid once, for your PC only. You see the price in your currency, with any tax, before you pay. If you sign in with Google on the phone, choose **Sign in with Google**.
 - The PC has to reach the internet at least every 14 days to confirm the subscription.
 - When it ends, everything recorded stays and can be played and downloaded.
 

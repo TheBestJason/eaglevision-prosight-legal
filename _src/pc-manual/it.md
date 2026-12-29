@@ -105,7 +105,7 @@ In **Settings**, **Second copy**, le registrazioni con eventi e quelle protette 
 Se la cartella di rete chiede una password, aprila una volta in Esplora file e lascia che Windows la ricordi. Le copie non sono cifrate e restano quando elimini l’originale.
 
 ## account | Account e abbonamento
-Per guardare e registrare non serve un account. Se ti sei abbonato in ProSight per Android prima del 28 dicembre 2026, quell’abbonamento funziona anche sul PC: apri **Account** e accedi con lo stesso account. Un abbonamento Android acquistato da quel giorno in poi vale solo per il telefono. Pro per PC non è ancora in vendita per tutti. Se sul telefono accedi con Google, scegli **Sign in with Google**.
+Per guardare e registrare non serve un account. Se ti sei abbonato in ProSight per Android prima del 28 dicembre 2026, quell’abbonamento funziona anche sul PC: apri **Account** e accedi con lo stesso account. Un abbonamento Android acquistato da quel giorno in poi vale solo per il telefono. Puoi anche acquistare Pro nel programma, in **Account**: all’anno, per il tuo PC e il tuo telefono Android, oppure con un pagamento unico, solo per il tuo PC. Vedi il prezzo nella tua valuta, con le eventuali tasse, prima di pagare. Se sul telefono accedi con Google, scegli **Sign in with Google**.
 - Il PC deve collegarsi a internet almeno ogni 14 giorni per confermare l’abbonamento.
 - Quando finisce, tutto ciò che è stato registrato resta e si può riprodurre e scaricare.
 
