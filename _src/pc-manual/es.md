@@ -105,7 +105,7 @@ En **Settings**, **Second copy**, las grabaciones con eventos y las protegidas s
 Si la carpeta de red pide contraseña, ábrela una vez en el Explorador de Windows y deja que Windows la recuerde. Las copias no están cifradas y permanecen cuando borras el original.
 
 ## account | Cuenta y suscripción
-No necesitas cuenta para ver y grabar. Si te suscribiste en ProSight para Android antes del 28 de diciembre de 2026, esa suscripción también funciona en el PC: abre **Account** e inicia sesión con la misma cuenta. Una suscripción de Android contratada desde ese día cubre solo el teléfono. También puedes comprar Pro en el programa, en **Account**: por año, para tu PC y tu teléfono Android, o con un pago único, solo para tu PC. Ves el precio en tu moneda, con los impuestos que haya, antes de pagar. Si en el teléfono inicias sesión con Google, elige **Sign in with Google**.
+No necesitas cuenta para ver y grabar. Si te suscribiste en ProSight para Android antes del 28 de diciembre de 2026, esa suscripción también funciona en el PC: abre **Account** e inicia sesión con la misma cuenta. Una suscripción de Android contratada desde ese día cubre solo el teléfono. También puedes comprar Pro en el programa, en **Account**: por año, para tu PC y tu teléfono Android, o con un pago único, solo para tu PC. Ves el precio, con los impuestos que haya, antes de pagar. Si en el teléfono inicias sesión con Google, elige **Sign in with Google**.
 - El PC tiene que conectarse a internet al menos cada 14 días para confirmar la suscripción.
 - Cuando termina, todo lo grabado se queda y se puede reproducir y descargar.
 

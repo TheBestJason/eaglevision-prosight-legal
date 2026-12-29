@@ -105,7 +105,7 @@ Onder **Settings**, **Second copy** worden opnamen met gebeurtenissen en bescher
 Vraagt de netwerkmap om een wachtwoord, open hem dan één keer in Windows Verkenner en laat Windows het onthouden. De kopieën zijn niet versleuteld en blijven staan als je het origineel verwijdert.
 
 ## account | Account en abonnement
-Om te kijken en op te nemen heb je geen account nodig. Heb je vóór 28 december 2026 een abonnement genomen in ProSight voor Android, dan werkt dat ook op de pc: open **Account** en log in met hetzelfde account. Een Android-abonnement vanaf die dag geldt alleen voor de telefoon. Je kunt Pro ook in het programma kopen, onder **Account**: per jaar, voor je pc en je Android-telefoon, of eenmalig betaald, alleen voor je pc. Je ziet de prijs in je eigen munteenheid, met eventuele belasting, voordat je betaalt. Log je op je telefoon in met Google, kies dan **Sign in with Google**.
+Om te kijken en op te nemen heb je geen account nodig. Heb je vóór 28 december 2026 een abonnement genomen in ProSight voor Android, dan werkt dat ook op de pc: open **Account** en log in met hetzelfde account. Een Android-abonnement vanaf die dag geldt alleen voor de telefoon. Je kunt Pro ook in het programma kopen, onder **Account**: per jaar, voor je pc en je Android-telefoon, of eenmalig betaald, alleen voor je pc. Je ziet de prijs, met eventuele belasting, voordat je betaalt. Log je op je telefoon in met Google, kies dan **Sign in with Google**.
 - De pc moet minstens elke 14 dagen internet hebben om het abonnement te bevestigen.
 - Als het stopt, blijft alles wat is opgenomen bestaan en kun je het afspelen en downloaden.
 

@@ -10,9 +10,10 @@ There are two ways to buy ProSight Pro on the PC. Both switch on the same functi
 | **By the year** | On your PC and in ProSight on your Android phone | Every year, until you cancel |
 | **Pay once** | On your PC only, not on the phone | Once. It does not end |
 1. Open **Account** and sign in. If you use ProSight on a phone, sign in the same way as there.
-2. Choose **Subscribe for a year** or **Buy once**. The payment page opens in your browser and shows the price in your currency, with any tax, before you pay.
+2. Choose **Subscribe for a year** or **Buy once**. The payment page opens in your browser and shows the price, with any tax, before you pay.
 3. Pay there and come back. Pro switches on in ProSight by itself. If it does not, choose **Check again**.
 **Manage or cancel** opens the page where you cancel the yearly subscription. It then goes on until the end of the year you paid for. You can have your first payment back within 14 days: see the [subscription and refund terms](https://www.dimitec.ca/prosight/subscription.html).
+> Stripe, which handles the payment, does not accept purchases from some countries, among them mainland China, Iran, Russia, Cuba, Syria, North Korea and Kosovo.
 ## use | Use a subscription from Android
 If you subscribed in ProSight for Android **before 28 December 2026**, that subscription covers the PC too. One bought from that day on covers the phone only. To use yours on the PC:
 1. Open **Account** on the PC.

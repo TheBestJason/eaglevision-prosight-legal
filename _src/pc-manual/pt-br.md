@@ -105,7 +105,7 @@ Em **Settings**, **Second copy**, as gravações com eventos e as protegidas sã
 Se a pasta de rede pedir senha, abra-a uma vez no Explorador do Windows e deixe o Windows lembrar. As cópias não são criptografadas e continuam lá quando você apaga o original.
 
 ## account | Conta e assinatura
-Você não precisa de conta para ver e gravar. Se você assinou no ProSight para Android antes de 28 de dezembro de 2026, essa assinatura também funciona no PC: abra **Account** e entre com a mesma conta. Uma assinatura do Android feita a partir desse dia vale só para o celular. Você também pode comprar o Pro no programa, em **Account**: por ano, para o seu PC e o seu celular Android, ou com pagamento único, só para o seu PC. Você vê o preço na sua moeda, com os impostos, antes de pagar. Se no celular você entra com o Google, escolha **Sign in with Google**.
+Você não precisa de conta para ver e gravar. Se você assinou no ProSight para Android antes de 28 de dezembro de 2026, essa assinatura também funciona no PC: abra **Account** e entre com a mesma conta. Uma assinatura do Android feita a partir desse dia vale só para o celular. Você também pode comprar o Pro no programa, em **Account**: por ano, para o seu PC e o seu celular Android, ou com pagamento único, só para o seu PC. Você vê o preço, com os impostos, antes de pagar. Se no celular você entra com o Google, escolha **Sign in with Google**.
 - O PC precisa se conectar à internet pelo menos a cada 14 dias para confirmar a assinatura.
 - Quando ela termina, tudo o que foi gravado continua lá e pode ser reproduzido e baixado.
 

@@ -105,7 +105,7 @@ Di **Settings**, **Second copy**, rekaman yang memuat kejadian dan yang dilindun
 Jika folder jaringan meminta kata sandi, buka sekali di Windows Explorer dan biarkan Windows mengingatnya. Salinannya tidak dienkripsi dan tetap ada saat Anda menghapus aslinya.
 
 ## account | Akun dan langganan
-Anda tidak perlu akun untuk melihat dan merekam. Jika Anda berlangganan di ProSight untuk Android sebelum 28 Desember 2026, langganan itu juga berlaku di PC: buka **Account** dan masuk dengan akun yang sama. Langganan Android yang dibeli mulai hari itu hanya berlaku untuk ponsel. Anda juga dapat membeli Pro di dalam program, di bagian **Account**: per tahun, untuk PC dan ponsel Android Anda, atau sekali bayar, hanya untuk PC Anda. Anda melihat harganya dalam mata uang Anda, beserta pajak jika ada, sebelum membayar. Jika di ponsel Anda masuk dengan Google, pilih **Sign in with Google**.
+Anda tidak perlu akun untuk melihat dan merekam. Jika Anda berlangganan di ProSight untuk Android sebelum 28 Desember 2026, langganan itu juga berlaku di PC: buka **Account** dan masuk dengan akun yang sama. Langganan Android yang dibeli mulai hari itu hanya berlaku untuk ponsel. Anda juga dapat membeli Pro di dalam program, di bagian **Account**: per tahun, untuk PC dan ponsel Android Anda, atau sekali bayar, hanya untuk PC Anda. Anda melihat harganya, beserta pajak jika ada, sebelum membayar. Jika di ponsel Anda masuk dengan Google, pilih **Sign in with Google**.
 - PC harus terhubung ke internet setidaknya setiap 14 hari untuk memastikan langganan.
 - Saat langganan berakhir, semua yang sudah direkam tetap ada dan bisa diputar serta diunduh.
 
