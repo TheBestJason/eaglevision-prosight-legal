@@ -19,7 +19,7 @@ en: {
   ['Does ProSight record 24/7?', 'No. ProSight is a viewer. With Plus it can save clips and snapshots to your phone, but for round-the-clock recording use a network video recorder (NVR) alongside it.'],
   ['How many cameras can ProSight show?', 'Up to eight cameras, labelled CH1 to CH8. With ProSight Plus you can watch two side by side or four at once.'],
   ['How is ProSight different from tinyCam, IP Cam Viewer or Onvier?', 'ProSight has no ads in its free version, finds ONVIF cameras for you, keeps video on your own network and is actively developed. See the {A}full comparison{/A}.'],
-  ['What language is the app in?', 'The app itself is in English. This website, the Google Play listing and the camera setup guides are available in several languages.'],
+  ['What language is the app in?', 'The app is available in 14 languages: English, German, French, Spanish, Italian, Dutch, Polish, Turkish, Japanese, Korean, Indonesian, Portuguese (Brazil), Simplified Chinese and Persian. It follows your phone, or you choose the language under Settings > Language. This website, the Google Play listing and the camera setup guides are available in several languages.'],
   ['How do I get help with my camera?', 'Email {M} with your camera\'s brand and model. Setup steps for each brand are in the {G}camera guides{/G}.'],
   ]},
 
@@ -61,7 +61,7 @@ fr: {
   ['ProSight enregistre-t-il 24 h/24 ?', 'Non. ProSight est une visionneuse. Avec Plus, il enregistre des clips et des captures sur votre téléphone ; pour un enregistrement continu, utilisez en plus un enregistreur vidéo réseau (NVR).'],
   ['Combien de caméras ProSight peut-il afficher ?', 'Jusqu\'à huit caméras, nommées CH1 à CH8. Avec ProSight Plus, vous en regardez deux côte à côte ou quatre à la fois.'],
   ['En quoi ProSight diffère-t-il de tinyCam, IP Cam Viewer ou Onvier ?', 'ProSight n\'affiche aucune publicité dans sa version gratuite, trouve les caméras ONVIF à votre place, garde la vidéo sur votre réseau et continue d\'évoluer. Voir la {A}comparaison complète{/A}.'],
-  ['Dans quelle langue est l\'application ?', 'L\'application elle-même est en anglais. Ce site, la fiche Google Play et les guides de configuration sont disponibles en plusieurs langues, dont le français.'],
+  ['Dans quelle langue est l\'application ?', 'L\'application existe en 14 langues, dont le français. Elle suit la langue du téléphone, ou vous choisissez la langue dans les paramètres. Ce site, la fiche Google Play et les guides de configuration sont disponibles en plusieurs langues, dont le français.'],
   ['Comment obtenir de l\'aide pour ma caméra ?', 'Écrivez à {M} en indiquant la marque et le modèle de votre caméra. Les étapes pour chaque marque se trouvent dans les {G}guides caméras{/G}.'],
   ]},
 
@@ -82,7 +82,7 @@ es: {
   ['¿ProSight graba las 24 horas?', 'No. ProSight es un visor. Con Plus puede guardar clips y capturas en tu móvil, pero para grabar sin parar usa además un grabador de vídeo en red (NVR).'],
   ['¿Cuántas cámaras puede mostrar ProSight?', 'Hasta ocho cámaras, etiquetadas de CH1 a CH8. Con ProSight Plus puedes ver dos una al lado de la otra o cuatro a la vez.'],
   ['¿En qué se diferencia ProSight de tinyCam, IP Cam Viewer u Onvier?', 'ProSight no tiene anuncios en su versión gratuita, encuentra las cámaras ONVIF por ti, mantiene el vídeo en tu propia red y se sigue desarrollando. Consulta la {A}comparación completa{/A}.'],
-  ['¿En qué idioma está la app?', 'La app en sí está en inglés. Esta web, la ficha de Google Play y las guías de configuración están en varios idiomas, también en español.'],
+  ['¿En qué idioma está la app?', 'La app está en 14 idiomas, también en español. Usa el idioma del móvil, o eliges otro en los ajustes. Esta web, la ficha de Google Play y las guías de configuración están en varios idiomas, también en español.'],
   ['¿Cómo consigo ayuda con mi cámara?', 'Escribe a {M} con la marca y el modelo de tu cámara. Los pasos para cada marca están en las {G}guías de cámaras{/G}.'],
   ]},
 
@@ -103,7 +103,7 @@ it: {
   ['ProSight registra 24 ore su 24?', 'No. ProSight è un visualizzatore. Con Plus salva clip e istantanee sul telefono; per una registrazione continua affiancagli un videoregistratore di rete (NVR).'],
   ['Quante telecamere può mostrare ProSight?', 'Fino a otto telecamere, etichettate da CH1 a CH8. Con ProSight Plus ne guardi due affiancate o quattro insieme.'],
   ['In cosa ProSight è diverso da tinyCam, IP Cam Viewer o Onvier?', 'ProSight non ha pubblicità nella versione gratuita, trova le telecamere ONVIF al posto tuo, tiene il video nella tua rete ed è sviluppato attivamente. Vedi il {A}confronto completo{/A}.'],
-  ['In che lingua è l\'app?', 'L\'app è in inglese. Questo sito, la scheda Google Play e le guide di configurazione sono disponibili in più lingue, anche in italiano.'],
+  ['In che lingua è l\'app?', 'L\'app è disponibile in 14 lingue, italiano compreso. Segue la lingua del telefono, oppure la scegli nelle impostazioni. Questo sito, la scheda Google Play e le guide di configurazione sono disponibili in più lingue, anche in italiano.'],
   ['Come ottengo aiuto per la mia telecamera?', 'Scrivi a {M} indicando marca e modello della telecamera. I passaggi per ogni marchio sono nelle {G}guide telecamere{/G}.'],
   ]},
 
@@ -124,7 +124,7 @@ nl: {
   ['Neemt ProSight 24/7 op?', 'Nee. ProSight is een viewer. Met Plus bewaar je clips en snapshots op je telefoon; voor doorlopende opnames gebruik je daarnaast een netwerkvideorecorder (NVR).'],
   ['Hoeveel camera\'s kan ProSight tonen?', 'Tot acht camera\'s, met de namen CH1 tot CH8. Met ProSight Plus bekijk je er twee naast elkaar of vier tegelijk.'],
   ['Waarin verschilt ProSight van tinyCam, IP Cam Viewer of Onvier?', 'ProSight heeft geen advertenties in de gratis versie, vindt ONVIF-camera\'s voor je, houdt het beeld op je eigen netwerk en wordt actief verder ontwikkeld. Zie de {A}volledige vergelijking{/A}.'],
-  ['In welke taal is de app?', 'De app zelf is in het Engels. Deze website, de vermelding in Google Play en de camerahandleidingen zijn er in meerdere talen, ook in het Nederlands.'],
+  ['In welke taal is de app?', 'De app is er in 14 talen, ook in het Nederlands. Hij volgt de taal van je telefoon, of je kiest een taal bij de instellingen. Deze website, de vermelding in Google Play en de camerahandleidingen zijn er in meerdere talen, ook in het Nederlands.'],
   ['Hoe krijg ik hulp met mijn camera?', 'Mail naar {M} met het merk en model van je camera. De stappen per merk staan in de {G}camerahandleidingen{/G}.'],
   ]},
 
@@ -145,7 +145,7 @@ pl: {
   ['Czy ProSight nagrywa całą dobę?', 'Nie. ProSight to przeglądarka obrazu. Z Plus zapisuje klipy i zrzuty w telefonie, a do ciągłego nagrywania użyj dodatkowo rejestratora sieciowego (NVR).'],
   ['Ile kamer pokazuje ProSight?', 'Do ośmiu kamer, oznaczonych od CH1 do CH8. Z ProSight Plus obejrzysz dwie obok siebie albo cztery naraz.'],
   ['Czym ProSight różni się od tinyCam, IP Cam Viewer czy Onvier?', 'ProSight nie ma reklam w wersji darmowej, sam znajduje kamery ONVIF, trzyma obraz w twojej sieci i jest stale rozwijany. Zobacz {A}pełne porównanie{/A}.'],
-  ['W jakim języku jest aplikacja?', 'Sama aplikacja jest po angielsku. Ta strona, karta w Google Play i poradniki konfiguracji są dostępne w kilku językach, także po polsku.'],
+  ['W jakim języku jest aplikacja?', 'Aplikacja jest dostępna w 14 językach, także po polsku. Używa języka telefonu albo języka wybranego w ustawieniach. Ta strona, karta w Google Play i poradniki konfiguracji są dostępne w kilku językach, także po polsku.'],
   ['Gdzie znajdę pomoc z moją kamerą?', 'Napisz na {M}, podając markę i model kamery. Kroki dla każdej marki są w {G}poradnikach kamer{/G}.'],
   ]},
 
@@ -166,7 +166,7 @@ tr: {
   ['ProSight sürekli kayıt yapar mı?', 'Hayır. ProSight bir izleme uygulamasıdır. Plus ile klipleri ve anlık görüntüleri telefonunuza kaydedebilirsiniz; kesintisiz kayıt için yanında bir ağ video kaydedici (NVR) kullanın.'],
   ['ProSight kaç kamera gösterebilir?', 'CH1\'den CH8\'e kadar adlandırılmış sekiz kameraya kadar. ProSight Plus ile ikisini yan yana veya dördünü aynı anda izleyebilirsiniz.'],
   ['ProSight\'ın tinyCam, IP Cam Viewer veya Onvier\'den farkı ne?', 'ProSight\'ın ücretsiz sürümünde reklam yoktur; ONVIF kameraları sizin için bulur, görüntüyü kendi ağınızda tutar ve aktif olarak geliştirilmektedir. {A}Ayrıntılı karşılaştırmaya{/A} bakın.'],
-  ['Uygulama hangi dilde?', 'Uygulamanın kendisi İngilizcedir. Bu web sitesi, Google Play sayfası ve kamera kurulum kılavuzları Türkçe dahil birçok dilde mevcuttur.'],
+  ['Uygulama hangi dilde?', 'Uygulama Türkçe dahil 14 dilde kullanılabilir. Telefonun dilini izler; dili ayarlardan da seçebilirsiniz. Bu web sitesi, Google Play sayfası ve kamera kurulum kılavuzları Türkçe dahil birçok dilde mevcuttur.'],
   ['Kameram için nasıl yardım alırım?', 'Kameranızın marka ve modelini belirterek {M} adresine yazın. Her marka için kurulum adımları {G}kamera kılavuzlarında{/G} yer alır.'],
   ]},
 
@@ -187,7 +187,7 @@ ja: {
   ['ProSight は 24 時間録画できますか？', 'いいえ。ProSight はビューアです。Plus ではクリップとスナップショットをスマホに保存できますが、常時録画にはネットワークビデオレコーダー（NVR）を併用してください。'],
   ['ProSight では何台のカメラを表示できますか？', 'CH1〜CH8 の最大 8 台です。ProSight Plus なら 2 台を並べて、または 4 台を同時に見られます。'],
   ['tinyCam、IP Cam Viewer、Onvier との違いは？', 'ProSight は無料版でも広告がなく、ONVIF カメラを自動で見つけ、映像をご自宅のネットワーク内にとどめ、現在も開発が続いています。詳しくは{A}比較ページ{/A}をご覧ください。'],
-  ['アプリは何語ですか？', 'アプリ本体は英語です。このサイト、Google Play の掲載情報、カメラ設定ガイドは日本語を含む複数の言語でご覧いただけます。'],
+  ['アプリは何語ですか？', 'アプリは日本語を含む14言語に対応しています。スマートフォンの言語に合わせて表示され、設定画面で選ぶこともできます。このサイト、Google Play の掲載情報、カメラ設定ガイドは日本語を含む複数の言語でご覧いただけます。'],
   ['カメラについてサポートを受けるには？', 'カメラのブランドと機種名を添えて {M} までメールでお問い合わせください。ブランドごとの設定手順は{G}カメラ設定ガイド{/G}にあります。'],
   ]},
 
@@ -208,7 +208,7 @@ ko: {
   ['ProSight는 24시간 녹화하나요?', '아니요. ProSight는 뷰어입니다. Plus로 클립과 스냅샷을 휴대폰에 저장할 수 있지만, 상시 녹화에는 네트워크 비디오 레코더(NVR)를 함께 사용하세요.'],
   ['ProSight로 몇 대의 카메라를 볼 수 있나요?', 'CH1부터 CH8까지 최대 8대입니다. ProSight Plus로는 2대를 나란히, 또는 4대를 동시에 볼 수 있습니다.'],
   ['tinyCam, IP Cam Viewer, Onvier와 무엇이 다른가요?', 'ProSight는 무료 버전에도 광고가 없고, ONVIF 카메라를 대신 찾아 주며, 영상을 내 네트워크 안에 두고, 꾸준히 개발되고 있습니다. {A}전체 비교{/A}를 참고하세요.'],
-  ['앱은 어떤 언어로 되어 있나요?', '앱 자체는 영어입니다. 이 웹사이트, Google Play 소개 페이지, 카메라 설정 가이드는 한국어를 포함한 여러 언어로 제공됩니다.'],
+  ['앱은 어떤 언어로 되어 있나요?', '앱은 한국어를 포함한 14개 언어를 지원합니다. 휴대폰 언어를 따르며, 설정에서 직접 고를 수도 있습니다. 이 웹사이트, Google Play 소개 페이지, 카메라 설정 가이드는 한국어를 포함한 여러 언어로 제공됩니다.'],
   ['카메라 관련 도움은 어디서 받나요?', '카메라 브랜드와 모델을 적어 {M}로 메일을 보내 주세요. 브랜드별 설정 방법은 {G}카메라 설정 가이드{/G}에 있습니다.'],
   ]},
 
@@ -229,7 +229,7 @@ id: {
   ['Apakah ProSight merekam 24 jam?', 'Tidak. ProSight adalah aplikasi penampil. Dengan Plus, Anda bisa menyimpan klip dan tangkapan layar di ponsel; untuk rekaman terus-menerus, gunakan juga perekam video jaringan (NVR).'],
   ['Berapa banyak kamera yang bisa ditampilkan ProSight?', 'Hingga delapan kamera, berlabel CH1 sampai CH8. Dengan ProSight Plus, Anda bisa melihat dua kamera berdampingan atau empat sekaligus.'],
   ['Apa bedanya ProSight dengan tinyCam, IP Cam Viewer, atau Onvier?', 'ProSight tidak memiliki iklan di versi gratisnya, menemukan kamera ONVIF untuk Anda, menjaga video tetap di jaringan Anda sendiri, dan terus dikembangkan. Lihat {A}perbandingan lengkap{/A}.'],
-  ['Aplikasinya dalam bahasa apa?', 'Aplikasinya sendiri berbahasa Inggris. Situs ini, halaman Google Play, dan panduan pengaturan kamera tersedia dalam beberapa bahasa, termasuk bahasa Indonesia.'],
+  ['Aplikasinya dalam bahasa apa?', 'Aplikasinya tersedia dalam 14 bahasa, termasuk bahasa Indonesia. Bahasanya mengikuti ponsel, atau Anda pilih sendiri di pengaturan. Situs ini, halaman Google Play, dan panduan pengaturan kamera tersedia dalam beberapa bahasa, termasuk bahasa Indonesia.'],
   ['Bagaimana cara mendapatkan bantuan untuk kamera saya?', 'Kirim email ke {M} dengan menyebutkan merek dan model kamera Anda. Langkah pengaturan untuk setiap merek ada di {G}panduan kamera{/G}.'],
   ]},
 
@@ -250,7 +250,7 @@ id: {
   ['O ProSight grava 24 horas?', 'Não. O ProSight é um visualizador. Com o Plus, ele salva clipes e capturas no celular; para gravação contínua, use também um gravador de vídeo em rede (NVR).'],
   ['Quantas câmeras o ProSight mostra?', 'Até oito câmeras, identificadas de CH1 a CH8. Com o ProSight Plus, você vê duas lado a lado ou quatro ao mesmo tempo.'],
   ['Qual a diferença entre o ProSight e o tinyCam, IP Cam Viewer ou Onvier?', 'O ProSight não tem anúncios na versão gratuita, encontra as câmeras ONVIF para você, mantém o vídeo na sua própria rede e segue em desenvolvimento. Veja a {A}comparação completa{/A}.'],
-  ['Em que idioma está o app?', 'O app em si está em inglês. Este site, a página no Google Play e os guias de configuração estão disponíveis em vários idiomas, inclusive em português.'],
+  ['Em que idioma está o app?', 'O app está disponível em 14 idiomas, inclusive português. Ele segue o idioma do celular, ou você escolhe outro nas configurações. Este site, a página no Google Play e os guias de configuração estão disponíveis em vários idiomas, inclusive em português.'],
   ['Como consigo ajuda com a minha câmera?', 'Envie um e-mail para {M} com a marca e o modelo da sua câmera. Os passos para cada marca estão nos {G}guias de câmeras{/G}.'],
   ]},
 zh: {
@@ -270,7 +270,7 @@ zh: {
   ['ProSight能24小时录像吗？', '不能。ProSight是查看应用。订阅Plus后可以把片段和截图保存到手机；如果需要全天候录像，请另外配一台网络录像机（NVR）。'],
   ['ProSight能显示多少个摄像头？', '最多8个，标为CH1到CH8。订阅ProSight Plus后，可以两个并排或四个同时查看。'],
   ['ProSight和tinyCam、IP Cam Viewer、Onvier有什么不同？', 'ProSight免费版没有广告，会自动查找ONVIF摄像头，视频只留在您自己的网络里，并且在持续开发。请看{A}完整对比{/A}。'],
-  ['应用是什么语言的？', '应用本身是英文的。本网站、Google Play商店页面和摄像头设置指南有多种语言。'],
+  ['应用是什么语言的？', '应用支持包括简体中文在内的14种语言，默认跟随手机，也可以在设置里自己选。本网站、Google Play商店页面和摄像头设置指南有多种语言。'],
   ['摄像头遇到问题，怎样获得帮助？', '请把摄像头的品牌和型号发到{M}。各品牌的设置步骤在{G}摄像头设置指南{/G}里。'],
   ]},
 fa: {
@@ -290,7 +290,7 @@ fa: {
   ['آیا ProSight به‌صورت 24/7 ضبط می‌کند؟', 'نه. ProSight نمایشگر است. با Plus می‌توانید کلیپ و عکس روی گوشی ذخیره کنید، ولی برای ضبط شبانه‌روزی در کنار آن از دستگاه ضبط شبکه (NVR) استفاده کنید.'],
   ['ProSight چند دوربین را نشان می‌دهد؟', 'تا هشت دوربین، با نام‌های CH1 تا CH8. با ProSight Plus می‌توانید دو دوربین را کنار هم یا چهار دوربین را هم‌زمان ببینید.'],
   ['فرق ProSight با tinyCam، IP Cam Viewer یا Onvier چیست؟', 'ProSight در نسخهٔ رایگان تبلیغات ندارد، دوربین‌های ONVIF را برایتان پیدا می‌کند، ویدئو را در شبکهٔ خودتان نگه می‌دارد و توسعهٔ آن فعالانه ادامه دارد. {A}مقایسهٔ کامل{/A} را ببینید.'],
-  ['زبان برنامه چیست؟', 'خود برنامه به زبان انگلیسی است. این وب‌سایت، صفحهٔ Google Play و راهنماهای راه‌اندازی دوربین به چند زبان در دسترس‌اند.'],
+  ['زبان برنامه چیست؟', 'برنامه به 14 زبان، از جمله فارسی، در دسترس است. از زبان گوشی پیروی می‌کند، یا زبان را در تنظیمات انتخاب می‌کنید. این وب‌سایت، صفحهٔ Google Play و راهنماهای راه‌اندازی دوربین به چند زبان در دسترس‌اند.'],
   ['برای دوربینم چطور کمک بگیرم؟', 'برند و مدل دوربین را به {M} بفرستید. مراحل راه‌اندازی هر برند در {G}راهنمای دوربین‌ها{/G} آمده است.'],
   ]},
 };

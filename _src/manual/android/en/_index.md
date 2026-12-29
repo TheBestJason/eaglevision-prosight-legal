@@ -9,7 +9,7 @@ part.4: Alerts
 part.5: Account and settings
 part.6: Help
 
-This manual describes version 0.2.15. The app's own texts are in English. Button names in this manual are written exactly as you see them on the screen.
+This manual describes version 0.2.15. Since version 0.2.22 the app speaks 14 languages. This manual uses the English names of buttons and settings, and the pictures show the app in English. To see the same names on your screen, choose **English** under **Settings**, **Language**.
 
 Functions marked {P} are part of ProSight Plus. All others work without it.
 

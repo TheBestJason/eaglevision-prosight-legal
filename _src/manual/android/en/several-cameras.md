@@ -32,7 +32,7 @@ Tap the layout button at the top right. Each tap moves on: Single, Split, Quad, 
 
 Tap a picture. It gets a blue frame, and you hear its sound. The camera strip at the bottom left does the same.
 
-In Split, the camera you select there takes one of the two places, so you decide which two are next to each other.
+In Split and Quad you decide which cameras you see: tap the picture you want to replace, then the camera in the strip. It takes that place, and the app remembers your choice on this phone.
 
 ## empty | Empty places
 

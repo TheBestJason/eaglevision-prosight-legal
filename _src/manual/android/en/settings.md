@@ -27,6 +27,7 @@ lede: Every entry of the Settings screen, with its choices and what is set when 
 | Motion & Person Sensitivity | Low, Med, Hi | Med | [Sensitivity](motion-alerts#sensitivity) |
 | Alert Type | Audible, On Screen, Both | Both | [How you are alerted](alert-type) |
 | Keep Alert History For | 3, 7 or 30 days | 7 days | [Alert history](alert-history#keep) |
+| Language | Same as the phone, or one of 14 languages | Same as the phone | Takes effect at once. Also at the top right of the welcome page |
 | Temperature | C°, F° | C° | Used when a camera reports a temperature |
 | Terms of Service, Privacy Policy | Open the texts | | |
 | About | Version and updates | | [Update the app](#update) |

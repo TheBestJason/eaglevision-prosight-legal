@@ -27,6 +27,7 @@ lede: همهٔ موردهای صفحهٔ Settings (تنظیمات)، با گزی
 | Motion & Person Sensitivity (حساسیت حرکت و انسان) | Low (کم)، Med (متوسط)، Hi (زیاد) | Med | [حساسیت](motion-alerts#sensitivity) |
 | Alert Type (نوع هشدار) | Audible (لرزش)، On Screen (روی صفحه)، Both (هر دو) | Both | [چطور خبردار می‌شوید](alert-type) |
 | Keep Alert History For (مدت نگه‌داری تاریخچه) | 3، 7 یا 30 روز | 7 روز | [تاریخچهٔ هشدارها](alert-history#keep) |
+| Language (زبان) | همان زبان گوشی، یا یکی از 14 زبان | همان زبان گوشی | فوراً اعمال می‌شود. در بالای صفحهٔ خوش‌آمد هم هست |
 | Temperature (دما) | C°، F° | C° | وقتی به کار می‌رود که دوربین دما را گزارش کند |
 | Terms of Service، Privacy Policy (شرایط استفاده، حریم خصوصی) | متن‌ها را باز می‌کنند | | |
 | About (درباره) | نسخه و به‌روزرسانی | | [به‌روزرسانی برنامه](#update) |

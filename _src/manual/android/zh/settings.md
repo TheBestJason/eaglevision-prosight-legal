@@ -27,6 +27,7 @@ lede: 设置页面的每一项，包括可选内容和安装后的默认值。
 | Motion & Person Sensitivity（移动和人形灵敏度） | Low（低）、Med（中）、Hi（高） | Med | [灵敏度](motion-alerts#sensitivity) |
 | Alert Type（提醒方式） | Audible（振动）、On Screen（屏幕通知）、Both（两者都要） | Both | [提醒方式](alert-type) |
 | Keep Alert History For（提醒历史保留时间） | 3天、7天或30天 | 7天 | [提醒历史](alert-history#keep) |
+| Language（语言） | 跟随手机，或14种语言中的一种 | 跟随手机 | 选好后立即生效。欢迎页右上角也可以选 |
 | Temperature（温度） | C°、F° | C° | 摄像头提供温度时使用 |
 | Terms of Service（服务条款）、Privacy Policy（隐私政策） | 打开相应文本 | | |
 | About（关于） | 版本和更新 | | [更新应用](#update) |
