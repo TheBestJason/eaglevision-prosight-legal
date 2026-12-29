@@ -1,7 +1,7 @@
 t: 使用说明书：ProSight Windows 版
 d: EagleVision ProSight Windows 版完整说明书：添加 RTSP 和 ONVIF 摄像头、录像、查找事件、设置安防规则、统计人数、在家里的其他设备上观看。
 h1: ProSight Windows 版使用说明书
-lede: 这个程序把 Windows 电脑变成网络摄像头的录像机。本说明书介绍它的每个页面、按钮和设置，适用于 0.7.0 版（测试版）。
+lede: 这个程序把 Windows 电脑变成网络摄像头的录像机。本说明书介绍它的每个页面、按钮和设置，适用于 0.7.1 版（测试版）。
 part.1: 开始使用
 part.2: 摄像头
 part.3: 观看实时画面

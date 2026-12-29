@@ -12,7 +12,7 @@ lede: One line per camera, from midnight to midnight. Colours show where there i
 | Violet | Animals |
 | Green | Protected from being cleared |
 | Dark | Nothing recorded |
-**Mark** below the timeline chooses what is coloured: everything, people, vehicles, animals or other movement. It changes only the colours, not the recordings.
+**Mark** below the timeline chooses what is coloured. At first it is **what was recorded**: only events that you can play. **everything** also shows events that were noticed but not kept. You can also choose people, vehicles, animals or other movement alone. It changes only the colours, not the recordings.
 ## mouse | With the mouse
 | Action | What it does |
 | Click | Go to this moment |

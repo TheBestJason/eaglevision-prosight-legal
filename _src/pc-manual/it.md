@@ -1,7 +1,7 @@
 t: ProSight per Windows: manuale d’uso
 d: Come installare ProSight sul PC, aggiungere telecamere RTSP e ONVIF, registrare, trovare gli eventi, impostare regole di sicurezza e conteggio, e guardare dal telefono in casa.
 h1: ProSight per Windows: manuale d’uso
-lede: Dall’installazione al conteggio delle persone, passo dopo passo. Per la versione 0.7.0 (beta).
+lede: Dall’installazione al conteggio delle persone, passo dopo passo. Per la versione 0.7.1 (beta).
 toc: Indice
 plus: Plus
 intro: Il programma è in 14 lingue, anche in italiano; la lingua si sceglie in **Settings**. Pulsanti e impostazioni sono riportati qui in grassetto, con il nome che hanno nel programma. Le immagini mostrano la versione inglese. Ciò che è segnato con {P} richiede Pro.

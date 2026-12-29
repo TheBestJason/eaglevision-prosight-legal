@@ -14,6 +14,7 @@ lede: All cameras on one page. Below each picture you see whether it is recordin
 | Part | Meaning |
 | Dot | Green: the camera answers. Red: it does not. Grey: not known yet |
 | **Recording** | Every minute is being recorded |
+| **Checking movement** | Something moves. It is kept only if one of the kinds you chose is recognised in it |
 | **Recording movement** | Something moves, and it is being kept |
 | **Waiting for movement** | Ready. The last seconds are held, so that the time before a movement is kept too |
 | **Starting** | Connecting to the camera |

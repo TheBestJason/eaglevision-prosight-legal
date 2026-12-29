@@ -16,7 +16,7 @@ lede: Closing the window does not stop recording. The icon beside the clock is t
 | **backend** | The recorder answers | Red: the window cannot reach the recorder. ProSight starts it again by itself. If it stays red, quit and start ProSight again |
 | **streaming** | Live video comes the quick way | Amber, with the words **streaming (simple)**: a part called mediamtx is not running. Live view still works, one to two seconds later. Hold the mouse over it to read why |
 | The name of an encoder | H.265 cameras are converted for live view by the graphics hardware | Amber: the processor does it, which is more work for the PC |
-| **v0.7.0** | The version. Hold the mouse over it for details | |
+| **v0.7.1** | The version. Hold the mouse over it for details | |
 The state is read again every 10 seconds. The dots say nothing about single cameras. Those have [a dot of their own](live-view#bar).
 ## warning | The banner
 When something about the disk needs your attention, a line appears under the top bar on every page. It stays until the cause is gone.

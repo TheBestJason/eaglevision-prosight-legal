@@ -1,7 +1,7 @@
 t: Windows için ProSight: kullanım kılavuzu
 d: ProSight’ı bilgisayara kurma, RTSP ve ONVIF kamera ekleme, kayıt, olayları bulma, güvenlik kuralları ve kişi sayımı, evde telefondan izleme.
 h1: Windows için ProSight: kullanım kılavuzu
-lede: Kurulumdan kişi sayımına, adım adım. Sürüm 0.7.0 (beta) için.
+lede: Kurulumdan kişi sayımına, adım adım. Sürüm 0.7.1 (beta) için.
 toc: İçindekiler
 plus: Plus
 intro: Program Türkçe dahil 14 dilde kullanılabilir; dil **Settings** altında seçilir. Düğmeler ve ayarlar burada programdaki adlarıyla kalın yazılmıştır. Resimler İngilizce sürümü gösterir. {P} ile işaretli bölümler Pro gerektirir.
