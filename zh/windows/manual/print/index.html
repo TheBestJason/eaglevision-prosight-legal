@@ -21,7 +21,7 @@
 </nav>
 <details class="lang-menu"><summary aria-label="Language">🌐 简体中文</summary><ul><li><a href="/windows/manual/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/zh/windows/manual/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true">简体中文</a></li><li><a href="/fa/windows/manual/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
 <button class="burger" type="button" aria-expanded="false" aria-controls="menu">菜单</button><!--bar--></div></div><!--/top-->
-<div class="wrap first"><div class="say"><!--title--><h1>ProSight Windows 版使用说明书</h1><p class="lede">这个程序把 Windows 电脑变成网络摄像头的录像机。本说明书介绍它的每个页面、按钮和设置，适用于 0.7.0 版（测试版）。</p><!--/title--></div><img class="house" src="/img/dusk/pc.svg" width="400" height="326" alt=""></div>
+<div class="wrap first"><div class="say"><!--title--><h1>ProSight Windows 版使用说明书</h1><p class="lede">这个程序把 Windows 电脑变成网络摄像头的录像机。本说明书介绍它的每个页面、按钮和设置，适用于 0.7.1 版（测试版）。</p><!--/title--></div><img class="house" src="/img/dusk/pc.svg" width="400" height="326" alt=""></div>
 </div><!--/dusk-->
 <main class="manual book-print"><div class="wrap narrow"><!--title was here--><p>第一次使用？请依次阅读<a href="#requirements">需要准备什么</a>、<a href="#install">安装</a>、<a href="#first-start">第一次启动</a>和<a href="#add-a-camera">添加摄像头</a>。读完并照做，电脑就开始录像了。</p>
 <p>遇到问题？请看<a href="#camera-problems">摄像头问题</a>、<a href="#recording-problems">录像问题</a>或<a href="#network-and-account-problems">网络和账号问题</a>。所有设置及其默认值和范围，都列在<a href="#settings-reference">所有设置</a>中。</p>
@@ -64,7 +64,7 @@
 </ul>
 </section>
 <section id="install" class="ch"><p class="crumb">开始使用</p><h2>安装</h2><p class="lede">只有一个安装程序，不需要管理员权限。测试版还没有签名，所以 Windows 会警告发布者未知。</p><h3 id="install--download">下载</h3>
-<p>请只从 <a href="https://prosight.dimitec.ca/windows/">ProSight Windows 版</a>页面下载安装程序。文件名是 <code>ProSight-Setup-0.7.0.exe</code>。页面上还列出了它的 SHA-256 值。要核对，请在文件所在的文件夹中打开 PowerShell，输入 <code>Get-FileHash ProSight-Setup-0.7.0.exe</code>。如果两个值不一样，不要打开这个文件，请重新下载。</p>
+<p>请只从 <a href="https://prosight.dimitec.ca/windows/">ProSight Windows 版</a>页面下载安装程序。文件名是 <code>ProSight-Setup-0.7.1.exe</code>。页面上还列出了它的 SHA-256 值。要核对，请在文件所在的文件夹中打开 PowerShell，输入 <code>Get-FileHash ProSight-Setup-0.7.1.exe</code>。如果两个值不一样，不要打开这个文件，请重新下载。</p>
 <h3 id="install--warning">Windows 的警告</h3>
 <p>Windows 会显示发布者未知的警告，因为这个测试版还没有发布者签名。如果文件是从上面的页面下载的，请点<strong>更多信息</strong>，再点<strong>仍要运行</strong>。</p>
 <p class="notice">如果开启了智能应用控制，Windows 很可能会阻止安装程序或程序的某些部分。请保持保护功能开启。不要为了 ProSight 关闭智能应用控制、杀毒软件或其他任何保护。请等待正在为微软商店准备的版本。</p>
@@ -128,7 +128,7 @@
 <tr><td><strong>服务</strong></td><td>录像程序有应答</td><td>红色：窗口连接不到录像程序。ProSight 会自动重新启动它。如果一直是红色，请退出并重新启动 ProSight</td></tr>
 <tr><td><strong>视频</strong></td><td>实时视频走快速方式</td><td>琥珀色，并显示<strong>视频（简易）</strong>：名为 mediamtx 的组件没有运行。实时画面仍可使用，只是晚一两秒。把鼠标停在上面可以看到原因</td></tr>
 <tr><td>编码器的名称</td><td>H.265 摄像头的实时画面由显卡硬件转码</td><td>琥珀色：由处理器转码，电脑的负担更重</td></tr>
-<tr><td><strong>v0.7.0</strong></td><td>版本号。把鼠标停在上面可以看到详细信息</td><td></td></tr>
+<tr><td><strong>v0.7.1</strong></td><td>版本号。把鼠标停在上面可以看到详细信息</td><td></td></tr>
 </tbody></table></div>
 <p>状态每 10 秒更新一次。这些圆点不表示单台摄像头的状态，每台摄像头<a href="#live-view--bar">有自己的圆点</a>。</p>
 <h3 id="window-and-tray-icon--warning">横幅提示</h3>
@@ -293,7 +293,7 @@
 <li>如果这类摄像头的实时画面卡顿，请把它的子码流设为 H.264，并用<strong>低画质</strong>观看。</li>
 </ul>
 <h3 id="main-and-sub-stream--change">以后更改视频流</h3>
-<p>视频流地址在添加摄像头时读取。0.7.0 版中没有可以事后修改地址的地方。如果在摄像头里改了地址，请<a href="#rename-or-remove-a-camera--new">移除摄像头再重新添加</a>。地址不变，只改尺寸或格式时，不需要做什么，ProSight 会从视频流中读取。</p>
+<p>视频流地址在添加摄像头时读取。0.7.1 版中没有可以事后修改地址的地方。如果在摄像头里改了地址，请<a href="#rename-or-remove-a-camera--new">移除摄像头再重新添加</a>。地址不变，只改尺寸或格式时，不需要做什么，ProSight 会从视频流中读取。</p>
 </section>
 <section id="camera-settings" class="ch"><p class="crumb">摄像头</p><h2>摄像头的设置</h2><p class="lede">每台摄像头有自己的设置窗口，这里的设置只对这台摄像头有效。对所有摄像头有效的设置在“设置”页。</p><h3 id="camera-settings--open">打开设置窗口</h3>
 <p>在<strong>实时</strong>页点摄像头下方的<strong>设置</strong>，或在<strong>设置</strong>页顶部的列表中点摄像头名称旁的“设置”。点<strong>保存</strong>后更改才会生效。点<strong>关闭</strong>则一切保持原样。</p>
@@ -331,7 +331,7 @@
 <tr><td>还不知道这台摄像头能否转动</td><td>摄像头到现在还没有应答。请检查端口、用户名和密码</td></tr>
 </tbody></table></div>
 <h3 id="camera-settings--not-here">这里不能更改什么</h3>
-<p>0.7.0 版中，RTSP 地址、用户名和密码在添加之后不能更改。如果摄像头里的这些信息变了，请<a href="#rename-or-remove-a-camera--new">移除摄像头再重新添加</a>。以前的录像会保留。</p>
+<p>0.7.1 版中，RTSP 地址、用户名和密码在添加之后不能更改。如果摄像头里的这些信息变了，请<a href="#rename-or-remove-a-camera--new">移除摄像头再重新添加</a>。以前的录像会保留。</p>
 </section>
 <section id="rename-or-remove-a-camera" class="ch"><p class="crumb">摄像头</p><h2>重命名、移除或更换摄像头</h2><p class="lede">移除摄像头不会删除它的录像。录像会留在硬盘上，仍可在“回放”中观看。</p><h3 id="rename-or-remove-a-camera--rename">重命名</h3>
 <ol>
@@ -356,7 +356,7 @@
 </tbody></table></div>
 <p>如果也不想要录像，请<a href="#protect-and-delete--delete">在“回放”中删除</a>。</p>
 <h3 id="rename-or-remove-a-camera--new">换了密码、地址或设备</h3>
-<p>0.7.0 版中，摄像头的地址和密码只能在添加时设置。</p>
+<p>0.7.1 版中，摄像头的地址和密码只能在添加时设置。</p>
 <ol>
 <li>记下想保留的设置和规则。</li>
 <li>移除摄像头。</li>
@@ -423,6 +423,7 @@
 <div class="tw"><table><thead><tr><th scope="col">部分</th><th scope="col">含义</th></tr></thead><tbody>
 <tr><td>圆点</td><td>绿色：摄像头有应答。红色：没有应答。灰色：还不知道</td></tr>
 <tr><td><strong>正在录像</strong></td><td>每一分钟都在录</td></tr>
+<tr><td><strong>有移动，正在识别</strong></td><td>有移动。只有识别到你选择的类别时才会保留</td></tr>
 <tr><td><strong>正在录制移动</strong></td><td>有移动，正在保留</td></tr>
 <tr><td><strong>等待移动</strong></td><td>已就绪。最近几秒会先存着，这样移动之前的内容也能保留</td></tr>
 <tr><td><strong>正在启动</strong></td><td>正在连接摄像头</td></tr>
@@ -870,7 +871,7 @@
 <tr><td>绿色</td><td>受保护，不会被清除</td></tr>
 <tr><td>深色</td><td>没有录像</td></tr>
 </tbody></table></div>
-<p>时间轴下方的<strong>标出</strong>用来选择给哪些内容上色：全部、人、车辆、动物或其他移动。它只改变颜色，不影响录像。</p>
+<p>时间轴下方的<strong>标出</strong>决定哪些内容显示颜色。默认是<strong>有录像的</strong>：只标出可以播放的事件。选<strong>全部</strong>，还会标出注意到但没有保留的事件。也可以只看人、车辆、动物或其他移动。它只改变颜色，不影响录像。</p>
 <h3 id="timeline--mouse">使用鼠标</h3>
 <div class="tw"><table><thead><tr><th scope="col">操作</th><th scope="col">作用</th></tr></thead><tbody>
 <tr><td>点击</td><td>跳到这一刻</td></tr>
@@ -1619,7 +1620,7 @@
 <p>重新订阅后，一切都会恢复成你原来的设置。</p>
 </section>
 <section id="update" class="ch"><p class="crumb">维护 ProSight</p><h2>更新</h2><p class="lede">没有自动更新。请把新版本直接安装在旧版本之上。摄像头、设置和录像都会保留。</p><h3 id="update--version">我用的是哪个版本？</h3>
-<p>版本号在顶栏的最右边，例如 <strong>v0.7.0</strong>。最新版本请看 <a href="https://prosight.dimitec.ca/windows/">ProSight Windows 版</a>页面。</p>
+<p>版本号在顶栏的最右边，例如 <strong>v0.7.1</strong>。最新版本请看 <a href="https://prosight.dimitec.ca/windows/">ProSight Windows 版</a>页面。</p>
 <h3 id="update--steps">更新步骤</h3>
 <ol>
 <li>从这个页面下载新的安装程序，不要从其他地方下载。</li>
