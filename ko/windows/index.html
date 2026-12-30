@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Windows용 ProSight: IP 카메라를 PC에 녹화 (베타)</title>
-<meta name="description" content="Windows PC를 RTSP·ONVIF 카메라 녹화기로 사용하세요. 움직임 전후 녹화, PC에서 사람과 차량 감지, 보안 규칙과 인원 계수를 지원합니다.">
+<title>IP 카메라를 위한 무료 AI: Windows용 ProSight (베타)</title>
+<meta name="description" content="이미 가지고 있는 RTSP·ONVIF 카메라를 AI 모니터링 시스템으로 바꾸세요. 사람과 차량 감지는 클라우드가 아닌 내 PC에서 이루어집니다. 카메라 4대까지 무료입니다.">
 <link rel="icon" href="../../img/icon.png">
 <link rel="stylesheet" href="../../site.css">
 <link rel="canonical" href="https://prosight.dimitec.ca/ko/windows/">
@@ -21,8 +21,8 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/">
 <link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/windows/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/">
-<meta property="og:title" content="Windows용 ProSight: IP 카메라를 PC에 녹화 (베타)">
-<meta property="og:description" content="Windows PC를 RTSP·ONVIF 카메라 녹화기로 사용하세요. 움직임 전후 녹화, PC에서 사람과 차량 감지, 보안 규칙과 인원 계수를 지원합니다.">
+<meta property="og:title" content="IP 카메라를 위한 무료 AI: Windows용 ProSight (베타)">
+<meta property="og:description" content="이미 가지고 있는 RTSP·ONVIF 카메라를 AI 모니터링 시스템으로 바꾸세요. 사람과 차량 감지는 클라우드가 아닌 내 PC에서 이루어집니다. 카메라 4대까지 무료입니다.">
 <meta property="og:url" content="https://prosight.dimitec.ca/ko/windows/">
 <meta property="og:image" content="https://prosight.dimitec.ca/img/pc/live.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -36,8 +36,8 @@ if(s){if(s!=="en")go(s);return}
 var L=navigator.languages||[navigator.language||""];
 for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(b==="zh")b="zh-hans";if(alt[b]){go(b);return}}
 }catch(e){}})();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","url":"https://prosight.dimitec.ca/ko/windows/","description":"Windows PC를 RTSP·ONVIF 카메라 녹화기로 사용하세요. 움직임 전후 녹화, PC에서 사람과 차량 감지, 보안 규칙과 인원 계수를 지원합니다.","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication","softwareVersion":"0.7.1 beta","fileSize":"315 MB","downloadUrl":"https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.7.1-beta/ProSight-Setup-0.7.1.exe","inLanguage":"en","screenshot":"https://prosight.dimitec.ca/img/pc/live.png","publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
-<style>.sha{font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere;color:var(--muted)}.beta p{margin:.6rem 0}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","url":"https://prosight.dimitec.ca/ko/windows/","description":"이미 가지고 있는 RTSP·ONVIF 카메라를 AI 모니터링 시스템으로 바꾸세요. 사람과 차량 감지는 클라우드가 아닌 내 PC에서 이루어집니다. 카메라 4대까지 무료입니다.","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication","softwareVersion":"0.7.1 beta","fileSize":"315 MB","downloadUrl":"https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.7.1-beta/ProSight-Setup-0.7.1.exe","inLanguage":"en","screenshot":"https://prosight.dimitec.ca/img/pc/live.png","publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
+<style>.sha{font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere;color:var(--muted)}.beta p{margin:.6rem 0}.free{border-inline-start:3px solid currentColor;padding-inline-start:.8rem;font-weight:600}</style>
 <meta name="theme-color" content="#0e3a35">
 <link rel="stylesheet" href="/dusk.css">
 <link rel="stylesheet" href="/nav.css"><script src="/menu.js" defer></script>
@@ -57,9 +57,10 @@ for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(
 <!--title--><div class="hero"><div class="wrap">
   <div>
     <p class="eyebrow">EagleVision ProSight · Windows용 · 베타</p>
-    <h1>사용 중인 Windows PC를 IP 카메라 녹화기로.</h1>
-    <p class="lede">Windows용 ProSight는 RTSP·ONVIF 카메라를 내 디스크에 녹화하고, 사람과 차량이 나온 순간을 찾아 주며, 직접 그린 규칙의 조건이 맞으면 알려 줍니다. 녹화와 감지는 모두 내 PC 안에서 이루어집니다.</p>
-    <div class="actions"><a class="btn" href="https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.7.1-beta/ProSight-Setup-0.7.1.exe">베타 다운로드</a><span class="small">베타 0.7.1 · 315 MB · Windows 10 또는 11, 64비트 · 한국어 포함 14개 언어</span></div>
+    <h1>이미 있는 카메라를 AI 모니터링 시스템으로.</h1>
+    <p class="lede">Windows용 ProSight는 RTSP·ONVIF 카메라에 로컬 AI를 더합니다. 사람과 차량을 구분하고, 나타난 순간을 찾아 주며, 직접 그린 규칙의 조건이 맞으면 알려 줍니다. AI는 클라우드가 아닌 내 PC에서 실행되고, 녹화는 내 디스크에 저장됩니다.</p>
+    <div class="actions"><a class="btn" href="https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.7.1-beta/ProSight-Setup-0.7.1.exe">베타 무료 다운로드</a><span class="small">베타 0.7.1 · 315 MB · Windows 10 또는 11, 64비트 · 한국어 포함 14개 언어</span></div>
+    <p class="free">카메라 4대까지 무료, 계정 불필요: AI 사람·차량 감지, 실시간 보기, 녹화, 이벤트 목록, 재생. 녹화는 3일간 보관됩니다.</p>
     <p><a href="manual/">사용 설명서 보기</a></p>
   </div>
   <figure class="shot"><img src="../../img/pc/live.png" width="1200" height="565" alt="실시간 화면."><figcaption>실시간 화면. 카메라 화면은 예시입니다.</figcaption></figure>
@@ -77,8 +78,8 @@ for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(
 
 <section><div class="wrap"><h2>주요 기능</h2>
 <div class="grid">
-<div class="card"><h3>원하는 방식으로 녹화</h3><p>항상, 일정에 따라, 또는 움직임이 있을 때만(직전 몇 초 포함) 녹화합니다. 어디서나 재생되는 일반 MP4 파일입니다.</p></div>
 <div class="card"><h3>사람, 차량, 동물</h3><p>어떤 카메라든 내 PC가 직접 구분합니다. 이를 위해 업로드되는 영상은 없습니다.</p></div>
+<div class="card"><h3>원하는 방식으로 녹화</h3><p>항상, 일정에 따라, 또는 움직임이 있을 때만(직전 몇 초 포함) 녹화합니다. 어디서나 재생되는 일반 MP4 파일입니다.</p></div>
 <div class="card"><h3>필요한 순간 찾기</h3><p>카메라별 타임라인과, 카메라·종류·시간으로 찾는 사진이 있는 이벤트 목록을 제공합니다.</p></div>
 <div class="card"><h3>보안 규칙</h3><p>화면에 구역과 선을 그리세요. 들어옴, 나감, 통과, 너무 오래 머무름, 너무 오래 주차된 차량, 너무 많은 사람. 규칙마다 요일과 시간을 정할 수 있습니다.</p></div>
 <div class="card"><h3>인원 계수</h3><p>입장, 퇴장, 현재 안에 있는 인원 추정치를 시간·일·월별로 보여 줍니다. 여러 출입구를 합산하고 CSV로 내보낼 수 있습니다. 숫자만 저장합니다.</p></div>

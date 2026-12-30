@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-Hans"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ProSight Windows版：用电脑给IP摄像头录像（测试版）</title>
-<meta name="description" content="把Windows电脑变成RTSP和ONVIF摄像头的录像机。有动静时录像，在电脑上识别人和车辆，还有安全规则和客流统计。">
+<title>免费本地AI，升级现有IP摄像头：ProSight Windows版（测试版）</title>
+<meta name="description" content="把现有的RTSP和ONVIF摄像头升级成AI监控系统。人和车辆由您自己的电脑识别，不靠云端。最多4个摄像头免费使用。">
 <link rel="icon" href="../../img/icon.png">
 <link rel="stylesheet" href="../../site.css">
 <link rel="canonical" href="https://prosight.dimitec.ca/zh/windows/">
@@ -21,8 +21,8 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://prosight.dimitec.ca/zh/windows/">
 <link rel="alternate" hreflang="fa" href="https://prosight.dimitec.ca/fa/windows/">
 <link rel="alternate" hreflang="x-default" href="https://prosight.dimitec.ca/windows/">
-<meta property="og:title" content="ProSight Windows版：用电脑给IP摄像头录像（测试版）">
-<meta property="og:description" content="把Windows电脑变成RTSP和ONVIF摄像头的录像机。有动静时录像，在电脑上识别人和车辆，还有安全规则和客流统计。">
+<meta property="og:title" content="免费本地AI，升级现有IP摄像头：ProSight Windows版（测试版）">
+<meta property="og:description" content="把现有的RTSP和ONVIF摄像头升级成AI监控系统。人和车辆由您自己的电脑识别，不靠云端。最多4个摄像头免费使用。">
 <meta property="og:url" content="https://prosight.dimitec.ca/zh/windows/">
 <meta property="og:image" content="https://prosight.dimitec.ca/img/pc/live.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -36,8 +36,8 @@ if(s){if(s!=="en")go(s);return}
 var L=navigator.languages||[navigator.language||""];
 for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(b==="zh")b="zh-hans";if(alt[b]){go(b);return}}
 }catch(e){}})();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","url":"https://prosight.dimitec.ca/zh/windows/","description":"把Windows电脑变成RTSP和ONVIF摄像头的录像机。有动静时录像，在电脑上识别人和车辆，还有安全规则和客流统计。","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication","softwareVersion":"0.7.1 beta","fileSize":"315 MB","downloadUrl":"https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.7.1-beta/ProSight-Setup-0.7.1.exe","inLanguage":"en","screenshot":"https://prosight.dimitec.ca/img/pc/live.png","publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
-<style>.sha{font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere;color:var(--muted)}.beta p{margin:.6rem 0}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"EagleVision ProSight for Windows","url":"https://prosight.dimitec.ca/zh/windows/","description":"把现有的RTSP和ONVIF摄像头升级成AI监控系统。人和车辆由您自己的电脑识别，不靠云端。最多4个摄像头免费使用。","operatingSystem":"Windows 10, Windows 11","applicationCategory":"SecurityApplication","softwareVersion":"0.7.1 beta","fileSize":"315 MB","downloadUrl":"https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.7.1-beta/ProSight-Setup-0.7.1.exe","inLanguage":"en","screenshot":"https://prosight.dimitec.ca/img/pc/live.png","publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/"}}</script>
+<style>.sha{font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere;color:var(--muted)}.beta p{margin:.6rem 0}.free{border-inline-start:3px solid currentColor;padding-inline-start:.8rem;font-weight:600}</style>
 <meta name="theme-color" content="#0e3a35">
 <link rel="stylesheet" href="/dusk.css">
 <link rel="stylesheet" href="/nav.css"><script src="/menu.js" defer></script>
@@ -57,9 +57,10 @@ for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(
 <!--title--><div class="hero"><div class="wrap">
   <div>
     <p class="eyebrow">EagleVision ProSight · Windows版 · 测试版</p>
-    <h1>让Windows电脑成为IP摄像头的录像机。</h1>
-    <p class="lede">ProSight Windows版把RTSP和ONVIF摄像头的画面录到您自己的硬盘上，找出有人和车辆出现的时刻，并在您画出的规则被触发时通知您。录像和识别都留在您的电脑上。</p>
-    <div class="actions"><a class="btn" href="https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.7.1-beta/ProSight-Setup-0.7.1.exe">下载测试版</a><span class="small">测试版0.7.1 · 315 MB · Windows 10或11，64位 · 支持14种语言，包括简体中文</span></div>
+    <h1>把现有的摄像头升级成AI监控系统。</h1>
+    <p class="lede">ProSight Windows版给RTSP和ONVIF摄像头加上本地AI：识别人和车辆，找出他们出现的时刻，并在您画出的规则被触发时通知您。AI在您自己的电脑上运行，不靠云端；录像存在您自己的硬盘上。</p>
+    <div class="actions"><a class="btn" href="https://github.com/TheBestJason/eaglevision-prosight-legal/releases/download/windows-0.7.1-beta/ProSight-Setup-0.7.1.exe">免费下载测试版</a><span class="small">测试版0.7.1 · 315 MB · Windows 10或11，64位 · 支持14种语言，包括简体中文</span></div>
+    <p class="free">最多4个摄像头免费，不用注册账号：AI识别人和车辆、实时画面、录像、事件列表和回放。录像保留3天。</p>
     <p><a href="manual/">阅读使用说明书</a></p>
   </div>
   <figure class="shot"><img src="../../img/pc/live.png" width="1200" height="565" alt="实时画面。"><figcaption>实时画面。 摄像头图片为示意。</figcaption></figure>
@@ -77,8 +78,8 @@ for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(
 
 <section><div class="wrap"><h2>它能做什么</h2>
 <div class="grid">
-<div class="card"><h3>按您的方式录像</h3><p>全天录、按时间表录，或者只在有动静时录，并包含动静之前的几秒。文件是普通的MP4，在哪里都能播放。</p></div>
 <div class="card"><h3>人、车辆和动物</h3><p>由您自己的电脑识别，任何摄像头都可以。不会为此上传任何图片。</p></div>
+<div class="card"><h3>按您的方式录像</h3><p>全天录、按时间表录，或者只在有动静时录，并包含动静之前的几秒。文件是普通的MP4，在哪里都能播放。</p></div>
 <div class="card"><h3>快速找到那一刻</h3><p>每个摄像头都有时间轴，还有带图片的事件列表，可按摄像头、类型和时间筛选。</p></div>
 <div class="card"><h3>安全规则</h3><p>在画面上画区域和线：进入、离开、越线、停留过久、车辆停放过久、人数过多。每条规则都有自己的日期和时段。</p></div>
 <div class="card"><h3>客流统计</h3><p>进入、离开和场内人数的估计值，按小时、天和月显示，多个出入口可以合并统计，并可导出为CSV。只保存数字。</p></div>

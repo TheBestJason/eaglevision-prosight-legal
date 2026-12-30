@@ -65,7 +65,7 @@ ${LANGS.map(x => `<link rel="alternate" hreflang="${tag(x)}" href="${url(x)}">`)
 <meta name="twitter:card" content="summary_large_image">
 ${redirect}
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
-<style>.sha{font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere;color:var(--muted)}.beta p{margin:.6rem 0}</style>
+<style>.sha{font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere;color:var(--muted)}.beta p{margin:.6rem 0}.free{border-inline-start:3px solid currentColor;padding-inline-start:.8rem;font-weight:600}</style>
 </head><body>
 <div class="top"><div class="wrap">
   <a class="brand" href="${up}${lh}"><img src="${up}img/icon.png" alt="">ProSight</a>
@@ -80,6 +80,7 @@ ${redirect}
     <h1>${esc(p.h1)}</h1>
     <p class="lede">${esc(p.lede)}</p>
     <div class="actions"><a class="btn" href="${R.url}">${esc(p.btn)}</a><span class="small">${fill(p.meta)}</span></div>
+    <p class="free">${esc(p.free)}</p>
     <p><a href="${hasManual(l) ? '' : `${up}windows/`}manual/">${esc(MANUAL[l] + (hasManual(l) ? '' : ENGLISH[l] || ''))}</a></p>
   </div>
   ${shot(0)}
