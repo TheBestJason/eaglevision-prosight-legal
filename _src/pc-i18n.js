@@ -10,7 +10,7 @@ en: {
   eye: 'EagleVision ProSight · for Windows · beta',
   h1: 'Turn the cameras you have into an AI monitoring system.',
   lede: 'ProSight for Windows adds local AI to RTSP and ONVIF cameras. It recognises people and vehicles, finds the moments with them, and tells you when a rule you drew is met. The AI runs on your own PC, not in the cloud, and recordings go to your own disk.',
-  free: 'Free for up to 4 cameras, without an account: AI detection of people and vehicles, live view, recording, the event list and playback. Recordings are kept for 3 days.',
+  free: 'Free for up to 4 cameras: AI detection of people and vehicles, live view, recording, the event list and playback.',
   btn: 'Download the beta for free', meta: 'Beta {V} · {SIZE} · Windows 10 or 11, 64-bit · in 14 languages',
   betaH: 'Before you install the beta',
   beta: [
@@ -55,7 +55,7 @@ de: {
   eye: 'EagleVision ProSight · für Windows · Beta',
   h1: 'Mach aus deinen vorhandenen Kameras ein KI-Überwachungssystem.',
   lede: 'ProSight für Windows gibt RTSP- und ONVIF-Kameras eine lokale KI. Sie erkennt Personen und Fahrzeuge, findet die Momente mit ihnen und meldet sich, wenn eine von dir gezeichnete Regel zutrifft. Die KI läuft auf deinem eigenen PC, nicht in der Cloud, und die Aufnahmen landen auf deiner eigenen Festplatte.',
-  free: 'Kostenlos für bis zu 4 Kameras, ohne Konto: KI-Erkennung von Personen und Fahrzeugen, Live-Bild, Aufnahme, Ereignisliste und Wiedergabe. Aufnahmen bleiben 3 Tage.',
+  free: 'Kostenlos für bis zu 4 Kameras: KI-Erkennung von Personen und Fahrzeugen, Live-Bild, Aufnahme, Ereignisliste und Wiedergabe.',
   btn: 'Beta kostenlos herunterladen', meta: 'Beta {V} · {SIZE} · Windows 10 oder 11, 64 Bit · in 14 Sprachen, auch auf Deutsch',
   betaH: 'Bevor du die Beta installierst',
   beta: [
@@ -100,7 +100,7 @@ fr: {
   eye: 'EagleVision ProSight · pour Windows · bêta',
   h1: 'Faites de vos caméras actuelles un système de surveillance par IA.',
   lede: 'ProSight pour Windows ajoute une IA locale à vos caméras RTSP et ONVIF. Elle reconnaît les personnes et les véhicules, retrouve les moments où ils passent et vous prévient quand une règle que vous avez dessinée est remplie. L’IA tourne sur votre propre PC, pas dans le cloud, et les enregistrements vont sur votre propre disque.',
-  free: 'Gratuit jusqu’à 4 caméras, sans compte : détection par IA des personnes et des véhicules, vue en direct, enregistrement, liste des événements et lecture. Les enregistrements sont gardés 3 jours.',
+  free: 'Gratuit jusqu’à 4 caméras : détection par IA des personnes et des véhicules, vue en direct, enregistrement, liste des événements et lecture.',
   btn: 'Télécharger la bêta gratuitement', meta: 'Bêta {V} · {SIZE} · Windows 10 ou 11, 64 bits · en 14 langues, dont le français',
   betaH: 'Avant d’installer la bêta',
   beta: [
@@ -145,7 +145,7 @@ es: {
   eye: 'EagleVision ProSight · para Windows · beta',
   h1: 'Convierte las cámaras que ya tienes en un sistema de vigilancia con IA.',
   lede: 'ProSight para Windows añade IA local a las cámaras RTSP y ONVIF. Reconoce personas y vehículos, encuentra los momentos en que aparecen y te avisa cuando se cumple una regla que dibujaste. La IA funciona en tu propio PC, no en la nube, y las grabaciones van a tu propio disco.',
-  free: 'Gratis hasta 4 cámaras, sin cuenta: detección de personas y vehículos con IA, vista en directo, grabación, lista de eventos y reproducción. Las grabaciones se guardan 3 días.',
+  free: 'Gratis hasta 4 cámaras: detección de personas y vehículos con IA, vista en directo, grabación, lista de eventos y reproducción.',
   btn: 'Descargar la beta gratis', meta: 'Beta {V} · {SIZE} · Windows 10 u 11, 64 bits · en 14 idiomas, también en español',
   betaH: 'Antes de instalar la beta',
   beta: [
@@ -190,7 +190,7 @@ it: {
   eye: 'EagleVision ProSight · per Windows · beta',
   h1: 'Trasforma le telecamere che hai già in un sistema di sorveglianza con IA.',
   lede: 'ProSight per Windows aggiunge l’IA locale alle telecamere RTSP e ONVIF. Riconosce persone e veicoli, trova i momenti in cui compaiono e ti avvisa quando si verifica una regola che hai disegnato. L’IA funziona sul tuo PC, non nel cloud, e le registrazioni vanno sul tuo disco.',
-  free: 'Gratis fino a 4 telecamere, senza account: riconoscimento di persone e veicoli con IA, visione in diretta, registrazione, elenco degli eventi e riproduzione. Le registrazioni restano 3 giorni.',
+  free: 'Gratis fino a 4 telecamere: riconoscimento di persone e veicoli con IA, visione in diretta, registrazione, elenco degli eventi e riproduzione.',
   btn: 'Scarica gratis la beta', meta: 'Beta {V} · {SIZE} · Windows 10 o 11, 64 bit · in 14 lingue, anche in italiano',
   betaH: 'Prima di installare la beta',
   beta: [
@@ -235,7 +235,7 @@ nl: {
   eye: 'EagleVision ProSight · voor Windows · bèta',
   h1: 'Maak van de camera’s die je al hebt een bewakingssysteem met AI.',
   lede: 'ProSight voor Windows geeft RTSP- en ONVIF-camera’s lokale AI. Die herkent personen en voertuigen, vindt de momenten waarop ze in beeld zijn en meldt het wanneer aan een regel is voldaan die je hebt getekend. De AI draait op je eigen pc, niet in de cloud, en de opnamen komen op je eigen schijf.',
-  free: 'Gratis tot 4 camera’s, zonder account: AI-herkenning van personen en voertuigen, live meekijken, opnemen, de lijst met gebeurtenissen en afspelen. Opnamen blijven 3 dagen bewaard.',
+  free: 'Gratis tot 4 camera’s: AI-herkenning van personen en voertuigen, live meekijken, opnemen, de lijst met gebeurtenissen en afspelen.',
   btn: 'Bèta gratis downloaden', meta: 'Bèta {V} · {SIZE} · Windows 10 of 11, 64-bits · in 14 talen, ook in het Nederlands',
   betaH: 'Voordat je de bèta installeert',
   beta: [
@@ -280,7 +280,7 @@ pl: {
   eye: 'EagleVision ProSight · dla Windows · beta',
   h1: 'Zmień kamery, które już masz, w system monitoringu z AI.',
   lede: 'ProSight dla Windows dodaje lokalną AI do kamer RTSP i ONVIF. Rozpoznaje osoby i pojazdy, znajduje chwile, w których się pojawiają, i powiadamia, gdy spełni się narysowana przez Ciebie reguła. AI działa na Twoim własnym komputerze, a nie w chmurze, a nagrania trafiają na Twój własny dysk.',
-  free: 'Za darmo do 4 kamer, bez konta: wykrywanie osób i pojazdów przez AI, podgląd na żywo, nagrywanie, lista zdarzeń i odtwarzanie. Nagrania są przechowywane przez 3 dni.',
+  free: 'Za darmo do 4 kamer: wykrywanie osób i pojazdów przez AI, podgląd na żywo, nagrywanie, lista zdarzeń i odtwarzanie.',
   btn: 'Pobierz betę za darmo', meta: 'Beta {V} · {SIZE} · Windows 10 lub 11, 64-bitowy · w 14 językach, także po polsku',
   betaH: 'Zanim zainstalujesz wersję beta',
   beta: [
@@ -325,7 +325,7 @@ tr: {
   eye: 'EagleVision ProSight · Windows için · beta',
   h1: 'Elinizdeki kameraları yapay zekâlı bir izleme sistemine dönüştürün.',
   lede: 'Windows için ProSight, RTSP ve ONVIF kameralara yerel yapay zekâ ekler. Kişileri ve araçları tanır, göründükleri anları bulur ve çizdiğiniz bir kural gerçekleştiğinde size bildirir. Yapay zekâ bulutta değil, kendi bilgisayarınızda çalışır; kayıtlar da kendi diskinize yazılır.',
-  free: '4 kameraya kadar ücretsiz, hesap gerekmez: yapay zekâ ile kişi ve araç algılama, canlı izleme, kayıt, olay listesi ve oynatma. Kayıtlar 3 gün saklanır.',
+  free: '4 kameraya kadar ücretsiz: yapay zekâ ile kişi ve araç algılama, canlı izleme, kayıt, olay listesi ve oynatma.',
   btn: 'Betayı ücretsiz indir', meta: 'Beta {V} · {SIZE} · Windows 10 veya 11, 64 bit · Türkçe dahil 14 dilde',
   betaH: 'Betayı kurmadan önce',
   beta: [
@@ -370,7 +370,7 @@ ja: {
   eye: 'EagleVision ProSight · Windows版 · ベータ',
   h1: '今あるカメラを、AI監視システムに。',
   lede: 'Windows版 ProSightは、RTSP・ONVIFカメラにローカルAIを加えます。人や車両を見分け、映った場面を見つけ、描いたルールの条件を満たすとお知らせします。AIはクラウドではなくお使いのPCで動き、録画はご自身のディスクに保存されます。',
-  free: 'カメラ4台まで無料、アカウント不要：AIによる人・車両の検出、ライブ映像、録画、イベント一覧、再生。録画の保存は3日間です。',
+  free: 'カメラ4台まで無料：AIによる人・車両の検出、ライブ映像、録画、イベント一覧、再生。',
   btn: 'ベータ版を無料でダウンロード', meta: 'ベータ {V} · {SIZE} · Windows 10 / 11（64ビット） · 日本語を含む14言語に対応',
   betaH: 'ベータ版をインストールする前に',
   beta: [
@@ -415,7 +415,7 @@ ko: {
   eye: 'EagleVision ProSight · Windows용 · 베타',
   h1: '이미 있는 카메라를 AI 모니터링 시스템으로.',
   lede: 'Windows용 ProSight는 RTSP·ONVIF 카메라에 로컬 AI를 더합니다. 사람과 차량을 구분하고, 나타난 순간을 찾아 주며, 직접 그린 규칙의 조건이 맞으면 알려 줍니다. AI는 클라우드가 아닌 내 PC에서 실행되고, 녹화는 내 디스크에 저장됩니다.',
-  free: '카메라 4대까지 무료, 계정 불필요: AI 사람·차량 감지, 실시간 보기, 녹화, 이벤트 목록, 재생. 녹화는 3일간 보관됩니다.',
+  free: '카메라 4대까지 무료: AI 사람·차량 감지, 실시간 보기, 녹화, 이벤트 목록, 재생.',
   btn: '베타 무료 다운로드', meta: '베타 {V} · {SIZE} · Windows 10 또는 11, 64비트 · 한국어 포함 14개 언어',
   betaH: '베타를 설치하기 전에',
   beta: [
@@ -460,7 +460,7 @@ id: {
   eye: 'EagleVision ProSight · untuk Windows · beta',
   h1: 'Ubah kamera yang sudah Anda miliki menjadi sistem pemantauan AI.',
   lede: 'ProSight untuk Windows menambahkan AI lokal ke kamera RTSP dan ONVIF. AI mengenali orang dan kendaraan, menemukan momen saat mereka muncul, dan memberi tahu saat aturan yang Anda gambar terpenuhi. AI berjalan di PC Anda sendiri, bukan di cloud, dan rekaman disimpan di disk Anda sendiri.',
-  free: 'Gratis hingga 4 kamera, tanpa akun: deteksi orang dan kendaraan dengan AI, tampilan langsung, perekaman, daftar kejadian, dan pemutaran. Rekaman disimpan 3 hari.',
+  free: 'Gratis hingga 4 kamera: deteksi orang dan kendaraan dengan AI, tampilan langsung, perekaman, daftar kejadian, dan pemutaran.',
   btn: 'Unduh versi beta gratis', meta: 'Beta {V} · {SIZE} · Windows 10 atau 11, 64-bit · tersedia dalam 14 bahasa, termasuk bahasa Indonesia',
   betaH: 'Sebelum memasang versi beta',
   beta: [
@@ -505,7 +505,7 @@ id: {
   eye: 'EagleVision ProSight · para Windows · beta',
   h1: 'Transforme as câmeras que você já tem em um sistema de monitoramento com IA.',
   lede: 'O ProSight para Windows adiciona IA local às câmeras RTSP e ONVIF. Ele reconhece pessoas e veículos, encontra os momentos em que aparecem e avisa quando uma regra que você desenhou é atendida. A IA roda no seu próprio PC, não na nuvem, e as gravações vão para o seu próprio disco.',
-  free: 'Grátis para até 4 câmeras, sem conta: detecção de pessoas e veículos com IA, visão ao vivo, gravação, lista de eventos e reprodução. As gravações ficam guardadas por 3 dias.',
+  free: 'Grátis para até 4 câmeras: detecção de pessoas e veículos com IA, visão ao vivo, gravação, lista de eventos e reprodução.',
   btn: 'Baixar a versão beta grátis', meta: 'Beta {V} · {SIZE} · Windows 10 ou 11, 64 bits · em 14 idiomas, também em português do Brasil',
   betaH: 'Antes de instalar a versão beta',
   beta: [
@@ -550,7 +550,7 @@ zh: {
   eye: 'EagleVision ProSight · Windows版 · 测试版',
   h1: '把现有的摄像头升级成AI监控系统。',
   lede: 'ProSight Windows版给RTSP和ONVIF摄像头加上本地AI：识别人和车辆，找出他们出现的时刻，并在您画出的规则被触发时通知您。AI在您自己的电脑上运行，不靠云端；录像存在您自己的硬盘上。',
-  free: '最多4个摄像头免费，不用注册账号：AI识别人和车辆、实时画面、录像、事件列表和回放。录像保留3天。',
+  free: '最多4个摄像头免费：AI识别人和车辆、实时画面、录像、事件列表和回放。',
   btn: '免费下载测试版', meta: '测试版{V} · {SIZE} · Windows 10或11，64位 · 支持14种语言，包括简体中文',
   betaH: '安装测试版之前',
   beta: [
@@ -603,7 +603,7 @@ fa: {
   eye: 'EagleVision ProSight · برای ویندوز · بتا',
   h1: 'دوربین‌هایی را که دارید به سامانهٔ نظارت با هوش مصنوعی تبدیل کنید.',
   lede: 'ProSight برای ویندوز به دوربین‌های RTSP و ONVIF هوش مصنوعی محلی اضافه می‌کند. انسان و خودرو را تشخیص می‌دهد، لحظه‌هایی را که در تصویر هستند پیدا می‌کند و وقتی قانونی که کشیده‌اید برقرار شود خبر می‌دهد. هوش مصنوعی روی کامپیوتر خودتان کار می‌کند، نه در فضای ابری، و ضبط‌ها روی دیسک خودتان ذخیره می‌شوند.',
-  free: 'تا 4 دوربین رایگان، بدون حساب کاربری: تشخیص انسان و خودرو با هوش مصنوعی، تصویر زنده، ضبط، فهرست رویدادها و بازپخش. ضبط‌ها 3 روز نگه داشته می‌شوند.',
+  free: 'تا 4 دوربین رایگان: تشخیص انسان و خودرو با هوش مصنوعی، تصویر زنده، ضبط، فهرست رویدادها و بازپخش.',
   btn: 'دانلود رایگان نسخهٔ بتا', meta: 'بتا {V} · {SIZE} · ویندوز 10 یا 11، 64 بیتی · به 14 زبان، از جمله فارسی',
   betaH: 'پیش از نصب نسخهٔ بتا',
   beta: [
