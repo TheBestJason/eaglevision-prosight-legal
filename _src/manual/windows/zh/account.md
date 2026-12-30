@@ -2,7 +2,7 @@ t: 注册账号和登录：ProSight Windows 版
 d: 在 ProSight Windows 版中登录、注册账号、确认邮箱地址、设置新密码或退出登录。观看和录像不需要账号，登录只用于订阅。
 h1: 账号
 lede: 观看和录像不需要账号。登录只用于订阅。
-它与安卓版 ProSight、WhataBaby 和 Canada Residency Tracker 使用同一个账号。**账号**页只在电脑上才有，其他设备上没有。
+**账号**页只在电脑上才有，其他设备上没有。
 ## sign-in | 登录
 ![account-sign-in.png] 在“账号”页登录。
 输入邮箱地址和密码，然后点**登录**。ProSight 会查询一次这个账号有没有[订阅](subscription)。在你点**退出登录**之前，会一直保持登录。

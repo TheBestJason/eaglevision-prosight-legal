@@ -2,7 +2,7 @@ t: Create an account and sign in on a PC: ProSight for Windows
 d: Sign in, create an account, confirm the email address, set a new password or sign out in ProSight for Windows. Watching and recording need no account.
 h1: Account
 lede: You do not need an account to watch and record. Signing in is for the subscription.
-It is the same account as in ProSight for Android, WhataBaby and Canada Residency Tracker. The page **Account** exists only on the PC, not on other devices.
+The page **Account** exists only on the PC, not on other devices.
 ## sign-in | Sign in
 ![account-sign-in.png] Signing in on the Account page.
 Enter e-mail address and password, and choose **Sign in**. ProSight then asks once whether the account has a [subscription](subscription). You stay signed in until you choose **Sign out**.
