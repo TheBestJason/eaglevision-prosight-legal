@@ -1,5 +1,5 @@
 t: Record an IP camera on your phone with ProSight
-d: Record the live view of a camera to your phone with ProSight: start, stop, the timer, where the video is, and why it has no sound.
+d: Record the live view of a camera to your phone with ProSight: start, stop, the timer, where the video is, and when it has sound.
 h1: Record video {P}
 lede: Records what the selected camera shows, straight to your phone.
 
@@ -15,7 +15,7 @@ The video is then in the gallery of your phone, with a name beginning with ProSi
 
 ## know | Good to know
 
-- The recording has no sound.
+- The recording has sound if the camera sends it in the G.711 format, which cameras also call PCMA, PCMU, A-law or µ-law. With other formats, such as AAC, it has the picture only. Many cameras let you choose the format in their audio settings.
 - It runs while the live view shows the camera. It is meant for a moment you want to keep, not for recording all day.
 - Video needs space. Look at the free space of the phone before a long recording.
 
